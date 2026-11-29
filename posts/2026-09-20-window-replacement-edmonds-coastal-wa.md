@@ -22,6 +22,8 @@ Whether you are near downtown [Edmonds](../edmonds.html), Perrinville, Meadowdal
 
 HOA or design-review rules can affect exterior trim proportions and color even when the opening size stays the same. Put those constraints in the proposal so they are not discovered after the old windows are already in the dumpster.
 
+![Older Edmonds, Washington rambler with aging aluminum slider windows, a typical window replacement candidate](../assets/images/posts/2026-09-20-edmonds-windows-street-6.webp "Many older Edmonds homes still have original aluminum sliders or single-pane wood windows that are due for replacement.")
+
 ## Climate, flashing, and permits
 
 King and Snohomish coastal weather punishes reverse-lapped flashing and missing sill pans. Water that gets past the flange needs a clear path out — not a caulk dam at the bottom. Prefer assemblies that follow manufacturer instructions and a shingle-style weather-barrier sequence (wrap or WRB folds, sill pan, set the unit, tape jambs then head, drip cap where required). Do not treat inland Eastside install habits as a free pass for Edmonds or Mukilteo waterfront exposures.
@@ -39,6 +41,8 @@ https://www.youtube.com/watch?v=i2LyNX-bXKA
 Process clip (editorial staging atmosphere for coastal Edmonds-style exterior work — not footage of a live Board job):
 
 [Watch the short process clip](../assets/videos/posts/2026-09-20-edmonds-windows.mp4)
+
+![Open rough window opening with a sill pan and taped weather barrier during a window replacement in Edmonds, Washington](../assets/images/posts/2026-09-20-edmonds-windows-sillpan-7.webp "With the old window out, the sill pan and weather-barrier laps go in before the new unit is set in Edmonds.")
 
 ## Design, product, and coordination
 
@@ -58,6 +62,8 @@ Manufacturer product pages for window and door discussions with your contractor 
 - [Marvin Windows and Doors](https://www.marvin.com/) — wood and clad options common in coastal remodel specs
 - [Milgard Windows](https://www.milgard.com/) — vinyl and fiberglass lines frequently specified in Puget Sound replacements
 
+![Replacement window units, flashing tape and trim boards staged for a window replacement in Edmonds, Washington](../assets/images/posts/2026-09-20-edmonds-windows-materials-8.webp "New window units, flashing tape and trim staged under cover before an Edmonds window replacement starts.")
+
 ## FAQ
 
 **Do I need a permit to replace windows in Edmonds?**  
@@ -74,6 +80,8 @@ Normalize permit ownership, sill-pan method, WRB integration, interior/exterior 
 Homes farther from the Sound still see winter rain, but waterfront-adjacent and hill-exposed Edmonds openings take more wind-driven wetting. Ask firms that also work inland King County how their flashing and cladding details change when marine exposure is in play — the honest answer is usually detailing and materials, not a one-size inland package.
 
 When window work sits inside a kitchen or bath remodel, keep ventilation and waterproofing on the same plan conversation as the openings. Cross-check [kitchen.html](../kitchen.html) and [bathrooms.html](../bathrooms.html); the City still issues the permits for your lot.
+
+![Hillside home with new windows facing Puget Sound in Edmonds, Washington](../assets/images/posts/2026-09-20-edmonds-windows-hillside-9.webp "Hill-exposed Edmonds windows facing the Sound take more wind-driven rain, so flashing and sill details matter.")
 
 ## Putting it together for homeowners
 
