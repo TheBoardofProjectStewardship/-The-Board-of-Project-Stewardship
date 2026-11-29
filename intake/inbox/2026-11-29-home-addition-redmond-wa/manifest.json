@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-11-29-home-addition-redmond-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-11-29T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Home Addition Redmond WA \u2014 Permits, Site Plans, Sprinklers, Inspections and Hiring",
+    "date": "2026-11-29",
+    "slug": "home-addition-redmond-wa",
+    "description": "A Redmond home addition guide: the City building permit and separate trade permits, site plan and plan set requirements, fire sprinkler review, stormwater, waste reporting, electrical permits, inspections and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-11-29 (built 2026-11-29 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:42 AM PT: no 2026-11-29 entries (newest 2026-11-28 role set, last write Nov 28 09:42); no board post packet used. Topic: home addition in Redmond WA (King County). Sources read 2026-11-29: City of Redmond Residential Permits page (additions are building permit work; exemptions; all permit applications separate submittals incl. electrical, mechanical, plumbing, fire sprinkler, side sewer, water meter; PRO/REPS; Fire/Land Use/Civil review; sprinkler guidelines; Project Coordinator; Additional Information Issues Matrix; inspections via REPS or 425-556-2435; 365-day validity extended by each passed inspection; trade finals before building final; waste reporting before final; revisions start with inspector), Building Permit User Guide 06/2025 (site plan, trees 6-inch DBH, 1-inch meter if sprinklered, TESC, stormwater 150 ft, 50-ft splash block flow path, 2,000 sf hard surface threshold, plan set requirements, revisions), Residential Addition Site Plan sheet (setbacks, coverage, height, trees, open space, GFA tables), Work Exempt from Permit handout, Codes and Design Requirements sheet (2021 IRC/IEBC/IECC-WA, 2023 NEC, SDC D2, 15 psf snow, 12-inch frost, 1500 psf soil), Zoning Code page, Clear and Grade permits, Environmental Actions (shoreline, SEPA), Fire Permits, How to Apply (REPS, phishing warning 425-556-7000), Development Services Fees, Valuation of Construction, Waste Reporting Requirements (May 1, 2025; salvage assessment; PCBs 1950-1979); L&I city electrical jurisdictions (Redmond issues its own electrical permits); L&I electrical permits; WAC 51-51-003; WAC 51-11R; SBCC; L&I hiring a contractor; EPA RRP. Redmond place token already in generate_site.py; no generator change; redmond.html unchanged. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A). No fee or price dollar figures. No email addresses in body. Producer role fields kept per intake contract."
+}

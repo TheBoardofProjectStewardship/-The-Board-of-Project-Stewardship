@@ -1,0 +1,243 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Redmond",
+    "service": "Home addition: City building permit and separate trade permits, zoning/site plan, stormwater, critical areas, fire sprinklers, structural plan set, energy code, electrical, waste reporting, inspections, hiring",
+    "slug": "home-addition-redmond-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "WAC 51-11R residential energy code"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-003",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-003",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "WAC 51-51-003 IRC adoption"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "State hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "L&I electrical permits"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "L&I city electrical jurisdictions"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code",
+      "title": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "State Building Code Council"
+    },
+    {
+      "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors",
+      "title": "https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "EPA RRP lead rule"
+    },
+    {
+      "url": "https://www.loewen.com/",
+      "title": "https://www.loewen.com/",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.redmond.gov/2274/Waste-Reporting-Requirements",
+      "title": "https://www.redmond.gov/2274/Waste-Reporting-Requirements",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Waste Reporting Requirements"
+    },
+    {
+      "url": "https://www.redmond.gov/462/How-to-Apply",
+      "title": "https://www.redmond.gov/462/How-to-Apply",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond How to Apply"
+    },
+    {
+      "url": "https://www.redmond.gov/469/Residential-Permits",
+      "title": "https://www.redmond.gov/469/Residential-Permits",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Residential Permits page"
+    },
+    {
+      "url": "https://www.redmond.gov/504/Development-Services-Fees",
+      "title": "https://www.redmond.gov/504/Development-Services-Fees",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Development Services fees"
+    },
+    {
+      "url": "https://www.redmond.gov/659",
+      "title": "https://www.redmond.gov/659",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Zoning Code tools"
+    },
+    {
+      "url": "https://www.redmond.gov/890/Environmental-Actions",
+      "title": "https://www.redmond.gov/890/Environmental-Actions",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Environmental Actions (shoreline, SEPA)"
+    },
+    {
+      "url": "https://www.redmond.gov/934/Fire-Permits",
+      "title": "https://www.redmond.gov/934/Fire-Permits",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Fire Permits"
+    },
+    {
+      "url": "https://www.redmond.gov/946/Clear-and-Rough-Grade-Permit",
+      "title": "https://www.redmond.gov/946/Clear-and-Rough-Grade-Permit",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Clear and Grade permits"
+    },
+    {
+      "url": "https://www.redmond.gov/DocumentCenter/View/2197/Building-Permit-Guide-PDF?bidId=",
+      "title": "https://www.redmond.gov/DocumentCenter/View/2197/Building-Permit-Guide-PDF?bidId=",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Building Permit User Guide"
+    },
+    {
+      "url": "https://www.redmond.gov/DocumentCenter/View/2200",
+      "title": "https://www.redmond.gov/DocumentCenter/View/2200",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Work Exempt from Permit handout"
+    },
+    {
+      "url": "https://www.redmond.gov/DocumentCenter/View/2220",
+      "title": "https://www.redmond.gov/DocumentCenter/View/2220",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Codes and Design Requirements"
+    },
+    {
+      "url": "https://www.redmond.gov/DocumentCenter/View/4772",
+      "title": "https://www.redmond.gov/DocumentCenter/View/4772",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond valuation of construction"
+    },
+    {
+      "url": "https://www.redmond.gov/DocumentCenter/View/7085/Residential-Addition-Site-Plan-PDF?bidId=",
+      "title": "https://www.redmond.gov/DocumentCenter/View/7085/Residential-Addition-Site-Plan-PDF?bidId=",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond Residential Addition Site Plan sheet"
+    },
+    {
+      "url": "https://www.redmond.gov/REPS",
+      "title": "https://www.redmond.gov/REPS",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Redmond ePermitting Service"
+    },
+    {
+      "url": "https://www.simpsondoor.com/",
+      "title": "https://www.simpsondoor.com/",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.windsorwindows.com/",
+      "title": "https://www.windsorwindows.com/",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rQvWWiUvuZo",
+      "title": "https://www.youtube.com/watch?v=rQvWWiUvuZo",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Construction process video embed"
+    },
+    {
+      "url": "https://youtu.be/3f8J0J_AxsQ",
+      "title": "https://youtu.be/3f8J0J_AxsQ",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/SAcc8lZf_wE",
+      "title": "https://youtu.be/SAcc8lZf_wE",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/VrzuU8ksw2A",
+      "title": "https://youtu.be/VrzuU8ksw2A",
+      "retrieved": "2026-11-29",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "reason": "returned 503 to box at ~3:50-4:00 AM PT 2026-11-29 (maintenance); L&I hiring page and Board verify-contractor page linked instead"
+    },
+    {
+      "url": "https://redmond.municipal.codes/RZC",
+      "reason": "403 to box curl; City zoning code tools page linked instead"
+    },
+    {
+      "url": "https://www.henry.com/",
+      "reason": "redirect loop to box curl"
+    },
+    {
+      "url": "https://www.redbuilt.com/",
+      "reason": "already used in a prior repo post"
+    },
+    {
+      "url": "https://vaproshield.com/",
+      "reason": "403 to box curl"
+    }
+  ],
+  "notes": "Box curl 2026-11-29 with browser UA. All cited = 200 (see cited-status.txt). No fee or price dollar figures quoted. No email addresses in body."
+}

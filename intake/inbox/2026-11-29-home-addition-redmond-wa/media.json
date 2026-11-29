@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-11-29-redmond-addition-1.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-1.webp",
+      "alt": "Redmond, WA home addition complete: a new single-story family room wing with large windows and a gable roof attached to a two-story house, set among tall evergreen trees in soft overcast light \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "def50b62b5d74c412f0e58dc1455888f",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-29-redmond-addition-2.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-2.webp",
+      "alt": "Redmond, WA home addition planning: a printed site plan with setback lines, a tape measure, a scale ruler and a pencil on a table beside a window looking into a backyard with evergreen trees \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "4dec0d492de4f0d167856b39bc56ae27",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-29-redmond-addition-3.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-3.webp",
+      "alt": "Redmond, WA home addition site work: new concrete foundation walls and footing forms for an addition beside an existing house, with silt fence along the yard edge and gravel at the access point \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "6ae6eefaf4010f8133d9fcb0bc4aef4d",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-29-redmond-addition-4.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-4.webp",
+      "alt": "Redmond, WA home addition framing: new wall framing and roof rafters for a single-story addition tied into the side of an existing house, with green sheathing panels partly installed under a gray sky \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "6a4bb6af63e4a4d1c075ca417bbf72c0",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-29-redmond-addition-5.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-5.webp",
+      "alt": "Redmond, WA home addition insulation: insulation batts fitted between new wall studs and a window rough opening in a framed addition room, before drywall \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "9dadfdd33bdc6df4cf379328e1844fa2",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-29-redmond-addition-6.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-6.webp",
+      "alt": "Redmond, WA home addition rough-in: new electrical boxes and cables stapled to wall studs in a framed addition room, with a ductwork run visible overhead \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "fdcb0d32b968c19f9efeba435b920685",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-29-redmond-addition-7.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-7.webp",
+      "alt": "Redmond, WA home addition inspection: an inspector holding a clipboard reviews open wall framing and insulation in a new addition room, seen from behind with face not visible \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "a35d86f8f96daa989fd2ea71f7c5e780",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-29-redmond-addition-8.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-8.webp",
+      "alt": "Redmond, WA home addition materials: a wood window sample, a section of wall sheathing with taped seams, a door hardware sample and flashing tape laid out on a workbench \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "7a23d7c662755a9fad6edabe61288b24",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-29-redmond-addition-9.webp",
+      "repo_path": "assets/images/posts/2026-11-29-redmond-addition-9.webp",
+      "alt": "Redmond, WA home addition complete at dusk: a new family room addition with warm interior light glowing through large windows, a small deck and a lawn edged by tall evergreen trees \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "ba8b764c383261531fdb77075d7b7fdb",
+      "source": "Newly generated image (built-in image generator, 2026-11-29), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "rQvWWiUvuZo",
+      "url": "https://www.youtube.com/watch?v=rQvWWiUvuZo",
+      "title": "200 Years of Building Sheathing Technology | This Old House",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

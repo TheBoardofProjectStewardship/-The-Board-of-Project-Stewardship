@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-11-29-home-addition-redmond-wa",
+  "idempotency_key": "sha256:bcb439be25920fbdd05b80d077dc66973cf0c38d93e5f95cca8bdc95c14ec36d",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-11-29T11:52:36Z",
+  "outputs": [
+    "assets/images/posts/2026-11-29-redmond-addition-1.webp",
+    "assets/images/posts/2026-11-29-redmond-addition-2.webp",
+    "assets/images/posts/2026-11-29-redmond-addition-3.webp",
+    "assets/images/posts/2026-11-29-redmond-addition-4.webp",
+    "assets/images/posts/2026-11-29-redmond-addition-5.webp",
+    "assets/images/posts/2026-11-29-redmond-addition-6.webp",
+    "assets/images/posts/2026-11-29-redmond-addition-7.webp",
+    "assets/images/posts/2026-11-29-redmond-addition-8.webp",
+    "assets/images/posts/2026-11-29-redmond-addition-9.webp",
+    "posts/2026-11-29-home-addition-redmond-wa.md",
+    "posts/2026-11-29-home-addition-redmond-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 117
+}
