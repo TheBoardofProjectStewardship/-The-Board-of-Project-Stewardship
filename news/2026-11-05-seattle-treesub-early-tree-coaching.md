@@ -80,6 +80,6 @@ TreeSub does not replace a full permit application, a project arborist’s propo
 
 - [5 Best Home Addition Contractors in King County, WA (2026)](https://youtu.be/3f8J0J_AxsQ)
 - [5 Best Kitchen Remodelers in King County, WA (2026)](https://youtu.be/VrzuU8ksw2A)
-- [5 Best Bathroom Remodelers in King County, WA (2026)](https://youtu.be/SAcc8lZf_wE)
+- [Renton Remodel: Before and After (and the Messy Middle)](https://youtu.be/OzYDOc_xyDY)
 
 *Corrections or tips: email [editorial@boardofprojectstewardship.com](mailto:editorial@boardofprojectstewardship.com).*

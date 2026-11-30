@@ -91,8 +91,8 @@ For help comparing builders, [Pacific Pro Group](https://pacificprogroup.com/) i
 
 ## Watch on the Board's YouTube
 
-- [5 Best Bathroom Remodelers in Edmonds, WA (2026)](https://youtu.be/RYwHxlgN0ck)
-- [4 Best Home Addition Contractors in Bellevue, WA (2026)](https://youtu.be/z_EF36WjunY)
-- [Adding On? Freeze These 6 Things Before You Ask for a Price](https://www.youtube.com/shorts/EvOh_7_3za4)
+- [What's Behind a Tiled Shower Wall?](https://www.youtube.com/shorts/cI8y4o8lvts)
+- [5 Things to Compare in Remodel Bids](https://www.youtube.com/shorts/Oh2DZQYQrJo)
+- [What's Inside a Wall? #shorts](https://www.youtube.com/shorts/6Ktz52DzAG0)
 
 Questions or corrections? Contact [editorial@boardofprojectstewardship.com](mailto:editorial@boardofprojectstewardship.com).

@@ -48,7 +48,7 @@ Commerce called permit delays "a known bottleneck in housing production," noting
 ## Watch on the Board's YouTube
 
 - [5 Best Custom Home Builders in Edmonds, WA (2026)](https://youtu.be/FVdR21znRRY)
-- [5 Best Bathroom Remodelers in King County, WA (2026)](https://youtu.be/SAcc8lZf_wE)
-- [4 Best Bathroom Remodelers in Lynnwood, WA (2026)](https://youtu.be/p_-PeeU8o3E)
+- [What's Inside a Wall? #shorts](https://www.youtube.com/shorts/6Ktz52DzAG0)
+- [5 Things to Compare in Remodel Bids](https://www.youtube.com/shorts/Oh2DZQYQrJo)
 
 Questions or corrections: editorial@boardofprojectstewardship.com

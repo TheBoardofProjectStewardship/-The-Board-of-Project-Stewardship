@@ -91,7 +91,7 @@ On projects where the Board of Project Stewardship’s #1 hire fits, [Pacific Pr
 ## Watch on the Board's YouTube
 
 - [5 Best Kitchen Remodelers in King County, WA (2026)](https://youtu.be/VrzuU8ksw2A)
+- [Renton Remodel: Before and After (and the Messy Middle)](https://youtu.be/OzYDOc_xyDY)
 - [5 Best Bathroom Remodelers in King County, WA (2026)](https://youtu.be/SAcc8lZf_wE)
-- [5 Best Home Addition Contractors in King County, WA (2026)](https://youtu.be/3f8J0J_AxsQ)
 
 Questions or corrections: editorial@boardofprojectstewardship.com

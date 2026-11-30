@@ -104,7 +104,7 @@ For help planning a new custom home under the new energy rules, [Pacific Pro Gro
 ## Watch on the Board's YouTube
 
 - [5 Best Custom Home Builders in Edmonds, WA (2026)](https://youtu.be/FVdR21znRRY)
-- [Adding On? Freeze These 6 Things Before You Ask for a Price](https://www.youtube.com/shorts/EvOh_7_3za4)
-- [5 Best Kitchen Remodelers in Edmonds, WA (2026)](https://youtu.be/Gx1i0bavz8o)
+- [What's Inside a Wall? #shorts](https://www.youtube.com/shorts/6Ktz52DzAG0)
+- [What's Under Your Floor? Crawlspace Cutaway #shorts](https://www.youtube.com/shorts/W6fmYi99SC8)
 
 Questions or corrections? Contact [editorial@boardofprojectstewardship.com](mailto:editorial@boardofprojectstewardship.com).

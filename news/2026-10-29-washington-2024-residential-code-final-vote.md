@@ -94,7 +94,7 @@ People who want to weigh in can comment during Friday's meeting in person, on Zo
 ## Watch on the Board's YouTube
 
 - [5 Best Custom Home Builders in Edmonds, WA (2026)](https://youtu.be/FVdR21znRRY)
-- [Adding On? Freeze These 6 Things Before You Ask for a Price](https://www.youtube.com/shorts/EvOh_7_3za4)
-- [5 Best Kitchen Remodelers in Edmonds, WA (2026)](https://youtu.be/Gx1i0bavz8o)
+- [What's Under Your Floor? Crawlspace Cutaway #shorts](https://www.youtube.com/shorts/W6fmYi99SC8)
+- [5 Things to Compare in Remodel Bids](https://www.youtube.com/shorts/Oh2DZQYQrJo)
 
 Questions or corrections: editorial@boardofprojectstewardship.com
