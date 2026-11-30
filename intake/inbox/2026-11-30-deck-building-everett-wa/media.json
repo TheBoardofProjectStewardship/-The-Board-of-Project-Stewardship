@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-11-30-everett-deck-1.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-1.webp",
+      "alt": "Everett, WA deck building complete: a new wood-framed deck with a simple railing and wide stairs off the back of a two-story house, with tall evergreen trees behind in soft overcast light \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "7763944d89ed1a5e2daa997f94172d3e",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-30-everett-deck-2.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-2.webp",
+      "alt": "Everett, WA deck building planning: a printed backyard site plan with a deck outline and setback lines, a tape measure and a pencil on a patio table, with a lawn and evergreen trees beyond \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "81a1738664883df1ad1e8b8e2e5b4e5c",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-30-everett-deck-3.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-3.webp",
+      "alt": "Everett, WA deck building footings: freshly poured round concrete footings with metal post bases set in a backyard, string lines marking the deck layout, damp ground and evergreen trees, overcast \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "f567007c68e045d6eb2e591d7311df80",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-30-everett-deck-4.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-4.webp",
+      "alt": "Everett, WA deck building ledger: a new pressure-treated ledger board bolted to the side of a house with the siding cut back, dark self-adhered membrane and metal flashing above it, and joist hangers in place \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "9d1626a3cbfe5b42816010667be103ea",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-30-everett-deck-5.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-5.webp",
+      "alt": "Everett, WA deck building framing: new wood deck joists and beams on posts with metal connectors and blocking, before decking is installed, viewed from below at the edge of a backyard \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "223a01eb66845666c216864b38793acc",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-30-everett-deck-6.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-6.webp",
+      "alt": "Everett, WA deck building permit review: a homeowner's hands at a laptop on a kitchen table next to a printed deck framing plan and a coffee mug, with a window looking onto a backyard \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "185f138c099809ad71cb87cc6b878500",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-30-everett-deck-7.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-7.webp",
+      "alt": "Everett, WA deck building inspection: a building inspector seen from behind holding a clipboard and checking deck framing and joist hangers before decking goes on, face not visible, overcast daylight \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "d4d4a297dec670ac619ad0cf896d8f92",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-30-everett-deck-8.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-8.webp",
+      "alt": "Everett, WA deck building materials: a sample board of gray composite decking, a short section of black cable railing, a box of plain hidden deck fasteners and a coiled tape measure on a workbench, no labels \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e2c197202c883a59599df2339333763c",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-11-30-everett-deck-9.webp",
+      "repo_path": "assets/images/posts/2026-11-30-everett-deck-9.webp",
+      "alt": "Everett, WA deck building complete at dusk: a finished deck with warm string lights and soft step lights, wide stairs down to a lawn, and tall evergreen trees against a deep blue evening sky \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "1b4cfbf71e463405706a64d5fd55b7ba",
+      "source": "Newly generated image (built-in image generator, 2026-11-30), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "Bi9Uuyc8kSw",
+      "url": "https://www.youtube.com/watch?v=Bi9Uuyc8kSw",
+      "title": "ASK This Old House | Deck Building, Deck Fasteners (S9 E16) FULL EPISODE",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}
