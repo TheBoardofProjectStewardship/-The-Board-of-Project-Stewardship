@@ -89,8 +89,8 @@ Owners planning a new home or addition outside a proclaimed disaster area should
 
 ## Watch on the Board's YouTube
 
+- [Renton Remodel: Before and After (and the Messy Middle)](https://youtu.be/OzYDOc_xyDY)
 - [5 Best Bathroom Remodelers in King County, WA (2026)](https://youtu.be/SAcc8lZf_wE)
 - [5 Best Kitchen Remodelers in King County, WA (2026)](https://youtu.be/VrzuU8ksw2A)
-- [5 Best Home Addition Contractors in King County, WA (2026)](https://youtu.be/3f8J0J_AxsQ)
 
 Questions or corrections? Contact [editorial@boardofprojectstewardship.com](mailto:editorial@boardofprojectstewardship.com).

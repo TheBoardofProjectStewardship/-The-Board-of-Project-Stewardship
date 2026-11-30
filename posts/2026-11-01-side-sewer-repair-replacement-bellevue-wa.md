@@ -182,5 +182,5 @@ The best side sewer repairs in Bellevue are the ones you never think about again
 ## Watch on the Board's YouTube
 
 - [4 Best Home Addition Contractors in Bellevue, WA (2026)](https://youtu.be/z_EF36WjunY)
+- [Renton Remodel: Before and After (and the Messy Middle)](https://youtu.be/OzYDOc_xyDY)
 - [5 Best Kitchen Remodelers in King County, WA (2026)](https://youtu.be/VrzuU8ksw2A)
-- [5 Best Bathroom Remodelers in King County, WA (2026)](https://youtu.be/SAcc8lZf_wE)

@@ -84,7 +84,7 @@ Owners planning a project should:
 ## Watch on the Board's YouTube
 
 - [5 Best Custom Home Builders in Edmonds, WA (2026)](https://youtu.be/FVdR21znRRY)
-- [Adding On? Freeze These 6 Things Before You Ask for a Price](https://www.youtube.com/shorts/EvOh_7_3za4)
-- [5 Best Kitchen Remodelers in King County, WA (2026)](https://youtu.be/VrzuU8ksw2A)
+- [What's Inside a Wall? #shorts](https://www.youtube.com/shorts/6Ktz52DzAG0)
+- [What's Behind a Tiled Shower Wall?](https://www.youtube.com/shorts/cI8y4o8lvts)
 
 *Corrections or tips: email [editorial@boardofprojectstewardship.com](mailto:editorial@boardofprojectstewardship.com).*

@@ -80,4 +80,4 @@ Watch: [7 Contractor Red Flags in Washington (Before You Sign)](https://youtu.be
 
 - [5 Best Kitchen Remodelers in King County, WA (2026)](https://youtu.be/VrzuU8ksw2A)
 - [5 Best Kitchen Remodelers in Edmonds, WA (2026)](https://youtu.be/Gx1i0bavz8o)
-- [5 Best Home Addition Contractors in Edmonds, WA](https://youtu.be/p9EkSxB2660)
+- [5 Things to Compare in Remodel Bids](https://www.youtube.com/shorts/Oh2DZQYQrJo)

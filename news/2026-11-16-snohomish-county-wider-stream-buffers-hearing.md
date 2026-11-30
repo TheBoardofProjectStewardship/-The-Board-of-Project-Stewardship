@@ -96,8 +96,8 @@ For help planning a new house, an addition or an ADU on a Snohomish County lot n
 
 ## Watch on the Board's YouTube
 
-- [Adding On? Freeze These 6 Things Before You Ask for a Price](https://www.youtube.com/shorts/EvOh_7_3za4)
-- [5 Best Kitchen Remodelers in King County, WA (2026)](https://youtu.be/VrzuU8ksw2A)
-- [5 Best Custom Home Builders in Edmonds, WA (2026)](https://youtu.be/FVdR21znRRY)
+- [5 Things to Compare in Remodel Bids](https://www.youtube.com/shorts/Oh2DZQYQrJo)
+- [What's Under Your Floor? Crawlspace Cutaway #shorts](https://www.youtube.com/shorts/W6fmYi99SC8)
+- [What's Behind a Tiled Shower Wall?](https://www.youtube.com/shorts/cI8y4o8lvts)
 
 Questions or corrections? Contact [editorial@boardofprojectstewardship.com](mailto:editorial@boardofprojectstewardship.com).
