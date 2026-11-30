@@ -22,6 +22,8 @@ Whether you are near Juanita, Houghton, the Rose Hill corridor, or closer to dow
 
 HOA or neighborhood design rules can affect exterior materials, window proportions, and dumpster placement even when the addition itself is clearly allowed. Put those constraints in the proposal so they are not discovered after framing starts.
 
+![Older Kirkland, Washington split-level home on a sloped lot, a typical home addition candidate](../assets/images/posts/2026-09-19-kirkland-addition-street-6.webp "Sloped Kirkland lots and older split-levels shape how an addition is staged, founded and accessed.")
+
 ## Climate, site, and permits
 
 King County’s wet season and Eastside clay/silty soils punish weak drainage detailing. If you enlarge the footprint, change roof planes, or disturb slopes, expect building review plus possible stormwater and geotechnical requirements — confirm the current checklist with the Kirkland permit desk rather than assuming a coastal Edmonds package transfers. Put permit ownership, inspection sequencing, and temporary living plans in writing before demolition or excavation begins.
@@ -33,6 +35,8 @@ Structural openings into existing walls, beam upgrades for open plans, and secon
 ## Design, process, and coordination
 
 Measure existing room heights, roof pitches, and mechanical routes honestly before you freeze a pretty floor plan. A kitchen bump-out that looks simple on paper can stall if the range hood, panel capacity, and roof penetration were never coordinated. Prefer a single design-build path (or a tightly managed architect-plus-GC team) so drawings, allowances, and inspection holds share one schedule.
+
+![Footing drain and gravel along a new addition foundation in Kirkland, Washington](../assets/images/posts/2026-09-19-kirkland-addition-drainage-7.webp "Footing drains and backfill get set before a Kirkland addition is closed in, since wet-season clay soils hold water.")
 
 ## Process video: addition framing under weather pressure
 
@@ -58,6 +62,8 @@ Manufacturer product pages for envelope and structure discussions with your desi
 - [Owens Corning insulation](https://www.owenscorning.com/en-us/insulation) — cavity and attic insulation for new conditioned volume
 - [Boise Cascade engineered lumber (BCI / Versa-Lam)](https://www.bc.com/) — LVLs and I-joists for spans into existing structure
 
+![Engineered lumber beams, insulation and roofing underlayment staged for a home addition in Kirkland, Washington](../assets/images/posts/2026-09-19-kirkland-addition-materials-8.webp "Engineered beams, insulation and roofing materials staged under cover for a Kirkland home addition.")
+
 ## FAQ
 
 **Do I need a permit for a small bump-out?**  
@@ -74,6 +80,8 @@ Normalize permit ownership, geotech/stormwater assumptions, structural scope, al
 Inland and Eastside Kirkland sees less salt air than Edmonds or Mukilteo waterfront homes, but winter rain, clay soils, and hillside drainage still punish weak envelope and footing details. Do not skip stormwater thinking because you are “not on the Sound.” If you are comparing firms that also work coastal Snohomish County, ask how their Kirkland details differ when marine exposure is not the driver — the honest answer is usually site, soils, and city process, not a one-size coastal package.
 
 When an addition might grow into a primary suite with bath or a kitchen expansion, keep waterproofing and ventilation on the same plan set as the structure. Cross-check [bathrooms.html](../bathrooms.html) and [kitchen.html](../kitchen.html) as planning companions; the city still issues the permits for your lot.
+
+![Finished rear home addition with matching siding and roofline on an older house in Kirkland, Washington](../assets/images/posts/2026-09-19-kirkland-addition-finished-9.webp "A finished Kirkland addition that matches the original roofline and siding reads as part of the house.")
 
 ## Putting it together for homeowners
 
