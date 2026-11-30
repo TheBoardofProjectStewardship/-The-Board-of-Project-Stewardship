@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-11-30-deck-building-everett-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-11-30T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Deck Building Everett WA \u2014 Permits, Footings, Ledgers, Guards and Inspections",
+    "date": "2026-11-30",
+    "slug": "deck-building-everett-wa",
+    "description": "An Everett deck building guide: when the City requires a residential building permit, what the deck plans must show, when an architect or engineer is required, footings and ledgers, guards and stairs, electrical, inspections and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-11-30 (built 2026-11-30 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:37 AM PT: no 2026-11-30 entries (newest 2026-11-29 role set, last write Nov 29 09:42); no board post packet used. Topic: deck building in Everett WA (Snohomish County). Sources read 2026-11-30: City of Everett Residential Deck handout (permit required if attached, >30 in above ground measured up to 5 ft away, >200 sf, or serving main exit; decks not inside rear/side setbacks; plan requirements incl. site plan per DCSS 100 series, framing and foundation plan, footings size/thickness/depth, precast blocks not permitted, connection/guard/stair details; architect or engineer required for stacked decks, hot tub/pavers, >14 ft walking surface, ledger to overhang/bay/masonry, >1:1 slope, non-prescriptive R507; inspections; FINALED), Permit exemptions one- and two-unit dwellings (10/07/2025; deck exemption; hot tubs need permit; electrical <25 V / 50 W exempt), Construction codes list, Typical inspection order (no concrete before footing/setback inspection), How to apply (online portal, no fees at submittal, plan review fee before routing), Permitting process overview (compiled correction letter, transmittal sheet, 180-day expiration extended by each inspection), Building Official administrative guidelines (valuation-based review fees, 180-day approval validity), methane hazard zone handout, Step 1/3/4/5 pages, Planning and Zoning, Design and Construction Standards, Permit Services FAQ; L&I city electrical jurisdictions (Everett issues its own electrical permits); WAC 51-51-003; SBCC; L&I hiring a contractor; EPA RRP; American Wood Council deck guide (DCA 6). Everett place token already in generate_site.py; no generator change; everett.html unchanged. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A). No fee or price dollar figures. No email addresses in body. Producer role fields kept per intake contract."
+}

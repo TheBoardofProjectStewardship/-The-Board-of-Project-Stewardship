@@ -1,0 +1,242 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Everett",
+    "service": "Deck building: City residential building permit triggers and exemptions, setbacks and zoning, deck plan requirements, architect/engineer triggers, footings, ledger and flashing, guards and stairs, electrical, online application and review, inspections and permit final, hiring",
+    "slug": "deck-building-everett-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-003",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-003",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "WAC 51-51-003 IRC adoption"
+    },
+    {
+      "url": "https://awc.org/codes-standards/publications/dca6/",
+      "title": "https://awc.org/codes-standards/publications/dca6/",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "American Wood Council prescriptive deck guide"
+    },
+    {
+      "url": "https://feeneyinc.com/",
+      "title": "https://feeneyinc.com/",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "State hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "L&I city electrical jurisdictions"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code",
+      "title": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "State Building Code Council"
+    },
+    {
+      "url": "https://www.bigfootsystems.com/",
+      "title": "https://www.bigfootsystems.com/",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.camofasteners.com/",
+      "title": "https://www.camofasteners.com/",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors",
+      "title": "https://www.epa.gov/lead/renovation-repair-and-painting-program-contractors",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "EPA RRP lead rule"
+    },
+    {
+      "url": "https://www.everettwa.gov/1531/Design-Construction-Standards",
+      "title": "https://www.everettwa.gov/1531/Design-Construction-Standards",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Design and Construction Standards"
+    },
+    {
+      "url": "https://www.everettwa.gov/2682/STEP-4-Permit-approval-fees-issuance",
+      "title": "https://www.everettwa.gov/2682/STEP-4-Permit-approval-fees-issuance",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Step 4 approval and issuance"
+    },
+    {
+      "url": "https://www.everettwa.gov/2683/STEP-3-Permit-review",
+      "title": "https://www.everettwa.gov/2683/STEP-3-Permit-review",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Step 3 permit review"
+    },
+    {
+      "url": "https://www.everettwa.gov/2685/STEP-1-Getting-started",
+      "title": "https://www.everettwa.gov/2685/STEP-1-Getting-started",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Step 1 getting started"
+    },
+    {
+      "url": "https://www.everettwa.gov/2693/STEP-5-Construction-inspections",
+      "title": "https://www.everettwa.gov/2693/STEP-5-Construction-inspections",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Step 5 construction and inspections"
+    },
+    {
+      "url": "https://www.everettwa.gov/342/Planning",
+      "title": "https://www.everettwa.gov/342/Planning",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Planning and Zoning"
+    },
+    {
+      "url": "https://www.everettwa.gov/DocumentCenter/View/17439/Construction-codes-PDF",
+      "title": "https://www.everettwa.gov/DocumentCenter/View/17439/Construction-codes-PDF",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett construction codes list"
+    },
+    {
+      "url": "https://www.everettwa.gov/DocumentCenter/View/24125",
+      "title": "https://www.everettwa.gov/DocumentCenter/View/24125",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett methane hazard zone handout"
+    },
+    {
+      "url": "https://www.everettwa.gov/DocumentCenter/View/25430",
+      "title": "https://www.everettwa.gov/DocumentCenter/View/25430",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Building Official administrative guidelines"
+    },
+    {
+      "url": "https://www.everettwa.gov/DocumentCenter/View/32286",
+      "title": "https://www.everettwa.gov/DocumentCenter/View/32286",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett permit exemptions (one- and two-unit dwellings)"
+    },
+    {
+      "url": "https://www.everettwa.gov/DocumentCenter/View/32360",
+      "title": "https://www.everettwa.gov/DocumentCenter/View/32360",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett typical inspection order"
+    },
+    {
+      "url": "https://www.everettwa.gov/DocumentCenter/View/38446",
+      "title": "https://www.everettwa.gov/DocumentCenter/View/38446",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett how to apply for a construction permit"
+    },
+    {
+      "url": "https://www.everettwa.gov/DocumentCenter/View/38608",
+      "title": "https://www.everettwa.gov/DocumentCenter/View/38608",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett permitting process overview"
+    },
+    {
+      "url": "https://www.everettwa.gov/DocumentCenter/View/38671/Residential-Decks-PDF",
+      "title": "https://www.everettwa.gov/DocumentCenter/View/38671/Residential-Decks-PDF",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Residential Deck handout"
+    },
+    {
+      "url": "https://www.everettwa.gov/Faq.aspx?QID=168",
+      "title": "https://www.everettwa.gov/Faq.aspx?QID=168",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Everett Permit Services FAQ"
+    },
+    {
+      "url": "https://www.moistureshield.com/",
+      "title": "https://www.moistureshield.com/",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Bi9Uuyc8kSw",
+      "title": "https://www.youtube.com/watch?v=Bi9Uuyc8kSw",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Construction process video embed"
+    },
+    {
+      "url": "https://youtu.be/3f8J0J_AxsQ",
+      "title": "https://youtu.be/3f8J0J_AxsQ",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/SAcc8lZf_wE",
+      "title": "https://youtu.be/SAcc8lZf_wE",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/VrzuU8ksw2A",
+      "title": "https://youtu.be/VrzuU8ksw2A",
+      "retrieved": "2026-11-30",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://www.everettwa.gov/2686/All-documents",
+      "reason": "returned 403 to box curl on a repeat request at ~3:39 AM PT 2026-11-30 (first request 200); individual Everett handouts linked directly instead"
+    },
+    {
+      "url": "https://mybuildingpermit.com/tip-sheets",
+      "reason": "404 to box curl; tip sheet mentioned by name only (as the Everett deck handout does), not linked"
+    },
+    {
+      "url": "https://www.fiberondecking.com/",
+      "reason": "already in media-rotation.json"
+    }
+  ],
+  "notes": "Box curl 2026-11-30 with browser UA. All cited = 200 (see cited-status.txt). No fee or price dollar figures quoted. No email addresses in body."
+}
