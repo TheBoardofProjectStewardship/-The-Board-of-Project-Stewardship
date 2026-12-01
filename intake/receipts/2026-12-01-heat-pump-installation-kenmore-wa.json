@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-01-heat-pump-installation-kenmore-wa",
+  "idempotency_key": "sha256:1c77852f127b9e80f1a6213c527929c07c567a070d0cb27af5afff4d25ce646c",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-01T11:55:12Z",
+  "outputs": [
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-1.webp",
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-2.webp",
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-3.webp",
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-4.webp",
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-5.webp",
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-6.webp",
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-7.webp",
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-8.webp",
+    "assets/images/posts/2026-12-01-kenmore-heat-pump-9.webp",
+    "posts/2026-12-01-heat-pump-installation-kenmore-wa.md",
+    "posts/2026-12-01-heat-pump-installation-kenmore-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 119
+}

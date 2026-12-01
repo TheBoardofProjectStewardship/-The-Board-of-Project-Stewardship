@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-1.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-1.webp",
+      "alt": "Kenmore, WA heat pump installation complete: a new outdoor heat pump unit on a raised pad beside the side wall of a two-story house with lap siding, a tidy line-set cover running up the wall, and tall evergreen trees behind in soft overcast light \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "080d18e9cd9d073138d453a339ee3cc9",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-2.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-2.webp",
+      "alt": "Kenmore, WA heat pump installation planning: a homeowner's hands holding a tape measure against the side wall of a house to mark where an outdoor unit pad will go, with a lawn and evergreen trees softly blurred beyond, face not visible \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "c2adaa0765b69688368d791bed208f6b",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-3.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-3.webp",
+      "alt": "Kenmore, WA heat pump installation paperwork: a homeowner's hands at a laptop on a kitchen table beside a printed equipment specification sheet and a coffee mug, with a rain-streaked window looking onto evergreen trees, screen not readable \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "9d7ffe03afbb1fedb800b8d8d7458dec",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-4.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-4.webp",
+      "alt": "Kenmore, WA heat pump installation electrical: a gray outdoor electrical disconnect box mounted on lap siding beside a new outdoor heat pump unit, with flexible conduit running between them, overcast daylight, no labels \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "122ccc271814a39c67f83114bf4490d0",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-5.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-5.webp",
+      "alt": "Kenmore, WA heat pump installation ductwork: a technician's gloved hands sealing a metal duct joint with mastic in a low crawl space beneath a house, work light glowing, face not visible \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "cf2b12c85151c5c05a4b50dec913c124",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-6.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-6.webp",
+      "alt": "Kenmore, WA heat pump installation indoor unit: a slim white wall-mounted ductless heat pump head high on a living room wall above a window with a view of wet evergreen trees, soft daylight, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "bf7919984282d16e7ffb028616f8d3b3",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-7.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-7.webp",
+      "alt": "Kenmore, WA heat pump installation inspection: an inspector seen from behind in a high-visibility vest with a clipboard, looking at a new outdoor heat pump unit and its disconnect beside a house, face not visible, overcast daylight \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "9228d642545071a8706131ab7fd87993",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-8.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-8.webp",
+      "alt": "Kenmore, WA heat pump installation materials: a coil of insulated copper refrigerant line set, a small condensate pump, a section of plain line set cover and a roll of foil duct tape on a workbench, no labels \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e9a9533ccb03e8999c0af6bd85c473ef",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-01-kenmore-heat-pump-9.webp",
+      "repo_path": "assets/images/posts/2026-12-01-kenmore-heat-pump-9.webp",
+      "alt": "Kenmore, WA heat pump installation complete at dusk: a two-story house with warm light in the windows and a new outdoor heat pump unit on a pad along the side yard, tall evergreen trees against a deep blue evening sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "69dd271d7ab37ec5bf412334a2e4d5a3",
+      "source": "Newly generated image (built-in image generator, 2026-12-01), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "lb0UgFisz1E",
+      "url": "https://www.youtube.com/watch?v=lb0UgFisz1E",
+      "title": "How to Install a Whole-House Ductless System | Ask This Old House",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

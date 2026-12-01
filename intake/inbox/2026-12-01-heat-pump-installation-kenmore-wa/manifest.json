@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-01-heat-pump-installation-kenmore-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-01T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Heat Pump Installation Kenmore WA \u2014 Mechanical Permits, L&I Electrical, Energy Code and Inspections",
+    "date": "2026-12-01",
+    "slug": "heat-pump-installation-kenmore-wa",
+    "description": "A Kenmore heat pump installation guide: when the City requires a mechanical permit, what the mechanical checklist asks for, why the electrical permit comes from L&I, energy code and refrigerant rules, inspections, work hours and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-01 (built 2026-12-01 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:46 AM PT: no 2026-12-01 entries (newest 2026-11-30 role set, last write Nov 30 09:41); no board post packet used. Topic: heat pump installation in Kenmore WA (King County). Sources read 2026-12-01: Kenmore Do I Need a Permit (mechanical permit required to install/alter/repair/replace per IMC; KMC 15.30.205 mechanical exemptions incl. portable cooling unit and self-contained refrigeration <=10 lb refrigerant and <=1 hp; critical/shoreline/NGPA areas may not be exempt; why permits: safety, insurance, resale, liability), Kenmore permits page (all electrical permits issued and inspected by L&I; MBP Check Status Reviews tab; Regulatory Handbook; King County C&D rules; no inspections Nov 26-27), Forms & Applications (101 paired with checklist), 101 Permit Application (contractor license/UBI, Kenmore business license endorsement, RCW 19.27.095 lender/bond info above statutory threshold), 411 Mechanical Checklist (Heat Pump listed; incomplete applications not accepted; manufacturer specs/instructions; Downtown screening; plan check 65% of permit fee; 3% technology fee; counter cash/check, online card), 453 WSEC-R Remodel/Alteration Worksheet (replaced HVAC equipment must meet current requirements, ducts tested; R503.2 change in space conditioning), MBP inspections tip sheet (schedule by 5 PM next business day), construction hours page (KMC 8.05.025.F M-F 7-7, Sat 9-5, no Sundays/holidays; variance 48 h), MyBuildingPermit; L&I city electrical jurisdictions (Kenmore not listed); L&I electrical permits page (permit before work, bought by electrical contractor or owner doing work, 2023 NEC, WAC 296-46B-901); WAC 51-52 (2021 IMC), WAC 51-51-003 (2021 IRC), WAC 51-11R (2021 IECC-R); SBCC; EPA Section 608; King County C&D page; ORIA Regulatory Handbook; L&I hiring a contractor. Kenmore place token already in generate_site.py; no generator change; kenmore.html unchanged. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A). No dollar figures; only percentages quoted from Kenmore form 411 (65% plan check, 3% technology fee); no prices. No email addresses in body. Producer role fields kept per intake contract."
+}
