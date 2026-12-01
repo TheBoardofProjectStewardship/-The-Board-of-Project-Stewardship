@@ -1,0 +1,236 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Kenmore",
+    "service": "Heat pump installation: City mechanical permit and exemptions, 101 application and 411 mechanical checklist, L&I electrical permit, state mechanical/residential/energy codes, energy code alteration worksheet, refrigerant rules, outdoor unit location, work hours and C&D waste, inspections and final, hiring",
+    "slug": "heat-pump-installation-kenmore-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "WAC 51-11R residential energy code"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-003",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-003",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "WAC 51-51-003 IRC adoption"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-52",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-52",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "WAC 51-52 IMC adoption"
+    },
+    {
+      "url": "https://inspection.mybuildingpermit.com/",
+      "title": "https://inspection.mybuildingpermit.com/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "MyBuildingPermit inspections"
+    },
+    {
+      "url": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/construction-demolition",
+      "title": "https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/construction-demolition",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "King County C&D requirements"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "State hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "L&I electrical permits, fees and inspections"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "L&I city electrical jurisdictions"
+    },
+    {
+      "url": "https://mybuildingpermit.com/",
+      "title": "https://mybuildingpermit.com/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "MyBuildingPermit portal"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://rectorseal.com/",
+      "title": "https://rectorseal.com/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code",
+      "title": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "State Building Code Council"
+    },
+    {
+      "url": "https://www.bosch-homecomfort.com/us/en/residential/home/",
+      "title": "https://www.bosch-homecomfort.com/us/en/residential/home/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.bryant.com/en/us/",
+      "title": "https://www.bryant.com/en/us/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.epa.gov/section608",
+      "title": "https://www.epa.gov/section608",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "EPA Section 608 refrigerant rules"
+    },
+    {
+      "url": "https://www.goodmanmfg.com/",
+      "title": "https://www.goodmanmfg.com/",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.kenmorewa.gov/government/departments/development-services/permits",
+      "title": "https://www.kenmorewa.gov/government/departments/development-services/permits",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Kenmore permits page (L&I issues electrical permits)"
+    },
+    {
+      "url": "https://www.kenmorewa.gov/government/departments/development-services/permits/construction-hours-and-holidays",
+      "title": "https://www.kenmorewa.gov/government/departments/development-services/permits/construction-hours-and-holidays",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Kenmore construction hours and holidays"
+    },
+    {
+      "url": "https://www.kenmorewa.gov/government/departments/development-services/permits/do-i-need-a-permit",
+      "title": "https://www.kenmorewa.gov/government/departments/development-services/permits/do-i-need-a-permit",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Kenmore Do I Need a Permit (mechanical permit rule and exemptions)"
+    },
+    {
+      "url": "https://www.kenmorewa.gov/government/departments/development-services/permits/forms-applications",
+      "title": "https://www.kenmorewa.gov/government/departments/development-services/permits/forms-applications",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Kenmore forms and applications"
+    },
+    {
+      "url": "https://www.kenmorewa.gov/home/showpublisheddocument/1157/638580186352230000",
+      "title": "https://www.kenmorewa.gov/home/showpublisheddocument/1157/638580186352230000",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Kenmore 411 Mechanical Checklist"
+    },
+    {
+      "url": "https://www.kenmorewa.gov/home/showpublisheddocument/3251/638518167892300000",
+      "title": "https://www.kenmorewa.gov/home/showpublisheddocument/3251/638518167892300000",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Kenmore 2021 WSEC-R alteration worksheet"
+    },
+    {
+      "url": "https://www.kenmorewa.gov/home/showpublisheddocument/4326/638907669404370000",
+      "title": "https://www.kenmorewa.gov/home/showpublisheddocument/4326/638907669404370000",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Kenmore 101 Permit Application"
+    },
+    {
+      "url": "https://www.oria.wa.gov/site/alias__oria/403/regulatory-handbook.aspx",
+      "title": "https://www.oria.wa.gov/site/alias__oria/403/regulatory-handbook.aspx",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "State Regulatory Handbook"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lb0UgFisz1E",
+      "title": "https://www.youtube.com/watch?v=lb0UgFisz1E",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Construction process video embed"
+    },
+    {
+      "url": "https://youtu.be/3f8J0J_AxsQ",
+      "title": "https://youtu.be/3f8J0J_AxsQ",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/SAcc8lZf_wE",
+      "title": "https://youtu.be/SAcc8lZf_wE",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/VrzuU8ksw2A",
+      "title": "https://youtu.be/VrzuU8ksw2A",
+      "retrieved": "2026-12-01",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/homeowner-electrical-permits",
+      "reason": "404 to box curl 2026-12-01; L&I main electrical permits page linked instead"
+    },
+    {
+      "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+      "reason": "404 to box curl 2026-12-01; not used"
+    },
+    {
+      "url": "https://www.energystar.gov/products/heat_pumps_air_source",
+      "reason": "404 to box curl 2026-12-01; not used"
+    },
+    {
+      "url": "https://www.armacell.us/",
+      "reason": "redirected to a parked domain; not used"
+    },
+    {
+      "url": "https://apps.oria.wa.gov/permithandbook/",
+      "reason": "redirects; final oria.wa.gov Regulatory Handbook URL linked instead"
+    }
+  ],
+  "notes": "Box curl 2026-12-01 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; only percentages quoted from Kenmore form 411. No email addresses in body."
+}
