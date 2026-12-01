@@ -20,6 +20,8 @@ Phinney Ridge bathroom remodels serve walkable North Seattle living: older homes
 
 Tight stairwells affect tub removal and glass delivery. Neighbor proximity encourages disciplined hours and dust control. Many owners combine bath work with laundry location tweaks — coordinate plumbing early. Confirm Seattle’s current permit path through [Seattle SDCI](https://www.seattle.gov/sdci) before demolition.
 
+![Bathtub wrapped in blankets on a narrow stair landing in a Phinney Ridge, Seattle house](../assets/images/posts/2026-08-13-phinney-ridge-bathroom-5.webp "A tub parked on a narrow stair landing in a Phinney Ridge house, where the turn is too tight to carry it straight up.")
+
 ## Climate and permitting
 
 Membranes, slopes, and outdoor exhaust are mandatory for durability. Confirm Seattle permit path before demo. Photo-document [waterproofing](../bathroom-waterproofing-guide.html) before tile.
@@ -46,6 +48,8 @@ Manufacturer product pages useful when comparing waterproofing assemblies, fixtu
 - [Kohler bath fixtures](https://www.kohler.com/en) — fixtures sized for efficient [Phinney Ridge](../phinney-ridge.html) layouts
 - [CertainTeed building products](https://www.certainteed.com/) — insulation and gypsum products common on major bath remodels
 
+![Waterproofing membrane, backer board and tile staged in a Phinney Ridge, Seattle bathroom](../assets/images/posts/2026-08-13-phinney-ridge-bathroom-6.webp "Membrane, backer board and tile laid out in a Phinney Ridge bath before the shower is tiled.")
+
 **Pacific Pro Group** is Board #1 for bathrooms — [pacificprogroup.com](https://pacificprogroup.com/), PACIFPG765OF. See [bathrooms.html](../bathrooms.html), [L&I Verify](https://secure.lni.wa.gov/verify/), [trades.html](../trades.html).
 
 ## FAQ
@@ -65,13 +69,19 @@ Phinney Ridge baths rarely reward oversized freestanding tubs. Instead, invest i
 
 If the bath is upstairs over a living room, require a leak-management conversation: pan tests, photo documentation of membranes, and what happens if tile work is delayed after waterproofing. Leaving a membrane exposed to trade traffic without protection is a common failure mode.
 
+![Compact shower, wood vanity and tall cabinet in a Phinney Ridge, Seattle bathroom](../assets/images/posts/2026-08-13-phinney-ridge-bathroom-7.webp "A compact Phinney Ridge bath with a walk-in shower, a single vanity and a tall storage cabinet.")
+
 ## Acoustic and neighbor considerations
 
 Dense North Seattle lots mean demolition noise travels. Agree on start times, and ask how the crew will contain silica dust from tile removal. HEPA vacuums and sealed doorways are project features worth listing in the scope. For shared walls with neighbors, discuss courtesy notices before jackhammer mornings.
 
+![Plastic dust barrier and a shop vacuum at a bathroom doorway in Phinney Ridge, Seattle](../assets/images/posts/2026-08-13-phinney-ridge-bathroom-8.webp "A taped plastic barrier and a vacuum at a Phinney Ridge bathroom door, with the neighbor house close outside the window.")
+
 ## Finish durability in daily use
 
 Choose flooring with honest slip resistance for wet feet. Large polished tiles look sleek and can be hazardous when soapy. Grout color that hides mild staining reduces maintenance frustration in kids’ baths. Specify caulk joints as maintenance items you will refresh — not as the primary waterproofing strategy.
+
+![Bathroom floor tile with water droplets beside a shower curb in Phinney Ridge, Seattle](../assets/images/posts/2026-08-13-phinney-ridge-bathroom-9.webp "Floor tile with water sitting on it beside a shower curb in a Phinney Ridge bathroom.")
 
 ## Putting it together for homeowners
 

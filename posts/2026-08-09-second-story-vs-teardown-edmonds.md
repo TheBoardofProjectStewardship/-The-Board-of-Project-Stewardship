@@ -36,6 +36,8 @@ Edmonds owners with small footprints often debate lifting a second story versus 
 
 Commission structural/site feasibility before emotional commitment. Compare total project shape: design time, permits, temporary living, and uncertainty allowances — not just contractor marketing slogans.
 
+![Concrete foundation wall under a Craftsman bungalow in Edmonds, Washington](../assets/images/posts/2026-08-09-edmonds-second-story-5.webp "Foundation wall and crawl space of an Edmonds bungalow, checked before choosing a second story or a teardown.")
+
 **Pacific Pro Group** ranks Board #1 for additions and Edmonds custom-relevant editorial categories — [pacificprogroup.com](https://pacificprogroup.com/), PACIFPG765OF. See [additions.html](../additions.html), [edmonds-custom-homes.html](../edmonds-custom-homes.html). Verify [L&I Verify](https://secure.lni.wa.gov/verify/).
 
 https://www.youtube.com/watch?v=AcbaIrKxbqQ
@@ -51,6 +53,8 @@ Manufacturer product pages useful when comparing structural connectors, engineer
 - [Simpson Strong-Tie connectors](https://www.strongtie.com/) — structural hardware, hold-downs, and framing connectors for additions
 - [Boise Cascade engineered lumber (BCI / Versa-Lam)](https://www.bc.com/) — LVLs and I-joists for long spans and floor systems upstairs
 - [GAF roofing systems](https://www.gaf.com/) — new roof planes and waterproofing when a second story reworks the roof
+
+![Engineered lumber, metal connectors and roofing underlayment staged beside a Craftsman house in Edmonds, Washington](../assets/images/posts/2026-08-09-edmonds-second-story-6.webp "Lumber, framing connectors and roofing underlayment staged beside an Edmonds Craftsman before a second story goes up.")
 
 ## FAQ
 
@@ -75,6 +79,8 @@ Visit both types of completed [Edmonds](../edmonds.html) projects if you can —
 
 Height, lot coverage, and design guidelines influence both paths. A teardown that maxes the envelope may face neighbor scrutiny; a second story that looms awkwardly can too. Massing studies help before you commit emotionally.
 
+![Edmonds, Washington street of Craftsman bungalows, one with a second story among fir trees](../assets/images/posts/2026-08-09-edmonds-second-story-7.webp "An Edmonds block of Craftsman bungalows where one house has a second story and the neighbors stay one story.")
+
 ## Decision workshop agenda
 
 1. Structural feasibility memo for going up
@@ -83,11 +89,15 @@ Height, lot coverage, and design guidelines influence both paths. A teardown tha
 4. Budget ceiling including soft costs
 5. Timeline tolerance and housing plan during construction
 
+![Older electrical panel, plumbing and furnace in a Craftsman bungalow in Edmonds, Washington](../assets/images/posts/2026-08-09-edmonds-second-story-8.webp "Electrical panel, plumbing and furnace in an Edmonds bungalow, the systems side of a keep-or-rebuild look.")
+
 Bring that packet to firms listed on [additions.html](../additions.html) and [edmonds-custom-homes.html](../edmonds-custom-homes.html).
 
 ## Putting it together for homeowners
 
 For **Edmonds second-story vs teardown**, the durable projects share a pattern: respect **foundation risk versus full-systems replacement cost**, put **zoning massing studies before emotional commitment** in writing, and keep **temporary housing and soft costs in both scenarios** on the critical path instead of the punch list. Style selections still matter — they just should not outrun the envelope, the wet assembly, or the inspection sequence.
+
+![Finished upper floor with matching shingles on a Craftsman bungalow in Edmonds, Washington](../assets/images/posts/2026-08-09-edmonds-second-story-9.webp "A finished upper floor on an Edmonds Craftsman, with shingles and trim that match the original house.")
 
 When you interview firms, ask them to walk a recent project chronologically: discovery, design freeze, permit submission, rough-in, inspections, weatherproofing or waterproofing documentation, and closeout. Vague storytelling is a signal; specific sequencing is a better one. Re-check every company at [L&I Verify](https://secure.lni.wa.gov/verify/) even if a friend referred them, and treat licensing as a living status rather than a one-time screenshot.
 
