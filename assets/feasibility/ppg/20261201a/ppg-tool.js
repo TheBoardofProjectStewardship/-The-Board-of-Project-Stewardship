@@ -1,4 +1,4 @@
-/*! Pacific Pro Group feasibility study tool, build 20261202a. Concept floor engine plus study tool. No network calls except public map services. */
+/*! Pacific Pro Group feasibility study tool, build 20261202b. Concept floor engine plus study tool. No network calls except public map services. */
 (function () {
 "use strict";
 /* plan-floors.js (concept floor plan engine, no network calls) */
@@ -5019,8 +5019,8 @@ function mount(ROOT, CFG) {
       zoneWoodway: 'https://services7.arcgis.com/VvsBv7Vn1kZ2wCCG/arcgis/rest/services/ToW_Zoning/FeatureServer/0/query',
       zoneMlt: 'https://services.arcgis.com/efPDmjgxOd3NdvZV/arcgis/rest/services/Zoning_Master_July2026_Sara_Legend/FeatureServer/0/query',
       zoneLynnwoodDraft: 'https://services2.arcgis.com/W2b0jYHWnOivta60/arcgis/rest/services/Future_Zones_Draft_4_25/FeatureServer/0/query',
-      zoneSnoCo: 'https://gis.snoco.org/sas/rest/services/Planning/PLANNING__zoning/FeatureServer/0/query',
-      zoneSnoCoBase: 'https://gis.snoco.org/sas/rest/services/Planning/PLANNING__zoning',
+      zoneSnoCo: 'https://gis.snoco.org/host/rest/services/Hosted/PLANNING__zoning/FeatureServer/0/query',
+      zoneSnoCoBase: 'https://gis.snoco.org/host/rest/services/Hosted/PLANNING__zoning',
       bldgSeattle: 'https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Building_Outlines_2023/FeatureServer/0/query',
       bldgSnoCo: 'https://gis.snoco.org/host/rest/services/Hosted/BUILDINGS__roofprints/FeatureServer/0/query',
       bldgMsbfp2: 'https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/MSBFP2/FeatureServer/0/query',
@@ -6088,10 +6088,10 @@ function mount(ROOT, CFG) {
 
     async function querySnoCoZoningWithFallback(lon, lat) {
       if (state.cachedSnoCoZoneUrl) {
-        return await queryZonePoint(state.cachedSnoCoZoneUrl, lon, lat, 'Snohomish County Zoning', 10000);
+        return await queryZonePoint(state.cachedSnoCoZoneUrl, lon, lat, 'Snohomish County Zoning', 16000);
       }
       try {
-        const res = await queryZonePoint(ENDPOINTS.zoneSnoCo, lon, lat, 'Snohomish County Zoning', 10000);
+        const res = await queryZonePoint(ENDPOINTS.zoneSnoCo, lon, lat, 'Snohomish County Zoning', 16000);
         state.cachedSnoCoZoneUrl = ENDPOINTS.zoneSnoCo;
         return res;
       } catch {
@@ -6151,7 +6151,10 @@ function mount(ROOT, CFG) {
       const code = normalizeZoneCode(zoneInfo.code);
       const upper = code.toUpperCase();
       const juris = zoneInfo.jurisdiction || '';
-      const isNonHouse = detectNonHouseZone(code, zoneInfo.classDesc);
+      // Snohomish County MR / LDMR are residential zones where detached houses stand today; show the zone
+      // and ask to confirm standards instead of warning that the lot may not be a house.
+      const snoResidentialMulti = /Snohomish County Zoning/i.test(zoneInfo.sourceName || '') && /^(MR|LDMR)$/i.test(upper);
+      const isNonHouse = snoResidentialMulti ? false : detectNonHouseZone(code, zoneInfo.classDesc);
 
       // 1. Edmonds LDR-S and LDR-M (ECDC 16.20 / 16.30)
       if (/edmonds/i.test(juris) || /^LDR[\s-]?[SML]$/i.test(upper)) {
@@ -8159,6 +8162,240 @@ function selectRoleEdges(envelope) {
   return { frontEdge, roleEdges: chosen };
 }
 
+
+/* --- v8: existing site features, slope shading, contours, spot elevations and downhill arrow on the site plan --- */
+const SITE_STYLE = {
+  driveway: { fill: '#e4e1dc', stroke: '#8c877f', pat: 'pave' },
+  paved: { fill: '#e4e1dc', stroke: '#8c877f', pat: 'pave' },
+  walk: { fill: '#ecebe7', stroke: '#9b978f', pat: null },
+  patio: { fill: '#ecebe7', stroke: '#8c877f', pat: 'grid' },
+  court: { fill: '#ecebe7', stroke: '#8c877f', pat: null },
+  gravel: { fill: '#f1eee8', stroke: '#b3ada3', pat: 'dots' },
+  deck: { fill: '#f6f0e6', stroke: '#7a6a55', pat: 'plank' },
+  pool: { fill: '#e3edf1', stroke: '#4f6f7a', pat: null },
+  trees: { fill: '#e6eee1', stroke: '#7f9a76', pat: 'leaf' },
+  shrub: { fill: '#f1f5ee', stroke: '#a9bba2', pat: null },
+  water: { fill: '#e3edf1', stroke: '#6b8a94', pat: null },
+  hard: { fill: '#e4e1dc', stroke: 'none', pat: 'pave' }
+};
+function sitePatternDefs(uid) {
+  return (
+    `<pattern id="pave_${uid}" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#e4e1dc"/><circle cx="1.5" cy="1.5" r="0.45" fill="#a39d93"/><circle cx="4.5" cy="4.2" r="0.4" fill="#b2ada4"/></pattern>` +
+    `<pattern id="grid_${uid}" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#ecebe7"/><path d="M0 0H7M0 0V7" stroke="#c2bdb4" stroke-width="0.5"/></pattern>` +
+    `<pattern id="dots_${uid}" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#f1eee8"/><circle cx="2.5" cy="2.5" r="0.55" fill="#b8b1a6"/></pattern>` +
+    `<pattern id="plank_${uid}" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><rect width="4" height="4" fill="#f6f0e6"/><path d="M0 3.6H4" stroke="#b9a68b" stroke-width="0.55"/></pattern>` +
+    `<pattern id="leaf_${uid}" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#e6eee1"/><path d="M2 3.2a1.6 1.6 0 1 1 3.2 0M5.5 7.6a1.6 1.6 0 1 1 3.2 0" fill="none" stroke="#9db394" stroke-width="0.55"/></pattern>`
+  );
+}
+function ringsPath(rings, mapPt) {
+  return rings.map((r) => 'M' + r.map((p) => { const q = mapPt(p); return `${q.x.toFixed(1)},${q.y.toFixed(1)}`; }).join('L') + 'Z').join('');
+}
+function siteFillFor(key, uid) {
+  const st = SITE_STYLE[key];
+  if (!st) return null;
+  return st.pat ? `url(#${st.pat}_${uid})` : st.fill;
+}
+
+function renderSiteLayers(study, mapPt, scale, uid, mode, guard, bounds) {
+  const out = { defs: sitePatternDefs(uid), under: [], labels: [], dims: [], legend: {} };
+  const parcel = study && study.parcel;
+  if (!parcel || !parcel.found) return out;
+  const cover = study.siteCover;
+  const lidar = study.lidar;
+  const clipId = `lotclip_${uid}`;
+  out.defs += `<clipPath id="${clipId}"><path d="${ringsPath([parcel.polygon], mapPt)}"/></clipPath>`;
+  const g = [];
+  const weak = mode === 'optimized';
+  // 1. land cover (polygons) or county rasters
+  if (cover && cover.ok && cover.method === 'polygons') {
+    const order = ['yard', 'shrub', 'trees', 'gravel', 'driveway', 'paved', 'walk', 'patio', 'court', 'pool', 'water', 'deck'];
+    const byKey = {};
+    for (const f of cover.features) {
+      const key = LANDCOVER_GROUPS[f.cat].key;
+      if (key === 'roof' || key === 'yard' || key === 'bare') continue;
+      (byKey[key] = byKey[key] || []).push(f);
+    }
+    for (const key of order) {
+      if (!byKey[key]) continue;
+      const fill = siteFillFor(key, uid);
+      const st = SITE_STYLE[key];
+      const d = byKey[key].map((f) => ringsPath(f.rings, mapPt)).join('');
+      g.push(`<path d="${d}" fill="${fill}" fill-rule="evenodd" stroke="${st.stroke}" stroke-width="${key === 'trees' || key === 'shrub' ? 0.5 : 0.7}" ${key === 'trees' ? 'stroke-dasharray="2 1.6"' : ''} opacity="${weak ? 0.75 : 1}"/>`);
+      out.legend[key] = true;
+    }
+    // other roofed structures that the building outline layers missed
+    for (const o of cover.otherStructures || []) {
+      out.under.push({ kind: 'structure', polygon: o.polygon, areaSqFt: o.areaSqFt });
+    }
+  } else if (cover && cover.ok && cover.method === 'raster') {
+    const rect = (r) => {
+      const a = mapPt({ x: r.x0, y: r.y0 }), b = mapPt({ x: r.x1, y: r.y1 });
+      return `M${a.x.toFixed(1)},${a.y.toFixed(1)}H${b.x.toFixed(1)}V${b.y.toFixed(1)}H${a.x.toFixed(1)}Z`;
+    };
+    if (cover.canopyRuns && cover.canopyRuns.length) {
+      g.push(`<path d="${cover.canopyRuns.map(rect).join('')}" fill="url(#leaf_${uid})" stroke="none" opacity="${weak ? 0.75 : 0.95}"/>`);
+      out.legend.trees = true;
+    }
+    if (cover.hardRuns && cover.hardRuns.length) {
+      g.push(`<path d="${cover.hardRuns.map(rect).join('')}" fill="url(#pave_${uid})" stroke="none" opacity="${weak ? 0.8 : 1}"/>`);
+      out.legend.hard = true;
+    }
+  }
+  // 2. slope shading from the elevation raster (25% and steeper)
+  if (lidar && lidar.ok && lidar.dem && lidar.slopeGrid) {
+    const dem = lidar.dem;
+    const runs = { s25: [], s40: [] };
+    for (let r = 0; r < dem.h; r++) {
+      let cur = null, curK = null;
+      const flush = () => { if (cur) runs[curK].push(cur); cur = null; curK = null; };
+      for (let c = 0; c < dem.w; c++) {
+        const s = lidar.slopeGrid[r * dem.w + c];
+        const k = !Number.isFinite(s) ? null : (s >= 40 ? 's40' : (s >= 25 ? 's25' : null));
+        if (k && k === curK) { cur.c1 = c; continue; }
+        flush();
+        if (k) { cur = { r, c0: c, c1: c }; curK = k; }
+      }
+      flush();
+    }
+    const rr = (o) => {
+      const p0 = dem.cellXY(o.c0, o.r), p1 = dem.cellXY(o.c1, o.r);
+      const a = mapPt({ x: p0.x - dem.cx / 2, y: p0.y + dem.cy / 2 }), b = mapPt({ x: p1.x + dem.cx / 2, y: p1.y - dem.cy / 2 });
+      return `M${a.x.toFixed(1)},${a.y.toFixed(1)}H${b.x.toFixed(1)}V${b.y.toFixed(1)}H${a.x.toFixed(1)}Z`;
+    };
+    if (runs.s25.length) { g.push(`<path d="${runs.s25.map(rr).join('')}" fill="#d9a35a" fill-opacity="0.28"/>`); out.legend.s25 = true; }
+    if (runs.s40.length) { g.push(`<path d="${runs.s40.map(rr).join('')}" fill="#a84434" fill-opacity="0.30"/>`); out.legend.s40 = true; }
+  }
+  // 3. contours
+  const ct = study.contours;
+  const labelCands = [];
+  if (ct && ct.lines && ct.lines.length) {
+    const iv = ct.intervalFt;
+    const idx = iv * 5;
+    const minor = [], major = [];
+    for (const ln of ct.lines) {
+      const isMajor = Math.abs(ln.elevFt / idx - Math.round(ln.elevFt / idx)) < 1e-6 || ct.lines.length <= 6;
+      const d = 'M' + ln.points.map((p) => { const q = mapPt(p); return `${q.x.toFixed(1)},${q.y.toFixed(1)}`; }).join('L');
+      (isMajor ? major : minor).push(d);
+      if (ln.lengthFt * scale > 50) labelCands.push({ ln, isMajor });
+    }
+    if (minor.length) g.push(`<path d="${minor.join('')}" fill="none" stroke="#6f6a62" stroke-width="0.75" stroke-dasharray="3.2 1.6"/>`);
+    if (major.length) g.push(`<path d="${major.join('')}" fill="none" stroke="#3f3b35" stroke-width="1.1" stroke-dasharray="6 2"/>`);
+    out.legend.contour = iv;
+  }
+  out.base = `<g clip-path="url(#${clipId})">${g.join('')}</g>`;
+  out.annotate = () => {
+  // contour labels (inside the lot, clear of other labels)
+  const inLot = (p) => pointInPolygon(p, parcel.polygon);
+  let placed = 0;
+  labelCands.sort((a, b) => (b.isMajor - a.isMajor) || (b.ln.lengthFt - a.ln.lengthFt));
+  const usedElev = new Set();
+  for (const cand of labelCands) {
+    if (placed >= 6) break;
+    if (usedElev.has(cand.ln.elevFt)) continue;
+    const pts = cand.ln.points;
+    for (const t of [0.5, 0.3, 0.7]) {
+      const k = Math.max(1, Math.min(pts.length - 2, Math.floor(pts.length * t)));
+      const p = pts[k], q = pts[k + 1] || pts[k - 1];
+      if (!inLot(p)) continue;
+      const a = mapPt(p), b = mapPt(q);
+      const ang = normalizeDraftAngle(Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI);
+      const txt = `${Math.round(cand.ln.elevFt)}'`;
+      const box = guard.estimateBox(a.x, a.y, txt.length * 4.6 + 4, 9, ang);
+      if (guard.overlaps(box)) continue;
+      if ((study.buildings && study.buildings.found ? study.buildings.all : []).some((bd) => pointInPoly(p, bd.polygon))) continue;
+      guard.reserve(box);
+      out.labels.push(`<text x="${a.x.toFixed(1)}" y="${a.y.toFixed(1)}" transform="rotate(${ang.toFixed(1)} ${a.x.toFixed(1)} ${a.y.toFixed(1)})" text-anchor="middle" dominant-baseline="central" font-family="Calibri, Carlito, 'Segoe UI', Montserrat, sans-serif" font-size="7" font-weight="600" fill="#4d4d4d" paint-order="stroke fill" stroke="#ffffff" stroke-width="2.6">${esc(txt)}</text>`);
+      placed++; usedElev.add(cand.ln.elevFt);
+      break;
+    }
+  }
+  // 4. spot elevations at the high and low points
+  if (lidar && lidar.ok && lidar.highPt && lidar.lowPt && lidar.fallFt >= 0.8) {
+    for (const [pt, tag] of [[lidar.highPt, 'HIGH'], [lidar.lowPt, 'LOW']]) {
+      const a = mapPt(pt);
+      const txt = `EL. ${Math.round(pt.elevFt)}'`;
+      let lx = a.x + 6, anchor = 'start';
+      if (lx + txt.length * 4.8 > bounds.maxX) { lx = a.x - 6; anchor = 'end'; }
+      const box = guard.estimateBox(anchor === 'start' ? lx + txt.length * 2.4 : lx - txt.length * 2.4, a.y - 5, txt.length * 4.9, 9, 0);
+      out.dims.push(`<g aria-label="Spot elevation ${tag.toLowerCase()} point"><line x1="${(a.x - 3).toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${(a.x + 3).toFixed(1)}" y2="${a.y.toFixed(1)}" stroke="#222" stroke-width="0.9"/><line x1="${a.x.toFixed(1)}" y1="${(a.y - 3).toFixed(1)}" x2="${a.x.toFixed(1)}" y2="${(a.y + 3).toFixed(1)}" stroke="#222" stroke-width="0.9"/></g>`);
+      if (!guard.overlaps(box)) {
+        guard.reserve(box);
+        out.labels.push(`<text x="${lx.toFixed(1)}" y="${(a.y - 3.5).toFixed(1)}" text-anchor="${anchor}" font-family="Calibri, Carlito, 'Segoe UI', Montserrat, sans-serif" font-size="7.2" font-weight="700" fill="#222" paint-order="stroke fill" stroke="#ffffff" stroke-width="2.6">${esc(txt)}</text>`);
+      }
+    }
+    out.legend.spot = true;
+  }
+  // 5. downhill arrow in the most open spot of the lot
+  if (lidar && lidar.ok && lidar.downhillVec) {
+    const bb = parcel.bboxLocal;
+    const blds = (study.buildings && study.buildings.found ? study.buildings.all : []).map((b) => b.polygon);
+    const extra = (study.optimized && Array.isArray(study.optimized.polygon) && mode === 'optimized') ? [study.optimized.polygon] : [];
+    let best = null;
+    const stepF = Math.max(4, Math.min(bb.width, bb.height) / 14);
+    for (let y = bb.minY + stepF; y < bb.maxY; y += stepF) for (let x = bb.minX + stepF; x < bb.maxX; x += stepF) {
+      const p = { x, y };
+      if (!pointInPolygon(p, parcel.polygon)) continue;
+      let d = pointToPolygonDist(p, parcel.polygon);
+      for (const poly of blds.concat(extra)) { if (pointInPolygon(p, poly)) { d = -1; break; } d = Math.min(d, pointToPolygonDist(p, poly)); }
+      const a = mapPt(p);
+      const box = guard.estimateBox(a.x, a.y + 8, 62, 30, 0);
+      if (d > 0 && !guard.overlaps(box) && (!best || d > best.d)) best = { p, d, a, box };
+    }
+    let spot = (best && best.d * scale >= 12) ? { a: best.a, box: best.box, L: Math.min(26, Math.max(16, best.d * scale * 0.9)) } : null;
+    if (!spot) {
+      // Small or full lots: set the arrow just outside the lot on its downhill side.
+      const v0 = lidar.downhillVec;
+      const c = { x: (bb.minX + bb.maxX) / 2, y: (bb.minY + bb.maxY) / 2 };
+      const half = Math.abs(v0.x) * bb.width / 2 + Math.abs(v0.y) * bb.height / 2;
+      for (const px of [22, 32, 44]) {
+        const q = { x: c.x + v0.x * (half + px / scale), y: c.y + v0.y * (half + px / scale) };
+        const a = mapPt(q);
+        if (a.x < bounds.minX + 34 || a.x > bounds.maxX - 34 || a.y < bounds.minY + 14 || a.y > bounds.maxY - 22) continue;
+        const box = guard.estimateBox(a.x, a.y + 8, 62, 30, 0);
+        if (!guard.overlaps(box)) { spot = { a, box, L: 18 }; break; }
+      }
+    }
+    if (spot) {
+      best = spot;
+      const v = lidar.downhillVec; // local ft unit vector, y north
+      const L = spot.L;
+      const dx = v.x * L, dy = -v.y * L;
+      const x0 = best.a.x - dx / 2, y0 = best.a.y - dy / 2, x1 = best.a.x + dx / 2, y1 = best.a.y + dy / 2;
+      const ang = Math.atan2(dy, dx);
+      const hx = (t) => (x1 - 5 * Math.cos(ang + t)).toFixed(1), hy = (t) => (y1 - 5 * Math.sin(ang + t)).toFixed(1);
+      guard.reserve(best.box);
+      out.dims.push(`<g aria-label="Downhill direction"><line x1="${x0.toFixed(1)}" y1="${y0.toFixed(1)}" x2="${x1.toFixed(1)}" y2="${y1.toFixed(1)}" stroke="#7a4a1f" stroke-width="1.3"/><polygon points="${x1.toFixed(1)},${y1.toFixed(1)} ${hx(0.45)},${hy(0.45)} ${hx(-0.45)},${hy(-0.45)}" fill="#7a4a1f"/></g>`);
+      const ly = Math.max(y0, y1) + 9;
+      out.labels.push(`<text x="${best.a.x.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" font-family="Calibri, Carlito, 'Segoe UI', Montserrat, sans-serif" font-size="6.8" font-weight="700" letter-spacing="0.06em" fill="#5b3a1a" paint-order="stroke fill" stroke="#ffffff" stroke-width="2.6">DOWNHILL, ${esc(fmtNum(lidar.fallFt, 0))} FT FALL</text>`);
+      out.legend.downhill = true;
+    }
+  }
+  // 6. feature callouts (driveway, deck, patio, pool) on the existing sheet
+  if (mode === 'current' && cover && cover.ok && cover.method === 'polygons') {
+    const names = { driveway: 'EXISTING DRIVEWAY', deck: 'EXISTING DECK', patio: 'EXISTING PATIO', pool: 'EXISTING POOL', court: 'SPORT COURT' };
+    const done = {};
+    const feats = cover.features.filter((f) => names[LANDCOVER_GROUPS[f.cat].key]).map((f) => {
+      const ring = f.rings[0];
+      return { f, key: LANDCOVER_GROUPS[f.cat].key, area: Math.abs(ringSignedArea(ring)), ring };
+    }).sort((a, b) => b.area - a.area);
+    for (const it of feats) {
+      if (done[it.key] || it.area < 30) continue;
+      // label point: inside both the feature and the lot
+      const c = polygonInteriorPoint(it.ring);
+      if (!pointInPolygon(c, parcel.polygon)) continue;
+      const a = mapPt(c);
+      const txt = names[it.key];
+      const box = guard.estimateBox(a.x, a.y, txt.length * 4.5, 9, 0);
+      if (guard.overlaps(box)) continue;
+      guard.reserve(box);
+      done[it.key] = true;
+      out.labels.push(`<text x="${a.x.toFixed(1)}" y="${(a.y + 2.4).toFixed(1)}" text-anchor="middle" font-family="Calibri, Carlito, 'Segoe UI', Montserrat, sans-serif" font-size="6.6" font-weight="700" letter-spacing="0.05em" fill="#3c3a36" paint-order="stroke fill" stroke="#ffffff" stroke-width="2.4">${esc(txt)}</text>`);
+    }
+  }
+  };
+  return out;
+}
+
 function renderPlanSvg(mode, study, vp) {
   const parcel = study && study.parcel;
   const buildings = study && study.buildings;
@@ -8194,6 +8431,7 @@ function renderPlanSvg(mode, study, vp) {
   const layerLabels = [];
 
   const isOptimized = mode === 'optimized';
+  let siteLayers = { defs: '', dims: [], labels: [] };
   const hasProposed = Boolean(
     isOptimized && optimized && optimized.type && optimized.type !== 'none' &&
     Array.isArray(optimized.polygon) && optimized.polygon.length >= 3
@@ -8219,6 +8457,24 @@ function renderPlanSvg(mode, study, vp) {
       layerBase.push(
         `<polygon points="${polyToSvgPoints(holes[i], mapPt)}" fill="#ffffff" stroke="#161616" stroke-width="1.1" stroke-dasharray="5 3" stroke-linejoin="miter"/>`
       );
+    }
+
+    // v8 site features, slope shading and contours (clipped to the lot)
+    siteLayers = renderSiteLayers(study, mapPt, scale, uid, mode, guard, bounds);
+    if (siteLayers.base) layerBase.push(siteLayers.base);
+    for (const u of siteLayers.under) {
+      if (u.kind === 'structure') {
+        layerBase.push(`<polygon points="${polyToSvgPoints(u.polygon, mapPt)}" fill="#ffffff" stroke="#2a2a2a" stroke-width="1.1" stroke-linejoin="miter"/>`);
+        const box = polySvgBBox(u.polygon, mapPt);
+        const c = mapPt(polygonCentroid(u.polygon));
+        if (box.w >= 30 && box.h >= 14) {
+          const lb = guard.estimateBox(c.x, c.y, 40, 16, 0);
+          if (!guard.overlaps(lb)) {
+            guard.reserve(lb);
+            layerLabels.push(renderMultilineLabel(c.x, c.y, ['(E)', 'STRUCTURE'], { fontSize: 6.2, fontWeight: '600', fill: '#333333', letterSpacing: '0.04em' }));
+          }
+        }
+      }
     }
 
     // Existing building paper-white knockouts (drawn under dashed setback line)
@@ -8637,6 +8893,8 @@ function renderPlanSvg(mode, study, vp) {
     }
   }
 
+  if (siteLayers.annotate) { try { siteLayers.annotate(); } catch (e) { /* drawing notes are optional */ } }
+
   // Bottom bar inside viewBox: PRELIMINARY SITE PLAN + Civil North Arrow + thin ink scale bar
   const barCenterY = vbH + padTop + 29;
   const captionX = 20;
@@ -8684,13 +8942,16 @@ function renderPlanSvg(mode, study, vp) {
         `<pattern id="hatch_${uid}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">` +
           `<line x1="0" y1="0" x2="0" y2="7" stroke="#1e1e1e" stroke-width="0.95"/>` +
         `</pattern>` +
+        (siteLayers.defs || '') +
       `</defs>` +
       `<rect x="0" y="0" width="${totalW}" height="${totalH}" fill="#ffffff"/>` +
       `<g transform="translate(${padX}, ${padTop})">` +
         layerBase.join('') +
         layerMass.join('') +
         layerDims.join('') +
+        (siteLayers.dims || []).join('') +
         layerLabels.join('') +
+        (siteLayers.labels || []).join('') +
       `</g>` +
       bottomChrome.join('') +
     `</svg>`
@@ -8718,7 +8979,9 @@ function renderCoverageTable(mode, study) {
   const primarySqFt = (buildings && buildings.found && Number(buildings.primaryAreaSqFt) > 0)
     ? Math.round(buildings.primaryAreaSqFt)
     : 0;
-  const accessorySqFt = Math.round(getAccessoryAreaSqFt(buildings));
+  const lcOther = (study && study.siteCover && study.siteCover.ok && study.siteCover.method === 'polygons')
+    ? Math.round((study.siteCover.otherStructures || []).reduce((sum, o) => sum + o.areaSqFt, 0)) : 0;
+  const accessorySqFt = Math.round(getAccessoryAreaSqFt(buildings)) + lcOther;
 
   const hasNewFootprint = Boolean(
     isProposed && optimized && (optimized.type === 'addition' || optimized.type === 'adu') &&
@@ -8762,10 +9025,43 @@ function renderCoverageTable(mode, study) {
     totalRight = `${fmtNum(totalCovSqFt)} SF (${fmtPct(totalCovSqFt, lotSqFt)})`;
   }
   rows.push(`<tr class="calc-row-total"><td>TOTAL</td><td>${esc(totalRight)}</td></tr>`);
+  if (allowedCovSqFt > 0 && ((buildings && buildings.found) || hasNewFootprint)) {
+    const ok = totalCovSqFt <= allowedCovSqFt;
+    rows.push(`<tr class="calc-row-check"><td>COVERAGE CHECK</td><td>${esc(fmtNum(totalCovSqFt))} SF ${ok ? '&le;' : '&gt;'} ${esc(fmtNum(allowedCovSqFt))} SF, ${ok ? 'WITHIN LIMIT' : 'OVER LIMIT'}</td></tr>`);
+  }
 
   return (
     `<div class="calc-block">` +
       `<div class="calc-heading">${heading}</div>` +
+      `<table class="calc-table"><tbody>${rows.join('')}</tbody></table>` +
+    `</div>`
+  );
+}
+
+function renderImperviousTable(mode, study) {
+  const ex = study && study.existing;
+  if (!ex || !ex.ok) return '';
+  const optimized = study.optimized;
+  const isProposed = mode === 'optimized';
+  const lot = ex.lot;
+  const rows = [];
+  rows.push(`<tr class="calc-row-land"><td>LAND SF</td><td>${esc(fmtNum(Math.round(lot)))} SF</td></tr>`);
+  const label = {
+    house: '(E) ROOF, MAIN HOUSE', other: '(E) ROOF, OTHER STRUCTURE', driveway: '(E) DRIVEWAY', patio: '(E) PATIO / HARDSCAPE',
+    walk: '(E) WALKS / SIDEWALK', paved: '(E) OTHER PAVING', deck: '(E) DECKS', pool: '(E) POOL', court: '(E) SPORT COURT',
+    hard: '(E) DRIVEWAY, WALKS, PATIOS'
+  };
+  for (const r of ex.rows) if (r.hard && label[r.key]) rows.push(`<tr><td>${label[r.key]}</td><td>${esc(fmtNum(r.sf))} SF</td></tr>`);
+  let total = ex.hardSf;
+  if (isProposed && optimized && (optimized.type === 'addition' || optimized.type === 'adu') && Number(optimized.areaSqFt) > 0) {
+    const n = Math.round(optimized.areaSqFt);
+    rows.push(`<tr><td>${optimized.type === 'adu' ? '(N) DETACHED ADU ROOF' : '(N) ADDITION ROOF'}</td><td>${esc(fmtNum(n))} SF</td></tr>`);
+    total += n;
+  }
+  rows.push(`<tr class="calc-row-total"><td>TOTAL HARD SURFACE</td><td>${esc(fmtNum(total))} SF (${esc(fmtPct(total, lot))})</td></tr>`);
+  return (
+    `<div class="calc-block">` +
+      `<div class="calc-heading">${isProposed ? 'IMPERVIOUS (HARD SURFACE) CALCULATIONS' : 'EXISTING IMPERVIOUS (HARD SURFACE) CALCULATIONS'}</div>` +
       `<table class="calc-table"><tbody>${rows.join('')}</tbody></table>` +
     `</div>`
   );
@@ -9106,8 +9402,30 @@ function renderConceptMassing(study) {
   );
 }
 
-function renderQuietLegend() {
+function renderQuietLegend(study) {
   const uid = getRunUid('legend');
+  const lg = {};
+  const cv = study && study.siteCover;
+  if (cv && cv.ok && cv.method === 'polygons') {
+    for (const f of cv.features || []) { const k = LANDCOVER_GROUPS[f.cat] && LANDCOVER_GROUPS[f.cat].key; if (k) lg[k] = true; }
+    if ((cv.otherStructures || []).length) lg.other = true;
+  } else if (cv && cv.ok && cv.method === 'raster') { lg.hard = (cv.hardRuns || []).length > 0; lg.trees = (cv.canopyRuns || []).length > 0; }
+  const ld = study && study.lidar;
+  const sw = (inner, w) => `<span class="plan-legend-swatch"><svg width="${w || 16}" height="12" viewBox="0 0 ${w || 16} 12" aria-hidden="true">${inner}</svg></span>`;
+  const item = (inner, text, w) => `<span class="plan-legend-item">${sw(inner, w)}${text}</span>`;
+  const extra = [];
+  const defs = `<defs>${sitePatternDefs(uid)}</defs>`;
+  if (lg.driveway || lg.paved || lg.hard) extra.push(item(`${defs}<rect x="1.5" y="1.5" width="13" height="9" fill="url(#pave_${uid})" stroke="#8c877f" stroke-width="0.8"/>`, lg.hard ? 'Driveway, walks and patios' : 'Driveway and paving'));
+  if (lg.patio || lg.walk) extra.push(item(`${defs}<rect x="1.5" y="1.5" width="13" height="9" fill="url(#grid_${uid})" stroke="#8c877f" stroke-width="0.8"/>`, 'Patio and walks'));
+  if (lg.deck) extra.push(item(`${defs}<rect x="1.5" y="1.5" width="13" height="9" fill="url(#plank_${uid})" stroke="#7a6a55" stroke-width="0.8"/>`, 'Deck'));
+  if (lg.pool) extra.push(item(`<rect x="1.5" y="1.5" width="13" height="9" fill="#e3edf1" stroke="#4f6f7a" stroke-width="0.8"/>`, 'Pool'));
+  if (lg.trees) extra.push(item(`${defs}<rect x="1.5" y="1.5" width="13" height="9" fill="url(#leaf_${uid})" stroke="#7f9a76" stroke-width="0.6" stroke-dasharray="2 1.6"/>`, 'Tree canopy'));
+  if (lg.shrub) extra.push(item(`<rect x="1.5" y="1.5" width="13" height="9" fill="#f1f5ee" stroke="#a9bba2" stroke-width="0.6"/>`, 'Shrubs and beds'));
+  if (lg.other) extra.push(item(`<rect x="1.5" y="1.5" width="13" height="9" fill="#ffffff" stroke="#2a2a2a" stroke-width="1.1"/>`, 'Garage, shed or other structure'));
+  if (study && study.contours && study.contours.lines && study.contours.lines.length) extra.push(item(`<path d="M1 8C7 3 15 9 23 4" fill="none" stroke="#5e5e5e" stroke-width="0.85" stroke-dasharray="5 2"/>`, `Contour, ${study.contours.intervalFt} ft interval`, 24));
+  if (ld && ld.ok && ld.share25 > 0 && ld.slopeGrid) extra.push(item(`<rect x="1.5" y="1.5" width="13" height="9" fill="#d9a35a" fill-opacity="0.35"/>`, 'Ground 25% or steeper'));
+  if (ld && ld.ok && ld.highPt) extra.push(item(`<path d="M5 6H11M8 3V9" stroke="#222" stroke-width="0.9"/>`, 'Spot elevation (ft)'));
+  if (ld && ld.ok && ld.downhillVec) extra.push(item(`<line x1="2" y1="6" x2="18" y2="6" stroke="#7a4a1f" stroke-width="1.3"/><polygon points="22,6 17,3.5 17,8.5" fill="#7a4a1f"/>`, 'Downhill direction', 24));
   return (
     `<div class="plan-legend" aria-label="Site plan drawing key">` +
       `<span class="plan-legend-item">` +
@@ -9133,6 +9451,7 @@ function renderQuietLegend() {
         `</svg></span>` +
         `Proposed massing` +
       `</span>` +
+      extra.join('') +
     `</div>`
   );
 }
@@ -9144,15 +9463,23 @@ function renderSitePlanSheets(study, vp) {
   const existingSvg = renderPlanSvg('current', study, vp);
   const proposedSvg = renderPlanSvg('optimized', study, vp);
 
+  const ex = study && study.existing;
+  const coverNote = ex && ex.ok
+    ? `Hard surfaces measured from ${esc(ex.sourceLabel)}. Planning figures, verify on site.`
+    : 'Driveways, walks and patios were not mapped in public land cover data for this address, so they are not counted.';
+  const slopeNote = study && study.lidar && study.lidar.ok && study.contours
+    ? ` Contours every ${study.contours.intervalFt} ft from USGS 3DEP bare-earth lidar (NAVD88).` : '';
   const existingCalcs =
     renderCoverageTable('current', study) +
+    renderImperviousTable('current', study) +
     renderGfaTable('current', study) +
-    `<p class="calc-footnote">Impervious surfaces (driveways, walkways, patios) are not measured in public GIS data and are excluded.</p>`;
+    `<p class="calc-footnote">${coverNote}${slopeNote}</p>`;
 
   const proposedCalcs =
     renderCoverageTable('optimized', study) +
+    renderImperviousTable('optimized', study) +
     renderGfaTable('optimized', study) +
-    `<p class="calc-footnote">Planning figures from parcel GIS and zoning limits. Verify dimensions and impervious coverage on site.</p>`;
+    `<p class="calc-footnote">Planning figures from parcel GIS, land cover and zoning limits. Verify dimensions and hard surfaces on site.</p>`;
 
   const existingSheet =
     `<article class="plan-card sheet" aria-label="Existing residence site plan sheet">` +
@@ -9174,7 +9501,7 @@ function renderSitePlanSheets(study, vp) {
     `</article>`;
 
   const conceptBlock = renderConceptFloorSheets(study);
-  const legendHtml = renderQuietLegend();
+  const legendHtml = renderQuietLegend(study);
 
   return (
     `<section class="report-section" id="sec-layouts">` +
@@ -9282,6 +9609,101 @@ function renderConceptFloorSheets(study) {
     /* =========================================================================
        SUMMARY & REPORT RENDERING (ALL 8 SECTIONS OPEN)
        ========================================================================= */
+    function renderSlopeMapV8(study) {
+      const parcel = study.parcel, lidar = study.lidar;
+      if (!parcel?.found || !lidar?.ok || !lidar.dem || !lidar.slopeGrid) return renderSlopeMiniMap(parcel, lidar);
+      const dem = lidar.dem;
+      const bb = getBounds(parcel.polygon);
+      const vbW = 360, vbH = 260, pad = 22;
+      const scale = Math.min((vbW - pad * 2) / Math.max(bb.width, 10), (vbH - pad * 2) / Math.max(bb.height, 10));
+      const cx = (bb.minX + bb.maxX) / 2, cy = (bb.minY + bb.maxY) / 2;
+      const mapPt = (p) => ({ x: vbW / 2 + (p.x - cx) * scale, y: vbH / 2 - (p.y - cy) * scale });
+      const uid = getRunUid('slope');
+      const cls = (v) => (!Number.isFinite(v) ? null : v >= 40 ? 3 : v >= 25 ? 2 : v >= 15 ? 1 : 0);
+      const colors = ['#cfe0c8', '#ead9a6', '#e3b27a', '#c98272'];
+      const paths = [[], [], [], []];
+      for (let r = 0; r < dem.h; r++) {
+        let c0 = null, k0 = null;
+        const flush = (cEnd) => {
+          if (k0 === null) return;
+          const p0 = dem.cellXY(c0, r), p1 = dem.cellXY(cEnd, r);
+          const a = mapPt({ x: p0.x - dem.cx / 2, y: p0.y + dem.cy / 2 }), b = mapPt({ x: p1.x + dem.cx / 2, y: p1.y - dem.cy / 2 });
+          paths[k0].push(`M${a.x.toFixed(1)},${a.y.toFixed(1)}H${b.x.toFixed(1)}V${b.y.toFixed(1)}H${a.x.toFixed(1)}Z`);
+        };
+        for (let c = 0; c <= dem.w; c++) {
+          const k = c < dem.w ? cls(lidar.slopeGrid[r * dem.w + c]) : null;
+          if (k === k0 && k !== null) continue;
+          flush(c - 1); c0 = c; k0 = k;
+        }
+      }
+      const poly = polyToSvgPoints(parcel.polygon, mapPt);
+      const ct = (study.contours && study.contours.lines || []).map((ln) => 'M' + ln.points.map((p) => { const q = mapPt(p); return `${q.x.toFixed(1)},${q.y.toFixed(1)}`; }).join('L')).join('');
+      let arrow = '';
+      if (lidar.downhillVec) {
+        const v = lidar.downhillVec, L = 34, x0 = vbW - 44, y0 = 34;
+        const x1 = x0 + v.x * L / 2, y1 = y0 - v.y * L / 2, xa = x0 - v.x * L / 2, ya = y0 + v.y * L / 2;
+        const ang = Math.atan2(y1 - ya, x1 - xa);
+        arrow = `<circle cx="${x0}" cy="${y0}" r="22" fill="#ffffff" stroke="#c9c1b4"/><line x1="${xa.toFixed(1)}" y1="${ya.toFixed(1)}" x2="${x1.toFixed(1)}" y2="${y1.toFixed(1)}" stroke="#7a4a1f" stroke-width="1.6"/>` +
+          `<polygon points="${x1.toFixed(1)},${y1.toFixed(1)} ${(x1 - 6 * Math.cos(ang + 0.45)).toFixed(1)},${(y1 - 6 * Math.sin(ang + 0.45)).toFixed(1)} ${(x1 - 6 * Math.cos(ang - 0.45)).toFixed(1)},${(y1 - 6 * Math.sin(ang - 0.45)).toFixed(1)}" fill="#7a4a1f"/>` +
+          `<text x="${x0}" y="${y0 + 33}" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="8" font-weight="600" letter-spacing="0.08em" fill="#5b3a1a" stroke="#ffffff" stroke-width="3" paint-order="stroke">DOWNHILL</text>`;
+      }
+      const spot = (pt) => { const a = mapPt(pt); return `<path d="M${(a.x - 3).toFixed(1)} ${a.y.toFixed(1)}H${(a.x + 3).toFixed(1)}M${a.x.toFixed(1)} ${(a.y - 3).toFixed(1)}V${(a.y + 3).toFixed(1)}" stroke="#222" stroke-width="0.9"/><text x="${(a.x > vbW - 50 ? a.x - 5 : a.x + 5).toFixed(1)}" y="${(a.y < 14 ? a.y + 12 : a.y - 4).toFixed(1)}" text-anchor="${a.x > vbW - 50 ? 'end' : 'start'}" font-family="Montserrat, sans-serif" font-size="8.5" font-weight="700" fill="#222" paint-order="stroke fill" stroke="#fff" stroke-width="2.5">EL. ${Math.round(pt.elevFt)}'</text>`; };
+      return `<svg viewBox="0 0 ${vbW} ${vbH}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lot slope map from lidar">
+          <defs><clipPath id="sc_${uid}"><polygon points="${poly}"/></clipPath></defs>
+          <rect width="${vbW}" height="${vbH}" fill="#FFFCF8"/>
+          <g clip-path="url(#sc_${uid})">${paths.map((d, i) => d.length ? `<path d="${d.join('')}" fill="${colors[i]}"/>` : '').join('')}
+          ${ct ? `<path d="${ct}" fill="none" stroke="#5a5a5a" stroke-width="0.7" stroke-dasharray="4 2"/>` : ''}</g>
+          <polygon points="${poly}" fill="none" stroke="#132019" stroke-width="1.8"/>
+          ${lidar.highPt ? spot(lidar.highPt) : ''}${lidar.lowPt && lidar.fallFt >= 0.8 ? spot(lidar.lowPt) : ''}
+          ${arrow}
+        </svg>`;
+    }
+
+    function renderAerialFigure(study) {
+      const a = study.aerial, parcel = study.parcel;
+      if (!a || !a.ok || !parcel?.found) {
+        return `<div class="aerial-missing">Aerial photo could not load for this address right now.</div>`;
+      }
+      const W = a.w, H = a.h, box = a.box;
+      const mapPt = (p) => ({ x: (p.x - box.minX) / (box.maxX - box.minX) * W, y: (box.maxY - p.y) / (box.maxY - box.minY) * H });
+      const poly = polyToSvgPoints(parcel.polygon, mapPt);
+      const ftPerPx = (box.maxX - box.minX) / W;
+      const barFt = chooseScaleBarFeet((box.maxX - box.minX) * 0.5);
+      const barPx = barFt / ftPerPx;
+      const blds = (study.buildings && study.buildings.found ? study.buildings.all : []).map((b) => `<polygon points="${polyToSvgPoints(b.polygon, mapPt)}" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.85"/>`).join('');
+      return `<figure class="aerial-fig">
+          <svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Aerial photo of the lot with the parcel line">
+            <image href="${esc(a.url)}" xlink:href="${esc(a.url)}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="none"/>
+            <polygon points="${poly}" fill="none" stroke="#111" stroke-width="7" opacity="0.55"/>
+            <polygon points="${poly}" fill="none" stroke="#E7CC9A" stroke-width="3.4"/>
+            ${blds}
+            <g transform="translate(${W - 56}, 62)">${drawCivilNorthArrow(0, 0, 22).replace(/fill="#ffffff"/g, 'fill="#ffffff" fill-opacity="0.9"')}</g>
+            <g transform="translate(24, ${H - 30})"><rect x="-10" y="-26" width="${(barPx + 70).toFixed(0)}" height="42" rx="6" fill="#ffffff" fill-opacity="0.86"/><line x1="0" y1="0" x2="${barPx.toFixed(1)}" y2="0" stroke="#111" stroke-width="3"/><line x1="0" y1="-7" x2="0" y2="5" stroke="#111" stroke-width="2"/><line x1="${barPx.toFixed(1)}" y1="-7" x2="${barPx.toFixed(1)}" y2="5" stroke="#111" stroke-width="2"/><text x="${(barPx + 8).toFixed(1)}" y="5" font-family="Montserrat, sans-serif" font-size="17" font-weight="600" fill="#111">${barFt} ft</text></g>
+          </svg>
+          <figcaption>Parcel line in gold, mapped building outline dashed. ${esc(a.credit)}. Photo date may differ from today.</figcaption>
+        </figure>`;
+    }
+
+    function renderOnLotTable(study) {
+      const ex = study.existing;
+      if (!ex || !ex.ok) {
+        const note = study.siteCover && study.siteCover.note ? ` (${esc(study.siteCover.note)})` : '';
+        return `<div class="banner banner-warn"><div class="banner-title">Driveway, patio and planting areas were not mapped for this address</div><div>Public land cover maps cover King County and Snohomish County. The house outline and lot size above still come from public records${note}.</div></div>`;
+      }
+      const lot = ex.lot;
+      const pct = (v) => `${fmtNum((100 * v) / lot, 1)}%`;
+      const body = ex.rows.map((r) => `<tr class="${r.hard ? 'onlot-hard' : 'onlot-soft'}"><td>${esc(r.label)}</td><td class="tabular">${fmtNum(r.sf)} sf</td><td class="tabular">${pct(r.sf)}</td></tr>`).join('');
+      return `
+        <table class="data-table onlot-table">
+          <thead><tr><th>On the lot today</th><th>Area</th><th>Share of lot</th></tr></thead>
+          <tbody>${body}
+            <tr class="onlot-total"><td><strong>Hard surface total (roofs, paving, decks)</strong></td><td class="tabular"><strong>${fmtNum(ex.hardSf)} sf</strong></td><td class="tabular"><strong>${pct(ex.hardSf)}</strong></td></tr>
+            <tr class="onlot-total"><td><strong>Open or planted ground</strong></td><td class="tabular"><strong>${fmtNum(ex.openSf)} sf</strong></td><td class="tabular"><strong>${pct(ex.openSf)}</strong></td></tr>
+          </tbody>
+        </table>
+        <p class="onlot-note">Measured inside the parcel line from ${esc(ex.sourceLabel)}${ex.method === 'polygons' ? '' : '; the county map does not split driveways from patios and walks'}. ${ex.method === 'polygons' ? 'Each square foot of the lot is counted once.' : 'Tree canopy is mapped separately and can overlap paving or roofs.'} Verify on site.</p>`;
+    }
+
     function buildWhatLikelyFitsParagraph(study) {
       const { parcel, zoning, buildings, optimized, lidar, nonSf } = study;
       const std = zoning.standards;
@@ -9319,6 +9741,7 @@ function renderConceptFloorSheets(study) {
     function renderReport(study) {
       const { geocode, parcel, zoning, buildings, lidar, critical, envelope, optimized, nonSf, allSources } = study;
       const std = zoning.standards;
+      const ex = study.existing || { ok: false };
       const vp = computeSharedViewport(parcel, buildings);
 
       const maxCovSqFt = (parcel.found && std.coded && std.coveragePct) ? parcel.areaSqFt * (std.coveragePct / 100) : null;
@@ -9474,7 +9897,7 @@ function renderConceptFloorSheets(study) {
       // Slope detail section HTML
       let slopeBodyHtml = '';
       if (lidar.ok) {
-        const miniSvg = renderSlopeMiniMap(parcel, lidar);
+        const miniSvg = renderSlopeMapV8(study);
         slopeBodyHtml = `
           ${lidar.partialWarning ? `<div class="banner banner-warn">${esc(lidar.partialWarning)}</div>` : ''}
           <div class="slope-layout">
@@ -9482,7 +9905,7 @@ function renderConceptFloorSheets(study) {
               <div class="slope-stat">
                 <div class="slope-stat-label">Average / Median Slope</div>
                 <div class="slope-stat-val">${fmtNum(lidar.avgSlope, 1)}% / ${fmtNum(lidar.medianSlope, 1)}%</div>
-                <div class="slope-stat-sub">Across ${lidar.cellCount} interior grid cells (${lidar.stepFt} ft spacing)</div>
+                <div class="slope-stat-sub">${lidar.method === 'raster' ? `Across ${fmtNum(lidar.cellCount)} lidar cells inside the lot, measured over about 12 ft` : `Across ${lidar.cellCount} interior grid cells (${lidar.stepFt} ft spacing)`}</div>
               </div>
               <div class="slope-stat">
                 <div class="slope-stat-label">Elevation Range &amp; Fall</div>
@@ -9503,7 +9926,7 @@ function renderConceptFloorSheets(study) {
             <div class="slope-map-card">
               ${miniSvg}
               <div class="slope-map-caption">
-                <strong>Sampled elevation grid (${lidar.sampleCount} points):</strong> Green under 15%, gold 15% to 25%, amber 25% to 40%, rust 40% or steeper. Planning estimate from USGS 3DEP bare-earth DEM, not a topographic survey.
+                ${lidar.method === 'raster' ? `<strong>Slope map:</strong> green under 15%, gold 15% to 25%, amber 25% to 40%, rust 40% or steeper. Dashed lines are ${study.contours ? `${study.contours.intervalFt} ft contours` : 'contours'}; EL. marks the high and low points (feet, NAVD88). From USGS 3DEP bare-earth lidar, not a topographic survey.` : `<strong>Sampled elevation grid (${lidar.sampleCount} points):</strong> Green under 15%, gold 15% to 25%, amber 25% to 40%, rust 40% or steeper. Planning estimate from USGS 3DEP bare-earth DEM, not a topographic survey.`}
               </div>
             </div>
           </div>
@@ -9604,6 +10027,24 @@ function renderConceptFloorSheets(study) {
               <div class="metric-value">${critFlags.length > 0 ? `${critFlags.length} flag${critFlags.length > 1 ? 's' : ''}` : (critical.fema.ok ? 'None mapped' : 'Partial')}</div>
               <div class="metric-sub">${esc(critSummaryShort)}</div>
             </div>
+
+            <div class="metric-box">
+              <div class="metric-label">Already Covered</div>
+              <div class="metric-value">${ex.ok ? `${fmtSf(ex.hardSf)} (${fmtNum(100 * ex.hardSf / ex.lot, 0)}%)` : 'Not mapped'}</div>
+              <div class="metric-sub">${ex.ok ? `Roofs ${fmtSf(ex.roofSf)}, paving ${fmtSf(ex.pavingSf)}${ex.decksSf ? `, decks ${fmtSf(ex.decksSf)}` : ''}` : 'Hard surfaces not in public land cover data here'}</div>
+            </div>
+
+            <div class="metric-box">
+              <div class="metric-label">Driveway &amp; Paving</div>
+              <div class="metric-value">${ex.ok ? (ex.driveSf !== null ? fmtSf(ex.driveSf) : fmtSf(ex.pavingSf)) : 'Not mapped'}</div>
+              <div class="metric-sub">${ex.ok ? (ex.driveSf !== null ? `Driveway. All paving, patios and walks: ${fmtSf(ex.pavingSf)}` : 'Driveway, walks and patios combined (county map)') : 'Check on site'}</div>
+            </div>
+
+            <div class="metric-box">
+              <div class="metric-label">Trees &amp; Planting</div>
+              <div class="metric-value">${ex.ok && ex.treesSf !== null ? `${fmtNum(100 * ex.treesSf / ex.lot, 0)}% canopy` : 'Not mapped'}</div>
+              <div class="metric-sub">${ex.ok && ex.treesSf !== null ? `${fmtSf(ex.treesSf)} under tree canopy${ex.plantedSf !== null ? `, ${fmtSf(ex.plantedSf)} yard and beds` : ''}` : 'Tree canopy map not available here'}</div>
+            </div>
           </div>
 
           <div class="summary-takeaway">
@@ -9680,6 +10121,12 @@ function renderConceptFloorSheets(study) {
                   <td>${slopeBadge}</td>
                 </tr>
                 <tr>
+                  <td><strong>Hard Surface (Impervious)</strong></td>
+                  <td>Set by city code and stormwater rules. In Western Washington, 2,000 sf or more of new plus replaced hard surface usually triggers added drainage review.</td>
+                  <td>${ex.ok ? `${fmtSf(ex.hardSf)} existing (${fmtNum(100 * ex.hardSf / ex.lot, 1)}% of lot)<div class="metric-sub">Roofs ${fmtSf(ex.roofSf)}, paving ${fmtSf(ex.pavingSf)}${ex.decksSf ? `, decks ${fmtSf(ex.decksSf)}` : ''}</div>` : 'Not mapped in public land cover data for this address'}</td>
+                  <td>${ex.ok ? '<span class="badge badge-ok">Measured</span>' : '<span class="badge badge-muted">Check</span>'}</td>
+                </tr>
+                <tr>
                   <td><strong>Critical Areas</strong></td>
                   <td>FEMA flood zones, mapped steep slopes, and lidar grade check</td>
                   <td>${critCurrentCell}</td>
@@ -9690,24 +10137,32 @@ function renderConceptFloorSheets(study) {
           </div>
         </section>
 
-        <!-- 5. SIMPLIFIED SITE-PLAN & FACTS SHEET (SP-1 SPIRIT) -->
+        <!-- 5. SITE RECORD: AERIAL, WHAT IS ON THE LOT, SLOPE (SHEET SP-1) -->
         <section class="report-section" id="sec-sheet">
           <div class="section-header">
             <div>
-              <div class="section-kicker">Section 5 &middot; Site Plan &amp; Property Facts Sheet</div>
-              <h2>Sheet SP-1 Summary &amp; Parcel Record</h2>
+              <div class="section-kicker">Section 5 &middot; Existing Site Record</div>
+              <h2>Sheet SP-1 Aerial, Site Coverage &amp; Slope</h2>
             </div>
-            <div class="section-note">Open full-study reference block</div>
+            <div class="section-note">Measured from public aerial, land cover and lidar data</div>
           </div>
 
           <div class="sheet-frame">
             <div class="sheet-titleblock">
               <div>
-                <div class="sheet-code">SHEET SP-1 &middot; PLANNING FEASIBILITY RECORD</div>
+                <div class="sheet-code">SHEET SP-1 &middot; EXISTING SITE RECORD</div>
                 <div style="font-size:12.5px;color:rgba(255,249,242,0.82);margin-top:2px;">${esc(geocode.matchedAddress)}</div>
               </div>
               <div style="text-align:right;font-size:12px;color:var(--brass);">
                 Pacific Pro Group &middot; WA Reg. # PACIFPG765OF
+              </div>
+            </div>
+
+            <div class="sp1-top">
+              <div class="sp1-aerial">${renderAerialFigure(study)}</div>
+              <div class="sp1-onlot">
+                <h3 class="sp1-h">What is already on the lot</h3>
+                ${renderOnLotTable(study)}
               </div>
             </div>
 
@@ -9748,56 +10203,15 @@ function renderConceptFloorSheets(study) {
                 </ul>
               </div>
             </div>
+
+            <div class="sp1-slope">
+              <h3 class="sp1-h">Slope and grade</h3>
+              ${slopeBodyHtml}
+            </div>
           </div>
         </section>
 
-        <!-- 6. SLOPE DETAIL & SOURCES -->
-        <section class="report-section" id="sec-slope">
-          <div class="section-header">
-            <div>
-              <div class="section-kicker">Section 6 &middot; National Lidar Terrain &amp; Data Sources</div>
-              <h2>Slope Detail &amp; Public Data Sources</h2>
-            </div>
-            <div class="section-note">
-              <a href="${ENDPOINTS.waDnrPortal}" target="_blank" rel="noopener noreferrer">View WA lidar on WA DNR Lidar Portal</a>
-            </div>
-          </div>
-
-          ${slopeBodyHtml}
-
-          <h3 style="font-size:18px;margin-bottom:12px;">Live Data Sources Checked for This Run</h3>
-          <div class="table-scroll">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th style="width:28%;">Source</th>
-                  <th style="width:15%;">Status</th>
-                  <th style="width:12%;">Time</th>
-                  <th style="width:45%;">Notes</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${sourcesRows}
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- 7. DISCLAIMER -->
-        <section class="report-section" id="sec-disclaimer">
-          <div class="section-header">
-            <div>
-              <div class="section-kicker">Section 7 &middot; Planning Notice</div>
-              <h2>Disclaimer &amp; Limitations</h2>
-            </div>
-          </div>
-          <div class="disclaimer-box">
-            <div class="disclaimer-lead">This study is a planning estimate. It is not a permit, a zoning approval or a survey.</div>
-            <p style="font-size:13.5px;color:var(--muted);">
-              Parcel boundaries, zoning overlays, building outlines, FEMA flood zones, and USGS 3DEP elevation samples are pulled live from public government and open GIS services. Actual buildable area can change based on a licensed boundary and topographic survey, easements, tree canopy rules, shoreline or wetland buffers, utility locations, covenants, and local municipal review. Verify all figures with the local planning department and on site before finalizing plans.
-            </p>
-          </div>
-        </section>
+        <p class="report-fineprint">Planning estimate only. This is not a permit, a zoning approval or a survey.</p>
       `;
 
       const root = $('#report-root');
@@ -9840,6 +10254,14 @@ function renderConceptFloorSheets(study) {
         `Floor Area Ratio (FAR): ${std.farText}`,
         `Lidar Slope: ${lidar.ok ? `Avg ${fmtNum(lidar.avgSlope, 1)}%, Median ${fmtNum(lidar.medianSlope, 1)}%, Fall ${fmtNum(lidar.fallFt, 1)} ft, 25%+ share ${fmtNum(lidar.share25, 0)}%, 40%+ share ${fmtNum(lidar.share40, 0)}%, Downhill ${lidar.downhillDirection}` : 'Unavailable'}`,
         `FEMA Flood: ${critical.fema.summary}`,
+        '',
+        'ALREADY ON THE LOT',
+        ...((study.existing && study.existing.ok)
+          ? study.existing.rows.map((r) => `${r.label}: ${fmtSf(r.sf)} (${fmtNum(r.sf / study.existing.lot * 100, 1)}% of lot)`)
+            .concat([`Hard surface total: ${fmtSf(study.existing.hardSf)} (${fmtNum(study.existing.hardSf / study.existing.lot * 100, 1)}% of lot)`,
+              `Measured from: ${study.siteCover.sourceLabel}`])
+          : ['Not mapped for this address in the free county land cover data.']),
+        study.aerial && study.aerial.ok ? study.aerial.credit : '',
         '',
         'OPTIMIZED PLANNING SKETCH (NOT A PERMIT DRAWING)',
         `${optimized.label}`,
@@ -9945,6 +10367,618 @@ function renderConceptFloorSheets(study) {
     /* =========================================================================
        MAIN ORCHESTRATOR
        ========================================================================= */
+    /* =========================================================================
+       v8 SITE DATA: one-request lidar raster, contours, what is on the lot, aerial photo
+       ========================================================================= */
+    const SITE_ENDPOINTS = {
+      demExport: 'https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage',
+      kcLandCover: 'https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/LANDCOVER_LAND_CLASS_2023_AREA_3027/FeatureServer/0/query',
+      snoImperviousTile: 'https://gis.snoco.org/host/rest/services/Hosted/pds_impervious/MapServer/tile',
+      snoCanopyTile: 'https://gis.snoco.org/host/rest/services/Hosted/pds_tree_canopy_2020/MapServer/tile',
+      kcAerial: 'https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export',
+      snoAerial: 'https://gis.snoco.org/sas/rest/services/SAS_Services/SAS_Imagery_2024/MapServer/export',
+      naipAerial: 'https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage'
+    };
+    const FT_PER_M = 3.28084;
+
+    function siteCountyHint(geo, parcel) {
+      const lat = geo.lat, lon = geo.lon;
+      const county = String((geo && geo.county) || '');
+      const city = String((geo && geo.city) || '');
+      const king = /king/i.test(county) || (lat >= 47.08 && lat <= 47.785 && lon >= -122.55 && lon <= -121.05);
+      const sno = /snohomish/i.test(county) || /edmonds|woodway|lynnwood|mountlake|mill creek|everett|brier/i.test(city) || (lat >= 47.765 && lat <= 48.32 && lon >= -122.45 && lon <= -121.0);
+      return { king, sno };
+    }
+
+    /* ArcGIS exportImage / export with imageSR 4326 always returns pixels that are square in degrees.
+       When the requested size does not match the box's degree aspect, the server widens the short side
+       about the center (measured: about 1.48x taller in latitude here when the size was set from feet).
+       So: pick sizes with the box's degree aspect, and use the extent the server will really return. */
+    function degSquareSize(box, n, mode) {
+      const dLon = box.maxLon - box.minLon, dLat = box.maxLat - box.minLat;
+      if (mode === 'rows') {
+        const h = Math.max(8, n);
+        return { w: Math.max(8, Math.round(h * dLon / dLat)), h };
+      }
+      return dLon >= dLat
+        ? { w: n, h: Math.max(8, Math.round(n * dLat / dLon)) }
+        : { w: Math.max(8, Math.round(n * dLon / dLat)), h: n };
+    }
+    function exportedExtent(box, w, h, projector) {
+      const dLon = box.maxLon - box.minLon, dLat = box.maxLat - box.minLat;
+      const px = Math.max(dLon / w, dLat / h);
+      const cLon = (box.minLon + box.maxLon) / 2, cLat = (box.minLat + box.maxLat) / 2;
+      const minLon = cLon - px * w / 2, maxLon = cLon + px * w / 2, minLat = cLat - px * h / 2, maxLat = cLat + px * h / 2;
+      const p0 = projector.toFeet(minLon, minLat), p1 = projector.toFeet(maxLon, maxLat);
+      return { minLon, minLat, maxLon, maxLat, minX: p0.x, minY: p0.y, maxX: p1.x, maxY: p1.y };
+    }
+
+    function padLonLatBox(parcel, padFt) {
+      const bb = parcel.bboxLocal;
+      const sw = parcel.projector.toLonLat(bb.minX - padFt, bb.minY - padFt);
+      const ne = parcel.projector.toLonLat(bb.maxX + padFt, bb.maxY + padFt);
+      return { minLon: sw.lon, minLat: sw.lat, maxLon: ne.lon, maxLat: ne.lat,
+        minX: bb.minX - padFt, minY: bb.minY - padFt, maxX: bb.maxX + padFt, maxY: bb.maxY + padFt };
+    }
+
+    async function fetchBinary(url, timeoutMs, label) {
+      const controller = new AbortController();
+      state.activeControllers.push(controller);
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      try {
+        await _acquireFetchSlot();
+        try {
+          const res = await fetch(url, { signal: controller.signal, credentials: 'omit', mode: 'cors' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const ct = res.headers.get('content-type') || '';
+          if (/json|html|xml/i.test(ct)) throw new Error('service returned a message instead of data');
+          return await res.arrayBuffer();
+        } finally { _releaseFetchSlot(); }
+      } catch (err) {
+        throw new Error(friendlyError(err, label, timeoutMs));
+      } finally {
+        clearTimeout(timer);
+        const idx = state.activeControllers.indexOf(controller);
+        if (idx >= 0) state.activeControllers.splice(idx, 1);
+      }
+    }
+
+    /* --- Lidar: one USGS 3DEP exportImage request returns a raw float grid (about 1 m cells) --- */
+    async function fetchDemRaster(geo, parcel) {
+      if (!parcel || !parcel.found) return { ok: false, error: 'No parcel boundary to sample.' };
+      const box0 = padLonLatBox(parcel, 12);
+      // Rows about 3.28 ft tall; columns follow from square pixels in degrees (see exportedExtent).
+      let cell = 3.28;
+      let size = degSquareSize(box0, Math.round((box0.maxY - box0.minY) / cell), 'rows');
+      while (size.w * size.h > 40000) { cell *= 1.25; size = degSquareSize(box0, Math.round((box0.maxY - box0.minY) / cell), 'rows'); }
+      const w = size.w, h = size.h;
+      const box = exportedExtent(box0, w, h, parcel.projector);
+      const wFt = box.maxX - box.minX, hFt = box.maxY - box.minY;
+      const params = new URLSearchParams({
+        bbox: `${box.minLon.toFixed(7)},${box.minLat.toFixed(7)},${box.maxLon.toFixed(7)},${box.maxLat.toFixed(7)}`,
+        bboxSR: '4326', imageSR: '4326', size: `${w},${h}`, format: 'bsq', pixelType: 'F32',
+        noData: '-9999', interpolation: 'RSP_BilinearInterpolation', f: 'image'
+      });
+      const t0 = performance.now();
+      let buf = null, lastErr = null;
+      for (let attempt = 0; attempt < 2 && !buf; attempt++) {
+        try { buf = await fetchBinary(`${SITE_ENDPOINTS.demExport}?${params}`, 14000, 'USGS 3DEP elevation raster'); }
+        catch (e) { lastErr = e; await new Promise((r) => setTimeout(r, 500)); }
+      }
+      if (!buf || buf.byteLength < w * h * 4) return { ok: false, error: lastErr ? lastErr.message : 'Elevation raster was empty.', ms: Math.round(performance.now() - t0) };
+      const raw = new Float32Array(buf.slice(0, w * h * 4));
+      const z = new Float64Array(w * h);
+      let good = 0;
+      for (let i = 0; i < w * h; i++) {
+        const v = raw[i];
+        if (Number.isFinite(v) && v > -500 && v < 9000) { z[i] = v * FT_PER_M; good++; } else z[i] = NaN;
+      }
+      if (good < w * h * 0.5) return { ok: false, error: 'Elevation raster had too many empty cells.', ms: Math.round(performance.now() - t0) };
+      const cx = wFt / w, cy = hFt / h;
+      // cell (c, r): row 0 is north. Local feet of the cell center:
+      const cellXY = (c, r) => ({ x: box.minX + (c + 0.5) * cx, y: box.maxY - (r + 0.5) * cy });
+      const inside = new Uint8Array(w * h);
+      for (let r = 0; r < h; r++) for (let c = 0; c < w; c++) {
+        if (pointInPolygon(cellXY(c, r), parcel.polygon)) inside[r * w + c] = 1;
+      }
+      return { ok: true, w, h, cx, cy, box, z, inside, cellXY, ms: Math.round(performance.now() - t0), url: `${SITE_ENDPOINTS.demExport}?${params}` };
+    }
+
+    function lidarFromDem(dem) {
+      const { w, h, cx, cy, z, inside } = dem;
+      const slopes = [], elevs = [];
+      let sumGx = 0, sumGy = 0, n = 0;
+      const slope = new Float64Array(w * h).fill(NaN);
+      let hi = null, lo = null;
+      // planning-scale gradient: neighbors about 6 ft away on each side (a 12 to 13 ft baseline), so 1 m bumps do not read as slopes
+      const kx = Math.max(1, Math.round(6 / cx)), ky = Math.max(1, Math.round(6 / cy));
+      for (let r = ky; r < h - ky; r++) for (let c = kx; c < w - kx; c++) {
+        const i = r * w + c;
+        if (!inside[i]) continue;
+        const zl = z[i - kx], zr = z[i + kx], zn = z[i - ky * w], zs = z[i + ky * w];
+        if (![zl, zr, zn, zs, z[i]].every(Number.isFinite)) continue;
+        const gx = (zr - zl) / (2 * kx * cx);      // ft per ft toward east
+        const gy = (zn - zs) / (2 * ky * cy);      // ft per ft toward north
+        const s = 100 * Math.hypot(gx, gy);
+        slope[i] = s; slopes.push(s); sumGx += gx; sumGy += gy; n++;
+      }
+      for (let i = 0; i < w * h; i++) {
+        if (!inside[i] || !Number.isFinite(z[i])) continue;
+        elevs.push(z[i]);
+        if (!hi || z[i] > hi.z) hi = { i, z: z[i] };
+        if (!lo || z[i] < lo.z) lo = { i, z: z[i] };
+      }
+      if (slopes.length < 6) return null;
+      const sorted = slopes.slice().sort((a, b) => a - b);
+      const avgSlope = slopes.reduce((a, b) => a + b, 0) / slopes.length;
+      const medianSlope = sorted[Math.floor(sorted.length / 2)];
+      const share25 = 100 * slopes.filter((s) => s >= 25).length / slopes.length;
+      const share40 = 100 * slopes.filter((s) => s >= 40).length / slopes.length;
+      const meanGx = sumGx / n, meanGy = sumGy / n;
+      const overall = Math.hypot(meanGx, meanGy);
+      const downhillDirection = overall < 0.008 ? 'Nearly level (no clear downhill direction)' : compassFromVector(-meanGx, -meanGy);
+      const toPt = (o) => { const p = dem.cellXY(o.i % w, Math.floor(o.i / w)); return { x: p.x, y: p.y, elevFt: o.z }; };
+      // compatibility samples (about 200) for older helpers
+      const stride = Math.max(1, Math.round(Math.sqrt(slopes.length / 180)));
+      const samples = [];
+      for (let r = 1; r < h - 1; r += stride) for (let c = 1; c < w - 1; c += stride) {
+        const i = r * w + c;
+        if (!inside[i] || !Number.isFinite(z[i])) continue;
+        const p = dem.cellXY(c, r); samples.push({ x: p.x, y: p.y, elevFt: z[i], slopePct: slope[i] });
+      }
+      return {
+        ok: true,
+        method: 'raster',
+        sourceName: 'USGS 3DEP bare-earth elevation (one raster request)',
+        samples, sampleCount: elevs.length, cellCount: slopes.length,
+        stepFt: Math.round(((cx + cy) / 2) * 10) / 10,
+        avgSlope, medianSlope, maxSlope: sorted[sorted.length - 1], share25, share40,
+        minElevFt: lo.z, maxElevFt: hi.z, fallFt: hi.z - lo.z,
+        highPt: toPt(hi), lowPt: toPt(lo),
+        downhillVec: overall < 0.008 ? null : { x: -meanGx / overall, y: -meanGy / overall },
+        downhillDirection,
+        demResolution: `USGS 3DEP bare-earth model, read on a ${fmtNum((cx + cy) / 2, 1)} ft grid`,
+        slopeGrid: slope,
+        partialWarning: null,
+        sourceLog: { name: 'USGS 3DEP elevation raster', status: 'Loaded', ms: dem.ms, note: `${dem.w} x ${dem.h} cells in one request` }
+      };
+    }
+
+    /* --- Contours by marching squares on the elevation raster --- */
+    function pickContourInterval(fallFt) {
+      if (!Number.isFinite(fallFt)) return 2;
+      if (fallFt <= 5) return 1;
+      if (fallFt <= 14) return 2;
+      if (fallFt <= 40) return 5;
+      return 10;
+    }
+
+    function computeContours(dem, intervalFt) {
+      const { w, h, z } = dem;
+      let zmin = Infinity, zmax = -Infinity;
+      for (let i = 0; i < w * h; i++) { const v = z[i]; if (Number.isFinite(v)) { if (v < zmin) zmin = v; if (v > zmax) zmax = v; } }
+      const out = [];
+      if (!Number.isFinite(zmin)) return out;
+      const pt = (c, r) => dem.cellXY(c, r);
+      for (let lev = Math.ceil(zmin / intervalFt) * intervalFt; lev <= zmax; lev += intervalFt) {
+        const segs = [];
+        for (let r = 0; r < h - 1; r++) for (let c = 0; c < w - 1; c++) {
+          const a = z[r * w + c], b = z[r * w + c + 1], cc = z[(r + 1) * w + c + 1], d = z[(r + 1) * w + c];
+          if (!(Number.isFinite(a) && Number.isFinite(b) && Number.isFinite(cc) && Number.isFinite(d))) continue;
+          const idx = (a >= lev ? 8 : 0) | (b >= lev ? 4 : 0) | (cc >= lev ? 2 : 0) | (d >= lev ? 1 : 0);
+          if (idx === 0 || idx === 15) continue;
+          const P = {
+            t: () => { const f = (lev - a) / (b - a); const p0 = pt(c, r), p1 = pt(c + 1, r); return { x: p0.x + (p1.x - p0.x) * f, y: p0.y }; },
+            rgt: () => { const f = (lev - b) / (cc - b); const p0 = pt(c + 1, r), p1 = pt(c + 1, r + 1); return { x: p0.x, y: p0.y + (p1.y - p0.y) * f }; },
+            btm: () => { const f = (lev - d) / (cc - d); const p0 = pt(c, r + 1), p1 = pt(c + 1, r + 1); return { x: p0.x + (p1.x - p0.x) * f, y: p0.y }; },
+            lft: () => { const f = (lev - a) / (d - a); const p0 = pt(c, r), p1 = pt(c, r + 1); return { x: p0.x, y: p0.y + (p1.y - p0.y) * f }; }
+          };
+          const table = {
+            1: [['lft', 'btm']], 2: [['btm', 'rgt']], 3: [['lft', 'rgt']], 4: [['t', 'rgt']], 5: [['lft', 't'], ['btm', 'rgt']],
+            6: [['t', 'btm']], 7: [['lft', 't']], 8: [['lft', 't']], 9: [['t', 'btm']], 10: [['t', 'rgt'], ['lft', 'btm']],
+            11: [['t', 'rgt']], 12: [['lft', 'rgt']], 13: [['btm', 'rgt']], 14: [['lft', 'btm']]
+          };
+          for (const [e1, e2] of table[idx]) segs.push([P[e1](), P[e2]()]);
+        }
+        // chain segments into polylines
+        const key = (p) => `${Math.round(p.x * 20)},${Math.round(p.y * 20)}`;
+        const ends = new Map();
+        segs.forEach((s, i) => { for (const k of [key(s[0]), key(s[1])]) { if (!ends.has(k)) ends.set(k, []); ends.get(k).push(i); } });
+        const used = new Uint8Array(segs.length);
+        for (let i = 0; i < segs.length; i++) {
+          if (used[i]) continue;
+          used[i] = 1;
+          const line = [segs[i][0], segs[i][1]];
+          for (const dir of [1, 0]) {
+            let guard = 0;
+            while (guard++ < 5000) {
+              const tip = dir ? line[line.length - 1] : line[0];
+              const cand = (ends.get(key(tip)) || []).find((j) => !used[j]);
+              if (cand === undefined) break;
+              used[cand] = 1;
+              const s = segs[cand];
+              const nxt = key(s[0]) === key(tip) ? s[1] : s[0];
+              if (dir) line.push(nxt); else line.unshift(nxt);
+            }
+          }
+          let len = 0;
+          for (let k = 1; k < line.length; k++) len += Math.hypot(line[k].x - line[k - 1].x, line[k].y - line[k - 1].y);
+          if (len >= 6) out.push({ elevFt: lev, points: line, lengthFt: len });
+        }
+      }
+      return out;
+    }
+
+    /* --- Land cover: what is already on the lot --- */
+    const LANDCOVER_GROUPS = {
+      building: { key: 'roof', label: 'Roofed buildings' },
+      driveway: { key: 'driveway', label: 'Driveway' },
+      unpaved_driveway: { key: 'gravel', label: 'Gravel or compacted driveway' },
+      concrete_patio: { key: 'patio', label: 'Patio and hardscape' },
+      deck: { key: 'deck', label: 'Decks' },
+      sidewalk: { key: 'walk', label: 'Walks and sidewalk' },
+      unpaved_sidewalk: { key: 'gravel', label: 'Gravel or compacted surface' },
+      pavement: { key: 'paved', label: 'Other paving and parking' },
+      parking: { key: 'paved', label: 'Other paving and parking' },
+      road: { key: 'paved', label: 'Other paving and parking' },
+      compacted_surface: { key: 'gravel', label: 'Gravel or compacted surface' },
+      unpaved_parking: { key: 'gravel', label: 'Gravel or compacted surface' },
+      unpaved_road: { key: 'gravel', label: 'Gravel or compacted surface' },
+      swimming_pool: { key: 'pool', label: 'Pool' },
+      above_ground_swim: { key: 'pool', label: 'Pool' },
+      sport_ground: { key: 'court', label: 'Sport court' },
+      unpaved_sport_ground: { key: 'gravel', label: 'Gravel or compacted surface' },
+      forest: { key: 'trees', label: 'Tree canopy' },
+      shrub: { key: 'shrub', label: 'Shrubs and planting beds' },
+      planting_strip: { key: 'shrub', label: 'Shrubs and planting beds' },
+      op_sp_dev: { key: 'yard', label: 'Open yard (low planting)' },
+      wild_grass: { key: 'yard', label: 'Open yard (low planting)' },
+      pasture: { key: 'yard', label: 'Open yard (low planting)' },
+      cultivated_crops: { key: 'yard', label: 'Open yard (low planting)' },
+      bareland: { key: 'bare', label: 'Bare ground' },
+      under_construction: { key: 'bare', label: 'Bare ground' },
+      water: { key: 'water', label: 'Water' },
+      dock: { key: 'deck', label: 'Decks' },
+      bridge: { key: 'paved', label: 'Other paving and parking' },
+      railway: { key: 'paved', label: 'Other paving and parking' }
+    };
+    const HARD_KEYS = ['roof', 'driveway', 'patio', 'walk', 'paved', 'pool', 'court', 'deck'];
+
+    function esriRingsToLocal(rings, projector) {
+      const parts = rings.map((ring) => cleanRing(ring.map(([lon, lat]) => projector.toFeet(lon, lat))));
+      return parts.filter((p) => p.length >= 3);
+    }
+    function pointInRings(pt, rings) {
+      let inside = false;
+      for (const ring of rings) if (pointInPolygon(pt, ring)) inside = !inside;
+      return inside;
+    }
+
+    function sampleParcelGrid(parcel, maxPts) {
+      const bb = parcel.bboxLocal;
+      let step = Math.max(1.2, Math.sqrt((bb.width * bb.height) / maxPts));
+      const pts = [];
+      for (let y = bb.minY + step / 2; y < bb.maxY; y += step) for (let x = bb.minX + step / 2; x < bb.maxX; x += step) {
+        const p = { x, y };
+        if (pointInPolygon(p, parcel.polygon) && !(parcel.holes || []).some((hh) => pointInPolygon(p, hh))) pts.push(p);
+      }
+      return { pts, step, cellSqFt: step * step };
+    }
+
+    async function fetchKingLandCover(parcel) {
+      const box = padLonLatBox(parcel, 4);
+      const params = new URLSearchParams({
+        f: 'json', where: '1=1', geometry: `${box.minLon},${box.minLat},${box.maxLon},${box.maxLat}`, geometryType: 'esriGeometryEnvelope',
+        inSR: '4326', spatialRel: 'esriSpatialRelIntersects', outFields: 'Category', returnGeometry: 'true', outSR: '4326', geometryPrecision: '7', resultRecordCount: '1500', maxAllowableOffset: '0.000001'
+      });
+      const data = await fetchJson(`${SITE_ENDPOINTS.kcLandCover}?${params}`, {}, 15000, 'King County 2023 land cover');
+      const lb = getBounds(parcel.rings ? parcel.rings.flat() : parcel.polygon);
+      const clipBox = { minX: lb.minX - 6, minY: lb.minY - 6, maxX: lb.maxX + 6, maxY: lb.maxY + 6 };
+      const feats = (data.features || []).map((f) => ({
+        cat: String(f.attributes && f.attributes.Category || ''),
+        rings: esriRingsToLocal((f.geometry && f.geometry.rings) || [], parcel.projector)
+          .map((r) => clipRingToBox(r, clipBox)).filter((r) => r.length >= 3)
+      })).filter((f) => f.rings.length && LANDCOVER_GROUPS[f.cat]);
+      return feats;
+    }
+
+    // Sutherland-Hodgman clip of one ring to an axis-aligned box. Land cover polygons can run
+    // for blocks (one forest polygon had about 50,000 vertices); clipping keeps sampling fast.
+    function clipRingToBox(ring, b) {
+      let pts = ring;
+      const edges = [
+        (p) => p.x >= b.minX, (p) => p.x <= b.maxX, (p) => p.y >= b.minY, (p) => p.y <= b.maxY
+      ];
+      const cut = [
+        (a, c) => ({ x: b.minX, y: a.y + (c.y - a.y) * (b.minX - a.x) / (c.x - a.x) }),
+        (a, c) => ({ x: b.maxX, y: a.y + (c.y - a.y) * (b.maxX - a.x) / (c.x - a.x) }),
+        (a, c) => ({ x: a.x + (c.x - a.x) * (b.minY - a.y) / (c.y - a.y), y: b.minY }),
+        (a, c) => ({ x: a.x + (c.x - a.x) * (b.maxY - a.y) / (c.y - a.y), y: b.maxY })
+      ];
+      for (let e = 0; e < 4 && pts.length; e++) {
+        const inside = edges[e], out = [];
+        for (let i = 0; i < pts.length; i++) {
+          const cur = pts[i], prev = pts[(i + pts.length - 1) % pts.length];
+          const ci = inside(cur), pi = inside(prev);
+          if (ci) { if (!pi) out.push(cut[e](prev, cur)); out.push(cur); }
+          else if (pi) out.push(cut[e](prev, cur));
+        }
+        pts = out;
+      }
+      return pts;
+    }
+
+    function summarizePolygonCover(parcel, feats, buildings) {
+      const grid = sampleParcelGrid(parcel, 24000);
+      const area = {};
+      const bboxes = feats.map((f) => getBounds(f.rings.flat()));
+      let matched = 0;
+      const extraRoofPts = [];
+      const primaryPolys = (buildings && buildings.found ? buildings.all : []).map((b) => b.polygon);
+      for (const p of grid.pts) {
+        let hit = null;
+        for (let i = 0; i < feats.length; i++) {
+          const b = bboxes[i];
+          if (p.x < b.minX || p.x > b.maxX || p.y < b.minY || p.y > b.maxY) continue;
+          if (pointInRings(p, feats[i].rings)) { hit = feats[i]; break; }
+        }
+        if (!hit) continue;
+        matched++;
+        const g = LANDCOVER_GROUPS[hit.cat];
+        area[g.key] = (area[g.key] || 0) + grid.cellSqFt;
+        if (g.key === 'roof' && !primaryPolys.some((poly) => pointInPolygon(p, poly) || pointToPolygonDist(p, poly) < 3)) extraRoofPts.push(p);
+      }
+      const scale = parcel.areaSqFt / Math.max(1, grid.pts.length * grid.cellSqFt);
+      Object.keys(area).forEach((k) => { area[k] *= scale; });
+      // other roofed structures = land cover buildings mostly outside the mapped house outlines
+      const others = [];
+      for (const f of feats) {
+        if (LANDCOVER_GROUPS[f.cat].key !== 'roof') continue;
+        const ring = f.rings[0];
+        const c = polygonCentroid(ring);
+        if (!pointInPolygon(c, parcel.polygon)) continue;
+        if (primaryPolys.some((poly) => pointInPolygon(c, poly) || fractionInside(ring, poly) > 0.4)) continue;
+        const a = Math.abs(ringSignedArea(ring));
+        if (a >= 40) others.push({ polygon: ring, areaSqFt: a });
+      }
+      return { area, coveredShare: matched / Math.max(1, grid.pts.length), otherStructures: others };
+    }
+
+    /* Snohomish County rasters (tiles): impervious 2021 model and tree canopy 2019 to 2020 */
+    function lonLatToTilePx(lon, lat, z) {
+      const n = 256 * Math.pow(2, z);
+      const x = ((lon + 180) / 360) * n;
+      const s = Math.sin((lat * Math.PI) / 180);
+      const y = (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * n;
+      return { x, y };
+    }
+    function tilePxToLonLat(px, py, z) {
+      const n = 256 * Math.pow(2, z);
+      const lon = (px / n) * 360 - 180;
+      const lat = (Math.atan(Math.sinh(Math.PI * (1 - (2 * py) / n))) * 180) / Math.PI;
+      return { lon, lat };
+    }
+    async function loadTilePixels(url, timeoutMs) {
+      const buf = await fetchBinary(url, timeoutMs, 'Snohomish County land cover tiles').catch((e) => {
+        if (/HTTP 404/.test(e.message)) return null; // no data in this tile
+        throw e;
+      });
+      if (!buf) return null;
+      const bmp = await createImageBitmap(new Blob([buf]));
+      const cv = document.createElement('canvas');
+      cv.width = bmp.width; cv.height = bmp.height;
+      const ctx = cv.getContext('2d', { willReadFrequently: true });
+      ctx.drawImage(bmp, 0, 0);
+      return ctx.getImageData(0, 0, cv.width, cv.height).data;
+    }
+    async function sampleSnoRaster(parcel, base, z) {
+      const box = padLonLatBox(parcel, 2);
+      const a = lonLatToTilePx(box.minLon, box.maxLat, z);
+      const b = lonLatToTilePx(box.maxLon, box.minLat, z);
+      const tx0 = Math.floor(a.x / 256), tx1 = Math.floor(b.x / 256), ty0 = Math.floor(a.y / 256), ty1 = Math.floor(b.y / 256);
+      if ((tx1 - tx0 + 1) * (ty1 - ty0 + 1) > 9) throw new Error('Lot too large for the county land cover tiles.');
+      const tiles = {};
+      await Promise.all([...Array(tx1 - tx0 + 1).keys()].flatMap((i) => [...Array(ty1 - ty0 + 1).keys()].map(async (j) => {
+        const tx = tx0 + i, ty = ty0 + j;
+        tiles[`${tx},${ty}`] = await loadTilePixels(`${base}/${z}/${ty}/${tx}`, 12000);
+      })));
+      const cells = [];
+      for (let py = Math.floor(a.y); py <= Math.ceil(b.y); py++) for (let px = Math.floor(a.x); px <= Math.ceil(b.x); px++) {
+        const ll = tilePxToLonLat(px + 0.5, py + 0.5, z);
+        const p = parcel.projector.toFeet(ll.lon, ll.lat);
+        if (!pointInPolygon(p, parcel.polygon)) continue;
+        const t = tiles[`${Math.floor(px / 256)},${Math.floor(py / 256)}`];
+        let on = false, rgb = null;
+        if (t) {
+          const k = ((py % 256) * 256 + (px % 256)) * 4;
+          on = t[k + 3] > 128; rgb = on ? [t[k], t[k + 1], t[k + 2]] : null;
+        }
+        const ll2 = tilePxToLonLat(px + 1, py + 1, z), ll0 = tilePxToLonLat(px, py, z);
+        const p0 = parcel.projector.toFeet(ll0.lon, ll0.lat), p2 = parcel.projector.toFeet(ll2.lon, ll2.lat);
+        cells.push({ p, on, rgb, x0: p0.x, y0: p0.y, x1: p2.x, y1: p2.y });
+      }
+      return cells;
+    }
+
+    function cellsToRuns(cells) {
+      // merge horizontally adjacent "on" cells that share a row into rectangles for drawing
+      const rows = new Map();
+      for (const c of cells) {
+        if (!c.on) continue;
+        const k = Math.round(c.y0 * 4);
+        if (!rows.has(k)) rows.set(k, []);
+        rows.get(k).push(c);
+      }
+      const runs = [];
+      rows.forEach((list) => {
+        list.sort((m, n) => m.x0 - n.x0);
+        let cur = null;
+        for (const c of list) {
+          if (cur && Math.abs(c.x0 - cur.x1) < 0.2) cur.x1 = c.x1;
+          else { if (cur) runs.push(cur); cur = { x0: c.x0, x1: c.x1, y0: c.y0, y1: c.y1 }; }
+        }
+        if (cur) runs.push(cur);
+      });
+      return runs;
+    }
+
+    async function fetchSnoRasters(parcel) {
+      const [imp, can] = await Promise.all([
+        sampleSnoRaster(parcel, SITE_ENDPOINTS.snoImperviousTile, 17),
+        sampleSnoRaster(parcel, SITE_ENDPOINTS.snoCanopyTile, 16).catch(() => null)
+      ]);
+      return { imp, can };
+    }
+    function finishSnoCover(raw, parcel, buildings) {
+      const { imp, can } = raw;
+      const polys = (buildings && buildings.found ? buildings.all : []).map((b) => b.polygon);
+      const roofSqFt = buildings && buildings.found ? buildings.totalAreaSqFt : 0;
+      const cellImp = parcel.areaSqFt / Math.max(1, imp.length);
+      let impCount = 0, hardOutside = 0;
+      const hardCells = [];
+      for (const c of imp) {
+        if (!c.on) continue;
+        impCount++;
+        if (!polys.some((poly) => pointInPolygon(c.p, poly) || pointToPolygonDist(c.p, poly) < 2.5)) { hardOutside++; hardCells.push(c); }
+      }
+      let canopyShare = null, canopyRuns = [];
+      if (can && can.length) {
+        canopyShare = can.filter((c) => c.on).length / can.length;
+        canopyRuns = cellsToRuns(can);
+      }
+      const area = {};
+      if (roofSqFt) area.roof = roofSqFt;
+      area.hard = hardOutside * cellImp;
+      if (canopyShare !== null) area.trees = canopyShare * parcel.areaSqFt;
+      return { area, imperviousModelSqFt: impCount * cellImp, hardRuns: cellsToRuns(hardCells), canopyRuns, canopyLoaded: canopyShare !== null };
+    }
+
+    /* phase 1 (network, starts as soon as the parcel is known) */
+    function startSiteCover(geo, parcel) {
+      const t0 = performance.now();
+      if (!parcel || !parcel.found) return Promise.resolve({ ok: false, note: 'No parcel boundary.' });
+      const hint = siteCountyHint(geo, parcel);
+      return (async () => {
+        let lastErr = '';
+        if (hint.king) {
+          try {
+            const feats = await fetchKingLandCover(parcel);
+            if (feats.length) return { kind: 'king', feats, t0 };
+          } catch (e) { lastErr = e.message; }
+        }
+        if (hint.sno) {
+          try { return { kind: 'sno', raw: await fetchSnoRasters(parcel), t0 }; } catch (e) { lastErr = e.message; }
+        }
+        return { ok: false, t0, note: lastErr || 'No public land cover map covers this address.' };
+      })();
+    }
+    /* phase 2 (needs the final building outlines) */
+    function finishSiteCover(pre, parcel, buildings) {
+      if (!pre || !pre.kind) return { ok: false, note: (pre && pre.note) || 'Not available.' };
+      if (pre.kind === 'king') {
+        const sum = summarizePolygonCover(parcel, pre.feats, buildings);
+        if (sum.coveredShare > 0.5) {
+          return { ok: true, method: 'polygons', ms: Math.round(performance.now() - pre.t0),
+            sourceLabel: 'King County 2023 land cover, mapped from 2023 aerial imagery', features: pre.feats, ...sum };
+        }
+        return { ok: false, note: 'King County land cover did not cover this lot.' };
+      }
+      return { ok: true, method: 'raster', ms: Math.round(performance.now() - pre.t0),
+        sourceLabel: 'Snohomish County impervious surface model (2021) and tree canopy map (2019 to 2020)',
+        ...finishSnoCover(pre.raw, parcel, buildings) };
+    }
+
+    function summarizeExisting(study) {
+      const cover = study.siteCover;
+      const lot = study.parcel && study.parcel.found ? study.parcel.areaSqFt : 0;
+      const b = study.buildings;
+      const rows = [];
+      if (!cover || !cover.ok || !lot) return { ok: false, rows, lot };
+      const A = cover.area || {};
+      const houseSf = b && b.found ? Math.round(b.primaryAreaSqFt || b.totalAreaSqFt) : null;
+      const mappedOther = b && b.found ? Math.max(0, Math.round((b.totalAreaSqFt || 0) - (b.primaryAreaSqFt || b.totalAreaSqFt || 0))) : 0;
+      const otherSf = cover.method === 'polygons'
+        ? Math.round((cover.otherStructures || []).reduce((s, o) => s + o.areaSqFt, 0)) + mappedOther
+        : mappedOther;
+      let roofSf;
+      if (cover.method === 'polygons') {
+        roofSf = (houseSf || 0) + otherSf;
+        if (!houseSf) roofSf = Math.round(A.roof || 0);
+      } else roofSf = Math.round(b && b.found ? b.totalAreaSqFt : 0);
+      const add = (key, label, sf, hard) => { if (sf && sf >= 1) rows.push({ key, label, sf: Math.round(sf), hard }); };
+      add('house', 'Main house roof outline', houseSf, true);
+      add('other', 'Garage, shed or other roofed structure', otherSf, true);
+      if (cover.method === 'polygons') {
+        add('driveway', 'Driveway', A.driveway, true);
+        add('patio', 'Patio and hardscape', A.patio, true);
+        add('walk', 'Walks and sidewalk', A.walk, true);
+        add('paved', 'Other paving and parking', A.paved, true);
+        add('deck', 'Decks', A.deck, true);
+        add('pool', 'Pool', A.pool, true);
+        add('court', 'Sport court', A.court, true);
+        add('gravel', 'Gravel or compacted surface', A.gravel, false);
+        add('trees', 'Tree canopy over the lot', A.trees, false);
+        add('shrub', 'Shrubs and planting beds', A.shrub, false);
+        add('yard', 'Open yard (low planting)', A.yard, false);
+        add('bare', 'Bare ground', A.bare, false);
+        add('water', 'Water', A.water, false);
+      } else {
+        add('hard', 'Driveway, walks, patios and other hard surface', A.hard, true);
+        add('trees', 'Tree canopy over the lot', A.trees, false);
+      }
+      const hardSf = rows.filter((r) => r.hard).reduce((s, r) => s + r.sf, 0);
+      const coverageSf = roofSf + (cover.method === 'polygons' ? Math.round(A.deck || 0) : 0);
+      const openSf = Math.max(0, lot - hardSf);
+      return {
+        ok: true, rows, lot, roofSf, hardSf, coverageSf, openSf,
+        decksSf: Math.round(A.deck || 0),
+        driveSf: cover.method === 'polygons' ? Math.round((A.driveway || 0)) : null,
+        pavingSf: cover.method === 'polygons' ? Math.round((A.driveway || 0) + (A.patio || 0) + (A.walk || 0) + (A.paved || 0)) : Math.round(A.hard || 0),
+        treesSf: A.trees != null ? Math.round(A.trees) : null,
+        plantedSf: cover.method === 'polygons' ? Math.round((A.shrub || 0) + (A.yard || 0)) : null,
+        method: cover.method, sourceLabel: cover.sourceLabel
+      };
+    }
+
+    /* --- Aerial photo: county orthophoto first, then USGS NAIP --- */
+    function loadImageOk(url, timeoutMs) {
+      return new Promise((resolve) => {
+        const img = new Image();
+        let done = false;
+        const fin = (ok) => { if (done) return; done = true; clearTimeout(t); resolve(ok ? img : null); };
+        const t = setTimeout(() => fin(false), timeoutMs);
+        img.onload = () => fin(img.naturalWidth > 10);
+        img.onerror = () => fin(false);
+        img.referrerPolicy = 'no-referrer';
+        img.src = url;
+      });
+    }
+    async function fetchAerial(geo, parcel) {
+      if (!parcel || !parcel.found) return { ok: false };
+      const bb = parcel.bboxLocal;
+      const pad = Math.max(30, Math.max(bb.width, bb.height) * 0.28);
+      const box0 = padLonLatBox(parcel, pad);
+      // Request pixels square in degrees so the server keeps this exact extent, then show the
+      // photo at its true ground shape (feet), which is taller than the pixel grid in latitude.
+      const req = degSquareSize(box0, 1000, 'long');
+      const box = exportedExtent(box0, req.w, req.h, parcel.projector);
+      const wFt = box.maxX - box.minX, hFt = box.maxY - box.minY;
+      const w = wFt >= hFt ? 1000 : Math.round(1000 * wFt / hFt);
+      const h = wFt >= hFt ? Math.round(1000 * hFt / wFt) : 1000;
+      const bbox = `${box.minLon.toFixed(7)},${box.minLat.toFixed(7)},${box.maxLon.toFixed(7)},${box.maxLat.toFixed(7)}`;
+      const hint = siteCountyHint(geo, parcel);
+      const list = [];
+      const mapExport = (u) => `${u}?bbox=${bbox}&bboxSR=4326&imageSR=4326&size=${req.w},${req.h}&format=jpg&transparent=false&f=image`;
+      if (hint.king) list.push({ url: mapExport(SITE_ENDPOINTS.kcAerial), credit: 'Aerial photo: King County 2025 orthoimagery (EagleView)' });
+      if (hint.sno) list.push({ url: mapExport(SITE_ENDPOINTS.snoAerial), credit: 'Aerial photo: Snohomish County 2024 orthoimagery' });
+      list.push({ url: `${SITE_ENDPOINTS.naipAerial}?bbox=${bbox}&bboxSR=4326&imageSR=4326&size=${req.w},${req.h}&format=jpg&f=image`, credit: 'Aerial photo: USGS National Agriculture Imagery Program (NAIP)' });
+      for (const cand of list) {
+        const img = await loadImageOk(cand.url, 15000);
+        if (img) return { ok: true, url: cand.url, credit: cand.credit, w, h, box };
+      }
+      return { ok: false };
+    }
+
     async function runFeasibilityStudy(rawAddress) {
       const trimmed = rawAddress.trim();
       if (!trimmed) return;
@@ -10009,7 +11043,15 @@ function renderConceptFloorSheets(study) {
           return b;
         });
 
-        const lidarPromise = fetchLidarSlope(geocode, parcel).then((l) => {
+        // v8: one elevation raster request first; the older point sampler is the fallback
+        const demPromise = fetchDemRaster(geocode, parcel).catch((e) => ({ ok: false, error: e.message }));
+        const coverPre = startSiteCover(geocode, parcel).catch((e) => ({ ok: false, note: e.message }));
+        const aerialPromise = fetchAerial(geocode, parcel).catch(() => ({ ok: false }));
+        const lidarPromise = demPromise.then((dem) => {
+          const viaRaster = dem && dem.ok ? lidarFromDem(dem) : null;
+          if (viaRaster) { viaRaster.dem = dem; return viaRaster; }
+          return fetchLidarSlope(geocode, parcel);
+        }).then((l) => {
           if (myRunId !== state.runId) return l;
           if (l.ok) {
             setStage('lidar', l.partialWarning ? 'warn' : 'done', `${fmtNum(l.avgSlope, 1)}% avg slope`);
@@ -10057,6 +11099,19 @@ function renderConceptFloorSheets(study) {
 
         allSources.push(...zoning.sources, ...buildings.sources, lidar.sourceLog, ...critical.sources);
 
+        setStage('layout', 'active', 'Mapping what is on the lot...');
+        const [coverRaw, aerial] = await Promise.all([coverPre, aerialPromise]);
+        if (myRunId !== state.runId) return;
+        let siteCover;
+        try { siteCover = finishSiteCover(coverRaw, parcel, buildings); } catch (e) { siteCover = { ok: false, note: e.message }; }
+        let contours = null;
+        if (lidar && lidar.ok && lidar.dem) {
+          try {
+            const iv = pickContourInterval(lidar.fallFt);
+            contours = { intervalFt: iv, lines: computeContours(lidar.dem, iv) };
+          } catch (e) { contours = null; }
+        }
+
         // Stage 6: Layout
         setStage('layout', 'active', 'Drawing current & optimized plans...');
         const envelope = computeBuildableEnvelope(parcel, zoning.standards);
@@ -10073,9 +11128,14 @@ function renderConceptFloorSheets(study) {
           envelope,
           optimized,
           nonSf,
-          allSources
+          allSources,
+          siteCover,
+          aerial,
+          contours
         };
+        study.existing = summarizeExisting(study);
         state.lastStudy = study;
+        try { Object.defineProperty(ROOT, '__lastStudy', { value: study, configurable: true }); } catch (e) { /* test hook only */ }
 
         renderReport(study);
         setStage('layout', 'done', '2D plans ready');
@@ -10142,5 +11202,5 @@ function renderConceptFloorSheets(study) {
     }
   
 }
-window.PPGFeasibilityTool = { version: '20261202a', mount: mount, template: "<div class=\"ppgfs-root\"><main class=\"wrap\">\n    <section class=\"search-panel\" aria-label=\"Address lookup\">\n      <div class=\"search-eyebrow\">Design-Build Planning Tool (Free Study)</div>\n      <h2 class=\"search-title\">Check what fits on your lot</h2>\n      <p class=\"search-lead\">\n        Enter an address in Edmonds and Greater Seattle to look up parcel boundaries, zoning limits, mapped building footprints, national USGS lidar slope, flood and steep slope overlays, and side-by-side current and optimized 2D planning layouts.\n      </p>\n\n      <form id=\"lookup-form\" class=\"search-form\" autocomplete=\"off\">\n        <div class=\"search-input-wrap\">\n          <input\n            id=\"address-input\"\n            class=\"search-input\"\n            type=\"text\"\n            placeholder=\"Street address, city, WA ZIP\"\n            aria-label=\"Property street address\"\n            required\n          >\n        </div>\n        <button id=\"lookup-btn\" type=\"submit\" class=\"btn btn-primary\">Look it up</button>\n      </form>\n    </section>\n\n    <section id=\"loader-panel\" class=\"loader-panel\" aria-live=\"polite\">\n      <div class=\"loader-top\">\n        <div id=\"loader-headline\" class=\"loader-headline\">Starting study...</div>\n        <div id=\"loader-meta\" class=\"loader-meta\">0% complete, 0.0s</div>\n      </div>\n      <div class=\"progress-track\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\" id=\"progress-track\">\n        <div id=\"progress-fill\" class=\"progress-fill running\"></div>\n      </div>\n      <div class=\"stages-grid\" id=\"stages-grid\">\n        <div class=\"stage-pill\" data-stage=\"address\">\n          <div class=\"stage-name-row\"><span>Address</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"parcel\">\n          <div class=\"stage-name-row\"><span>Parcel</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"zone\">\n          <div class=\"stage-name-row\"><span>Zone</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"building\">\n          <div class=\"stage-name-row\"><span>Building</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"lidar\">\n          <div class=\"stage-name-row\"><span>Lidar</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"layout\">\n          <div class=\"stage-name-row\"><span>Layout</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n      </div>\n    </section>\n\n    <div id=\"empty-state\" class=\"empty-state\">\n      <h2>Ready to look up a property</h2>\n      <p>\n        Type a street address above. The study reads public parcel, zoning, building outline, FEMA flood and USGS lidar data, and the full report opens right here.\n      </p>\n    </div>\n\n    <div id=\"report-root\" hidden></div>\n  </main><div id=\"toast\" class=\"toast\" role=\"status\" aria-live=\"polite\"></div></div>" };
+window.PPGFeasibilityTool = { version: '20261202b', mount: mount, template: "<div class=\"ppgfs-root\"><main class=\"wrap\">\n    <section class=\"search-panel\" aria-label=\"Address lookup\">\n      <div class=\"search-eyebrow\">Design-Build Planning Tool (Free Study)</div>\n      <h2 class=\"search-title\">Check what fits on your lot</h2>\n      <p class=\"search-lead\">\n        Enter an address in Edmonds and Greater Seattle to look up parcel boundaries, zoning limits, mapped building footprints, national USGS lidar slope, flood and steep slope overlays, and side-by-side current and optimized 2D planning layouts.\n      </p>\n\n      <form id=\"lookup-form\" class=\"search-form\" autocomplete=\"off\">\n        <div class=\"search-input-wrap\">\n          <input\n            id=\"address-input\"\n            class=\"search-input\"\n            type=\"text\"\n            placeholder=\"Street address, city, WA ZIP\"\n            aria-label=\"Property street address\"\n            required\n          >\n        </div>\n        <button id=\"lookup-btn\" type=\"submit\" class=\"btn btn-primary\">Look it up</button>\n      </form>\n    </section>\n\n    <section id=\"loader-panel\" class=\"loader-panel\" aria-live=\"polite\">\n      <div class=\"loader-top\">\n        <div id=\"loader-headline\" class=\"loader-headline\">Starting study...</div>\n        <div id=\"loader-meta\" class=\"loader-meta\">0% complete, 0.0s</div>\n      </div>\n      <div class=\"progress-track\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\" id=\"progress-track\">\n        <div id=\"progress-fill\" class=\"progress-fill running\"></div>\n      </div>\n      <div class=\"stages-grid\" id=\"stages-grid\">\n        <div class=\"stage-pill\" data-stage=\"address\">\n          <div class=\"stage-name-row\"><span>Address</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"parcel\">\n          <div class=\"stage-name-row\"><span>Parcel</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"zone\">\n          <div class=\"stage-name-row\"><span>Zone</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"building\">\n          <div class=\"stage-name-row\"><span>Building</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"lidar\">\n          <div class=\"stage-name-row\"><span>Lidar</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n        <div class=\"stage-pill\" data-stage=\"layout\">\n          <div class=\"stage-name-row\"><span>Layout</span><span class=\"stage-dot\"></span></div>\n          <div class=\"stage-detail\">Waiting</div>\n        </div>\n      </div>\n    </section>\n\n    <div id=\"empty-state\" class=\"empty-state\">\n      <h2>Ready to look up a property</h2>\n      <p>\n        Type a street address above. The study reads public parcel, zoning, building outline, FEMA flood and USGS lidar data, and the full report opens right here.\n      </p>\n    </div>\n\n    <div id=\"report-root\" hidden></div>\n  </main><div id=\"toast\" class=\"toast\" role=\"status\" aria-live=\"polite\"></div></div>" };
 })();
