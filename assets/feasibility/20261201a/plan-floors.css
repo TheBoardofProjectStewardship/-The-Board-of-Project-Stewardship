@@ -1,0 +1,423 @@
+/*
+ * plan-floors.css
+ * Sheet styling for the Pacific Pro Group concept floor plan generator
+ * (plan-floors.js). The plan drawings carry their own ink styles inside the
+ * SVG, so this file only lays out the sheet around them: disclaimer flag,
+ * plan row, overview, area data, key plan and title block.
+ *
+ * Fonts: the sheet uses Montserrat when the page already loads it and falls
+ * back to Helvetica or Arial. Room names inside the plans use Georgia.
+ */
+
+.pf-wrap {
+  --pf-ink: #151515;
+  --pf-soft: #5c5c5c;
+  --pf-faint: #7c7c7c;
+  --pf-line: #d9d9d9;
+  --pf-paper: #ffffff;
+  --pf-sans: Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  display: grid;
+  gap: 28px;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  color: var(--pf-ink);
+  font-family: var(--pf-sans);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.pf-wrap *,
+.pf-wrap *::before,
+.pf-wrap *::after {
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------------- sheet */
+
+.pf-sheet {
+  container-type: inline-size;
+  container-name: pf-sheet;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 1.6vw, 22px);
+  padding: clamp(14px, 2.4vw, 36px);
+  background: var(--pf-paper);
+  border: 1px solid var(--pf-line);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 10px 28px rgba(0, 0, 0, 0.05);
+}
+
+.pf-flag {
+  margin: 0;
+  padding: 0.62em 1em;
+  border: 1.5px solid var(--pf-ink);
+  font-size: clamp(9.5px, 1.05vw, 13px);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.16em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pf-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(14px, 2vw, 30px);
+  align-items: start;
+}
+
+/* ---------------------------------------------------------------- plans */
+
+.pf-plans {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(8px, 2vw, 32px);
+  min-width: 0;
+}
+
+/* Each figure carries an inline flex-grow equal to its drawing width, so
+   plans that share a row are drawn at the same scale. */
+.pf-plan {
+  min-width: 0;
+  margin: 0;
+}
+
+.pf-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* --pf-ratio (set inline by the script) is the width to height ratio of the
+   whole plan row. Capping the row width caps its height while every plan in
+   the row keeps the same scale. */
+.pf-plans {
+  width: 100%;
+  max-width: calc(980px * var(--pf-ratio, 1.5));
+  margin: 0 auto;
+}
+
+/* ----------------------------------------------------------- info block */
+
+.pf-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: clamp(14px, 2vw, 28px);
+  align-content: start;
+  min-width: 0;
+}
+
+.pf-info h3 {
+  margin: 0 0 0.6em;
+  font-family: var(--pf-sans);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pf-ink);
+}
+
+.pf-overview p {
+  margin: 0 0 0.75em;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #262626;
+}
+
+.pf-overview p:last-child {
+  margin-bottom: 0;
+}
+
+.pf-area table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.pf-area th,
+.pf-area td {
+  padding: 0.16em 0;
+  border: 0;
+  background: none;
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
+  color: #262626;
+}
+
+.pf-area td {
+  padding-left: 1.2em;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.pf-key {
+  min-width: 0;
+}
+
+/* The key plan keeps its proportions inside a capped box, so a deep lot
+   never pushes the sheet past one page. */
+.pf-key-svg {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  max-height: 300px;
+}
+
+.pf-key-note {
+  margin: 0.5em 0 0;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--pf-soft);
+}
+
+.pf-empty {
+  margin: 0;
+  padding: 2.5em 1em;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--pf-soft);
+}
+
+/* ---------------------------------------------------------- title block */
+
+.pf-titleblock {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: clamp(4px, 0.8vw, 12px);
+}
+
+.pf-tb-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35em 1.7em;
+  min-width: 0;
+  text-transform: uppercase;
+}
+
+.pf-tb-city {
+  font-size: clamp(11px, 1.3vw, 17px);
+  font-weight: 400;
+  letter-spacing: 0.34em;
+  color: var(--pf-faint);
+}
+
+.pf-tb-title {
+  font-size: clamp(12px, 1.45vw, 19px);
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--pf-ink);
+}
+
+.pf-tb-logo {
+  flex: none;
+}
+
+.pf-logo {
+  display: block;
+  width: clamp(84px, 10vw, 140px);
+  height: auto;
+}
+
+/* -------------------------------------------------- wide sheet layouts */
+
+/* The script marks each sheet with the arrangement that draws its plans
+   largest. Stack: text under the plans, as on a classic concept sheet.
+   Side: plans on the left, text in a column on the right (tall plans). */
+@media screen {
+  @container pf-sheet (min-width: 860px) {
+    .pf-sheet--side .pf-body {
+      grid-template-columns: minmax(0, 2.55fr) minmax(230px, 1fr);
+    }
+    .pf-sheet--side .pf-info {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .pf-sheet--side .pf-plans {
+      max-width: calc(88cqw * var(--pf-ratio, 1.5));
+    }
+    .pf-sheet--stack .pf-info {
+      grid-template-columns: minmax(0, 1.7fr) minmax(290px, 1.15fr) minmax(170px, 0.8fr);
+    }
+    .pf-sheet--stack .pf-plans {
+      max-width: calc(72cqw * var(--pf-ratio, 1.5));
+    }
+  }
+
+  /* Narrow sheets (phones): one plan per row, full width. */
+  @container pf-sheet (max-width: 620px) {
+    .pf-plans {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .pf-plan {
+      flex: none !important;
+      width: 100%;
+    }
+    .pf-plans {
+      max-width: none;
+    }
+  }
+}
+
+/* Browsers without container queries get the same behavior from the
+   viewport width. */
+@supports not (container-type: inline-size) {
+  @media screen and (min-width: 1000px) {
+    .pf-sheet--side .pf-body {
+      grid-template-columns: minmax(0, 2.55fr) minmax(230px, 1fr);
+    }
+    .pf-sheet--side .pf-info {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .pf-sheet--stack .pf-info {
+      grid-template-columns: minmax(0, 1.7fr) minmax(290px, 1.15fr) minmax(170px, 0.8fr);
+    }
+  }
+  @media screen and (max-width: 680px) {
+    .pf-plans {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .pf-plan {
+      flex: none !important;
+      width: 100%;
+    }
+    .pf-plans {
+      max-width: none;
+    }
+  }
+}
+
+/* ---------------------------------------------------------------- print */
+
+/* Each sheet prints on its own 17 x 11 landscape page. */
+@page pf-sheet {
+  size: 17in 11in;
+  margin: 0.45in;
+}
+
+@media print {
+  .pf-wrap {
+    display: block;
+    max-width: none;
+  }
+  .pf-sheet {
+    page: pf-sheet;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    break-after: page;
+    page-break-after: always;
+  }
+  .pf-sheet:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+  .pf-print--side .pf-body {
+    grid-template-columns: minmax(0, 2.55fr) minmax(2.5in, 1fr);
+  }
+  .pf-print--side .pf-info {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pf-print--stack .pf-info {
+    grid-template-columns: minmax(0, 1.7fr) minmax(2.9in, 1.15fr) minmax(1.7in, 0.8fr);
+  }
+  .pf-print--side .pf-plans {
+    max-width: calc(7.9in * var(--pf-ratio, 1.5));
+  }
+  .pf-print--stack .pf-plans {
+    max-width: calc(5.5in * var(--pf-ratio, 1.5));
+  }
+  .pf-print--side .pf-key-svg {
+    max-height: 2.5in;
+  }
+  .pf-print--stack .pf-key-svg {
+    max-height: 1.9in;
+  }
+  .pf-overview p,
+  .pf-area table,
+  .pf-info h3 {
+    font-size: 9.5pt;
+  }
+}
+
+/* ---------------------------------------------------------------- phone zoom */
+
+/* On phones a tap on a plan opens it at a larger size inside its frame;
+   swipe to move around, tap again to fit. Pinch zoom also works. */
+.pf-zoom-hint {
+  display: none;
+  margin: 0 0 8px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #555;
+  text-align: center;
+}
+
+@media screen and (max-width: 760px) {
+  .pf-zoom-hint {
+    display: block;
+  }
+  .pf-plan {
+    cursor: zoom-in;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .pf-plan--zoom {
+    overflow: auto;
+    max-height: 78vh;
+    cursor: zoom-out;
+    touch-action: pan-x pan-y pinch-zoom;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid #d6d6d6;
+  }
+  .pf-plan--zoom .pf-svg {
+    width: 260%;
+    max-width: none;
+  }
+}
+
+@media print {
+  .pf-zoom-hint {
+    display: none !important;
+  }
+  .pf-plan--zoom {
+    overflow: visible;
+    max-height: none;
+    border: 0;
+  }
+  .pf-plan--zoom .pf-svg {
+    width: 100% !important;
+  }
+}
+
+/* ---------------------------------------------------------------- study pages
+   Inside the study the concept sheets print like every other page (letter,
+   landscape, fitted), so the named 17 x 11 page is not used here. */
+.bh-concept-page .pf-wrap {
+  max-width: none;
+}
+.bh-concept-page .pf-sheet {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+}
+@media print {
+  .bh-concept-page .pf-sheet {
+    page: auto;
+    break-after: auto;
+    page-break-after: auto;
+  }
+}
