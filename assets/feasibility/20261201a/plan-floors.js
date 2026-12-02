@@ -87,7 +87,7 @@
    *  1. Constants and small helpers
    * ====================================================================== */
 
-  const VERSION = '2.2.0';
+  const VERSION = '2.3.0';
   const DISCLAIMER = 'CONCEPT LAYOUT, NOT EXISTING CONDITIONS, VERIFY ON SITE';
   const PRICE_LOW = 400;            // planning range, dollars per sq ft
   const PRICE_HIGH = 700;           // additions and second stories only
@@ -599,8 +599,10 @@
     const b0 = num(input.beds);
     const bedsKnown = b0 != null && b0 > 0;
     let beds = bedsKnown ? Math.round(b0)
-      : (estLiving < 700 ? 1 : estLiving < 1150 ? 2 : estLiving < 1900 ? 3 : estLiving < 2900 ? 4 : 5);
-    beds = clamp(beds, 1, 6);
+      : (estLiving < 700 ? 1 : estLiving < 1150 ? 2 : estLiving < 2000 ? 3 : 4);
+    // most homes here have 2 to 4 bedrooms: an assumed program never goes past 4,
+    // and extra floor area goes to living rooms, not more bedrooms
+    beds = clamp(beds, 1, bedsKnown ? 6 : 4);
     // small two level houses: the upper floor sets how many bedrooms fit at a
     // real size (about 10 x 11 ft plus closet), so assumed counts follow it
     let upperSf = levels === 2 ? Math.max(0, footprintSf - GARAGE_SF[bays]) : 0;
@@ -1083,7 +1085,30 @@
     }
     const hallN = live.filter((r) => r.type === 'hall').reduce((acc, r) => acc + r.n, 0);
     if (hallN / total > 0.12) s += (hallN / total - 0.12) * 120;
+    s += 25 * dormStrips(live);
+    // one spare bonus room reads as a house; a row of them reads as a dormitory
+    if (count('bonus') > 1) s += 6 * (count('bonus') - 1);
     return s;
+  }
+
+  /* Three secondary bedrooms in a line, each sharing a full wall with the
+     next, is the dormitory pattern. Returns how many such runs a level has. */
+  function dormStrips(live) {
+    const sec = live.filter((r) => r.type === 'bed' && !r.primary && r.main);
+    if (sec.length < 3) return 0;
+    const touch = (a, b) => {
+      const ox = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), oy = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0);
+      if ((a.x1 === b.x0 || b.x1 === a.x0) && oy >= cl(6)) return 'x';
+      if ((a.y1 === b.y0 || b.y1 === a.y0) && ox >= cl(6)) return 'y';
+      return null;
+    };
+    let n = 0;
+    for (const b of sec) {
+      const ax = { x: 0, y: 0 };
+      for (const o of sec) if (o !== b) { const t = touch(b.main, o.main); if (t) ax[t]++; }
+      if (ax.x >= 2 || ax.y >= 2) n++;
+    }
+    return n;
   }
 
   /* ====================================================================== *
@@ -1207,6 +1232,34 @@
     return null;
   }
 
+  /* Break up runs of bedrooms in one strip: a bath, linen or storage room
+     goes between the second and third bedroom, so no more than two
+     bedrooms ever sit side by side. */
+  const SEPARATOR = { bath: 1, linen: 1, storage: 1, ldry: 1, mech: 1, office: 1 };
+  function arrangeRow(row) {
+    const beds = () => row.map((it, i) => (it.t === 'bed' ? i : -1)).filter((i) => i >= 0);
+    let b = beds();
+    for (let guard = 0; guard < 3 && b.length >= 3; guard++) {
+      let run = 1, cut = -1;
+      for (let k = 1; k < b.length; k++) { run = b[k] === b[k - 1] + 1 ? run + 1 : 1; if (run === 3) { cut = b[k]; break; } }
+      if (cut < 0) break;
+      let si = -1;
+      for (let i = row.length - 1; i >= 0; i--) if (SEPARATOR[row[i].t] && (i < cut - 2 || i > cut)) { si = i; break; }
+      if (si < 0) break;
+      const sep = row.splice(si, 1)[0];
+      const at = si < cut ? cut - 1 : cut;
+      row.splice(at, 0, sep);
+      b = beds();
+    }
+    return row;
+  }
+
+  function bedRun(row) {
+    let run = 0, best = 0;
+    for (const it of row) { run = it.t === 'bed' ? run + 1 : 0; best = Math.max(best, run); }
+    return best;
+  }
+
   function solveRowsAt(segs, items, opts, squeeze) {
     const n = items.length, k = segs.length;
     if (!k) return null;
@@ -1253,6 +1306,13 @@
         cost += rc;
         for (const it of row) if (PRIV_EXT[it.t] && !seg.ext) cost += 8;
         row.sort((a, b) => PRIV_RANK[a.t] - PRIV_RANK[b.t]);
+        arrangeRow(row);
+        // no dormitory rows: more than two secondary bedrooms side by side costs a lot
+        const run = bedRun(row);
+        if (run > 2) cost += 30 * (run - 2);
+        // and a strip of three bedrooms, even with a closet between, reads as a dormitory hall
+        const nb = row.filter((it) => it.t === 'bed').length;
+        if (nb > 2) cost += 6 * (nb - 2);
         rows.push({ row: row, widths: fitRow(row, seg.len) });
       }
       if (!best || cost < best.cost) best = { cost: cost, rows: rows };
@@ -1376,7 +1436,9 @@
     if (!o.endBlock && bi >= 0 && list.some((it) => it.t === 'psuite')) {
       const alt = list.filter((it, i) => i !== bi).map((it) => (it.t === 'psuite' ? { t: 'psuite2' } : it));
       const sol2 = solveRows(segs, alt, { noLdry: o.noLdry });
-      if (sol2 && (!sol || sol2.cost + 0.6 < sol.cost)) sol = sol2;
+      // the stacked version has no walk in closet, so a family sized house keeps the full suite when it can
+      const extra = list.filter((it) => it.t === 'bed').length >= 2 ? 3 : 0;
+      if (sol2 && (!sol || sol2.cost + 0.6 + extra < sol.cost)) sol = sol2;
     }
     if (!sol) return null;
     let cost = sol.cost;
@@ -2170,8 +2232,14 @@
       const t = clamp((total - (liveMin + privMin)) / ((live + priv) - (liveMin + privMin)), 0, 1);
       live = liveMin + t * (live - liveMin);
       priv = privMin + t * (priv - privMin);
+    } else {
+      // a bigger house gets bigger living, dining and den space; the bedroom
+      // wing takes only a modest share of the extra floor
+      const extra = total - (live + priv);
+      priv += extra * 0.2;
+      live += extra * 0.8;
     }
-    return clamp(live / (live + priv), 0.3, 0.64);
+    return clamp(live / (live + priv), 0.3, 0.72);
   }
 
   /* Shortest hall wing (cells) that still holds the private rooms. */
@@ -2896,15 +2964,30 @@
       }
     }
     for (const r of rects.slice(1)) laySatellite(L, r, st);
+    L.meta.hadBeds = had;
     L.clip = null;
     return L;
+  }
+
+  /* The finished house stays a family home: at most two more bedrooms than
+     before and five in all. Extra new rooms become a den, office or family room. */
+  function capAddedBeds(L) {
+    const had = L.meta.hadBeds || 0, W = L.W;
+    const cap = Math.max(had, Math.min(5, had + 2));
+    const isNew = (r) => { const m = r.main || r.bb; if (!m) return false; const cx = (m.x0 + m.x1) >> 1, cy = (m.y0 + m.y1) >> 1; return !!L.newMask[cy * W + cx]; };
+    const extra = L.rooms.filter((r) => r.n > 0 && r.type === 'bed' && !r.primary && isNew(r)).sort((a, b) => a.n - b.n);
+    let n = L.rooms.filter((r) => r.n > 0 && r.type === 'bed').length;
+    const SPARE = ['den', 'office', 'family'];
+    for (let i = 0; n > cap && i < extra.length; i++, n--) { const r = extra[i]; r.type = SPARE[i % SPARE.length]; r.name = null; r.relit = true; }
   }
 
   function planAddition(base, addMask) {
     let best = null;
     for (let v = 0; v < 2; v++) {
       const L = buildAddition(base, addMask, v);
-      L.settle(); L.trace(); L.link(base.links);
+      L.settle();
+      capAddedBeds(L);
+      L.trace(); L.link(base.links);
       const s = scoreLayout(L, null) + v * 0.01;
       if (!best || s < best.score) best = { L: L, score: s };
     }
