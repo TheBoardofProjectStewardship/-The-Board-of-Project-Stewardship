@@ -20,6 +20,8 @@ Mill Creek’s mix of planned neighborhoods, cul-de-sac lots, and mid-1990s thro
 
 Whether you are near the Town Center, along the 527 corridor, or in a quieter residential pocket, staging and parking still matter. HOA design rules can affect exterior hood terminations, window changes, and dumpster placement even when the kitchen itself is interior. Ask bidders how they have handled [Mill Creek](../mill-creek.html) or nearby Snohomish County kitchens of similar age — especially homes with existing islands that never got proper circuits or makeup air.
 
+![Two-story home on a quiet residential street in Mill Creek, Washington, a typical kitchen remodel setting](../assets/images/posts/2026-09-18-mill-creek-kitchen-street-6.webp "Parking, staging and HOA rules on Mill Creek streets shape how a kitchen remodel is scheduled.")
+
 ## Climate, systems, and permits
 
 The PNW damp season rewards quiet, adequately sized range hoods that duct outdoors, not recirculating units that leave grease and moisture in the house. If you move gas, enlarge openings, or change structural beams for a wider opening to the family room, expect building review in addition to trade permits. Confirm with the Mill Creek permit desk (or Snohomish County when the jurisdiction routes that way) whether your scope is fixture-only or needs plan review. Put permit ownership, inspection sequencing, and temporary kitchen plans in the proposal — not in a handshake after demolition starts.
@@ -29,6 +31,8 @@ The PNW damp season rewards quiet, adequately sized range hoods that duct outdoo
 ## Layout, materials, and process
 
 Measure appliance clearances and landing space honestly before you fall in love with a slab sample. Quartz and quality laminate handle daily use well when edges and sinks are detailed carefully; natural stone needs a maintenance habit you will actually keep. Prefer soft-close hardware, durable drawer bases over deep shelves, and lighting layers (ambient, task, under-cabinet) planned with the electrician — not added as a punch-list afterthought. If accessibility or aging-in-place is a goal, plan wider aisles, lever hardware, and parallel work zones during layout, when changes are cheap.
+
+![Kitchen remodel layout with clear aisles, island landing space and under-cabinet lighting in Mill Creek, Washington](../assets/images/posts/2026-09-18-mill-creek-kitchen-layout-7.webp "Aisle widths, landing space and layered lighting are easiest to get right during the layout stage of a Mill Creek kitchen remodel.")
 
 ## Process video: ducted range hood fundamentals
 
@@ -52,6 +56,8 @@ Manufacturer product pages useful when comparing finishes, daylight, and coating
 - [Velux skylights](https://www.veluxusa.com/) — daylight options over darker kitchen volumes
 - [Weyerhaeuser wood products](https://www.weyerhaeuser.com/woodproducts/) — framing and engineered lumber context if a kitchen opening or bump-out adds structure
 
+![Countertop, cabinet door and drawer hardware samples laid out for a kitchen remodel in Mill Creek, Washington](../assets/images/posts/2026-09-18-mill-creek-kitchen-materials-8.webp "Countertop, cabinet and hardware samples compared side by side before a Mill Creek kitchen order is placed.")
+
 ## FAQ
 
 **Do I need a permit to replace cabinets only?**  
@@ -68,6 +74,8 @@ Normalize hood specs and duct path, electrical panel capacity, permit ownership,
 Inland Mill Creek sees less salt air than Edmonds or Mukilteo waterfront homes, but winter moisture and cooking steam still punish weak ventilation. Do not skip outdoor exhaust because you are “not on the Sound.” If you are comparing firms that also work coastal King County, ask how their Mill Creek details differ when marine exposure is not the driver — the honest answer is usually systems and HOA logistics, not a one-size coastal package.
 
 When a kitchen remodel might grow into a dining bump-out or ADU-related utility upgrade, treat it as one coordination problem so ducts, panels, and roof penetrations are not trapped. Cross-check [additions.html](../additions.html) and [edmonds-custom-homes.html](../edmonds-custom-homes.html) only as planning context; Mill Creek’s own rules still govern your lot.
+
+![Outdoor-ducted range hood above a cooktop in a remodeled kitchen in Mill Creek, Washington](../assets/images/posts/2026-09-18-mill-creek-kitchen-hood-9.webp "Outdoor-ducted range hoods matter in inland Mill Creek kitchens too, where winter moisture and cooking steam linger.")
 
 ## Putting it together for homeowners
 
