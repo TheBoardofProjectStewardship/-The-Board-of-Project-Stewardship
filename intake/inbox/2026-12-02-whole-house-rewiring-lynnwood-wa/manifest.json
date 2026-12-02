@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-02-whole-house-rewiring-lynnwood-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-02T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Whole-House Rewiring Lynnwood WA \u2014 City Electrical Permits, Knob-and-Tube, Inspections and Wall Repair",
+    "date": "2026-12-02",
+    "slug": "whole-house-rewiring-lynnwood-wa",
+    "description": "A Lynnwood whole-house rewiring guide: why the City, not L&I, issues the electrical permit, who may do the work, what is exempt, which codes apply, how inspections and wall openings are sequenced, lead-safe rules for older homes and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-02 (built 2026-12-02 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:42 AM PT: no 2026-12-02 entries (newest 2026-12-01 role set, last write Dec 1 09:42); no board post packet used. Topic: whole-house rewiring in Lynnwood WA (Snohomish County). Sources read 2026-12-02: Lynnwood Electrical Permits page (City issues electrical permits and inspects within city limits; applied for by licensed contractor), L&I city electrical jurisdictions list (Lynnwood listed), L&I electrical permits page (correct jurisdiction; contractor buys own permits), Lynnwood Guide to Getting a Permit (address may be outside city limits; remodel permit types; online application items; fees before issuance), Applications & Checklists, Online Permit Center (14-day incomplete edit window; permits not valid until approved/paid/issued), Electrical Permit Checklist (licensed contractor if sold/rented/leased within 12 months, RCW 19.28.261-271; over-the-counter <24 h; plans not required for 1-2 family; load calcs, panel schedules), Electrical Permit Exemptions handout (like-in-kind list; not whole units), Residential Interior Remodel checklist (combo permit except electrical/backflow; separate electrical permit; smoke/CO locations), Work Exempt from Building Permit, Residential Building Inspections handout (request by 4 pm day before; 180-day/2-year; re-inspection fee), Adopted Codes page (2023 NEC, 2021 WA Residential Code), RCW 19.28.261, ch. 19.28 RCW, WAC 296-46B-010 (2023 NEC; 2026 NEC effective Dec 31 2026), ch. 296-46B WAC, WAC 51-51-003, WAC 51-51-0314 (smoke alarms; electrical-only exception), WAC 51-51-0315 (CO alarms; exceptions), SBCC, EPA RRP program + rules pages, L&I hiring a contractor, L&I Verify. Lynnwood place token already in generate_site.py; no generator change; lynnwood.html unchanged. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A). No dollar figures; no prices. No email addresses in body. Producer role fields kept per intake contract."
+}

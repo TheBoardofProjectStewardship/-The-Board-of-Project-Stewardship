@@ -1,0 +1,275 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Lynnwood",
+    "service": "Whole-house rewiring: City electrical permit and jurisdiction, address check, who may do the work, exemptions, online portal and checklist, codes incl. 2026 NEC transition, rewire sequence and knob-and-tube, building permit ride-along and smoke/CO alarms, lead-safe rules, wall repair, inspections and final, hiring",
+    "slug": "whole-house-rewiring-lynnwood-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.28",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.28",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Chapter 19.28 RCW"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.28.261",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.28.261",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "RCW 19.28.261 owner exemption"
+    },
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=296-46B",
+      "title": "https://app.leg.wa.gov/WAC/default.aspx?cite=296-46B",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Chapter 296-46B WAC"
+    },
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=296-46B-010",
+      "title": "https://app.leg.wa.gov/WAC/default.aspx?cite=296-46B-010",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "WAC 296-46B-010 NEC adoption and 2026 NEC date"
+    },
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-51-003",
+      "title": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-51-003",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "WAC 51-51-003 IRC adoption"
+    },
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-51-0314",
+      "title": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-51-0314",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "WAC 51-51-0314 smoke alarms"
+    },
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-51-0315",
+      "title": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-51-0315",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "WAC 51-51-0315 carbon monoxide alarms"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "State hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "L&I electrical permits, fees and inspections"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "L&I city electrical jurisdictions (Lynnwood listed)"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://sbcc.wa.gov/",
+      "title": "https://sbcc.wa.gov/",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "State Building Code Council"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://www.aifittings.com/",
+      "title": "https://www.aifittings.com/",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.eaton.com/us/en-us/products/residential.html",
+      "title": "https://www.eaton.com/us/en-us/products/residential.html",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.encorewire.com/",
+      "title": "https://www.encorewire.com/",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "title": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "EPA RRP program"
+    },
+    {
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules",
+      "title": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "EPA RRP rule"
+    },
+    {
+      "url": "https://www.firstalert.com/",
+      "title": "https://www.firstalert.com/",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit/Adopted-Codes-City-Design-Guidelines-Plans",
+      "title": "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit/Adopted-Codes-City-Design-Guidelines-Plans",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood adopted codes"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit/Applications-Checklists",
+      "title": "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit/Applications-Checklists",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood applications and checklists"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit/Guide-to-Getting-a-Permit",
+      "title": "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit/Guide-to-Getting-a-Permit",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood guide to getting a permit"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/Services/Document-Library/Permit-Applications-Submittal-Checklists/Electrical-Permits",
+      "title": "https://www.lynnwoodwa.gov/Services/Document-Library/Permit-Applications-Submittal-Checklists/Electrical-Permits",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood Electrical Permits page (City issues and inspects)"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/building/building-inspections-residential-2024.08.pdf",
+      "title": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/building/building-inspections-residential-2024.08.pdf",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood residential building inspections handout"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/building/work-exempted-from-building-permit-2024.06.pdf",
+      "title": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/building/work-exempted-from-building-permit-2024.06.pdf",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood work exempt from building permit"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/building/work-exempted-from-electrical-permit-2024.06.pdf",
+      "title": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/1/dbs/checklists/building/work-exempted-from-electrical-permit-2024.06.pdf",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood electrical permit exemptions handout"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/2/dbs/checklists/building/electrical-permit-checklist-2024.06.20.pdf",
+      "title": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/2/dbs/checklists/building/electrical-permit-checklist-2024.06.20.pdf",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood electrical permit checklist"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/2/dbs/checklists/building/residential-interior-remodel-permit-checklist-2024.06.20.pdf",
+      "title": "https://www.lynnwoodwa.gov/files/sharedassets/public/v/2/dbs/checklists/building/residential-interior-remodel-permit-checklist-2024.06.20.pdf",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood residential interior remodel checklist"
+    },
+    {
+      "url": "https://www.lynnwoodwa.gov/permits",
+      "title": "https://www.lynnwoodwa.gov/permits",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Lynnwood Online Permit Center"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ffxAHfyxb4Y",
+      "title": "https://www.youtube.com/watch?v=ffxAHfyxb4Y",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Construction process video embed"
+    },
+    {
+      "url": "https://youtu.be/3f8J0J_AxsQ",
+      "title": "https://youtu.be/3f8J0J_AxsQ",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/SAcc8lZf_wE",
+      "title": "https://youtu.be/SAcc8lZf_wE",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/VrzuU8ksw2A",
+      "title": "https://youtu.be/VrzuU8ksw2A",
+      "retrieved": "2026-12-02",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-inspection-jurisdictions",
+      "reason": "404 to box curl 2026-12-02; city-electrical-permits-inspections URL linked instead"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/homeowner-electrical-permits",
+      "reason": "404 to box curl 2026-12-02"
+    },
+    {
+      "url": "https://www.codepublishing.com/WA/Lynnwood/",
+      "reason": "403 to box curl 2026-12-02; not used"
+    },
+    {
+      "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/electrical/",
+      "reason": "404; not used"
+    },
+    {
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Guides/Home/Repairing-Aluminum-Wiring",
+      "reason": "404; not used"
+    },
+    {
+      "url": "https://www.lutron.com/",
+      "reason": "403; not used"
+    }
+  ],
+  "notes": "Box curl 2026-12-02 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
