@@ -2183,5 +2183,24 @@
 
 
 
+/* v8: existing site record (aerial, what is on the lot, slope) */
+.sp1-top { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 22px; padding: 20px 20px 6px; align-items: start; }
+.sp1-h { font-family: var(--font-body); font-size: 11.5px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink); margin: 0 0 10px; }
+.sp1-slope { padding: 6px 20px 20px; border-top: 1px solid var(--border); margin-top: 6px; }
+.sp1-slope .sp1-h { margin-top: 14px; }
+.aerial-fig { margin: 0; }
+.aerial-fig svg { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--border-strong); background: #d9d6cf; }
+.aerial-fig figcaption { font-size: 11.5px; color: var(--muted); margin-top: 6px; line-height: 1.45; }
+.aerial-missing { padding: 28px 16px; border: 1px dashed var(--border-strong); border-radius: 6px; font-size: 13px; color: var(--muted); text-align: center; }
+.onlot-table td, .onlot-table th { padding: 6px 10px; font-size: 12.5px; }
+.onlot-table th:nth-child(n+2), .onlot-table td:nth-child(n+2) { text-align: right; white-space: nowrap; }
+.onlot-table tr.onlot-soft td:first-child { color: var(--muted); }
+.onlot-table tr.onlot-total td { border-top: 1.5px solid var(--ink); background: var(--cream); }
+.onlot-note { font-size: 11.5px; color: var(--muted); margin-top: 8px; line-height: 1.45; }
+.calc-table tr.calc-row-check td { font-weight: 700; color: #111111; letter-spacing: 0.02em; }
+.report-fineprint { font-size: 12px; color: var(--muted); text-align: center; margin: 6px 0 18px; }
+@media (max-width: 860px) { .sp1-top { grid-template-columns: minmax(0, 1fr); padding: 14px 12px 4px; } .sp1-slope { padding: 4px 12px 14px; } }
+@media print { .sp1-top { break-inside: avoid; } .aerial-fig svg { max-height: 5.4in; } }
+
 .ppgfs-root main.wrap { padding-top: 8px; }
 .ppgfs-root h2.search-title { font-size: clamp(24px, 3vw, 32px); }
