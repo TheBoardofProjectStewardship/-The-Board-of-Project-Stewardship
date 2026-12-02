@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-02-whole-house-rewiring-lynnwood-wa",
+  "idempotency_key": "sha256:78a6e7862c65d7950bc4d70d27425905f112f44fbead9795c1201cff294d7c9a",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-02T11:51:15Z",
+  "outputs": [
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-1.webp",
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-2.webp",
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-3.webp",
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-4.webp",
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-5.webp",
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-6.webp",
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-7.webp",
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-8.webp",
+    "assets/images/posts/2026-12-02-lynnwood-rewiring-9.webp",
+    "posts/2026-12-02-whole-house-rewiring-lynnwood-wa.md",
+    "posts/2026-12-02-whole-house-rewiring-lynnwood-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 120
+}
