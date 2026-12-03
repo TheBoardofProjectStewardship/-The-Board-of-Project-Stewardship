@@ -22,6 +22,8 @@ Many [Magnolia](../magnolia.html) homes date from eras when baths were smaller, 
 
 Ask any bidder how they protect finished floors on the way to an upstairs bath, how they stage tile and fixtures when the driveway is steep, and whether they have completed Magnolia or Queen Anne projects with similar vintage plumbing.
 
+![Older house on a sloped residential street in Magnolia, Seattle, a typical bathroom remodel setting](../assets/images/posts/2026-09-17-magnolia-bathroom-street-6.webp "Hillside lots and street parking in Magnolia shape how a bathroom remodel is staged and scheduled.")
+
 ## Climate, moisture, and permitting realities
 
 Western Washington bathrooms live in a cool, damp climate. Condensation on exterior walls, slow-drying grout, and inadequate exhaust show up as soft drywall and failed caulk long before style looks dated. Seattle typically requires plumbing and electrical permits for fixture moves and circuit work; structural changes (removing a wall, expanding into a closet) can pull in building review. Do not assume a “like-for-like” swap avoids permits — confirm with the contractor who will own the inspections.
@@ -63,6 +65,8 @@ Manufacturer product pages for wet-area assemblies and fixtures when you compare
 - [Therma-Tru entry doors](https://www.thermatru.com/) — exterior door systems when a bath remodel touches an adjacent entry or mudroom package
 - [Milgard Windows](https://www.milgard.com/) — window replacements when a bath gains daylight or egress on a Magnolia lot
 
+![Cement board, waterproofing membrane and tile samples staged for a bathroom remodel in Magnolia, Seattle](../assets/images/posts/2026-09-17-magnolia-bathroom-materials-7.webp "Wet-area backer board, membrane and tile samples compared before a Magnolia bathroom order is placed.")
+
 ## FAQ
 
 **Do Magnolia bathroom remodels always need a Seattle building permit?**  
@@ -74,9 +78,13 @@ Focus on continuous waterproofing in the wet zone, correct slope, and exhaust to
 **Where should I shortlist contractors?**  
 Use the Board’s [bathroom directory](../bathrooms.html), interview two or three licensed firms, request written scopes, and verify each at [L&I Verify](https://secure.lni.wa.gov/verify/).
 
+![Ceiling exhaust fan in a remodeled bathroom in Magnolia, Seattle, venting moisture outdoors](../assets/images/posts/2026-09-17-magnolia-bathroom-exhaust-8.webp "A properly sized exhaust fan ducted outdoors keeps damp Magnolia air from settling into bathroom walls.")
+
 ## Sequencing selections with rough-in
 
 In Magnolia projects with long material lead times, freeze shower size, drain type, and valve location before ordering decorative tile. Glass lead times can dominate the end of the schedule — measure only after walls are true. Keep a buffer between final inspection and travel plans; punch lists expand when owners are rushed.
+
+![Finished walk-in tile shower with glass panel and recessed niche in a Magnolia, Seattle bathroom remodel](../assets/images/posts/2026-09-17-magnolia-bathroom-shower-9.webp "Shower size, drain and valve location are frozen before tile and glass are ordered in a Magnolia bathroom remodel.")
 
 ## Putting it together for homeowners
 
