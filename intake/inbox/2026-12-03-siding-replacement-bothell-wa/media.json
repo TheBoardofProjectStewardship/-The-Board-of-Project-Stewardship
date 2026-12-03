@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-03-bothell-siding-1.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-1.webp",
+      "alt": "Bothell, WA siding replacement: a two-story house partly stripped of old siding, with fresh white water-resistive barrier wrap on one wall and new lap siding going up on another, a wet driveway and tall evergreen trees behind under soft overcast light, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "8e15e627cf9bf7301416ff9c8e3bab42",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-03-bothell-siding-2.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-2.webp",
+      "alt": "Bothell, WA siding replacement inspection: a contractor's gloved hands, face not visible, pressing a screwdriver into a soft, water-stained section of wood sheathing exposed after the old siding was removed below a window, the surrounding wall showing old building paper, soft daylight \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "a955c71a0cb3b4db72a0e5d7e96e3905",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-03-bothell-siding-3.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-3.webp",
+      "alt": "Bothell, WA siding replacement water-resistive barrier: a wall of new white house wrap with neatly lapped and taped seams, a window opening with self-adhered flashing tape folded into the rough opening and a sloped sill, soft overcast daylight, no text or logos \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "da27464b22a4a0156328351f6d62d994",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-03-bothell-siding-4.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-4.webp",
+      "alt": "Bothell, WA siding replacement rainscreen: vertical wood furring strips fastened over white house wrap, with a strip of black insect-screen vent material running along the bottom of the wall above a metal flashing, a stack of new primed lap siding boards nearby, soft daylight \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "83c202e4f7a477cdb58553aaa5b91cbe",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-03-bothell-siding-5.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-5.webp",
+      "alt": "Bothell, WA siding replacement repair: new plywood sheathing patched into a wall section below a window, next to older weathered sheathing, with a carpenter's hands, face not visible, fastening it with a nail gun, house wrap rolled back above, soft overcast light \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "17c575278d555273efccbbeb9395527d",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-03-bothell-siding-6.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-6.webp",
+      "alt": "Bothell, WA siding replacement finish work: a carpenter's hands, face not visible, fitting a primed fiber-cement lap siding board against a crisp white corner trim board, a level resting on the course below, misty evergreens softly blurred in the background \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "fb2aa56b09127a0d95b11a133fef5fa2",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-03-bothell-siding-7.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-7.webp",
+      "alt": "Bothell, WA siding replacement materials: a neat stack of primed lap siding boards, a roll of white house wrap, a roll of black self-adhered flashing tape, a coil of insect-screen vent strip and a box of stainless siding nails on a wooden workbench, no labels, logos or readable text, soft daylight \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "41a105a4fa8cd6064ae8cee38590fea1",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-03-bothell-siding-8.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-8.webp",
+      "alt": "Bothell, WA siding replacement walkthrough: a homeowner seen from behind, face not visible, standing on a wet front walk looking up at freshly painted lap siding and crisp white trim on a two-story house, soft overcast light \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "ecb621a589fc3379e444c64a88f91c8d",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-03-bothell-siding-9.webp",
+      "repo_path": "assets/images/posts/2026-12-03-bothell-siding-9.webp",
+      "alt": "Bothell, WA siding replacement complete at dusk: a two-story house with fresh lap siding and white trim, warm light glowing in the windows, a wet driveway reflecting the light and tall evergreen trees against a deep blue evening sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "dbda7d61e8c5622b676ebbb53ea201dd",
+      "source": "Newly generated image (built-in image generator, 2026-12-03), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "zvaiS7CPpbc",
+      "url": "https://www.youtube.com/watch?v=zvaiS7CPpbc",
+      "title": "Rainscreen Siding with Furring Strips",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

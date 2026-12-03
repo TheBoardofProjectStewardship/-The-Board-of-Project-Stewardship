@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-03-siding-replacement-bothell-wa.html` | Siding Replacement Bothell WA — Permit Exemptions, Water-Resistive Barrier, Rainscreen, Lead-Safe Rules and Hiring |
 | `posts/2026-12-02-whole-house-rewiring-lynnwood-wa.html` | Whole-House Rewiring Lynnwood WA — City Electrical Permits, Knob-and-Tube, Inspections and Wall Repair |
 | `posts/2026-12-01-heat-pump-installation-kenmore-wa.html` | Heat Pump Installation Kenmore WA — Mechanical Permits, L&I Electrical, Energy Code and Inspections |
 | `posts/2026-11-30-deck-building-everett-wa.html` | Deck Building Everett WA — Permits, Footings, Ledgers, Guards and Inspections |

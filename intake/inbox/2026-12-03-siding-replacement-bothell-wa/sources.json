@@ -1,0 +1,172 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Bothell",
+    "service": "Siding replacement: City permit exemption and its limits, permit triggers, online permit portal, state WRB and drainage code, rainscreen and flashing, lead-safe rules, rot repair, siding types, weather, materials, hiring",
+    "slug": "siding-replacement-bothell-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Chapter 51-51 WAC"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0703",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0703",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "WAC 51-51-0703 exterior covering (WRB, drainage, fiber-cement lap)"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "State hiring guidance"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://sbcc.wa.gov/",
+      "title": "https://sbcc.wa.gov/",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "State Building Code Council"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://tamlyn.com/",
+      "title": "https://tamlyn.com/",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://vaproshield.com/",
+      "title": "https://vaproshield.com/",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.bothellwa.gov/337/Permit-Center",
+      "title": "https://www.bothellwa.gov/337/Permit-Center",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Bothell Permit Center (online-only applications, scam warning)"
+    },
+    {
+      "url": "https://www.bothellwa.gov/DocumentCenter/View/13367/Work-Exempt-from-Permit-PDF",
+      "title": "https://www.bothellwa.gov/DocumentCenter/View/13367/Work-Exempt-from-Permit-PDF",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Bothell Work Exempt from Permit handout (BMC 20.02.095)"
+    },
+    {
+      "url": "https://www.bothellwa.gov/DocumentCenter/View/907/1b---Re-Roof-PDF",
+      "title": "https://www.bothellwa.gov/DocumentCenter/View/907/1b---Re-Roof-PDF",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Bothell re-roof permit application sheet"
+    },
+    {
+      "url": "https://www.bothellwa.gov/FAQ.aspx?QID=317",
+      "title": "https://www.bothellwa.gov/FAQ.aspx?QID=317",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Bothell permit FAQ"
+    },
+    {
+      "url": "https://www.cor-a-vent.com/",
+      "title": "https://www.cor-a-vent.com/",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules",
+      "title": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "EPA RRP rule"
+    },
+    {
+      "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program",
+      "title": "https://www.epa.gov/lead/renovation-repair-and-painting-program",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "EPA RRP program"
+    },
+    {
+      "url": "https://www.mybuildingpermit.com/",
+      "title": "https://www.mybuildingpermit.com/",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "MyBuildingPermit portal"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zvaiS7CPpbc",
+      "title": "https://www.youtube.com/watch?v=zvaiS7CPpbc",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Construction process video embed"
+    },
+    {
+      "url": "https://youtu.be/3f8J0J_AxsQ",
+      "title": "https://youtu.be/3f8J0J_AxsQ",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/SAcc8lZf_wE",
+      "title": "https://youtu.be/SAcc8lZf_wE",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/VrzuU8ksw2A",
+      "title": "https://youtu.be/VrzuU8ksw2A",
+      "retrieved": "2026-12-03",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://bothell.municipal.codes/BMC/20.02.095",
+      "reason": "403 to box curl 2026-12-03; City exemption handout PDF linked instead"
+    },
+    {
+      "url": "https://www.benjaminobdyke.com/",
+      "reason": "connection failure to box curl 2026-12-03; not used"
+    },
+    {
+      "url": "https://www.bearclip.com/",
+      "reason": "redirect to 500; not used"
+    }
+  ],
+  "notes": "Box curl 2026-12-03 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}

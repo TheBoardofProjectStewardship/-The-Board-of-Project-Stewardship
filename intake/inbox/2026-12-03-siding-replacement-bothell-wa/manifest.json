@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-03-siding-replacement-bothell-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-03T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Siding Replacement Bothell WA \u2014 Permit Exemptions, Water-Resistive Barrier, Rainscreen, Lead-Safe Rules and Hiring",
+    "date": "2026-12-03",
+    "slug": "siding-replacement-bothell-wa",
+    "description": "A Bothell siding replacement guide: when the City's nonstructural siding permit exemption applies, what the state code requires behind the siding, rainscreen and flashing details, lead-safe rules for older homes and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-03 (built 2026-12-03 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:46 AM PT: no 2026-12-03 entries (newest openclaw-seo-2026-12-02, last write Dec 2 09:42); no board post packet used. Topic: siding replacement in Bothell WA (King/Snohomish). Sources read 2026-12-03: Bothell Work Exempt from Permit handout (BMC 20.02.095: nonstructural siding exempt except veneer/stucco/EIFS; in-kind windows; in-kind reroof; exemptions do not authorize code violations), Bothell permit FAQ, Bothell Permit Center (online only via MyBuildingPermit; wire-transfer scam warning), Bothell re-roof application sheet, MyBuildingPermit, WAC 51-51-0703 (WRB + means of drainage; no air-space requirement for wood-based/fiber-cement lap/panel; fiber-cement lap 1-1/4 in, manufacturer instructions), chapter 51-51 WAC, SBCC, EPA RRP program + rules, L&I hiring a contractor, L&I Verify. Bothell place token already in generate_site.py; no generator change; bothell.html unchanged. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A). No dollar figures; no prices. No email addresses in body. Producer role fields kept per intake contract."
+}
