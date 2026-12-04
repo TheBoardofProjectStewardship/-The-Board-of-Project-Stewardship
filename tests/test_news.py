@@ -70,6 +70,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertEqual(
             [item["slug"] for item in stories],
             [
+                "seattle-house-duplex-permits-five-year-high",
                 "washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump",
                 "seattle-wildland-urban-interface-code-no-longer-applies",
                 "snohomish-county-one-parking-space-new-homes-ordinance",
@@ -125,88 +126,78 @@ class NewsContractTests(unittest.TestCase):
                 "snohomish-health-septic-permit-grant",
             ],
         )
-        self.assertEqual(stories[0]["date"], "2026-12-03")
-        self.assertEqual(stories[1]["date"], "2026-12-02")
-        self.assertEqual(stories[2]["date"], "2026-12-01")
-        self.assertEqual(stories[3]["date"], "2026-11-30")
-        self.assertEqual(stories[4]["date"], "2026-11-29")
-        self.assertEqual(stories[5]["date"], "2026-11-28")
-        self.assertEqual(stories[6]["date"], "2026-11-27")
-        self.assertEqual(stories[7]["date"], "2026-11-26")
-        self.assertEqual(stories[8]["date"], "2026-11-25")
-        self.assertEqual(stories[9]["date"], "2026-11-24")
-        self.assertEqual(stories[10]["date"], "2026-11-23")
-        self.assertEqual(stories[11]["date"], "2026-11-22")
-        self.assertEqual(stories[12]["date"], "2026-11-21")
-        self.assertEqual(stories[13]["date"], "2026-11-20")
-        self.assertEqual(stories[14]["date"], "2026-11-19")
-        self.assertEqual(stories[15]["date"], "2026-11-18")
-        self.assertEqual(stories[16]["date"], "2026-11-17")
-        self.assertEqual(stories[17]["date"], "2026-11-16")
-        self.assertEqual(stories[18]["date"], "2026-11-15")
-        self.assertEqual(stories[19]["date"], "2026-11-14")
-        self.assertEqual(stories[20]["date"], "2026-11-13")
-        self.assertEqual(stories[21]["date"], "2026-11-12")
-        self.assertEqual(stories[22]["date"], "2026-11-11")
-        self.assertEqual(stories[23]["date"], "2026-11-10")
-        self.assertEqual(stories[24]["date"], "2026-11-09")
-        self.assertEqual(stories[25]["date"], "2026-11-08")
-        self.assertEqual(stories[26]["date"], "2026-11-07")
-        self.assertEqual(stories[27]["date"], "2026-11-06")
-        self.assertEqual(stories[28]["date"], "2026-11-05")
-        self.assertEqual(stories[29]["date"], "2026-11-04")
-        self.assertEqual(stories[30]["date"], "2026-11-03")
-        self.assertEqual(stories[31]["date"], "2026-11-02")
-        self.assertEqual(stories[32]["date"], "2026-11-01")
-        self.assertEqual(stories[33]["date"], "2026-10-31")
-        self.assertEqual(stories[34]["date"], "2026-10-30")
-        self.assertEqual(stories[35]["date"], "2026-10-29")
-        self.assertEqual(stories[36]["date"], "2026-10-28")
-        self.assertEqual(stories[37]["date"], "2026-10-27")
-        self.assertEqual(stories[38]["date"], "2026-10-26")
-        self.assertEqual(stories[39]["date"], "2026-10-25")
-        self.assertEqual(stories[40]["date"], "2026-10-24")
-        self.assertEqual(stories[41]["date"], "2026-10-23")
-        self.assertEqual(stories[42]["date"], "2026-10-22")
-        self.assertEqual(stories[43]["date"], "2026-10-21")
-        self.assertEqual(stories[44]["date"], "2026-10-20")
-        self.assertEqual(stories[45]["date"], "2026-10-19")
-        self.assertEqual(stories[46]["date"], "2026-10-18")
+        self.assertEqual(stories[0]["date"], "2026-12-04")
+        self.assertEqual(stories[1]["date"], "2026-12-03")
+        self.assertEqual(stories[2]["date"], "2026-12-02")
+        self.assertEqual(stories[3]["date"], "2026-12-01")
+        self.assertEqual(stories[4]["date"], "2026-11-30")
+        self.assertEqual(stories[5]["date"], "2026-11-29")
+        self.assertEqual(stories[6]["date"], "2026-11-28")
+        self.assertEqual(stories[7]["date"], "2026-11-27")
+        self.assertEqual(stories[8]["date"], "2026-11-26")
+        self.assertEqual(stories[9]["date"], "2026-11-25")
+        self.assertEqual(stories[10]["date"], "2026-11-24")
+        self.assertEqual(stories[11]["date"], "2026-11-23")
+        self.assertEqual(stories[12]["date"], "2026-11-22")
+        self.assertEqual(stories[13]["date"], "2026-11-21")
+        self.assertEqual(stories[14]["date"], "2026-11-20")
+        self.assertEqual(stories[15]["date"], "2026-11-19")
+        self.assertEqual(stories[16]["date"], "2026-11-18")
+        self.assertEqual(stories[17]["date"], "2026-11-17")
+        self.assertEqual(stories[18]["date"], "2026-11-16")
+        self.assertEqual(stories[19]["date"], "2026-11-15")
+        self.assertEqual(stories[20]["date"], "2026-11-14")
+        self.assertEqual(stories[21]["date"], "2026-11-13")
+        self.assertEqual(stories[22]["date"], "2026-11-12")
+        self.assertEqual(stories[23]["date"], "2026-11-11")
+        self.assertEqual(stories[24]["date"], "2026-11-10")
+        self.assertEqual(stories[25]["date"], "2026-11-09")
+        self.assertEqual(stories[26]["date"], "2026-11-08")
+        self.assertEqual(stories[27]["date"], "2026-11-07")
+        self.assertEqual(stories[28]["date"], "2026-11-06")
+        self.assertEqual(stories[29]["date"], "2026-11-05")
+        self.assertEqual(stories[30]["date"], "2026-11-04")
+        self.assertEqual(stories[31]["date"], "2026-11-03")
+        self.assertEqual(stories[32]["date"], "2026-11-02")
+        self.assertEqual(stories[33]["date"], "2026-11-01")
+        self.assertEqual(stories[34]["date"], "2026-10-31")
+        self.assertEqual(stories[35]["date"], "2026-10-30")
+        self.assertEqual(stories[36]["date"], "2026-10-29")
+        self.assertEqual(stories[37]["date"], "2026-10-28")
+        self.assertEqual(stories[38]["date"], "2026-10-27")
+        self.assertEqual(stories[39]["date"], "2026-10-26")
+        self.assertEqual(stories[40]["date"], "2026-10-25")
+        self.assertEqual(stories[41]["date"], "2026-10-24")
+        self.assertEqual(stories[42]["date"], "2026-10-23")
+        self.assertEqual(stories[43]["date"], "2026-10-22")
+        self.assertEqual(stories[44]["date"], "2026-10-21")
+        self.assertEqual(stories[45]["date"], "2026-10-20")
+        self.assertEqual(stories[46]["date"], "2026-10-19")
         self.assertEqual(stories[47]["date"], "2026-10-18")
-        self.assertEqual(stories[48]["date"], "2026-10-17")
-        self.assertEqual(stories[49]["date"], "2026-10-16")
+        self.assertEqual(stories[48]["date"], "2026-10-18")
+        self.assertEqual(stories[49]["date"], "2026-10-17")
         self.assertEqual(stories[50]["date"], "2026-10-16")
-        self.assertEqual(stories[51]["date"], "2026-10-15")
-        self.assertEqual(stories[52]["date"], "2026-10-14")
-        self.assertTrue(stories[19]["title"])
-        self.assertTrue(stories[19]["description"])
-        self.assertGreaterEqual(len(stories[19]["sources"]), 1)
-        self.assertIn("SounderBruce", stories[4]["hero_credit"])
-        self.assertIn("CC BY-SA 2.0", stories[4]["hero_credit"])
+        self.assertEqual(stories[51]["date"], "2026-10-16")
+        self.assertEqual(stories[52]["date"], "2026-10-15")
+        self.assertEqual(stories[53]["date"], "2026-10-14")
+        self.assertTrue(stories[20]["title"])
+        self.assertTrue(stories[20]["description"])
+        self.assertGreaterEqual(len(stories[20]["sources"]), 1)
+        self.assertIn("SounderBruce", stories[5]["hero_credit"])
+        self.assertIn("CC BY-SA 2.0", stories[5]["hero_credit"])
         self.assertIn(
             "https://commons.wikimedia.org/wiki/File:Main_Street_in_Edmonds_(17984083792).jpg",
-            stories[4]["hero_credit"],
+            stories[5]["hero_credit"],
         )
         self.assertIn(
             "https://creativecommons.org/licenses/by-sa/2.0/",
-            stories[4]["hero_credit"],
-        )
-        self.assertIn("Resized.", stories[4]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[5]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[5]["hero_credit"])
-        self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Admin_Bldg_01.jpg",
             stories[5]["hero_credit"],
         )
-        self.assertIn(
-            "https://creativecommons.org/licenses/by-sa/3.0/",
-            stories[5]["hero_credit"],
-        )
-        self.assertIn("Cropped and resized.", stories[5]["hero_credit"])
+        self.assertIn("Resized.", stories[5]["hero_credit"])
         self.assertIn("Joe Mabel", stories[6]["hero_credit"])
         self.assertIn("CC BY-SA 3.0", stories[6]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Snohomish_County_Courthouse_01.jpg",
+            "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Admin_Bldg_01.jpg",
             stories[6]["hero_credit"],
         )
         self.assertIn(
@@ -215,20 +206,20 @@ class NewsContractTests(unittest.TestCase):
         )
         self.assertIn("Cropped and resized.", stories[6]["hero_credit"])
         self.assertIn("Joe Mabel", stories[7]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[7]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[7]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Seattle_-_houses_under_construction_on_the_Lake_Washington_shore_just_north_of_E_Prospect_Street.jpg",
+            "https://commons.wikimedia.org/wiki/File:Snohomish_County_Courthouse_01.jpg",
             stories[7]["hero_credit"],
         )
         self.assertIn(
-            "https://creativecommons.org/licenses/by-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/3.0/",
             stories[7]["hero_credit"],
         )
-        self.assertIn("Resized; adapted image", stories[7]["hero_credit"])
+        self.assertIn("Cropped and resized.", stories[7]["hero_credit"])
         self.assertIn("Joe Mabel", stories[8]["hero_credit"])
         self.assertIn("CC BY-SA 4.0", stories[8]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Woodway,_WA_-_bridge_over_Deer_Creek_02.jpg",
+            "https://commons.wikimedia.org/wiki/File:Seattle_-_houses_under_construction_on_the_Lake_Washington_shore_just_north_of_E_Prospect_Street.jpg",
             stories[8]["hero_credit"],
         )
         self.assertIn(
@@ -236,157 +227,155 @@ class NewsContractTests(unittest.TestCase):
             stories[8]["hero_credit"],
         )
         self.assertIn("Resized; adapted image", stories[8]["hero_credit"])
-        self.assertIn("Brett VA", stories[9]["hero_credit"])
-        self.assertIn("CC BY 2.0", stories[9]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[9]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[9]["hero_credit"])
+        self.assertIn(
+            "https://commons.wikimedia.org/wiki/File:Woodway,_WA_-_bridge_over_Deer_Creek_02.jpg",
+            stories[9]["hero_credit"],
+        )
+        self.assertIn(
+            "https://creativecommons.org/licenses/by-sa/4.0/",
+            stories[9]["hero_credit"],
+        )
+        self.assertIn("Resized; adapted image", stories[9]["hero_credit"])
+        self.assertIn("Brett VA", stories[10]["hero_credit"])
+        self.assertIn("CC BY 2.0", stories[10]["hero_credit"])
         self.assertIn(
             "https://commons.wikimedia.org/wiki/File:Kirkland_traditional_housing_choice_(4575237905).jpg",
-            stories[9]["hero_credit"],
+            stories[10]["hero_credit"],
         )
         self.assertIn(
             "https://creativecommons.org/licenses/by/2.0/",
-            stories[9]["hero_credit"],
+            stories[10]["hero_credit"],
         )
-        self.assertIn("Cropped and resized", stories[9]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[10]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[10]["hero_credit"])
+        self.assertIn("Cropped and resized", stories[10]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[11]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[11]["hero_credit"])
         self.assertIn(
             "https://commons.wikimedia.org/wiki/File:Looking_toward_residences_at_north_end_of_Richmond_Beach_Saltwater_Park_01.jpg",
-            stories[10]["hero_credit"],
+            stories[11]["hero_credit"],
         )
         self.assertIn(
             "https://creativecommons.org/licenses/by-sa/4.0/",
-            stories[10]["hero_credit"],
+            stories[11]["hero_credit"],
         )
-        self.assertIn("Resized; adapted image", stories[10]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[11]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[11]["hero_credit"])
+        self.assertIn("Resized; adapted image", stories[11]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[12]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[12]["hero_credit"])
         self.assertIn(
             "https://commons.wikimedia.org/wiki/File:Edmonds_WA_-_320_Sunset_Ave_N.jpg",
-            stories[11]["hero_credit"],
-        )
-        self.assertIn(
-            "https://creativecommons.org/licenses/by-sa/3.0/",
-            stories[11]["hero_credit"],
-        )
-        self.assertIn("Cropped and resized", stories[11]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[12]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[12]["hero_credit"])
-        self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Courthouse_and_King_County_Administration_Building_01.jpg",
             stories[12]["hero_credit"],
         )
         self.assertIn(
-            "https://creativecommons.org/licenses/by-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/3.0/",
             stories[12]["hero_credit"],
         )
         self.assertIn("Cropped and resized", stories[12]["hero_credit"])
-        self.assertIn("4300streetcar", stories[13]["hero_credit"])
-        self.assertIn("CC BY 4.0", stories[13]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[13]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[13]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Dawn_over_Mountlake_Terrace,_WA_May_2026.jpg",
+            "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Courthouse_and_King_County_Administration_Building_01.jpg",
             stories[13]["hero_credit"],
         )
         self.assertIn(
-            "https://creativecommons.org/licenses/by/4.0/",
+            "https://creativecommons.org/licenses/by-sa/4.0/",
             stories[13]["hero_credit"],
         )
         self.assertIn("Cropped and resized", stories[13]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[14]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[14]["hero_credit"])
+        self.assertIn("4300streetcar", stories[14]["hero_credit"])
+        self.assertIn("CC BY 4.0", stories[14]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Courthouse_04.jpg",
+            "https://commons.wikimedia.org/wiki/File:Dawn_over_Mountlake_Terrace,_WA_May_2026.jpg",
             stories[14]["hero_credit"],
-        )
-        self.assertIn(
-            "https://creativecommons.org/licenses/by-sa/4.0/",
-            stories[14]["hero_credit"],
-        )
-        self.assertIn("Cropped and resized", stories[14]["hero_credit"])
-        self.assertIn("Steven Pavlov", stories[15]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[15]["hero_credit"])
-        self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Pacific,_WA_%E2%80%94_New_house_under_construction_%E2%80%94_01.jpg",
-            stories[15]["hero_credit"],
-        )
-        self.assertIn(
-            "https://creativecommons.org/licenses/by-sa/4.0/",
-            stories[15]["hero_credit"],
-        )
-        self.assertIn("Resized.", stories[15]["hero_credit"])
-        self.assertIn("Seattle City Council", stories[16]["hero_credit"])
-        self.assertIn("CC0", stories[16]["hero_credit"])
-        self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:City_Hall_(9262862771).jpg",
-            stories[16]["hero_credit"],
-        )
-        self.assertIn(
-            "https://creativecommons.org/publicdomain/zero/1.0/",
-            stories[16]["hero_credit"],
-        )
-        self.assertIn("Resized.", stories[16]["hero_credit"])
-        self.assertIn("PinchyCC", stories[17]["hero_credit"])
-        self.assertIn("CC BY 4.0", stories[17]["hero_credit"])
-        self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:North_Creek_from_Forest_Loop_Trail.jpg",
-            stories[17]["hero_credit"],
         )
         self.assertIn(
             "https://creativecommons.org/licenses/by/4.0/",
+            stories[14]["hero_credit"],
+        )
+        self.assertIn("Cropped and resized", stories[14]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[15]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[15]["hero_credit"])
+        self.assertIn(
+            "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Courthouse_04.jpg",
+            stories[15]["hero_credit"],
+        )
+        self.assertIn(
+            "https://creativecommons.org/licenses/by-sa/4.0/",
+            stories[15]["hero_credit"],
+        )
+        self.assertIn("Cropped and resized", stories[15]["hero_credit"])
+        self.assertIn("Steven Pavlov", stories[16]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[16]["hero_credit"])
+        self.assertIn(
+            "https://commons.wikimedia.org/wiki/File:Pacific,_WA_%E2%80%94_New_house_under_construction_%E2%80%94_01.jpg",
+            stories[16]["hero_credit"],
+        )
+        self.assertIn(
+            "https://creativecommons.org/licenses/by-sa/4.0/",
+            stories[16]["hero_credit"],
+        )
+        self.assertIn("Resized.", stories[16]["hero_credit"])
+        self.assertIn("Seattle City Council", stories[17]["hero_credit"])
+        self.assertIn("CC0", stories[17]["hero_credit"])
+        self.assertIn(
+            "https://commons.wikimedia.org/wiki/File:City_Hall_(9262862771).jpg",
             stories[17]["hero_credit"],
         )
-        self.assertIn("Cropped and resized.", stories[17]["hero_credit"])
-        self.assertIn("Harvey Barrison", stories[18]["hero_credit"])
-        self.assertIn("CC BY-SA 2.0", stories[18]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Temple_of_Justice,_Washington.jpg",
+            "https://creativecommons.org/publicdomain/zero/1.0/",
+            stories[17]["hero_credit"],
+        )
+        self.assertIn("Resized.", stories[17]["hero_credit"])
+        self.assertIn("PinchyCC", stories[18]["hero_credit"])
+        self.assertIn("CC BY 4.0", stories[18]["hero_credit"])
+        self.assertIn(
+            "https://commons.wikimedia.org/wiki/File:North_Creek_from_Forest_Loop_Trail.jpg",
             stories[18]["hero_credit"],
         )
         self.assertIn(
-            "https://creativecommons.org/licenses/by-sa/2.0/",
+            "https://creativecommons.org/licenses/by/4.0/",
             stories[18]["hero_credit"],
         )
         self.assertIn("Cropped and resized.", stories[18]["hero_credit"])
-        self.assertNotIn("public domain", stories[18]["hero_credit"].lower())
-        self.assertIn("Emersb", stories[19]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[19]["hero_credit"])
+        self.assertIn("Harvey Barrison", stories[19]["hero_credit"])
+        self.assertIn("CC BY-SA 2.0", stories[19]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Everett_-_County_Campus.jpg",
+            "https://commons.wikimedia.org/wiki/File:Temple_of_Justice,_Washington.jpg",
             stories[19]["hero_credit"],
         )
         self.assertIn(
-            "https://creativecommons.org/licenses/by-sa/3.0/",
+            "https://creativecommons.org/licenses/by-sa/2.0/",
             stories[19]["hero_credit"],
         )
         self.assertIn("Cropped and resized.", stories[19]["hero_credit"])
         self.assertNotIn("public domain", stories[19]["hero_credit"].lower())
-        self.assertNotIn("Olympia", stories[19]["hero_credit"])
-        self.assertIn("Dcoetzee", stories[20]["hero_credit"])
-        self.assertIn("public domain", stories[20]["hero_credit"])
+        self.assertIn("Emersb", stories[20]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[20]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ballard,_Seattle.jpg",
+            "https://commons.wikimedia.org/wiki/File:Everett_-_County_Campus.jpg",
             stories[20]["hero_credit"],
-        )
-        self.assertIn("Ballard", stories[20]["hero_credit"])
-        self.assertIn("Cropped and resized.", stories[20]["hero_credit"])
-        self.assertNotIn("CC BY", stories[20]["hero_credit"])
-        self.assertNotIn("Olympia", stories[20]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[21]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[21]["hero_credit"])
-        self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Courthouse_01.jpg",
-            stories[21]["hero_credit"],
         )
         self.assertIn(
             "https://creativecommons.org/licenses/by-sa/3.0/",
+            stories[20]["hero_credit"],
+        )
+        self.assertIn("Cropped and resized.", stories[20]["hero_credit"])
+        self.assertNotIn("public domain", stories[20]["hero_credit"].lower())
+        self.assertNotIn("Olympia", stories[20]["hero_credit"])
+        self.assertIn("Dcoetzee", stories[21]["hero_credit"])
+        self.assertIn("public domain", stories[21]["hero_credit"])
+        self.assertIn(
+            "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ballard,_Seattle.jpg",
             stories[21]["hero_credit"],
         )
-        self.assertIn("Cropped and resized; adapted image under the same license.", stories[21]["hero_credit"])
-        self.assertNotIn("public domain", stories[21]["hero_credit"].lower())
+        self.assertIn("Ballard", stories[21]["hero_credit"])
+        self.assertIn("Cropped and resized.", stories[21]["hero_credit"])
+        self.assertNotIn("CC BY", stories[21]["hero_credit"])
         self.assertNotIn("Olympia", stories[21]["hero_credit"])
         self.assertIn("Joe Mabel", stories[22]["hero_credit"])
         self.assertIn("CC BY-SA 3.0", stories[22]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Edmonds,_Washington_from_the_water_01.jpg",
+            "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Courthouse_01.jpg",
             stories[22]["hero_credit"],
         )
         self.assertIn(
@@ -396,99 +385,112 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("Cropped and resized; adapted image under the same license.", stories[22]["hero_credit"])
         self.assertNotIn("public domain", stories[22]["hero_credit"].lower())
         self.assertNotIn("Olympia", stories[22]["hero_credit"])
-        self.assertIn("USDA / Kirsten Strough", stories[23]["hero_credit"])
-        self.assertIn("Spokane County", stories[23]["hero_credit"])
-        self.assertIn("Spokane Complex", stories[23]["hero_credit"])
-        self.assertIn("public domain", stories[23]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[23]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[23]["hero_credit"])
         self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:FSA_Administrator_OR_%26_WA_Wildfire_Tour_(20260903-FSA-KLS-0131).jpg",
+            "https://commons.wikimedia.org/wiki/File:Edmonds,_Washington_from_the_water_01.jpg",
             stories[23]["hero_credit"],
-        )
-        self.assertIn("not a King or Snohomish County site", stories[23]["hero_credit"])
-        self.assertIn("Cropped and resized.", stories[23]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[24]["hero_credit"])
-        self.assertIn("Edmonds City Hall", stories[24]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[24]["hero_credit"])
-        self.assertIn(
-            "https://commons.wikimedia.org/wiki/File:Edmonds_WA_City_Hall_01.jpg",
-            stories[24]["hero_credit"],
         )
         self.assertIn(
             "https://creativecommons.org/licenses/by-sa/3.0/",
+            stories[23]["hero_credit"],
+        )
+        self.assertIn("Cropped and resized; adapted image under the same license.", stories[23]["hero_credit"])
+        self.assertNotIn("public domain", stories[23]["hero_credit"].lower())
+        self.assertNotIn("Olympia", stories[23]["hero_credit"])
+        self.assertIn("USDA / Kirsten Strough", stories[24]["hero_credit"])
+        self.assertIn("Spokane County", stories[24]["hero_credit"])
+        self.assertIn("Spokane Complex", stories[24]["hero_credit"])
+        self.assertIn("public domain", stories[24]["hero_credit"])
+        self.assertIn(
+            "https://commons.wikimedia.org/wiki/File:FSA_Administrator_OR_%26_WA_Wildfire_Tour_(20260903-FSA-KLS-0131).jpg",
             stories[24]["hero_credit"],
         )
-        self.assertIn("Public Safety Complex", stories[24]["hero_credit"])
-        self.assertIn("not City Hall", stories[24]["hero_credit"])
-        self.assertIn("Dicklyon", stories[25]["hero_credit"])
-        self.assertIn("Hat Island", stories[25]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[25]["hero_credit"])
+        self.assertIn("not a King or Snohomish County site", stories[24]["hero_credit"])
+        self.assertIn("Cropped and resized.", stories[24]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[25]["hero_credit"])
+        self.assertIn("Edmonds City Hall", stories[25]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[25]["hero_credit"])
+        self.assertIn(
+            "https://commons.wikimedia.org/wiki/File:Edmonds_WA_City_Hall_01.jpg",
+            stories[25]["hero_credit"],
+        )
+        self.assertIn(
+            "https://creativecommons.org/licenses/by-sa/3.0/",
+            stories[25]["hero_credit"],
+        )
+        self.assertIn("Public Safety Complex", stories[25]["hero_credit"])
+        self.assertIn("not City Hall", stories[25]["hero_credit"])
+        self.assertIn("Dicklyon", stories[26]["hero_credit"])
+        self.assertIn("Hat Island", stories[26]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[26]["hero_credit"])
         self.assertIn(
             "https://commons.wikimedia.org/wiki/File:Hat_Island_aerial.jpg",
-            stories[25]["hero_credit"],
+            stories[26]["hero_credit"],
         )
         self.assertIn(
             "https://creativecommons.org/licenses/by-sa/4.0/",
-            stories[25]["hero_credit"],
-        )
-        self.assertIn("not a catalog ADU", stories[25]["hero_credit"])
-        self.assertIn("Seattle Department of Construction and Inspections", stories[26]["hero_credit"])
-        self.assertIn("Building Connections", stories[26]["hero_credit"])
-        self.assertIn(
-            "https://buildingconnections.seattle.gov/2026/11/03/early-guidance-on-environmentally-critical-areas/",
             stories[26]["hero_credit"],
         )
-        self.assertNotIn("CC BY", stories[26]["hero_credit"])
-        self.assertNotIn("public domain", stories[26]["hero_credit"].lower())
+        self.assertIn("not a catalog ADU", stories[26]["hero_credit"])
         self.assertIn("Seattle Department of Construction and Inspections", stories[27]["hero_credit"])
         self.assertIn("Building Connections", stories[27]["hero_credit"])
         self.assertIn(
-            "https://buildingconnections.seattle.gov/2026/11/03/subject-to-field-inspection-criteria-expanded-and-explained/",
+            "https://buildingconnections.seattle.gov/2026/11/03/early-guidance-on-environmentally-critical-areas/",
             stories[27]["hero_credit"],
         )
+        self.assertNotIn("CC BY", stories[27]["hero_credit"])
+        self.assertNotIn("public domain", stories[27]["hero_credit"].lower())
         self.assertIn("Seattle Department of Construction and Inspections", stories[28]["hero_credit"])
         self.assertIn("Building Connections", stories[28]["hero_credit"])
         self.assertIn(
-            "https://buildingconnections.seattle.gov/2026/11/03/early-guidance-on-tree-protection/",
+            "https://buildingconnections.seattle.gov/2026/11/03/subject-to-field-inspection-criteria-expanded-and-explained/",
             stories[28]["hero_credit"],
         )
-        self.assertIn("Emersb", stories[29]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[29]["hero_credit"])
-        self.assertIn("Brett VA", stories[30]["hero_credit"])
-        self.assertIn("CC BY 2.0", stories[30]["hero_credit"])
-        self.assertIn("ECTran71", stories[31]["hero_credit"])
-        self.assertIn("CC0", stories[31]["hero_credit"])
-        self.assertIn("SounderBruce", stories[32]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[32]["hero_credit"])
-        self.assertIn("Chris Light", stories[33]["hero_credit"])
+        self.assertIn("Seattle Department of Construction and Inspections", stories[29]["hero_credit"])
+        self.assertIn("Building Connections", stories[29]["hero_credit"])
+        self.assertIn(
+            "https://buildingconnections.seattle.gov/2026/11/03/early-guidance-on-tree-protection/",
+            stories[29]["hero_credit"],
+        )
+        self.assertIn("Emersb", stories[30]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[30]["hero_credit"])
+        self.assertIn("Brett VA", stories[31]["hero_credit"])
+        self.assertIn("CC BY 2.0", stories[31]["hero_credit"])
+        self.assertIn("ECTran71", stories[32]["hero_credit"])
+        self.assertIn("CC0", stories[32]["hero_credit"])
+        self.assertIn("SounderBruce", stories[33]["hero_credit"])
         self.assertIn("CC BY-SA 4.0", stories[33]["hero_credit"])
-        self.assertIn("Robert Ashworth", stories[34]["hero_credit"])
-        self.assertIn("CC BY 2.0", stories[34]["hero_credit"])
-        self.assertIn("Steven Pavlov", stories[35]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[35]["hero_credit"])
+        self.assertIn("Chris Light", stories[34]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[34]["hero_credit"])
+        self.assertIn("Robert Ashworth", stories[35]["hero_credit"])
+        self.assertIn("CC BY 2.0", stories[35]["hero_credit"])
         self.assertIn("Steven Pavlov", stories[36]["hero_credit"])
         self.assertIn("CC BY-SA 4.0", stories[36]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[37]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[37]["hero_credit"])
+        self.assertIn("Steven Pavlov", stories[37]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[37]["hero_credit"])
         self.assertIn("Joe Mabel", stories[38]["hero_credit"])
         self.assertIn("CC BY-SA 3.0", stories[38]["hero_credit"])
-        self.assertIn("PinchyCC", stories[39]["hero_credit"])
-        self.assertIn("CC BY 4.0", stories[39]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[40]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[40]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[39]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[39]["hero_credit"])
+        self.assertIn("PinchyCC", stories[40]["hero_credit"])
+        self.assertIn("CC BY 4.0", stories[40]["hero_credit"])
         self.assertIn("Joe Mabel", stories[41]["hero_credit"])
         self.assertIn("CC BY-SA 3.0", stories[41]["hero_credit"])
-        self.assertIn("Visitor7", stories[42]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[42]["hero_credit"])
         self.assertIn("CC BY-SA 3.0", stories[42]["hero_credit"])
-        self.assertIn("Smlowe5", stories[43]["hero_credit"])
-        self.assertIn("Spicypepper999", stories[44]["hero_credit"])
-        self.assertIn("ECTran71", stories[45]["hero_credit"])
-        self.assertIn("Illustration", stories[46]["hero_credit"])
-        self.assertIn("Joe Mabel", stories[47]["hero_credit"])
+        self.assertIn("Visitor7", stories[43]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[43]["hero_credit"])
+        self.assertIn("Smlowe5", stories[44]["hero_credit"])
+        self.assertIn("Spicypepper999", stories[45]["hero_credit"])
+        self.assertIn("ECTran71", stories[46]["hero_credit"])
+        self.assertIn("Illustration", stories[47]["hero_credit"])
         self.assertIn("Joe Mabel", stories[48]["hero_credit"])
-        self.assertEqual(stories[49]["hero_credit"], "")
-        self.assertIn("SounderBruce", stories[50]["hero_credit"])
-        self.assertIn("Robert Ashworth", stories[51]["hero_credit"])
-        self.assertIn("Emersb", stories[52]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[49]["hero_credit"])
+        self.assertEqual(stories[50]["hero_credit"], "")
+        self.assertIn("SounderBruce", stories[51]["hero_credit"])
+        self.assertIn("Robert Ashworth", stories[52]["hero_credit"])
+        self.assertIn("Emersb", stories[53]["hero_credit"])
         self.assertTrue((ROOT / "news" / "_template.md").is_file())
         self.assertEqual(
             sorted(path.name for path in (ROOT / "news").glob("[0-9]*.md")),
@@ -546,17 +548,18 @@ class NewsContractTests(unittest.TestCase):
                 "2026-12-01-snohomish-county-one-parking-space-new-homes-ordinance.md",
                 "2026-12-02-seattle-wildland-urban-interface-code-no-longer-applies.md",
                 "2026-12-03-washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump.md",
+                "2026-12-04-seattle-house-duplex-permits-five-year-high.md",
             ],
         )
         result = intake.validate_news_library(ROOT)
         self.assertTrue(result["ok"], result)
         self.assertEqual(result["status"], "ready")
-        self.assertEqual(result["stories"], 53)
+        self.assertEqual(result["stories"], 54)
         self.assertEqual(gs.news_blog_overlap(ROOT), [])
         self.assertIn("First stories coming soon", gs.build_news_index([]))
 
         news_html = (ROOT / "news.html").read_text(encoding="utf-8")
-        self.assertIn(stories[18]["title"], news_html)
+        self.assertIn(stories[19]["title"], news_html)
         self.assertIn(story_href, news_html)
         self.assertNotIn("First stories coming soon", news_html)
         self.assertIn(">News</a>", news_html)
@@ -600,6 +603,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("snohomish-county-urban-center-height-limits", blog_html)
         self.assertNotIn("seattle-wildland-urban-interface-code-no-longer-applies", blog_html)
         self.assertNotIn("washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump", blog_html)
+        self.assertNotIn("seattle-house-duplex-permits-five-year-high", blog_html)
         self.assertNotIn("snohomish-county-urban-center-height-cap-adopted", blog_html)
         self.assertNotIn("king-county-plumbing-permit-base-fee-214", blog_html)
         self.assertNotIn("washington-supreme-court-edmonds-tree-permit-case", blog_html)
@@ -656,6 +660,8 @@ class NewsContractTests(unittest.TestCase):
         rebuild_href = "./news/washington-disaster-rebuild-energy-code-relief.html"
         plmb_url = "https://boardofprojectstewardship.com/news/king-county-plumbing-permit-base-fee-214.html"
         plmb_href = "./news/king-county-plumbing-permit-base-fee-214.html"
+        sp_url = "https://boardofprojectstewardship.com/news/seattle-house-duplex-permits-five-year-high.html"
+        sp_href = "./news/seattle-house-duplex-permits-five-year-high.html"
         dc_url = "https://boardofprojectstewardship.com/news/washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump.html"
         dc_href = "./news/washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump.html"
         wui_url = "https://boardofprojectstewardship.com/news/seattle-wildland-urban-interface-code-no-longer-applies.html"
@@ -701,7 +707,8 @@ class NewsContractTests(unittest.TestCase):
         rules_url = "https://boardofprojectstewardship.com/news/washington-shoreline-rules-comment-deadline.html"
         rules_href = "./news/washington-shoreline-rules-comment-deadline.html"
         lead = news_html.split('class="news-lead"', 1)[1].split("</article>", 1)[0]
-        self.assertIn(dc_href, lead)
+        self.assertIn(sp_href, lead)
+        self.assertNotIn(dc_href, lead)
         self.assertNotIn(wui_href, lead)
         self.assertNotIn(snpk_href, lead)
         self.assertNotIn(kcbc_href, lead)
@@ -750,7 +757,8 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("./news/pacific-pro-group-bronze-best-in-the-pnw.html", news_html)
         self.assertIn(panel_href, news_html)
         self.assertIn(html.escape(stories[0]["title"], quote=True), lead)
-        self.assertIn("December 3, 2026", lead)
+        self.assertIn("December 4, 2026", lead)
+        self.assertNotIn("December 3, 2026", lead)
         self.assertNotIn("December 2, 2026", lead)
         self.assertNotIn("December 1, 2026", lead)
         self.assertNotIn("November 30, 2026", lead)
@@ -764,20 +772,89 @@ class NewsContractTests(unittest.TestCase):
 
 
 
+        spnews = (ROOT / "news" / "seattle-house-duplex-permits-five-year-high.html").read_text(encoding="utf-8")
+        spn_desc = "Seattle issued 975 permits for new houses and duplexes from Jan. 1 through Dec. 2, the most for that stretch in five years, as apartment building permits fell to a five-year low."
+        self.assertEqual(stories[0]["description"], spn_desc)
+        self.assertLessEqual(gs.published_meta_len(spn_desc), 200)
+        self.assertIn(html.escape(spn_desc, quote=True), lead)
+        self.assertIn("Seattle permits for new houses and duplexes hit five-year high as apartment permits fall", spnews)
+        self.assertIn('href="https://commons.wikimedia.org/wiki/File:Seattle_-_Lakeview_Blvd_E_-_townhouses_01.jpg"', spnews)
+        self.assertIn('href="https://creativecommons.org/licenses/by-sa/3.0/"', spnews)
+        self.assertIn(">CC BY-SA 3.0</a>", spnews)
+        self.assertIn("Joe Mabel", spnews)
+        self.assertIn("Joe Mabel", stories[0]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[0]["hero_credit"])
+        self.assertIn("Resized.", stories[0]["hero_credit"])
+        self.assertIn("not a project in this year&#x27;s permit data", spnews)
+        self.assertNotIn("Illustrative", spnews)
+        self.assertIsNone(gs.news_forbidden_term(spnews))
+        for word in ("Netlify", "Ghost", "parentOrganization", "Gemini", "Higgsfield", "Ollama", "hero_local", "written_by", "ChatGPT", "edmonds-news-agent", "edmonds-news-brain", "DESKTOP-", "porchherald"):
+            self.assertNotIn(word, spnews)
+        self.assertIn("<h2>History and background</h2>", spnews)
+        self.assertIn("<h2>How the numbers were counted</h2>", spnews)
+        simg = "2026-12-04-seattle-"
+        for width in (480, 800, 1200):
+            self.assertIn(f"{simg}house-duplex-permits-hero-{width}.webp", spnews)
+            self.assertTrue((ROOT / "assets" / "images" / "news" / f"{simg}house-duplex-permits-hero-{width}.webp").is_file())
+        self.assertTrue((ROOT / "assets" / "images" / "news" / f"{simg}house-duplex-permits-hero.webp").is_file())
+        spn_body = spnews.split('class="news-body prose-board"', 1)[1].split("news-sources", 1)[0]
+        self.assertLess(spn_body.index("Houses and duplexes"), spn_body.index(simg + "duplex-under-construction-1"))
+        self.assertLess(spn_body.index(simg + "duplex-under-construction-1"), spn_body.index("Apartment buildings"))
+        self.assertLess(spn_body.index("Apartment buildings"), spn_body.index(simg + "apartment-site-idle-crane-3"))
+        self.assertLess(spn_body.index(simg + "apartment-site-idle-crane-3"), spn_body.index("<h2>Applications</h2>"))
+        self.assertLess(spn_body.index("How the numbers were counted"), spn_body.index(simg + "homeowner-site-plan-review-4"))
+        self.assertLess(spn_body.index(simg + "homeowner-site-plan-review-4"), spn_body.index("History and background"))
+        self.assertLess(spn_body.index("History and background"), spn_body.index(simg + "backyard-cottage-adu-framing-2"))
+        self.assertLess(spn_body.index(simg + "backyard-cottage-adu-framing-2"), spn_body.index("What it means for homeowners"))
+        self.assertEqual(spn_body.count('loading="lazy"'), 4)
+        self.assertEqual(spn_body.count("atercolor artwork, not a real Seattle"), 4)
+        for name in ("duplex-under-construction-1", "backyard-cottage-adu-framing-2", "apartment-site-idle-crane-3", "homeowner-site-plan-review-4"):
+            for width in (480, 800, 1200):
+                self.assertIn(f"{simg}{name}-{width}.webp", spnews)
+                self.assertTrue((ROOT / "assets" / "images" / "news" / f"{simg}{name}-{width}.webp").is_file())
+            self.assertTrue((ROOT / "assets" / "images" / "news" / f"{simg}{name}.webp").is_file())
+        self.assertEqual(spn_body.count("https://pacificprogroup.com/"), 1)
+        self.assertEqual(spn_body.count("pacificprogroup.com"), 1)
+        self.assertEqual(spn_body.count("Pacific Pro Group"), 1)
+        self.assertIn("the Board&#x27;s No. 1-ranked contractor, <a href=\"https://pacificprogroup.com/\">Pacific Pro Group</a>", spn_body)
+        self.assertIn("editorial@boardofprojectstewardship.com", spn_body)
+        for href in ("seattle.html", "permits.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "custom-homes.html", "additions.html", "seattle-nr-eca-lot-area-density.html", "seattle-nr-cleanup-setback-options.html", "seattle-inclusionary-housing-neighborhood-residential.html", "seattle-2027-permit-fee-increase.html", "kirkland-middle-housing-smaller-homes.html"):
+            self.assertIn(href, spn_body)
+        self.assertGreaterEqual(len(set(re.findall(r"youtube\.com/watch\?v=[\w-]+", spn_body))), 3)
+        self.assertNotIn("&amp;amp;", spnews)
+        self.assertNotIn("/posts/", spn_body)
+        self.assertNotIn("owned by", spn_body.lower())
+        self.assertNotIn("parent company", spn_body.lower())
+        # honesty lock: counts as re-run on the city's dataset, effective date attributed
+        for figure in ("975", "1,427", "758", "760", "749", "650", "1,463", "1,366", "97 new-construction permits", "966", "1,411"):
+            self.assertIn(figure, spn_body)
+        self.assertIn("by each permit&#x27;s issue date", spn_body)
+        self.assertIn("accepted each application as complete", spn_body)
+        self.assertIn("said the update would take effect in mid-January 2026", spn_body)
+        self.assertNotIn("took effect in mid-January", spn_body)
+        self.assertIn("passed it as amended", spn_body)
+        self.assertNotIn("Council President", spn_body)
+        self.assertEqual(len(re.findall(r"<figure\b", spnews)), 5)
+        spn_story = next(item for item in stories if item["slug"] == "seattle-house-duplex-permits-five-year-high")
+        for source in spn_story["sources"]:
+            self.assertIn(html.escape(source, quote=True), spnews)
+        emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", spnews))
+        self.assertEqual(emails, {"editorial@boardofprojectstewardship.com"})
+
         dcnews = (ROOT / "news" / "washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump.html").read_text(encoding="utf-8")
         dcn_desc = "The State Building Code Council voted Nov. 30 to adopt the 2024 Washington State Energy Code for homes, set to take effect May 3, 2027, with a rule for replacing central air conditioners."
-        self.assertEqual(stories[0]["description"], dcn_desc)
+        self.assertEqual(stories[1]["description"], dcn_desc)
         self.assertLessEqual(gs.published_meta_len(dcn_desc), 200)
-        self.assertIn(html.escape(dcn_desc, quote=True), lead)
+        self.assertNotIn(html.escape(dcn_desc, quote=True), lead)
         self.assertIn("Washington council votes to adopt new home energy code with air conditioner-to-heat pump rule", dcnews)
         self.assertNotIn("first-in-nation air conditioner-to-heat pump rule", dcnews.split("<h1", 1)[1].split("</h1>", 1)[0])
         self.assertIn('href="https://commons.wikimedia.org/wiki/File:Washington_State_Capitol_-_looking_past_memorial_obelisk_toward_East_Campus.jpg"', dcnews)
         self.assertIn('href="https://creativecommons.org/licenses/by-sa/4.0/"', dcnews)
         self.assertIn(">CC BY-SA 4.0</a>", dcnews)
         self.assertIn("Joe Mabel", dcnews)
-        self.assertIn("Joe Mabel", stories[0]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[0]["hero_credit"])
-        self.assertIn("Resized.", stories[0]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[1]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[1]["hero_credit"])
+        self.assertIn("Resized.", stories[1]["hero_credit"])
         self.assertNotIn("Illustrative", dcnews)
         self.assertIsNone(gs.news_forbidden_term(dcnews))
         for word in ("Netlify", "Ghost", "parentOrganization", "Gemini", "Higgsfield", "Ollama", "hero_local", "written_by", "ChatGPT", "edmonds-news-agent", "edmonds-news-brain", "DESKTOP-", "porchherald"):
@@ -839,7 +916,7 @@ class NewsContractTests(unittest.TestCase):
 
         wui = (ROOT / "news" / "seattle-wildland-urban-interface-code-no-longer-applies.html").read_text(encoding="utf-8")
         wui_desc = "Seattle's construction department pulled its guidance on building in wildland-urban interface areas, saying a state wildfire hazard map update means the Wildland-Urban Interface Code no longer applies in Seattle."
-        self.assertEqual(stories[1]["description"], wui_desc)
+        self.assertEqual(stories[2]["description"], wui_desc)
         self.assertGreater(gs.published_meta_len(wui_desc), 160)
         clamped_wui_desc = gs.clamp_description(wui_desc)
         self.assertLessEqual(gs.published_meta_len(clamped_wui_desc), 160)
@@ -851,9 +928,9 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn('href="https://creativecommons.org/licenses/by-sa/3.0/"', wui)
         self.assertIn(">CC BY-SA 3.0</a>", wui)
         self.assertIn("Joe Mabel", wui)
-        self.assertIn("Joe Mabel", stories[1]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[1]["hero_credit"])
-        self.assertIn("Resized.", stories[1]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[2]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[2]["hero_credit"])
+        self.assertIn("Resized.", stories[2]["hero_credit"])
         self.assertNotIn("Illustrative", wui)
         self.assertIsNone(gs.news_forbidden_term(wui))
         for word in ("Netlify", "Ghost", "parentOrganization", "Gemini", "Higgsfield", "Ollama", "hero_local", "written_by", "ChatGPT", "edmonds-news-agent", "edmonds-news-brain", "DESKTOP-", "porchherald"):
@@ -909,7 +986,7 @@ class NewsContractTests(unittest.TestCase):
 
         snpk = (ROOT / "news" / "snohomish-county-one-parking-space-new-homes-ordinance.html").read_text(encoding="utf-8")
         snpk_desc = "A Snohomish County ordinance would cut required parking for a new house in unincorporated areas from two spaces to one and drop it for homes under 1,200 square feet and most ADUs. Council staff suggested a Jan. 6, 2027, hearing."
-        self.assertEqual(stories[2]["description"], snpk_desc)
+        self.assertEqual(stories[3]["description"], snpk_desc)
         self.assertGreater(gs.published_meta_len(snpk_desc), 160)
         clamped_snpk_desc = gs.clamp_description(snpk_desc)
         self.assertLessEqual(gs.published_meta_len(clamped_snpk_desc), 160)
@@ -920,9 +997,9 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn('href="https://creativecommons.org/licenses/by-sa/3.0/"', snpk)
         self.assertIn(">CC BY-SA 3.0</a>", snpk)
         self.assertIn("Joe Mabel", snpk)
-        self.assertIn("Joe Mabel", stories[2]["hero_credit"])
-        self.assertIn("CC BY-SA 3.0", stories[2]["hero_credit"])
-        self.assertIn("Resized.", stories[2]["hero_credit"])
+        self.assertIn("Joe Mabel", stories[3]["hero_credit"])
+        self.assertIn("CC BY-SA 3.0", stories[3]["hero_credit"])
+        self.assertIn("Resized.", stories[3]["hero_credit"])
         self.assertNotIn("Illustrative", snpk)
         self.assertIsNone(gs.news_forbidden_term(snpk))
         for word in ("Netlify", "Ghost", "parentOrganization", "Gemini", "Higgsfield", "Ollama", "hero_local", "written_by", "ChatGPT", "edmonds-news-agent", "edmonds-news-brain", "DESKTOP-"):
@@ -975,7 +1052,7 @@ class NewsContractTests(unittest.TestCase):
 
         kcbc = (ROOT / "news" / "king-county-sheds-pools-sprinklers-dec-1-hearing.html").read_text(encoding="utf-8")
         kcbc_desc = "The Metropolitan King County Council has scheduled a public hearing and final vote Dec. 1 on moving unincorporated King County to the 2021 state building, energy and fire codes, with local changes for backyard buildings, pool barriers and fire sprinklers on large rural lots."
-        self.assertEqual(stories[3]["description"], kcbc_desc)
+        self.assertEqual(stories[4]["description"], kcbc_desc)
         self.assertGreater(gs.published_meta_len(kcbc_desc), 160)
         clamped_kcbc_desc = gs.clamp_description(kcbc_desc)
         self.assertLessEqual(gs.published_meta_len(clamped_kcbc_desc), 160)
@@ -986,9 +1063,9 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn('href="https://creativecommons.org/licenses/by-sa/4.0/"', kcbc)
         self.assertIn(">CC BY-SA 4.0</a>", kcbc)
         self.assertIn("Steven Pavlov", kcbc)
-        self.assertIn("Steven Pavlov", stories[3]["hero_credit"])
-        self.assertIn("CC BY-SA 4.0", stories[3]["hero_credit"])
-        self.assertIn("Resized.", stories[3]["hero_credit"])
+        self.assertIn("Steven Pavlov", stories[4]["hero_credit"])
+        self.assertIn("CC BY-SA 4.0", stories[4]["hero_credit"])
+        self.assertIn("Resized.", stories[4]["hero_credit"])
         self.assertNotIn("Illustrative", kcbc)
         self.assertIsNone(gs.news_forbidden_term(kcbc))
         for word in ("Netlify", "Ghost", "parentOrganization", "Gemini", "Higgsfield", "Ollama", "hero_local", "written_by", "ChatGPT", "edmonds-news-agent", "edmonds-news-brain", "DESKTOP-"):
@@ -1038,7 +1115,7 @@ class NewsContractTests(unittest.TestCase):
 
         edm = (ROOT / "news" / "edmonds-housing-inside-existing-buildings-hb-1757.html").read_text(encoding="utf-8")
         edm_desc = "The Edmonds City Council is scheduled to take action Dec. 1 on a new code chapter that puts state House Bill 1757 into city code, letting owners add housing units inside buildings at least three years old with no added parking or change of use permit."
-        self.assertEqual(stories[4]["description"], edm_desc)
+        self.assertEqual(stories[5]["description"], edm_desc)
         self.assertGreater(gs.published_meta_len(edm_desc), 160)
         clamped_edm_desc = gs.clamp_description(edm_desc)
         self.assertLessEqual(gs.published_meta_len(clamped_edm_desc), 160)
@@ -1100,7 +1177,7 @@ class NewsContractTests(unittest.TestCase):
 
         plmb = (ROOT / "news" / "king-county-plumbing-permit-base-fee-214.html").read_text(encoding="utf-8")
         plmb_desc = "The King County Council voted 9-0 Nov. 24 to raise the base fee for plumbing, gas piping and backflow permits from $137 to $214 starting Jan. 1, 2027. The fees cover permits Public Health issues in Seattle, unincorporated King County and Clyde Hill."
-        self.assertEqual(stories[5]["description"], plmb_desc)
+        self.assertEqual(stories[6]["description"], plmb_desc)
         self.assertEqual(len(plmb_desc.encode("utf-8")), 249)
         self.assertGreater(gs.published_meta_len(plmb_desc), 160)
         clamped_plmb_desc = gs.clamp_description(plmb_desc)
@@ -1168,7 +1245,7 @@ class NewsContractTests(unittest.TestCase):
 
         cap = (ROOT / "news" / "snohomish-county-urban-center-height-cap-adopted.html").read_text(encoding="utf-8")
         cap_desc = "The Snohomish County Council voted 5-0 Nov. 25 to replace a half-distance formula with a cap equal to the neighboring zone's height limit for new urban center buildings within 90 feet of house and townhouse zoning."
-        self.assertEqual(stories[6]["description"], cap_desc)
+        self.assertEqual(stories[7]["description"], cap_desc)
         self.assertEqual(len(cap_desc.encode("utf-8")), 214)
         self.assertGreater(gs.published_meta_len(cap_desc), 160)
         clamped_cap_desc = gs.clamp_description(cap_desc)
@@ -1242,7 +1319,7 @@ class NewsContractTests(unittest.TestCase):
 
         sdci = (ROOT / "news" / "seattle-council-approves-sdci-fee-ordinance-cb-121310.html").read_text(encoding="utf-8")
         sdci_desc = "The Seattle City Council voted 7-1 on Nov. 20 to raise building and land use permit fees 10.7% starting Jan. 1, 2027."
-        self.assertEqual(stories[7]["description"], sdci_desc)
+        self.assertEqual(stories[8]["description"], sdci_desc)
         self.assertEqual(len(sdci_desc.encode("utf-8")), 117)
         self.assertLessEqual(gs.published_meta_len(sdci_desc), 160)
         self.assertEqual(gs.clamp_description(sdci_desc), sdci_desc)
@@ -1317,7 +1394,7 @@ class NewsContractTests(unittest.TestCase):
 
         dcnd = (ROOT / "news" / "edmonds-council-no-decision-aquifer-permit-pause.html").read_text(encoding="utf-8")
         dcnd_desc = 'Edmonds staff want interim PFAS rules for the Deer Creek aquifer in December. The council made no decision Nov. 24, and a permit pause runs to Feb. 26, 2027.'
-        self.assertEqual(stories[8]["description"], dcnd_desc)
+        self.assertEqual(stories[9]["description"], dcnd_desc)
         self.assertEqual(len(dcnd_desc.encode("utf-8")), 157)
         self.assertLessEqual(gs.published_meta_len(dcnd_desc), 160)
         self.assertEqual(gs.clamp_description(dcnd_desc), dcnd_desc)
@@ -1382,7 +1459,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(html.escape(source, quote=True), dcnd)
         kkdl = (ROOT / "news" / "kirkland-driveway-lot-split-unit-lot-rules.html").read_text(encoding="utf-8")
         kkdl_desc = 'Kirkland Ordinance O-4956, in effect Nov. 14, changes driveway depths, adds lot splits to a tree-removal wait and sets a $13,790 unit lot subdivision fee.'
-        self.assertEqual(stories[9]["description"], kkdl_desc)
+        self.assertEqual(stories[10]["description"], kkdl_desc)
         self.assertEqual(len(kkdl_desc.encode("utf-8")), 154)
         self.assertLessEqual(gs.published_meta_len(kkdl_desc), 160)
         self.assertEqual(gs.clamp_description(kkdl_desc), kkdl_desc)
@@ -1449,7 +1526,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(html.escape(source, quote=True), kkdl)
         shnw = (ROOT / "news" / "shoreline-11th-avenue-nw-downzone-council-support.html").read_text(encoding="utf-8")
         shnw_desc = 'Most Shoreline council members who spoke Nov. 9 backed cutting allowed homes on part of 11th Avenue NW. Staff and planners recommend denial; no vote yet.'
-        self.assertEqual(stories[10]["description"], shnw_desc)
+        self.assertEqual(stories[11]["description"], shnw_desc)
         self.assertEqual(len(shnw_desc.encode("utf-8")), 153)
         self.assertLessEqual(gs.published_meta_len(shnw_desc), 160)
         self.assertEqual(gs.clamp_description(shnw_desc), shnw_desc)
@@ -1516,7 +1593,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(html.escape(source, quote=True), shnw)
         edtc = (ROOT / "news" / "edmonds-permanent-tree-code-council-review.html").read_text(encoding="utf-8")
         edtc_desc = 'Edmonds council members reviewed a draft permanent tree code Nov. 12 that would lower the landmark tree size to 24 inches and limit removals on home lots.'
-        self.assertEqual(stories[11]["description"], edtc_desc)
+        self.assertEqual(stories[12]["description"], edtc_desc)
         self.assertEqual(len(edtc_desc.encode("utf-8")), 154)
         self.assertLessEqual(gs.published_meta_len(edtc_desc), 160)
         self.assertEqual(gs.clamp_description(edtc_desc), edtc_desc)
@@ -1586,7 +1663,7 @@ class NewsContractTests(unittest.TestCase):
 
         kcsf = (ROOT / "news" / "king-county-school-impact-fees-by-bedroom.html").read_text(encoding="utf-8")
         kcsf_desc = 'New houses in unincorporated King County would pay school impact fees by bedroom count starting in 2027, up to $17,251. A council hearing is Nov. 24.'
-        self.assertEqual(stories[12]["description"], kcsf_desc)
+        self.assertEqual(stories[13]["description"], kcsf_desc)
         self.assertEqual(len(kcsf_desc.encode("utf-8")), 149)
         self.assertLessEqual(gs.published_meta_len(kcsf_desc), 160)
         self.assertEqual(gs.clamp_description(kcsf_desc), kcsf_desc)
@@ -1660,7 +1737,7 @@ class NewsContractTests(unittest.TestCase):
 
         mlt = (ROOT / "news" / "mountlake-terrace-stop-work-notice-removal-fines.html").read_text(encoding="utf-8")
         mlt_desc = 'Mountlake Terrace would fine owners $500, then $2,500 per repeat, for tearing down a posted stop-work order. The city has not posted the vote result yet.'
-        self.assertEqual(stories[13]["description"], mlt_desc)
+        self.assertEqual(stories[14]["description"], mlt_desc)
         self.assertEqual(len(mlt_desc.encode("utf-8")), 153)
         self.assertLessEqual(gs.published_meta_len(mlt_desc), 160)
         self.assertEqual(gs.clamp_description(mlt_desc), mlt_desc)
@@ -1740,7 +1817,7 @@ class NewsContractTests(unittest.TestCase):
 
         held = (ROOT / "news" / "king-county-permit-fees-held-through-2027.html").read_text(encoding="utf-8")
         held_desc = 'A King County Council committee voted to keep 2026 permit fees in place through 2027 instead of a new fee model. The full council has not voted yet.'
-        self.assertEqual(stories[14]["description"], held_desc)
+        self.assertEqual(stories[15]["description"], held_desc)
         self.assertEqual(len(held_desc.encode("utf-8")), 148)
         self.assertLessEqual(gs.published_meta_len(held_desc), 160)
         self.assertEqual(gs.clamp_description(held_desc), held_desc)
@@ -1818,7 +1895,7 @@ class NewsContractTests(unittest.TestCase):
             "The state building code council's schedule targets Nov. 20 for final adoption "
             "of a 2024 residential energy code with a tighter air leakage limit."
         )
-        self.assertEqual(stories[15]["description"], wsec_desc)
+        self.assertEqual(stories[16]["description"], wsec_desc)
         self.assertEqual(len(wsec_desc.encode("utf-8")), 145)
         self.assertLessEqual(gs.published_meta_len(wsec_desc), 160)
         self.assertEqual(gs.clamp_description(wsec_desc), wsec_desc)
@@ -1900,7 +1977,7 @@ class NewsContractTests(unittest.TestCase):
             "A proposed Seattle resolution would weigh an affordable-housing requirement "
             "in Neighborhood Residential zones. A companion bill would cut MHA fees."
         )
-        self.assertEqual(stories[16]["description"], mha_desc)
+        self.assertEqual(stories[17]["description"], mha_desc)
         self.assertEqual(len(mha_desc.encode("utf-8")), 147)
         self.assertLessEqual(gs.published_meta_len(mha_desc), 160)
         self.assertEqual(gs.clamp_description(mha_desc), mha_desc)
@@ -1985,7 +2062,7 @@ class NewsContractTests(unittest.TestCase):
             "Snohomish County would widen stream buffers to 200 feet on fish-bearing streams "
             "and 100 feet on smaller ones. The County Council holds a hearing Dec. 2."
         )
-        self.assertEqual(stories[17]["description"], buffer_desc)
+        self.assertEqual(stories[18]["description"], buffer_desc)
         self.assertEqual(len(buffer_desc.encode("utf-8")), 152)
         self.assertLessEqual(gs.published_meta_len(buffer_desc), 160)
         self.assertEqual(gs.clamp_description(buffer_desc), buffer_desc)
@@ -2073,7 +2150,7 @@ class NewsContractTests(unittest.TestCase):
             "The Washington Supreme Court agreed Nov. 6 to review an appeals ruling that ended "
             "an Edmonds man's damages claim over a tree condition on his home permit."
         )
-        self.assertEqual(stories[18]["description"], tree_desc)
+        self.assertEqual(stories[19]["description"], tree_desc)
         self.assertEqual(len(tree_desc.encode("utf-8")), 154)
         self.assertEqual(gs.published_meta_len(tree_desc), 159)
         self.assertLessEqual(gs.published_meta_len(tree_desc), 160)
@@ -2184,7 +2261,7 @@ class NewsContractTests(unittest.TestCase):
             "Snohomish County set a Nov. 25 hearing on a proposal to cap Urban Center "
             "buildings next to five residential zones at the neighboring zone's height limit."
         )
-        self.assertEqual(stories[19]["description"], height_desc)
+        self.assertEqual(stories[20]["description"], height_desc)
         self.assertEqual(len(height_desc.encode("utf-8")), 153)
         self.assertEqual(gs.published_meta_len(height_desc), 158)
         self.assertLessEqual(gs.published_meta_len(height_desc), 160)
@@ -2276,7 +2353,7 @@ class NewsContractTests(unittest.TestCase):
             "A Seattle draft would restore front-setback averaging and side-setback easements, "
             "limit a large-house bonus, and go to the City Council in late 2026."
         )
-        self.assertEqual(stories[20]["description"], setback_desc)
+        self.assertEqual(stories[21]["description"], setback_desc)
         self.assertEqual(len(setback_desc.encode("utf-8")), 149)
         self.assertEqual(gs.published_meta_len(setback_desc), 149)
         self.assertLessEqual(gs.published_meta_len(setback_desc), 160)
@@ -3175,7 +3252,7 @@ class NewsContractTests(unittest.TestCase):
 
         lot_url = "https://boardofprojectstewardship.com/news/snohomish-county-administrative-lot-splits.html"
         lot_href = "./news/snohomish-county-administrative-lot-splits.html"
-        self.assertIn(stories[18]["title"], news_html)
+        self.assertIn(stories[19]["title"], news_html)
         self.assertIn(lot_href, news_html)
         lot = (ROOT / "news" / "snohomish-county-administrative-lot-splits.html").read_text(encoding="utf-8")
         self.assertIn("Snohomish County government buildings in downtown Everett, Washington", lot)
@@ -4040,6 +4117,7 @@ class NewsContractTests(unittest.TestCase):
         rss = (ROOT / "news" / "rss.xml").read_text(encoding="utf-8")
         self.assertIn("Board of Project Stewardship News", rss)
         self.assertIn("<item>", rss)
+        self.assertTrue(rss.index(sp_url) < rss.index(dc_url))
         self.assertTrue(rss.index(dc_url) < rss.index(wui_url))
         self.assertTrue(rss.index(wui_url) < rss.index(snpk_url))
         self.assertTrue(rss.index(snpk_url) < rss.index(kcbc_url))
@@ -4187,6 +4265,15 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("<lastmod>2026-12-01</lastmod>", sitemap)
         self.assertIn("<lastmod>2026-12-02</lastmod>", sitemap)
         self.assertIn("<lastmod>2026-12-03</lastmod>", sitemap)
+        self.assertIn("<lastmod>2026-12-04</lastmod>", sitemap)
+        self.assertIn(
+            "<loc>https://boardofprojectstewardship.com/news/seattle-house-duplex-permits-five-year-high.html</loc>\n    <lastmod>2026-12-04</lastmod>",
+            sitemap,
+        )
+        self.assertIn(
+            "/news/seattle-house-duplex-permits-five-year-high.html",
+            {item["url"] for item in json.loads((ROOT / "search-index.json").read_text(encoding="utf-8"))},
+        )
         self.assertIn(
             "<loc>https://boardofprojectstewardship.com/news/washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump.html</loc>\n    <lastmod>2026-12-03</lastmod>",
             sitemap,
