@@ -1,0 +1,98 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-04-auburn-roof-1.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-1.webp",
+      "alt": "Auburn, WA roof replacement in progress: a two-story house with half the roof stripped to bare wood sheathing and fresh underlayment, the other half finished in new charcoal architectural shingles, a debris dumpster on the wet driveway and tall evergreen trees under a gray sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "03baac9884d8042f440761a0a0bb2e5b",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-04-auburn-roof-2.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-2.webp",
+      "alt": "Auburn, WA roof replacement tear-off check: a roofer's gloved hands, face not visible, pressing a flat bar against a dark, water-stained, delaminating section of plywood roof sheathing next to sound boards after the old shingles were removed \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "d88a0496839152f633067be297e0067b",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-04-auburn-roof-3.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-3.webp",
+      "alt": "Auburn, WA roof replacement underlayment: a roof eave with new metal drip edge, gray synthetic underlayment lapped in neat horizontal courses with rows of fastener caps, and a strip of self-adhered membrane at the eave under an overcast sky \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "a71fbfcf6d9b0ebabf368c6da0bed95a",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-04-auburn-roof-4.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-4.webp",
+      "alt": "Auburn, WA roof replacement flashing: new step flashing and counter flashing where a sloped asphalt shingle roof meets a brick chimney, fresh shingles tucked neatly, light rain droplets on the metal, soft gray daylight \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "b5f343e3332d89c30e4e78fd1dd27403",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-04-auburn-roof-5.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-5.webp",
+      "alt": "Auburn, WA roof replacement ventilation: a low-angle view along a newly shingled ridge with a continuous ridge vent and a row of soffit vents under the eave below, evergreen trees blurred behind under an overcast sky \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "15af4a59edc2778f28f37e1b33bae9d8",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-04-auburn-roof-6.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-6.webp",
+      "alt": "Auburn, WA roof replacement installation: a roofer seen from behind, face not visible, wearing a safety harness tied to a roof anchor while nailing a course of charcoal architectural shingles, chalk lines on the underlayment, misty evergreen hills in the distance \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "c4534e17de36b9e48f9a1c8287066792",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-04-auburn-roof-7.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-7.webp",
+      "alt": "Auburn, WA roof replacement materials: a bundle of architectural shingles in plain wrap, a roll of synthetic underlayment, a roll of self-adhered membrane, pieces of metal drip edge and step flashing and a box of roofing nails on a tarp on a driveway, no labels, logos or readable text \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "181588eb4ef27b07aea956bc5750117c",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-04-auburn-roof-8.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-8.webp",
+      "alt": "Auburn, WA roof replacement walkthrough: a homeowner seen from behind, face not visible, standing on a wet front lawn looking up at a freshly finished asphalt shingle roof with new gutters on a one-story ranch house, soft overcast light \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "463ea4065f0f47d60850045c22beba9f",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-04-auburn-roof-9.webp",
+      "repo_path": "assets/images/posts/2026-12-04-auburn-roof-9.webp",
+      "alt": "Auburn, WA roof replacement complete at dusk: a two-story house with a new charcoal shingle roof, warm light glowing in the windows, a wet driveway reflecting the light and tall evergreen trees against a deep blue evening sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "f5f41233e00aa6020238dd1e95c4ecac",
+      "source": "Newly generated image (built-in image generator, 2026-12-04), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "8qL1CeS06WA",
+      "url": "https://www.youtube.com/watch?v=8qL1CeS06WA",
+      "title": "Roof Replacement Process Step-by-step",
+      "oembed_status": 200
+    },
+    {
+      "id": "0zM7J_acoWs",
+      "url": "https://www.youtube.com/watch?v=0zM7J_acoWs",
+      "title": "How to Install Step Flashing (Prevent Roof Leaks!)",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

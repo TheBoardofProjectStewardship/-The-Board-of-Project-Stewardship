@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-04-roof-replacement-auburn-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-04T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Roof Replacement Auburn WA \u2014 Reroof Permits, Tear-Off Checks, Asbestos Surveys, Fall Protection and Hiring",
+    "date": "2026-12-04",
+    "slug": "roof-replacement-auburn-wa",
+    "description": "An Auburn roof replacement guide: why reroofing is on the City's permit list, what to check at tear-off, asbestos survey rules for roofing materials, state fall-protection rules for roofers, ventilation and flashing questions, and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-04 (built 2026-12-04 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:40 AM PT: no 2026-12-04 entries (newest openclaw-seo-2026-12-03, last write Dec 3 09:41); no board post packet used. Topic: roof replacement in Auburn WA (King County). Sources read 2026-12-04: Auburn Community Development FAQ (reroofing on may-need-permit list; permits before work; emergency leak repairs ok if permit applied/obtained before covering; ~2-3 week review; owner-builder per RCW 18.27.090; MBP inspections up to 6:00 AM, next business day), Auburn Permits/Licenses/Inspections (MyBuildingPermit electronic submittal; some Auburn addresses under King County/Kent/Federal Way), Auburn inspection types (exterior sheathing inspection before covering roof sheathing; final), MyBuildingPermit, chapter 51-51 WAC, WAC 51-51-0903 (overflow drains), SBCC, RCW 18.27.090, PSCAA homeowner + contractor renovation pages and AHERA roofing notice (survey before renovation incl. re-roofing; suspect roofing materials), WAC 296-880 / -20005 / -30005 (fall protection), L&I hiring a contractor, L&I Verify. Auburn place token already in generate_site.py; no generator change; auburn.html unchanged. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A). No dollar figures; no prices. No email addresses in body. Producer role fields kept per intake contract."
+}
