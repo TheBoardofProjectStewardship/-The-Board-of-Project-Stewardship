@@ -1,5 +1,7 @@
 # Agent intake contract
 
+> **Editorial scope (Dec 4, 2026):** draft, sources and news packets must be about Seattle (any neighborhood) or the Edmonds area (Edmonds, Esperance, Woodway, Lynnwood, Mountlake Terrace, Brier, Shoreline, Lake Forest Park, Kenmore, Mukilteo, Bothell, Mill Creek). County/state items only when framed for those homeowners. Check with `python3 tools/editorial_scope.py check "<title>"`; list in `data/editorial-scope.json`.
+
 Ops document for the Board of Project Stewardship repository. This is not a public page. The canonical public site is **https://boardofprojectstewardship.com/** (GitHub Pages). Ghost stays off. Netlify is retired. Do not edit or deploy `pacificprogroup.com`.
 
 This repository change does not publish a post, merge to `main`, or deploy.

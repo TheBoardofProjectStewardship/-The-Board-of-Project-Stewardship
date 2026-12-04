@@ -2,6 +2,8 @@
 
 Independent Board site for local construction integrity across the **Pacific Northwest** — **King County**, **Snohomish County**, and **Seattle** — with editorial directories for **home additions**, **custom homes**, **Edmonds custom homes (Top 30)**, **kitchen**, **bathroom**, **commercial**, **spec homes**, and **trade** contractors. Edmonds remains a city hub, not the Board’s sole geography. Homepage is About / standards; rankings live on dedicated directory pages.
 
+**Editorial scope from Dec 4, 2026:** new blog posts and news stories cover Seattle and all its neighborhoods plus the area around Edmonds (Edmonds, Esperance, Woodway, Lynnwood, Mountlake Terrace, Brier, Shoreline, Lake Forest Park, Kenmore, Mukilteo, Bothell, Mill Creek). See `POSTING.md` → Geography, `data/editorial-scope.json` and `tools/editorial_scope.py`. Existing pages for other cities stay live.
+
 ## Live site
 
 **https://boardofprojectstewardship.com/**

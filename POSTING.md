@@ -4,7 +4,9 @@ This document is for the company publishing agent that commits one SEO post per 
 
 ## Geography
 
-Public Board framing leads with the **Pacific Northwest**, then **King County**, **Snohomish County**, and **Seattle**. Edmonds stays a city hub and a valid subject for city-specific posts — do not treat Edmonds as the Board’s sole headquarters or the only service area. Do not rename existing Edmonds post slugs.
+**Editorial scope (Alex, Dec 4 2026): every new blog post and news story covers Seattle and its neighborhoods (Ballard, Magnolia, Queen Anne, Capitol Hill, Fremont, Wallingford, West Seattle, Beacon Hill, Rainier Valley, Green Lake, Ravenna, Laurelhurst, Northgate, Lake City, Greenwood, Phinney Ridge, Columbia City, Madison Park, Montlake and the rest) or the area around Edmonds (Edmonds, Esperance, Woodway, Lynnwood, Mountlake Terrace, Brier, Shoreline, Lake Forest Park, Kenmore, Mukilteo, Bothell, Mill Creek).** King County, Snohomish County and Washington State stories qualify only when they are framed for Seattle or Edmonds-area homeowners and name the in-scope places they affect. Do not pick new topics centered on other cities (Auburn, Kent, Renton, Bellevue, Kirkland, Redmond, Everett, Marysville and so on). Existing pages for those cities stay live and keep their links; this governs future topic selection only. Machine-readable list: `data/editorial-scope.json`; check a topic with `python3 tools/editorial_scope.py check "<title or slug>"`.
+
+Older framing note (still true for site-wide pages): Public Board framing leads with the **Pacific Northwest**, then **King County**, **Snohomish County**, and **Seattle**. Edmonds stays a city hub and a valid subject for city-specific posts — do not treat Edmonds as the Board’s sole headquarters or the only service area. Do not rename existing Edmonds post slugs.
 
 ## Controlled intake (required before a new post)
 
