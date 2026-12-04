@@ -1,0 +1,44 @@
+{
+  "version": "2026-12-04",
+  "effective": "2026-12-04",
+  "set_by": "Alex, Dec 4 2026: focus articles and news on Seattle and all its neighborhoods plus the area around Edmonds",
+  "rule": "Every NEW Board blog post and news story must be about Seattle (any neighborhood) or the Edmonds area. County or state topics (King County, Snohomish County PDS, Washington codes) are allowed only when the story is framed for Seattle or Edmonds-area homeowners and names the in-scope places it affects. Do not pick new topics centered on other cities. Existing pages stay live and keep their links; this only governs future topic selection.",
+  "unchanged": "Residential construction topics only; honesty lock; Pacific Pro Group framed as the Board's No. 1-ranked contractor linking https://pacificprogroup.com/ (never the owner); all other standing rules.",
+  "priority": ["seattle-neighborhoods", "edmonds-area"],
+  "seattle": {
+    "city": "Seattle",
+    "agency": "Seattle SDCI",
+    "board_pages": ["seattle", "ballard", "greenwood", "magnolia", "phinney-ridge", "queen-anne"],
+    "neighborhoods": [
+      "Ballard", "Fremont", "Wallingford", "Green Lake", "Greenwood", "Phinney Ridge", "Crown Hill",
+      "Loyal Heights", "Sunset Hill", "Whittier Heights", "Blue Ridge", "North Beach", "Broadview",
+      "Bitter Lake", "Haller Lake", "Northgate", "Maple Leaf", "Lake City", "Cedar Park", "Meadowbrook",
+      "Wedgwood", "View Ridge", "Bryant", "Ravenna", "Roosevelt", "University District", "Laurelhurst",
+      "Windermere", "Sand Point", "Magnolia", "Interbay", "Queen Anne", "Westlake", "Eastlake",
+      "South Lake Union", "Capitol Hill", "Montlake", "Madison Park", "Madison Valley", "Denny-Blaine",
+      "Madrona", "Leschi", "Central District", "First Hill", "Squire Park", "Mount Baker", "North Rainier",
+      "Beacon Hill", "Columbia City", "Hillman City", "Seward Park", "Rainier Beach", "Rainier Valley",
+      "Georgetown", "South Park", "West Seattle", "Alki", "Admiral", "Fauntleroy", "Gatewood",
+      "Arbor Heights", "Morgan Junction", "West Seattle Junction", "High Point", "Delridge", "Highland Park",
+      "Pinehurst", "Olympic Hills", "Victory Heights", "Licton Springs", "Matthews Beach", "Hawthorne Hills"
+    ]
+  },
+  "edmonds_area": {
+    "places": ["Edmonds", "Esperance", "Woodway", "Lynnwood", "Mountlake Terrace", "Brier", "Shoreline",
+               "Lake Forest Park", "Kenmore", "Mukilteo", "Bothell", "Mill Creek"],
+    "edmonds_neighborhoods": ["Downtown Edmonds (the Bowl)", "Five Corners", "Westgate", "Perrinville",
+                              "Seaview", "Meadowdale", "Firdale", "Lake Ballinger", "Highway 99 corridor"],
+    "nearby_neighborhoods": ["Richmond Beach", "Innis Arden", "Richmond Highlands", "Echo Lake", "Ridgecrest",
+                             "North City", "Martha Lake", "Alderwood", "Harbour Pointe", "Canyon Park"],
+    "agencies": ["City of Edmonds", "City of Lynnwood", "City of Mountlake Terrace", "City of Shoreline",
+                 "City of Lake Forest Park", "City of Kenmore", "City of Mukilteo", "City of Bothell",
+                 "City of Mill Creek", "Town of Woodway", "City of Brier", "Snohomish County PDS (Esperance and unincorporated south county)"],
+    "board_pages": ["edmonds", "edmonds-custom-homes", "woodway", "lynnwood", "mountlake-terrace", "brier",
+                    "shoreline", "lake-forest-park", "kenmore", "mukilteo", "bothell", "mill-creek"]
+  },
+  "out_of_scope_examples": ["Auburn", "Kent", "Renton", "Federal Way", "Burien", "Tukwila", "SeaTac", "Des Moines",
+    "Covington", "Maple Valley", "Enumclaw", "Black Diamond", "Bellevue", "Kirkland", "Redmond", "Sammamish",
+    "Issaquah", "Mercer Island", "Medina", "Woodinville", "Snoqualmie", "North Bend", "Duvall", "Carnation",
+    "Everett", "Marysville", "Lake Stevens", "Monroe", "Arlington", "Stanwood", "Snohomish (city)",
+    "Granite Falls", "Sultan", "Gold Bar", "Vashon"]
+}
