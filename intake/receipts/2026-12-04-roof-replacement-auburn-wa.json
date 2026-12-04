@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-04-roof-replacement-auburn-wa",
+  "idempotency_key": "sha256:db5d424305ed74b793cf4ba3aaacf09b2c347ce83f1cf55dfcbb98fd59ea8778",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-04T11:48:59Z",
+  "outputs": [
+    "assets/images/posts/2026-12-04-auburn-roof-1.webp",
+    "assets/images/posts/2026-12-04-auburn-roof-2.webp",
+    "assets/images/posts/2026-12-04-auburn-roof-3.webp",
+    "assets/images/posts/2026-12-04-auburn-roof-4.webp",
+    "assets/images/posts/2026-12-04-auburn-roof-5.webp",
+    "assets/images/posts/2026-12-04-auburn-roof-6.webp",
+    "assets/images/posts/2026-12-04-auburn-roof-7.webp",
+    "assets/images/posts/2026-12-04-auburn-roof-8.webp",
+    "assets/images/posts/2026-12-04-auburn-roof-9.webp",
+    "posts/2026-12-04-roof-replacement-auburn-wa.md",
+    "posts/2026-12-04-roof-replacement-auburn-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 122
+}

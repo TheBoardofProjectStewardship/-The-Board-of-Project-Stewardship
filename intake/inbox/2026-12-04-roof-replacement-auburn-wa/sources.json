@@ -1,0 +1,211 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Auburn",
+    "service": "Roof replacement: City reroof permit and timing, jurisdiction check, inspections, owner-builder rule, state code scope, tear-off and sheathing repair, asbestos survey, flashing, ventilation, fall protection, materials, hiring",
+    "slug": "roof-replacement-auburn-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.090",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.090",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "RCW 18.27.090 registration exemptions"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=296-880",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=296-880",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Chapter 296-880 WAC"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=296-880-20005",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=296-880-20005",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "WAC 296-880-20005 steep roof fall protection"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=296-880-30005",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=296-880-30005",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "WAC 296-880-30005 low-pitch roofing fall protection"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Chapter 51-51 WAC"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0903",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0903",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "WAC 51-51-0903 overflow drains"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "State hiring guidance"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://pscleanair.gov/192/Homeowner-Renovation",
+      "title": "https://pscleanair.gov/192/Homeowner-Renovation",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "PSCAA homeowner renovation (asbestos survey)"
+    },
+    {
+      "url": "https://pscleanair.gov/DocumentCenter/View/382/AHERA-Roofing-Requirements-PDF",
+      "title": "https://pscleanair.gov/DocumentCenter/View/382/AHERA-Roofing-Requirements-PDF",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "PSCAA roofing asbestos notice"
+    },
+    {
+      "url": "https://sbcc.wa.gov/",
+      "title": "https://sbcc.wa.gov/",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "State Building Code Council"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://www.auburnwa.gov/city_hall/community_development/f_a_q",
+      "title": "https://www.auburnwa.gov/city_hall/community_development/f_a_q",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Auburn Community Development FAQ (reroofing permit, timing, owner-builder, inspections)"
+    },
+    {
+      "url": "https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections",
+      "title": "https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Auburn permits page (MyBuildingPermit; jurisdiction map)"
+    },
+    {
+      "url": "https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections/inspection_types",
+      "title": "https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections/inspection_types",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Auburn inspection types (exterior sheathing, final)"
+    },
+    {
+      "url": "https://www.lomanco.com/",
+      "title": "https://www.lomanco.com/",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.mybuildingpermit.com/",
+      "title": "https://www.mybuildingpermit.com/",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "MyBuildingPermit portal"
+    },
+    {
+      "url": "https://www.owenscorning.com/en-us/roofing",
+      "title": "https://www.owenscorning.com/en-us/roofing",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.pac-clad.com/",
+      "title": "https://www.pac-clad.com/",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Material maker"
+    },
+    {
+      "url": "https://www.pscleanair.gov/189/Contractor-Renovation",
+      "title": "https://www.pscleanair.gov/189/Contractor-Renovation",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "PSCAA contractor renovation"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0zM7J_acoWs",
+      "title": "https://www.youtube.com/watch?v=0zM7J_acoWs",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Construction process video"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8qL1CeS06WA",
+      "title": "https://www.youtube.com/watch?v=8qL1CeS06WA",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Construction process video"
+    },
+    {
+      "url": "https://youtu.be/3f8J0J_AxsQ",
+      "title": "https://youtu.be/3f8J0J_AxsQ",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/SAcc8lZf_wE",
+      "title": "https://youtu.be/SAcc8lZf_wE",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/VrzuU8ksw2A",
+      "title": "https://youtu.be/VrzuU8ksw2A",
+      "retrieved": "2026-12-04",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-9-roof-assemblies",
+      "reason": "JS bot challenge to box curl 2026-12-04; model-code roof specifics not cited"
+    },
+    {
+      "url": "https://pscleanair.gov/158/Asbestos",
+      "reason": "404 2026-12-04; homeowner/contractor renovation pages used"
+    },
+    {
+      "url": "https://gcpat.com/",
+      "reason": "403 to box curl 2026-12-04; not used"
+    },
+    {
+      "url": "https://polyglass.us/",
+      "reason": "403 to box curl 2026-12-04; not used"
+    }
+  ],
+  "notes": "Box curl 2026-12-04 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
