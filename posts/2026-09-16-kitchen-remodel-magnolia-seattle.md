@@ -20,6 +20,8 @@ A Magnolia kitchen remodel sits at the intersection of view-oriented living, old
 
 Homes near Magnolia Village, Briarcliff, and the bluff streets frequently have compact original kitchens with limited circuits and weak range ventilation. Remodels that open to the dining room or deck must address load paths, header design, and how cooking moisture will leave the house. Material deliveries on narrow or steep streets benefit from contractors who already stage North Seattle projects.
 
+![Older craftsman house on a sloped, tree-lined street in Magnolia, Seattle, ahead of a kitchen remodel](../assets/images/posts/2026-09-16-magnolia-kitchen-street-5.webp "Hillside streets and curb parking in Magnolia shape how a kitchen remodel crew stages cabinets and counters.")
+
 ## Climate and permitting
 
 Cooking plus PNW humidity means range hoods that actually exhaust outdoors outperform recirculating units for long-term finish health. Electrical panels in mid-century [Magnolia](../magnolia.html) homes may need capacity checks before induction ranges or extra circuits. Seattle generally requires electrical and plumbing permits for kitchen rewires and sink/dishwasher moves; structural openings need building review. Ask who submits, who attends inspections, and how temporary kitchen use is handled.
@@ -48,6 +50,8 @@ Manufacturer product pages for openings and coatings when you compare Magnolia k
 
 Our [kitchen remodel rankings](../kitchen.html) list firms serving Magnolia and greater King County. **Pacific Pro Group** ranks Board #1 for kitchen remodels in this editorial set — visit [pacificprogroup.com](https://pacificprogroup.com/) (license PACIFPG765OF). Re-verify any company at [L&I Verify](https://secure.lni.wa.gov/verify/). Cross-check bathroom coordination on [bathrooms.html](../bathrooms.html) if you are doing both rooms.
 
+![White oak cabinet door, quartz chips, backsplash tile and brass pulls staged for a kitchen remodel in Magnolia, Seattle](../assets/images/posts/2026-09-16-magnolia-kitchen-samples-7.webp "Cabinet, counter, tile and hardware samples compared side by side before a Magnolia kitchen order is placed.")
+
 ## FAQ
 
 **Can I stay in the house during a Magnolia kitchen remodel?**  
@@ -59,11 +63,15 @@ No. Walls may be load-bearing or hide plumbing stacks. Budget engineering and po
 **How do I avoid allowance surprises?**  
 Request a detailed allowance schedule for cabinets, counters, appliances, and tile — and clarify what happens if you exceed them.
 
+![Under-cabinet LED lighting over a tiled backsplash and quartz counter in a remodeled Magnolia, Seattle kitchen](../assets/images/posts/2026-09-16-magnolia-kitchen-lighting-9.webp "Under-cabinet task lighting keeps a Magnolia kitchen counter usable through short, gray winter afternoons.")
+
 ## View kitchens and glare control
 
 Magnolia view orientations can wash out counters and create hot/cold glass discomfort. Pair big openings with shades, appropriate glazing, and artificial lighting designed for evening use when blinds close. Cabinet finishes near sun-exposed glass may fade — discuss material stability.
 
 If outdoor cooking is part of the lifestyle, plan pass-throughs and landing space so the indoor kitchen does not become a chaotic staging table every summer evening.
+
+![Remodeled Magnolia, Seattle kitchen with a Puget Sound view window and light-filtering shades lowered for glare](../assets/images/posts/2026-09-16-magnolia-kitchen-view-8.webp "Light-filtering shades soften low-angle glare off the water in a Magnolia view kitchen.")
 
 ## Putting it together for homeowners
 
@@ -76,6 +84,8 @@ Use the Board directories as a starting shortlist — especially [kitchen](../ki
 Finally, keep a simple owner file: proposals, allowance logs, permit numbers, inspection results, product cut sheets, and dated photos of hidden assemblies. That file protects you during construction and years later when a valve needs service or a future buyer asks what was done. More local guidance continues on the [blog](../blog.html).
 
 **Related on the Board:** [Kitchen Remodel Greenwood Seattle](2026-08-14-kitchen-remodel-greenwood-seattle.html) and [kitchen cost factors](../kitchen-cost-factors.html).
+
+![Open stud walls with new electrical boxes and sink plumbing stub-outs during a kitchen remodel rough-in in Magnolia, Seattle](../assets/images/posts/2026-09-16-magnolia-kitchen-roughin-6.webp "Rough-in is the stage Seattle inspectors see before walls close, so freeze appliance and sink locations first.")
 
 ## Watch on the Board's YouTube
 
