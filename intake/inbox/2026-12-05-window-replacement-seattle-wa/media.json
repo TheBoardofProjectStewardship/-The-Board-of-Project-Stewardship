@@ -1,0 +1,98 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-05-seattle-window-1.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-1.webp",
+      "alt": "Seattle, WA window replacement in progress: a two-story tan-sided house with brick base, one upstairs window opening outlined in red while the other windows are new white vinyl units, wet driveway and tall evergreen trees under a gray sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "82bfc4b0045d1025074ae8774539bfcd",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-05-seattle-window-2.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-2.webp",
+      "alt": "Seattle, WA window replacement problem: an old single-pane window with fogged glass, peeling paint and weathered wood trim and sill set in lap siding, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "6a64a1a906449ef9cab53e4ecbcea46d",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-05-seattle-window-3.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-3.webp",
+      "alt": "Seattle, WA window replacement flashing: a rough window opening framed in wood with dark self-adhered flashing membrane lining the sill and jambs before the new window goes in, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e925416071afea8f5e35ed2ee066ae57",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-05-seattle-window-4.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-4.webp",
+      "alt": "Seattle, WA window replacement installation: a gloved installer, face not visible, setting a new white vinyl window into a flashed opening on shims with a level resting on the sill, no people shown in full \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "b039e9a51d58e88943dab889c41baba8",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-05-seattle-window-5.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-5.webp",
+      "alt": "Seattle, WA window replacement head flashing detail: a metal drip cap above a new white window frame, gray house wrap lapped over the flashing and beige lap siding around it, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "c2482a41067e7adbb3f54d168813fb8c",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-05-seattle-window-6.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-6.webp",
+      "alt": "Seattle, WA window replacement result: a bright living room with large new low-e windows with white frames looking out onto tall evergreen trees, a sofa, a coffee table and a plant, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "4bd30bac6e79c2da513dd9e99459a269",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-05-seattle-window-7.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-7.webp",
+      "alt": "Seattle, WA window replacement egress topic: a bedroom with a large casement window cranked open onto a view of evergreen trees and a lawn, a bed in the corner, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "28ecad6f3a50864271e6ea986ce704b9",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-05-seattle-window-8.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-8.webp",
+      "alt": "Seattle, WA window replacement materials: a roll of black flashing tape, a tube of sealant, a can of low-expansion foam, a box of screws, plastic shims, a yellow level and a utility knife laid out on a gray tarp, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "2d3e2abb489734638401f64e0b397230",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-05-seattle-window-9.webp",
+      "repo_path": "assets/images/posts/2026-12-05-seattle-window-9.webp",
+      "alt": "Seattle, WA window replacement complete at dusk: a two-story house with new windows glowing warmly, tall evergreen trees and a green lawn under a deep blue evening sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "9e593cb767fa665cae403ce0da16b23c",
+      "source": "Newly generated image (built-in image generator, 2026-12-05), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "CHoQMpDSUnc",
+      "url": "https://www.youtube.com/watch?v=CHoQMpDSUnc",
+      "title": "Atrium Windows 101 Vinyl Window Installation for New Construction (Nail Fin)",
+      "oembed_status": 200
+    },
+    {
+      "id": "VPAO5Bv5DOg",
+      "url": "https://www.youtube.com/watch?v=VPAO5Bv5DOg",
+      "title": "Marvin Wood Clad Window Installation - Part 1",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

@@ -1,0 +1,246 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Seattle",
+    "service": "Window replacement: SDCI permit rules, Chapter 44 replacement window rules, energy code U-factor, safety glazing, fall protection, egress, landmark review, lead-safe rules, flashing, materials, hiring",
+    "slug": "window-replacement-seattle-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=70A.420.100",
+      "title": "https://app.leg.wa.gov/rcw/default.aspx?cite=70A.420.100",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "RCW 70A.420.100 state RRP program"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Chapter 51-11R WAC"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40213",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40213",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Table R402.1.3 fenestration U-factor"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40230",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40230",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Section R402.3 fenestration"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-50300",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-50300",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "WAC 51-11R-50300 replacement fenestration"
+    },
+    {
+      "url": "https://doh.wa.gov/community-and-environment/contaminants/lead/common-sources-lead-exposure/remodeling-and-painting",
+      "title": "https://doh.wa.gov/community-and-environment/contaminants/lead/common-sources-lead-exposure/remodeling-and-painting",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "WA DOH remodeling and painting"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://nfrc.org/residential/",
+      "title": "https://nfrc.org/residential/",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "NFRC label and U-factor"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/lbp-resources/",
+      "title": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/lbp-resources/",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "WA Commerce lead resources"
+    },
+    {
+      "url": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/rrp/",
+      "title": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/rrp/",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "WA Commerce RRP program"
+    },
+    {
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "title": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "EPA RRP program"
+    },
+    {
+      "url": "https://www.rehau.com/us-en",
+      "title": "https://www.rehau.com/us-en",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Window maker"
+    },
+    {
+      "url": "https://www.sashco.com/products/big-stretch/",
+      "title": "https://www.sashco.com/products/big-stretch/",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Sealant maker"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections",
+      "title": "https://www.seattle.gov/construction-and-inspections",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "SDCI home"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/house-additions-and-remodels",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/house-additions-and-remodels",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "SDCI house additions and remodels page"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/do-you-need-a-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/do-you-need-a-permit",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "SDCI Do You Need a Permit"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Certificate-of-Approval_Instructions.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Certificate-of-Approval_Instructions.pdf",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Certificate of Approval instructions"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/departments/sdci/codes/seattleresidentialcode/2021srcchapter1.pdf",
+      "title": "https://www.seattle.gov/documents/departments/sdci/codes/seattleresidentialcode/2021srcchapter1.pdf",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Seattle Residential Code Chapter 1 (R105.2)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/departments/sdci/codes/seattleresidentialcode/2021srcchapter3.pdf",
+      "title": "https://www.seattle.gov/documents/departments/sdci/codes/seattleresidentialcode/2021srcchapter3.pdf",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Seattle Residential Code Chapter 3 (R308, R310, R312)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/departments/sdci/codes/seattleresidentialcode/2021srcchapter44.pdf",
+      "title": "https://www.seattle.gov/documents/departments/sdci/codes/seattleresidentialcode/2021srcchapter44.pdf",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Seattle Residential Code Chapter 44 (R4402.5)"
+    },
+    {
+      "url": "https://www.seattle.gov/neighborhoods/historic-preservation",
+      "title": "https://www.seattle.gov/neighborhoods/historic-preservation",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Seattle Historic Preservation program"
+    },
+    {
+      "url": "https://www.seattle.gov/neighborhoods/historic-preservation/certificate-of-approval",
+      "title": "https://www.seattle.gov/neighborhoods/historic-preservation/certificate-of-approval",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Seattle Certificate of Approval"
+    },
+    {
+      "url": "https://www.sierrapacificwindows.com/",
+      "title": "https://www.sierrapacificwindows.com/",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Window maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CHoQMpDSUnc",
+      "title": "https://www.youtube.com/watch?v=CHoQMpDSUnc",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Window installation video"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VPAO5Bv5DOg",
+      "title": "https://www.youtube.com/watch?v=VPAO5Bv5DOg",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Window installation video"
+    },
+    {
+      "url": "https://youtu.be/3f8J0J_AxsQ",
+      "title": "https://youtu.be/3f8J0J_AxsQ",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/SAcc8lZf_wE",
+      "title": "https://youtu.be/SAcc8lZf_wE",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/VrzuU8ksw2A",
+      "title": "https://youtu.be/VrzuU8ksw2A",
+      "retrieved": "2026-12-05",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://www.alpenwindows.com/",
+      "reason": "parked domain 2026-12-05; not used"
+    },
+    {
+      "url": "https://www.itape.com/",
+      "reason": "packaging maker, not window related; not used"
+    },
+    {
+      "url": "https://www.energystar.gov/products/building_products/residential_windows_doors_and_skylights",
+      "reason": "404 2026-12-05"
+    },
+    {
+      "url": "https://www.lni.wa.gov/licensing-permits/contractors/hire-a-contractor",
+      "reason": "404 2026-12-05; lni.wa.gov hiring-a-contractor page used"
+    }
+  ],
+  "notes": "Box curl 2026-12-05 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
