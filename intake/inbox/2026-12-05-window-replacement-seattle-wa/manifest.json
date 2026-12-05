@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-05-window-replacement-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-05T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Window Replacement Seattle WA \u2014 Permits, Energy Code U-Factors, Flashing, Egress, Lead-Safe Rules and Hiring",
+    "date": "2026-12-05",
+    "slug": "window-replacement-seattle-wa",
+    "description": "A Seattle window replacement guide: when SDCI says a permit is needed, the 0.30 U-factor for replacement windows, safety glazing, fall protection and bedroom egress, landmark review, lead-safe rules for pre-1978 homes, flashing and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-05 (built 2026-12-05 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:41 AM PT: no 2026-12-05 entries (newest *-2026-12-04, dir last write Dec 4 09:42); no board post packet used. Topic: window replacement in Seattle WA (in scope under the Dec 4 2026 editorial scope; the requested Federal Way topic is listed out of scope in data/editorial-scope.json). Sources read 2026-12-05: SDCI Do You Need a Permit, SDCI House Additions & Remodels and Common Projects pages, 2021 Seattle Residential Code Chapters 1, 3 and 44 (R105.2, R308.4.3, R310, R312.2, R4402.5), WAC 51-11R-50300 / -40213 / -40230 (replacement fenestration, U-factor 0.30), Seattle Department of Neighborhoods Certificate of Approval pages and instructions, EPA RRP page, WA Commerce RRP and resources pages, WA DOH remodeling page, RCW 70A.420.100, L&I hiring a contractor, L&I Verify, NFRC, Sierra Pacific Windows, REHAU, Sashco. Seattle place token already in generate_site.py; no generator change; seattle.html unchanged. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A). No dollar figures; no prices. No email addresses in body. Producer role fields kept per intake contract."
+}
