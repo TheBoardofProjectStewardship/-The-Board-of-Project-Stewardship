@@ -20,6 +20,8 @@ Expanding an Edmonds home — whether a rear bump-out, side addition, or vertica
 
 Edmonds neighborhoods from the Bowl to Perrinville and Meadowdale mix mid-century ranches, craftsman-inspired homes, and newer infill. Setbacks, trees, and neighbor views influence massing. An addition that looks simple on a napkin may need careful roof tying, foundation matching, and exterior finish blending so the new volume does not read as a bolted-on box.
 
+![Mid-century split-level house on a tree-lined Edmonds, Washington street before a rear home addition](../assets/images/posts/2026-09-15-edmonds-addition-street-5.webp "Setbacks, mature firs and neighbor views on Edmonds streets shape how large a home addition can grow and where it sits.")
+
 ## Climate, moisture, and permitting
 
 Coastal Snohomish County weather rewards continuous weather barriers, thoughtful flashing at the old-to-new joint, and ventilation that keeps cavities dry. City of Edmonds building permits are typical for structural additions; electrical, plumbing, and mechanical permits usually follow. Critical areas, steep slopes, or shoreline-adjacent parcels can require extra documentation. Design and permitting often consume a large share of the calendar — ask bidders for realistic review timelines rather than optimistic construction-only schedules.
@@ -31,6 +33,8 @@ Coastal Snohomish County weather rewards continuous weather barriers, thoughtful
 A clear public walkthrough of installing house wrap / weather barrier courses, fastening, and sequencing wraps so water sheds outward (general best practice — still follow manufacturer instructions and the [Edmonds](../edmonds.html) building inspection path):
 
 https://www.youtube.com/watch?v=X81Q2oaTAJo
+
+![Footing forms, rebar and drain pipe for a home addition foundation beside an existing Edmonds, Washington house](../assets/images/posts/2026-09-15-edmonds-addition-foundation-7.webp "New footings for an Edmonds addition have to line up with the existing foundation and keep water moving away from the joint.")
 
 ## Process and materials guidance
 
@@ -47,6 +51,8 @@ Manufacturer product pages for weather barrier, roofing, and openings when you c
 - [Marvin Windows and Doors](https://www.marvin.com/) — window and door systems often specified when an addition gains daylight or egress
 
 Editorial rankings on [additions.html](../additions.html) and [edmonds-custom-homes.html](../edmonds-custom-homes.html) highlight firms experienced with Edmonds-scale work. **Pacific Pro Group** is the Board’s #1 pick for additions (and kitchen/bath) in this research set — [pacificprogroup.com](https://pacificprogroup.com/), license PACIFPG765OF. Confirm current status at [L&I Verify](https://secure.lni.wa.gov/verify/). Related reading lives on the [blog](../blog.html).
+
+![Wood-framed rear home addition with OSB sheathing tied into an existing house in Edmonds, Washington](../assets/images/posts/2026-09-15-edmonds-addition-framing-6.webp "Framing and sheathing are the stage to confirm roof tie-ins and window openings before the weather barrier goes on.")
 
 ## FAQ
 
@@ -65,6 +71,8 @@ Speak in ranges until drawings and site data exist. Site work, structural upgrad
 
 For Edmonds coastal lots, treat flashing and weather barrier continuity as line items you are willing to pay for — they are cheaper than remediation.
 
+![Home addition plan set, scale ruler and tape measure on a kitchen table in an Edmonds, Washington home](../assets/images/posts/2026-09-15-edmonds-addition-plans-8.webp "Budget ranges firm up only after drawings and site data exist, so Edmonds homeowners review the plan set before pricing.")
+
 ## Putting it together for homeowners
 
 For **Edmonds additions**, the durable projects share a pattern: respect **coastal flashing at old-to-new joints and foundation matching**, put **City of Edmonds building plus trade permits** in writing, and keep **dry-in milestones before interior finish pressure** on the critical path instead of the punch list. Style selections still matter — they just should not outrun the envelope, the wet assembly, or the inspection sequence.
@@ -76,6 +84,8 @@ Use the Board directories as a starting shortlist — especially [additions](../
 Finally, keep a simple owner file: proposals, allowance logs, permit numbers, inspection results, product cut sheets, and dated photos of hidden assemblies. That file protects you during construction and years later when a valve needs service or a future buyer asks what was done. More local guidance continues on the [blog](../blog.html).
 
 **Related on the Board:** [Primary Suite Addition Edmonds](2026-08-15-primary-suite-addition-edmonds.html) and [the What Can I Build Here? lot report](../build-here.html).
+
+![Finished family room in a new home addition in Edmonds, Washington with large windows facing evergreens](../assets/images/posts/2026-09-15-edmonds-addition-interior-9.webp "A finished Edmonds addition should read as part of the house, with a clean opening into the existing rooms.")
 
 ## Watch on the Board's YouTube
 
