@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-06-home-remodel-woodway-wa",
+  "idempotency_key": "sha256:9478f0c2e8f39d01773b6af67732c493876bfd2664f2f0d89ca24669547d2757",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-06T11:47:21Z",
+  "outputs": [
+    "assets/images/posts/2026-12-06-woodway-remodel-1.webp",
+    "assets/images/posts/2026-12-06-woodway-remodel-2.webp",
+    "assets/images/posts/2026-12-06-woodway-remodel-3.webp",
+    "assets/images/posts/2026-12-06-woodway-remodel-4.webp",
+    "assets/images/posts/2026-12-06-woodway-remodel-5.webp",
+    "assets/images/posts/2026-12-06-woodway-remodel-6.webp",
+    "assets/images/posts/2026-12-06-woodway-remodel-7.webp",
+    "assets/images/posts/2026-12-06-woodway-remodel-8.webp",
+    "assets/images/posts/2026-12-06-woodway-remodel-9.webp",
+    "posts/2026-12-06-home-remodel-woodway-wa.md",
+    "posts/2026-12-06-home-remodel-woodway-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 124
+}

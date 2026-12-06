@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-06-home-remodel-woodway-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-06T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Home Remodel Woodway WA \u2014 Master Permit, Underground Power Rule, Critical Areas, Lot Coverage, Trees and Hiring",
+    "date": "2026-12-06",
+    "slug": "home-remodel-woodway-wa",
+    "description": "A Woodway home remodel guide: what the Town's Master Permit and submittal checklist ask for, the underground power rule for substantial remodels, critical areas, lot coverage, trees, erosion control, inspections and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-06 (built 2026-12-06 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:40 AM PT: no 2026-12-06 entries (newest *-2026-12-05, dir last write Dec 5 09:42); no board post packet used. Topic: home remodel in Woodway WA (in scope under the Dec 4 2026 editorial scope; Woodway is new to the blog). Sources read 2026-12-06: Town of Woodway apply-for-a-permit, building permit materials and building and planning pages, Building Permit Submittal Checklist, When Is a Permit Required, Site Plan Requirements, ECA checklist, Lot Coverage Worksheet, Building Height handout, Request an Inspection, Woodway Municipal Code Article V (ecode360), WA Stormwater Center silt fence guide, WSU energy code page, chapter 51-11R WAC, RCW 18.27.010, L&I hiring and Verify, Snohomish Health District, Shoreline Fire, MyBuildingPermit, Mutual Materials, Belgard, Rain Bird. Generator change: Woodway added to _SLUG_PLACES and _PLACE_NAMES in generate_site.py so Woodway alt text is not rewritten to Puget Sound. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A) plus one embedded homebuilder silt fence video. No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}

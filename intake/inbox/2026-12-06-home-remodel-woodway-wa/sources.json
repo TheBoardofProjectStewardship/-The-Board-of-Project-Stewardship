@@ -1,0 +1,228 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Woodway",
+    "service": "Home remodel: Master Permit and submittal checklist, underground power rule, critical areas, clearing and grading, lot coverage, trees, inspections, hiring",
+    "slug": "home-remodel-woodway-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.010",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.010",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "RCW 18.27.010"
+    },
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-11R",
+      "title": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-11R",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Chapter 51-11R WAC"
+    },
+    {
+      "url": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20application%20materials/Building%20Permit%20Submittal%20Checklist.pdf",
+      "title": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20application%20materials/Building%20Permit%20Submittal%20Checklist.pdf",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway form or handout"
+    },
+    {
+      "url": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20application%20materials/ECA%20checklist.pdf",
+      "title": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20application%20materials/ECA%20checklist.pdf",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway form or handout"
+    },
+    {
+      "url": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20application%20materials/Lot%20Coverage%20Worksheet.pdf",
+      "title": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20application%20materials/Lot%20Coverage%20Worksheet.pdf",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway form or handout"
+    },
+    {
+      "url": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20info/Bldg%20Height%20Handout.pdf",
+      "title": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20info/Bldg%20Height%20Handout.pdf",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway form or handout"
+    },
+    {
+      "url": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20info/General%20Site%20Plan%20Requirements.pdf",
+      "title": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20info/General%20Site%20Plan%20Requirements.pdf",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway form or handout"
+    },
+    {
+      "url": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20info/When%20is%20a%20permit%20required.pdf",
+      "title": "https://cms5.revize.com/revize/woodway/Documents/permits/permit%20info/When%20is%20a%20permit%20required.pdf",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway form or handout"
+    },
+    {
+      "url": "https://ecode360.com/46270235",
+      "title": "https://ecode360.com/46270235",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Woodway Municipal Code"
+    },
+    {
+      "url": "https://energy.wsu.edu/our-work/building-efficiency/washington-state-residential-energy-code-technical-support-and-education/",
+      "title": "https://energy.wsu.edu/our-work/building-efficiency/washington-state-residential-energy-code-technical-support-and-education/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "WSU energy code page"
+    },
+    {
+      "url": "https://mybuildingpermit.com/",
+      "title": "https://mybuildingpermit.com/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "MyBuildingPermit.com"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://www.belgard.com/",
+      "title": "https://www.belgard.com/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Hardscape maker"
+    },
+    {
+      "url": "https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://www.mutualmaterials.com/",
+      "title": "https://www.mutualmaterials.com/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Hardscape supplier"
+    },
+    {
+      "url": "https://www.rainbird.com/",
+      "title": "https://www.rainbird.com/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Irrigation maker"
+    },
+    {
+      "url": "https://www.shorelinefire.com/",
+      "title": "https://www.shorelinefire.com/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Shoreline Fire Department"
+    },
+    {
+      "url": "https://www.snohd.org/",
+      "title": "https://www.snohd.org/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Snohomish Health District"
+    },
+    {
+      "url": "https://www.townofwoodway.com/how_do_i/apply_for_a_permit.php",
+      "title": "https://www.townofwoodway.com/how_do_i/apply_for_a_permit.php",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway permit page"
+    },
+    {
+      "url": "https://www.townofwoodway.com/your_government/building_and_planning/building_permit_materials.php",
+      "title": "https://www.townofwoodway.com/your_government/building_and_planning/building_permit_materials.php",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway permit page"
+    },
+    {
+      "url": "https://www.townofwoodway.com/your_government/building_and_planning/index.php",
+      "title": "https://www.townofwoodway.com/your_government/building_and_planning/index.php",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway permit page"
+    },
+    {
+      "url": "https://www.townofwoodway.com/your_government/building_and_planning/request_an_inspection.php",
+      "title": "https://www.townofwoodway.com/your_government/building_and_planning/request_an_inspection.php",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Town of Woodway permit page"
+    },
+    {
+      "url": "https://www.wastormwatercenter.org/permit-assistance/silt-fence-bmp/",
+      "title": "https://www.wastormwatercenter.org/permit-assistance/silt-fence-bmp/",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "WA Stormwater Center silt fence guide"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fbwCWKmHyEo",
+      "title": "https://www.youtube.com/watch?v=fbwCWKmHyEo",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Silt fence video"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/Oh2DZQYQrJo",
+      "title": "https://youtu.be/Oh2DZQYQrJo",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/aD1aZG5Rl2M",
+      "title": "https://youtu.be/aD1aZG5Rl2M",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-06",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "http://ci.brier.wa.us/publicworks/forms.htm",
+      "reason": "Brier city site returns HTTP 500 to box curl 2026-12-06; Brier topic dropped for Woodway"
+    },
+    {
+      "url": "https://www.olympicview.org/",
+      "reason": "no response to box curl; named in text only, not linked"
+    },
+    {
+      "url": "https://www.fortifiber.com/",
+      "reason": "no response 2026-12-06; not used"
+    }
+  ],
+  "notes": "Box curl 2026-12-06 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
