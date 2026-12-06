@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-06-home-remodel-woodway-wa.html` | Home Remodel Woodway WA — Master Permit, Underground Power Rule, Critical Areas, Lot Coverage, Trees and Hiring |
 | `posts/2026-12-05-window-replacement-seattle-wa.html` | Window Replacement Seattle WA — Permits, Energy Code U-Factors, Flashing, Egress, Lead-Safe Rules and Hiring |
 | `posts/2026-12-04-roof-replacement-auburn-wa.html` | Roof Replacement Auburn WA — Reroof Permits, Tear-Off Checks, Asbestos Surveys, Fall Protection and Hiring |
 | `posts/2026-12-03-siding-replacement-bothell-wa.html` | Siding Replacement Bothell WA — Permit Exemptions, Water-Resistive Barrier, Rainscreen, Lead-Safe Rules and Hiring |

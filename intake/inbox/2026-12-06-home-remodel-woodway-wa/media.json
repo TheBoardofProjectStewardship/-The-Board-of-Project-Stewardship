@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-06-woodway-remodel-1.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-1.webp",
+      "alt": "Woodway, WA home remodel in progress: a two-story gray-sided house with part of the exterior wall opened to the framing, a debris dumpster on the driveway and tall Douglas fir trees behind under an overcast sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "ac5e82e722c93f70314cb2ecf419778f",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-06-woodway-remodel-2.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-2.webp",
+      "alt": "Woodway, WA remodel permit planning: a table with a rolled set of floor plans, a site plan with property line marks, a scale ruler, a pencil and a mug beside a laptop, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "40a3c585f57d0984a688e831ad38f7c9",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-06-woodway-remodel-3.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-3.webp",
+      "alt": "Woodway, WA critical areas and drainage: a steep wooded slope beside a house lot with a black silt fence running along the contour below an area of bare soil, ferns and tall evergreens, wet leaves, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "66819cc2b4e0a09fe0bbd03902df9e64",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-06-woodway-remodel-4.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-4.webp",
+      "alt": "Woodway, WA interior remodel framing: an open stud wall with a new engineered beam, fresh blocking and electrical boxes with cable, a work light on a stand and sawdust on a plywood floor, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "a6fd10061829e3f586d6736d9e1cdded",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-06-woodway-remodel-5.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-5.webp",
+      "alt": "Woodway, WA underground power for a remodel: an open utility trench running across a lawn from the street edge toward a house, with a gray conduit laid in the bottom, a shovel nearby and tall evergreens beyond, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "2203677d929ed25c639db3fb9d7a28ef",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-06-woodway-remodel-6.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-6.webp",
+      "alt": "Woodway, WA lot coverage planning: a home with a driveway of permeable pavers, a small stone patio and a lawn, tall evergreen trees at the edges and a wet surface after rain, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "b21bca1db9100e62db2cd283d008bf91",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-06-woodway-remodel-7.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-7.webp",
+      "alt": "Woodway, WA remodel materials: a roll of black silt fence fabric, bundles of wooden stakes, a few concrete pavers, a bundle of gray conduit, a tape measure and a yellow level laid out on a gray tarp, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "5f1433b982369e2b4d04107654ce6098",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-06-woodway-remodel-8.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-8.webp",
+      "alt": "Woodway, WA tree protection during a remodel: a mature Douglas fir with orange protective fencing set in a circle around its base on a lawn beside a house under construction, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e699c0bb6f55a4cc542ddf72a6a5b34e",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-06-woodway-remodel-9.webp",
+      "repo_path": "assets/images/posts/2026-12-06-woodway-remodel-9.webp",
+      "alt": "Woodway, WA home remodel complete at dusk: a two-story house with new siding and warm lights glowing in the windows, a wet driveway reflecting the light and tall evergreen trees against a deep blue evening sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "1772fed43b848050eb4d8ead385782c1",
+      "source": "Newly generated image (built-in image generator, 2026-12-06), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "fbwCWKmHyEo",
+      "url": "https://www.youtube.com/watch?v=fbwCWKmHyEo",
+      "title": "How to Install a Silt Fence with a Trencher (Niko's Property Show)",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}
