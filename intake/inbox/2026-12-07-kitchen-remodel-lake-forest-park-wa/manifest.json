@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-07-kitchen-remodel-lake-forest-park-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-07T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Kitchen Remodel Lake Forest Park WA \u2014 Permits, L&I Electrical, Range Hood Ventilation, Asbestos and Lead Checks and Hiring",
+    "date": "2026-12-07",
+    "slug": "kitchen-remodel-lake-forest-park-wa",
+    "description": "A Lake Forest Park kitchen remodel guide: when the City's building, plumbing and mechanical permits apply, why electrical goes to L&I, range hood and exhaust rules, asbestos surveys and lead-safe work in older homes, trees and critical areas, inspections and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-07 (built 2026-12-07 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) read-only at ~3:46 AM PT: no 2026-12-07 entries (newest *-2026-12-06); no board post packet used. Topic: kitchen remodel in Lake Forest Park WA (King County; in scope under the Dec 4 2026 editorial scope; no prior Lake Forest Park kitchen post). Sources read 2026-12-07: City of Lake Forest Park Permit Center, Permit Center FAQ, Permits Required and Exempt info sheet (01/06/26), New Construction/Addition/Remodel checklist, Critical Area Work Permit checklist, How to Schedule Inspections, Help Topics, Applications and Forms, Community Development, Tree Permits; L&I electrical permits, city electrical list, asbestos certification, hiring and Verify; WAC 51-51-1503, 51-51-1505, chapter 51-11R; Puget Sound Clean Air Agency asbestos pages and renovation and sheet-vinyl flyers; EPA RRP; WA Commerce lead-based paint; MSI Surfaces, Bedrosians, Hickory Hardware, SharkBite. No generator change (Lake Forest Park already in _SLUG_PLACES and _PLACE_NAMES). City permit portal (iworq) not linked: returns HTTP 202 challenge to box curl 2026-12-07; linked via Permit Center instead. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A) plus one embedded range hood venting video. No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}
