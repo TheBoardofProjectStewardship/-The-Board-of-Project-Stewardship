@@ -20,6 +20,8 @@ Bathroom remodels in Edmonds range from powder-room refreshes to full primary-su
 
 Whether you are near downtown [Edmonds](../edmonds.html), the highway corridor, or hillside streets with view exposure, access and staging matter. Many owners combine bath work with bedroom updates or laundry relocation. Ask for local references that match your home’s age and whether the bath sits on an exterior wall.
 
+![Older house on a hillside street in Edmonds, Washington, a typical bathroom remodel setting](../assets/images/posts/2026-09-13-edmonds-bathroom-street-6.webp "Hillside streets and view exposure in Edmonds shape access and staging for a bathroom remodel.")
+
 ## Climate, moisture, and permits
 
 Cool, damp air plus hot showers equals condensation risk. Exhaust fans should terminate outdoors, not into attics. [Waterproofing](../bathroom-waterproofing-guide.html) at showers and tub decks is non-negotiable. City of Edmonds typically requires trade permits for fixture and circuit changes; moving walls or expanding into closets can add building review. Build inspection timing into your move-in expectations for the finished space.
@@ -33,6 +35,8 @@ A clear public walkthrough of installing Schluter-style DITRA uncoupling/waterpr
 https://www.youtube.com/watch?v=K_XYu1I7gs8
 
 [Watch the short process clip](../assets/videos/posts/2026-09-shared-waterproofing.mp4)
+
+![Waterproofing membrane with banded seams on a shower wall in an Edmonds, Washington bathroom remodel](../assets/images/posts/2026-09-13-edmonds-bathroom-membrane-7.webp "In an Edmonds bathroom remodel, membrane seams are banded and sealed before any tile goes on.")
 
 ## Materials and process
 
@@ -48,6 +52,8 @@ Manufacturer product pages for wet-area assemblies and fixtures when you compare
 - [Kohler bath fixtures](https://www.kohler.com/en) — fixtures commonly discussed in primary-bath scopes
 - [Benjamin Moore paint](https://www.benjaminmoore.com/) — humid-room-rated interior finishes for baths
 
+![Tile samples, backer board and fixture finishes compared for an Edmonds, Washington bathroom remodel](../assets/images/posts/2026-09-13-edmonds-bathroom-materials-8.webp "Comparing wet-area tile, backer board and fixture finishes side by side helps Edmonds homeowners compare bathroom bids.")
+
 Board rankings on [bathrooms.html](../bathrooms.html) place **Pacific Pro Group** at #1 for bathroom remodels in this editorial set — [pacificprogroup.com](https://pacificprogroup.com/), license PACIFPG765OF. Re-verify every bidder at [L&I Verify](https://secure.lni.wa.gov/verify/). Pair with [trades.html](../trades.html) when you need specialty tile or plumbing context, and skim the [blog](../blog.html) for related coastal bath posts.
 
 ## FAQ
@@ -61,11 +67,15 @@ Yes, but still inspect the subfloor and valve. Reusing a pan that has leaked is 
 **How do I compare bids fairly?**  
 Normalize waterproofing method, fan specs, permit ownership, and allowance lists — not just the bottom line.
 
+![Ceiling exhaust fan in a remodeled Edmonds, Washington bathroom, ducted to vent moisture outdoors](../assets/images/posts/2026-09-13-edmonds-bathroom-exhaust-9.webp "A quiet, properly sized exhaust fan that vents outdoors keeps marine-air moisture out of Edmonds bathroom walls.")
+
 ## Primary vs secondary bath investment split
 
 Put waterproofing quality in every wet room, then spend design budget where you linger — usually the primary. Secondary baths can use simpler tile layouts with equally serious pans. Edmonds guest baths near entries should consider slip resistance for wet shoes and beach days.
 
 When combining bath remodel with bedroom closet expansion, frame storage and wet walls as one coordination problem so ducts and vents are not trapped.
+
+![Guest bathroom with slip-resistant matte floor tile and a tub-shower in an Edmonds, Washington home](../assets/images/posts/2026-09-13-edmonds-bathroom-guest-bath-10.webp "Edmonds guest baths can use simpler tile layouts with slip-resistant floors and equally serious waterproofing.")
 
 ## Putting it together for homeowners
 
