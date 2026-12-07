@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-07-lfp-kitchen-1.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-1.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel in progress: a 1960s house on a wooded lot with the old cabinets removed and stud walls open, windows looking out to tall evergreens in the rain, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "6f3bf29ad4269041a013a2a09d03665d",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-07-lfp-kitchen-2.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-2.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel planning: printed kitchen layout plans, cabinet door samples and a tape measure laid out on a table, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "24c58efa5fbe27c6f3a9f2362bda6233",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-07-lfp-kitchen-3.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-3.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel electrical rough-in: an open kitchen wall with new countertop receptacle boxes and cables run for dedicated circuits, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "569a0c8d8c18939f58fbeb62d6d8e322",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-07-lfp-kitchen-4.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-4.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel ventilation: a new stainless range hood with a rigid metal duct running to an exterior wall, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "06be56ac809b8137aa08cb67979921ee",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-07-lfp-kitchen-5.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-5.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel plumbing: an under-sink area with new PEX supply lines, shutoff valves and a drain trap, the cabinet back opened for access, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "88e02bfa0933274083f9b2389e9f33b0",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-07-lfp-kitchen-6.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-6.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel hazardous materials check: layers of old sheet-vinyl flooring and black mastic peeled back to show a sampling area before demolition, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "40c5720ec8afcb80b1157f1b7b5efa1b",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-07-lfp-kitchen-7.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-7.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel materials: a quartz countertop sample, tile samples, cabinet hardware and a level laid out on plywood, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "39ce89264329ece44b09289947f43be9",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-07-lfp-kitchen-8.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-8.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel install: new base cabinets set and leveled before countertops, with the floor covered and protected, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "3180240c43f62f644fb345976b07a7c5",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-07-lfp-kitchen-9.webp",
+      "repo_path": "assets/images/posts/2026-12-07-lfp-kitchen-9.webp",
+      "alt": "Lake Forest Park, WA kitchen remodel complete at dusk: a bright finished kitchen with warm lights on and windows looking out to tall evergreen trees, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "860350f5b1b031a131c1a0cc47e716b8",
+      "source": "Newly generated image (built-in image generator, 2026-12-07), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "zMSWKLvDFTc",
+      "url": "https://www.youtube.com/watch?v=zMSWKLvDFTc",
+      "title": "How to Install a Kitchen Range Hood that VENTS OUTSIDE (Silver Cymbal)",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}
