@@ -1,0 +1,59 @@
+{
+  "producer": "openclaw",
+  "agent": "seo-specialist",
+  "slug": "earthquake-retrofit-shoreline-wa",
+  "title": "Earthquake Retrofit Shoreline WA \u2014 Permits, Foundation Bolting, Cripple Walls, Chimneys, Water Heaters and Hiring",
+  "description": "A Shoreline earthquake retrofit guide: why the City treats seismic work as permitted structural work, how foundation bolting and cripple wall bracing fit the FEMA P-1100 approach, chimneys and water heater straps, asbestos and lead checks, inspections and hiring.",
+  "category": "Guides",
+  "keywords": [
+    "earthquake retrofit Shoreline WA",
+    "Shoreline seismic retrofit permit",
+    "foundation bolting cripple wall bracing King County",
+    "water heater seismic strapping Washington code",
+    "FEMA P-1100 crawlspace retrofit"
+  ],
+  "outline": [
+    "Key Takeaways",
+    "Why a Shoreline earthquake retrofit deserves its own plan",
+    "What the science says about shaking near Shoreline",
+    "Does a Shoreline earthquake retrofit need a permit?",
+    "How Shoreline's online permit process works",
+    "Anchor, brace, connect: what the structural work is",
+    "Brick chimneys and fireplaces",
+    "Water heaters, gas lines and contents",
+    "Asbestos and lead checks before anyone cuts",
+    "Materials Worth Knowing",
+    "Inspections and the order of work",
+    "Hiring for a Shoreline earthquake retrofit",
+    "Related Board of Project Stewardship guides",
+    "Where Pacific Pro Group fits",
+    "Next steps for a Shoreline earthquake retrofit",
+    "Watch on the Board's YouTube"
+  ],
+  "search_intent": "A Shoreline homeowner with an older wood-frame house wants to know how real the earthquake risk is, whether a seismic retrofit needs a City permit, what foundation bolting, cripple wall bracing and floor connections involve, how chimneys and water heaters fit in, what asbestos and lead checks apply, how inspections work and how to hire",
+  "local_angles": [
+    "Shoreline 2025 hazard mitigation annex: Seattle fault zone, South Whidbey Island fault zone and Cascadia place the city at high risk",
+    "Seismic retrofit is not on the City Permit Exemptions handout; applications only through eTRAKiT, new portal announced for January 2027",
+    "City of Shoreline does not issue or inspect electrical permits; L&I does",
+    "SMC 15.05 amended IRC Table R301.2(1): Seismic Design Category D2",
+    "City inspections handout: sub-floor and plywood nailing (lateral shear wall) and hold-down inspections, requests by 11:59 p.m. the day before"
+  ],
+  "internal_links": [
+    "../shoreline.html",
+    "../king-county.html",
+    "../permits.html",
+    "../bid-comparison.html",
+    "../hire-questions.html",
+    "../contractor-contract-basics.html",
+    "../change-orders.html",
+    "../final-walkthrough.html",
+    "../verify-contractor.html",
+    "../directories.html",
+    "../build-here.html"
+  ],
+  "notes": "Box-authored fallback brief. PPG only as Board #1 -> https://pacificprogroup.com/.",
+  "generation": {
+    "agent": "box-authored",
+    "mode": "box-fallback"
+  }
+}

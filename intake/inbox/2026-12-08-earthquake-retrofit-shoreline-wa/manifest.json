@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-08-earthquake-retrofit-shoreline-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-08T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Earthquake Retrofit Shoreline WA \u2014 Permits, Foundation Bolting, Cripple Walls, Chimneys, Water Heaters and Hiring",
+    "date": "2026-12-08",
+    "slug": "earthquake-retrofit-shoreline-wa",
+    "description": "A Shoreline earthquake retrofit guide: why the City treats seismic work as permitted structural work, how foundation bolting and cripple wall bracing fit the FEMA P-1100 approach, chimneys and water heater straps, asbestos and lead checks, inspections and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-08 (built 2026-12-08 early morning). Home PC DESKTOP-B69F181 board-intake inbox (WSL Ubuntu ~/SEO_PLAN_PacificProGroup/board-intake/inbox) checked read-only at ~3:44 AM PT: no 2026-12-08 entries (newest *-2026-12-07); no board post packet used. Topic: earthquake (seismic) retrofit of older houses in Shoreline WA (King County; in scope under the Dec 4 2026 editorial scope; no prior Shoreline retrofit post; the 2026-10-11 Seattle retrofit post is linked as related reading). Sources read 2026-12-08: City of Shoreline Get a Permit, permit FAQ, Inspections and Extensions, Development Information, Permit Exemptions handout, Building/Mechanical/Plumbing Inspections handout, eTRAKiT portal; SMC chapter 15.05 (ecode360); Shoreline 2025 hazard mitigation annex (King County RHMP); WA DNR earthquakes and faults and geologic hazard maps; WA EMD earthquake page; FEMA P-1100 Vol 1 and Vol 2A; WAC 51-56-0500 (chapter PDF); L&I electrical permits, asbestos certification, hiring a contractor and Verify; Puget Sound Clean Air Agency asbestos; EPA RRP; WA Commerce lead-based paint; Seattle SDCI Earthquake Home Retrofit Permit (regional reference only); ITW Red Head, GRK Fasteners, SPAX, Little Firefighter, APA. No generator change (Shoreline already in _SLUG_PLACES and _PLACE_NAMES). Shoreline Permit Center Remote Services page returned 404 to box curl 2026-12-08 (200 earlier the same morning) and is not linked; app.leg.wa.gov WAC pages fail TLS verification from box curl 2026-12-08, so WAC 51-56-0500 is cited via the lawfilesext chapter PDF. 4 Board YouTube links (channel UCpej558rCLbYWTt3tEW6a5A) plus one embedded earthquake retrofit video (KtZUZIRDr1Y). No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}

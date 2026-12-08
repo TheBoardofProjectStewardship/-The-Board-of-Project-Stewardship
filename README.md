@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-08-earthquake-retrofit-shoreline-wa.html` | Earthquake Retrofit Shoreline WA — Permits, Foundation Bolting, Cripple Walls, Chimneys, Water Heaters and Hiring |
 | `posts/2026-12-07-kitchen-remodel-lake-forest-park-wa.html` | Kitchen Remodel Lake Forest Park WA — Permits, L&I Electrical, Range Hood Ventilation, Asbestos and Lead Checks and Hiring |
 | `posts/2026-12-06-home-remodel-woodway-wa.html` | Home Remodel Woodway WA — Master Permit, Underground Power Rule, Critical Areas, Lot Coverage, Trees and Hiring |
 | `posts/2026-12-05-window-replacement-seattle-wa.html` | Window Replacement Seattle WA — Permits, Energy Code U-Factors, Flashing, Egress, Lead-Safe Rules and Hiring |
