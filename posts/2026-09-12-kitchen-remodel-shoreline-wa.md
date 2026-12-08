@@ -14,6 +14,8 @@ slug: "kitchen-remodel-shoreline-wa"
 
 Shoreline sits between Seattle and the Snohomish line, with housing stock that includes mid-century ranches, split-levels, and newer infill. Kitchen remodels here frequently modernize circulation, add islands where footprints allow, and upgrade lighting that was never designed for today’s task needs.
 
+![Mid-century ranch house on a tree-lined Shoreline, Washington street with a dumpster staged for a kitchen remodel](../assets/images/posts/2026-09-12-shoreline-kitchen-street-6.webp "Shared driveways and tall firs on Shoreline ranch streets shape where the dumpster and materials go during a kitchen remodel.")
+
 ![Shoreline, Washington — a butler pantry with open oak shelves and a stone counter, pale winter sun](../assets/images/posts/2026-09-12-kitchen-shoreline-3.webp)
 
 ## Local context
@@ -24,6 +26,8 @@ Proximity to Aurora corridor suppliers can help logistics, but HOA rules in some
 
 PNW moisture makes durable flooring transitions and under-sink waterproofing worth specifying. Range ventilation should exhaust outdoors when feasible. Electrical upgrades for modern appliances are common; do not assume the panel has spare capacity. [Shoreline](../shoreline.html) projects typically need electrical and plumbing permits for substantive kitchen work — confirm who pulls them.
 
+![Open electrical panel with new kitchen circuits during a Shoreline, Washington kitchen remodel rough-in](../assets/images/posts/2026-09-12-shoreline-kitchen-panel-7.webp "Many Shoreline kitchen remodels start at the panel, since new appliances need circuits an older ranch was never wired for.")
+
 ![Shoreline, Washington — a long quartz counter and a handmade tile backsplash](../assets/images/posts/2026-09-12-kitchen-shoreline-4.webp)
 
 ## Process video: range-hood install fundamentals
@@ -31,6 +35,8 @@ PNW moisture makes durable flooring transitions and under-sink waterproofing wor
 A clear public walkthrough of mounting a cabinet-style range hood, cutting the duct opening, and sealing duct connections with foil tape (general best practice — still follow your hood’s template, manufacturer install guide, and the Shoreline / L&I inspection path):
 
 https://www.youtube.com/watch?v=D91yEmPE7tc
+
+![Metal range hood exhaust duct run through an open wall to the exterior in a Shoreline, Washington kitchen remodel](../assets/images/posts/2026-09-12-shoreline-kitchen-duct-8.webp "In a Shoreline kitchen remodel, the range hood duct runs to the outdoors with sealed joints before the walls close.")
 
 ## Materials and process
 
@@ -45,6 +51,8 @@ Manufacturer product pages for daylight, coatings, and openings when you compare
 - [Andersen Windows](https://www.andersenwindows.com/) — window and patio-door systems often discussed when a kitchen gains daylight or replaces a sink-wall unit
 - [Velux skylights](https://www.veluxusa.com/) — daylight options when a flat or low-pitch roof plane sits over a darker kitchen
 - [Benjamin Moore paint](https://www.benjaminmoore.com/) — interior finishes commonly compared for kitchens adjacent to wet zones
+
+![Cabinet door, quartz, backsplash tile and flooring samples compared for a Shoreline, Washington kitchen remodel](../assets/images/posts/2026-09-12-shoreline-kitchen-samples-9.webp "Laying cabinet, counter, tile and flooring samples side by side helps Shoreline homeowners lock selections before ordering.")
 
 Review [kitchen remodel rankings](../kitchen.html). **Pacific Pro Group** is Board #1 for kitchens in our editorial coverage — [pacificprogroup.com](https://pacificprogroup.com/) (PACIFPG765OF). Verify at [L&I Verify](https://secure.lni.wa.gov/verify/). If a bath is in scope too, see [bathrooms.html](../bathrooms.html).
 
@@ -62,6 +70,8 @@ Recent Shoreline or adjacent North King kitchen projects with similar size and f
 ## Peninsula and island decisions in Shoreline ranches
 
 Many Shoreline ranches can accept a peninsula more economically than a structural bump-out. Use full-scale tape diagrams to test seating overhangs and dishwasher clearances. Ensure island outlets meet current expectations and that seating does not block the refrigerator swing.
+
+![Remodeled ranch kitchen in Shoreline, Washington with a seating peninsula, pendant lights and a wooded backyard view](../assets/images/posts/2026-09-12-shoreline-kitchen-peninsula-10.webp "A peninsula with seating often fits a Shoreline ranch kitchen without a structural bump-out.")
 
 If you are combining kitchen work with laundry relocation, resolve plumbing wet walls early. Stacked laundry adjacent to kitchens can be efficient but needs sound and vibration planning.
 
