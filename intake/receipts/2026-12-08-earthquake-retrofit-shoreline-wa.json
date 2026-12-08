@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-08-earthquake-retrofit-shoreline-wa",
+  "idempotency_key": "sha256:917df5c19e8dc3f0b5e7cf7b1bcaba7506800a07665536f776486d5294f987cd",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-08T11:49:58Z",
+  "outputs": [
+    "assets/images/posts/2026-12-08-shoreline-retrofit-1.webp",
+    "assets/images/posts/2026-12-08-shoreline-retrofit-2.webp",
+    "assets/images/posts/2026-12-08-shoreline-retrofit-3.webp",
+    "assets/images/posts/2026-12-08-shoreline-retrofit-4.webp",
+    "assets/images/posts/2026-12-08-shoreline-retrofit-5.webp",
+    "assets/images/posts/2026-12-08-shoreline-retrofit-6.webp",
+    "assets/images/posts/2026-12-08-shoreline-retrofit-7.webp",
+    "assets/images/posts/2026-12-08-shoreline-retrofit-8.webp",
+    "assets/images/posts/2026-12-08-shoreline-retrofit-9.webp",
+    "posts/2026-12-08-earthquake-retrofit-shoreline-wa.md",
+    "posts/2026-12-08-earthquake-retrofit-shoreline-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 126
+}

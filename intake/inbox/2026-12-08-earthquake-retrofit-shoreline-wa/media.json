@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-1.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-1.webp",
+      "alt": "Shoreline, WA earthquake retrofit in progress: a 1950s rambler on a crawlspace foundation with lumber and plywood staged by the open crawlspace access, tall evergreens under an overcast sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "868aaeee3087b188bac5e0f1d8e1271e",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-2.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-2.webp",
+      "alt": "Shoreline, WA earthquake retrofit planning: printed retrofit plans with foundation details, a flashlight and a tape measure on a table, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "09dad8b7e62146bda7b791400ad30e24",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-3.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-3.webp",
+      "alt": "Shoreline, WA earthquake retrofit foundation bolting: new anchor bolts and steel plates fastening the wood sill plate to a concrete stem wall in a crawlspace, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "679ba2f54f7f4ed298a203230f478b40",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-4.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-4.webp",
+      "alt": "Shoreline, WA earthquake retrofit cripple wall bracing: new plywood panels nailed over short crawlspace cripple studs with vent holes, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "88add938f76cab71c519823841e72f79",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-5.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-5.webp",
+      "alt": "Shoreline, WA earthquake retrofit water heater safety: a gas water heater with two steel seismic straps and a flexible gas connector in a garage, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "2998d1036ae95339db625546c3dd200e",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-6.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-6.webp",
+      "alt": "Shoreline, WA earthquake retrofit chimney check: an older brick chimney on a composition roof with a worn mortar cap, evergreens behind, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "4a9588a9c9a3c90c2d09ebb6abb1a7c3",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-7.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-7.webp",
+      "alt": "Shoreline, WA earthquake retrofit hardware: galvanized steel framing connectors, anchors and structural screws laid out on plywood, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "337c03624c62536349268f1efcac6f2f",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-8.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-8.webp",
+      "alt": "Shoreline, WA earthquake retrofit inspection readiness: a lit crawlspace with completed sill anchors and plywood bracing ready for the building inspector, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e10bb4d83eaf2359e89765981d121f1e",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-08-shoreline-retrofit-9.webp",
+      "repo_path": "assets/images/posts/2026-12-08-shoreline-retrofit-9.webp",
+      "alt": "Shoreline, WA earthquake retrofit complete: the finished rambler at dusk with warm window light and evergreens around it, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "643bfc747e7a4709d598108547f938bd",
+      "source": "Newly generated image (built-in image generator, 2026-12-08), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "KtZUZIRDr1Y",
+      "url": "https://www.youtube.com/watch?v=KtZUZIRDr1Y",
+      "title": "How to Retrofit a Home for an Earthquake | Ask This Old House",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

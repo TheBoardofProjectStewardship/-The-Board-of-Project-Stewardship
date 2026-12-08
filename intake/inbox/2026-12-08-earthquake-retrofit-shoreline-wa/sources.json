@@ -1,0 +1,272 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Shoreline",
+    "service": "Earthquake (seismic) retrofit: City building permit, foundation bolting, cripple wall bracing, floor connections, chimneys, water heater strapping, L&I electrical, asbestos and lead checks, inspections, hiring",
+    "slug": "earthquake-retrofit-shoreline-wa"
+  },
+  "sources": [
+    {
+      "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/executive-services/emergency-management/plans/hazard-mitigation/11_shoreline-rhmp-annex-2025.pdf?hash=459B495027522D1AAC0274A6DCD54F6B&rev=4826eaadd1394b7995a5930158011cf4",
+      "title": "https://cdn.kingcounty.gov/-/media/king-county/depts/executive-services/emergency-management/plans/hazard-mitigation/11_shoreline-rhmp-annex-2025.pdf?hash=459B495027522D1AAC0274A6DCD54F6B&rev=4826eaadd1394b7995a5930158011cf4",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Shoreline hazard mitigation annex (King County RHMP 2025)"
+    },
+    {
+      "url": "https://dnr.wa.gov/washington-geological-survey/geologic-hazards-and-environment/earthquakes-and-faults",
+      "title": "https://dnr.wa.gov/washington-geological-survey/geologic-hazards-and-environment/earthquakes-and-faults",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "WA DNR earthquake hazards"
+    },
+    {
+      "url": "https://dnr.wa.gov/washington-geological-survey/geologic-hazards-and-environment/geologic-hazard-maps",
+      "title": "https://dnr.wa.gov/washington-geological-survey/geologic-hazards-and-environment/geologic-hazard-maps",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "WA DNR earthquake hazards"
+    },
+    {
+      "url": "https://ecode360.com/49772238",
+      "title": "https://ecode360.com/49772238",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Shoreline Municipal Code chapter 15.05"
+    },
+    {
+      "url": "https://lawfilesext.leg.wa.gov/Law/WACPDF/WAC%20%2051%20%20TITLE/WAC%20%2051%20-%2056%20%20CHAPTER/WAC%20%2051%20-%2056%20%20COMBINEDCHAPTER.pdf",
+      "title": "https://lawfilesext.leg.wa.gov/Law/WACPDF/WAC%20%2051%20%20TITLE/WAC%20%2051%20-%2056%20%20CHAPTER/WAC%20%2051%20-%2056%20%20COMBINEDCHAPTER.pdf",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "WAC 51-56-0500 water heater seismic strapping"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/purchase-permits-request-inspections",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/purchase-permits-request-inspections",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "L&I electrical permits"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/other-licenses-permits/asbestos-certification",
+      "title": "https://lni.wa.gov/licensing-permits/other-licenses-permits/asbestos-certification",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "L&I asbestos survey and certification"
+    },
+    {
+      "url": "https://mil.wa.gov/earthquake",
+      "title": "https://mil.wa.gov/earthquake",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "WA Emergency Management earthquake preparedness"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://permits.shorelinewa.gov/etrakit/",
+      "title": "https://permits.shorelinewa.gov/etrakit/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "City of Shoreline eTRAKiT permit portal"
+    },
+    {
+      "url": "https://pscleanair.gov/185/Asbestos",
+      "title": "https://pscleanair.gov/185/Asbestos",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Puget Sound Clean Air Agency asbestos"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://www.apawood.org/",
+      "title": "https://www.apawood.org/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Structural panel association (plywood grades)"
+    },
+    {
+      "url": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/",
+      "title": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "WA Commerce lead-based paint program"
+    },
+    {
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "title": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "EPA RRP lead-safe program"
+    },
+    {
+      "url": "https://www.fema.gov/sites/default/files/2020-08/fema_seismic-retrofit-family-dwellings-crawlspace_p-1100-2a.pdf",
+      "title": "https://www.fema.gov/sites/default/files/2020-08/fema_seismic-retrofit-family-dwellings-crawlspace_p-1100-2a.pdf",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "FEMA P-1100 seismic retrofit prestandard"
+    },
+    {
+      "url": "https://www.fema.gov/sites/default/files/2020-08/fema_seismic-retrofit-family-dwellings-prestandard_p-1100.pdf",
+      "title": "https://www.fema.gov/sites/default/files/2020-08/fema_seismic-retrofit-family-dwellings-prestandard_p-1100.pdf",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "FEMA P-1100 seismic retrofit prestandard"
+    },
+    {
+      "url": "https://www.grkfasteners.com/",
+      "title": "https://www.grkfasteners.com/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Structural screw maker"
+    },
+    {
+      "url": "https://www.itwredhead.com/",
+      "title": "https://www.itwredhead.com/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Concrete anchor maker"
+    },
+    {
+      "url": "https://www.littlefirefighter.com/",
+      "title": "https://www.littlefirefighter.com/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Seismic gas shutoff and water heater restraint maker"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/earthquake-home-retrofit-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/earthquake-home-retrofit-permit",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Seattle SDCI Earthquake Home Retrofit (regional reference)"
+    },
+    {
+      "url": "https://www.shorelinewa.gov/government/departments/planning-community-development/for-residents-permits-development-information",
+      "title": "https://www.shorelinewa.gov/government/departments/planning-community-development/for-residents-permits-development-information",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "City of Shoreline permit page"
+    },
+    {
+      "url": "https://www.shorelinewa.gov/government/departments/planning-community-development/forms-application-checklists-application-handouts/development-handouts",
+      "title": "https://www.shorelinewa.gov/government/departments/planning-community-development/forms-application-checklists-application-handouts/development-handouts",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "City of Shoreline permit page"
+    },
+    {
+      "url": "https://www.shorelinewa.gov/government/departments/planning-community-development/frequently-asked-questions",
+      "title": "https://www.shorelinewa.gov/government/departments/planning-community-development/frequently-asked-questions",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "City of Shoreline permit page"
+    },
+    {
+      "url": "https://www.shorelinewa.gov/government/departments/planning-community-development/inspections",
+      "title": "https://www.shorelinewa.gov/government/departments/planning-community-development/inspections",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "City of Shoreline permit page"
+    },
+    {
+      "url": "https://www.shorelinewa.gov/home/showpublisheddocument/2430/637740537948170000",
+      "title": "https://www.shorelinewa.gov/home/showpublisheddocument/2430/637740537948170000",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "City of Shoreline handout"
+    },
+    {
+      "url": "https://www.spax.us/",
+      "title": "https://www.spax.us/",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Structural screw maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=KtZUZIRDr1Y",
+      "title": "https://www.youtube.com/watch?v=KtZUZIRDr1Y",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Earthquake retrofit video"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/Oh2DZQYQrJo",
+      "title": "https://youtu.be/Oh2DZQYQrJo",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/aD1aZG5Rl2M",
+      "title": "https://youtu.be/aD1aZG5Rl2M",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-08",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://www.shorelinewa.gov/government/departments/planning-community-development/permit-center-remote-services",
+      "reason": "returned 404 to box curl 2026-12-08 on recheck (200 at first read); not linked, facts cited from Get a Permit page and FAQ"
+    },
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-56-0500",
+      "reason": "TLS certificate verification failure from box curl 2026-12-08; cited the lawfilesext chapter 51-56 PDF instead"
+    },
+    {
+      "url": "https://www.fema.gov/emergency-managers/risk-management/earthquake/training/fema-p-1100",
+      "reason": "404; cited the P-1100 PDFs instead"
+    },
+    {
+      "url": "https://www.uspconnectors.com/",
+      "reason": "no response to box curl; not used"
+    },
+    {
+      "url": "https://www.homesaver.com/",
+      "reason": "no response to box curl; not used"
+    },
+    {
+      "url": "https://www.psp-valves.com/",
+      "reason": "no response to box curl; not used"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=m1EKmYqda4g",
+      "reason": "oEmbed 401 (embedding disabled); not used"
+    }
+  ],
+  "notes": "Box curl 2026-12-08 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
