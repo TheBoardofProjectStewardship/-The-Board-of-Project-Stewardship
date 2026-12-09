@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-1.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-1.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control: a mid-century rambler on a raised foundation with foundation vents along the stem wall, damp lawn and tall evergreens under a gray winter sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "2d4623c4de5d1d3135ab4cb015c5d937",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-2.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-2.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control planning: printed foundation and drainage plans, a roll of white vapor barrier liner, seam tape and a flashlight on a work table, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "8dfd75f7f6c467b9b8ccba7980231a77",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-3.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-3.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control drainage: a downspout extension carrying roof water away from a concrete foundation, gravel strip along the stem wall and a sloped lawn, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "b9dd8093dbebaaf433ff0a4c0d80d675",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-4.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-4.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control ground cover: a vented crawl space with a new black 6-mil polyethylene ground cover lapped at the seams and running to the stem wall, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "5c3c9a8cdc17e343e4177ebab9f967a9",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-5.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-5.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control encapsulation: a sealed crawl space with a white reinforced liner sealed up the stem wall with tape and closed foundation vents, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "c06f652e1b10c1ca386cefde3bca2e6f",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-6.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-6.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control sump pump: a sealed sump basin in the crawl space floor with a discharge pipe through the stem wall and white liner around it, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "6a09068d6316a28d1c9f9a691bde1a43",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-7.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-7.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control materials: rolls of white vapor barrier liner, seam tape, a sump pump and a compact dehumidifier arranged on a clean crawl space floor, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "592e5480fedbbd4fe7374024053eb4f1",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-8.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-8.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control inspection: a well-lit crawl space with a completed sealed liner, taped seams and new insulation between the floor joists ready for inspection, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "48be24911c298cbd8da8f0b1121e8dfb",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-09-mlt-crawlspace-9.webp",
+      "repo_path": "assets/images/posts/2026-12-09-mlt-crawlspace-9.webp",
+      "alt": "Mountlake Terrace, WA crawl space moisture control complete: the finished rambler at dusk with warm window light, dry foundation and evergreens around it, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "680ea9b9ce5e66e87c7a073f1b013431",
+      "source": "Newly generated image (built-in image generator, 2026-12-09), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "vK8k-S_HGzw",
+      "url": "https://www.youtube.com/watch?v=vK8k-S_HGzw",
+      "title": "Crawl Space Encapsulation Installation from Start to FInish (Stable Foundations TV)",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

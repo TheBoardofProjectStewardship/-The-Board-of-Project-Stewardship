@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-09-crawl-space-moisture-control-mountlake-terrace-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-09T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Crawl Space Moisture Control Mountlake Terrace WA \u2014 Encapsulation, Vapor Retarders, Drainage, Sump Pumps, Radon and Hiring",
+    "date": "2026-12-09",
+    "slug": "crawl-space-moisture-control-mountlake-terrace-wa",
+    "description": "A Mountlake Terrace guide to crawl space moisture control: when the City requires a permit, Washington's rules for vented and sealed crawl spaces, vapor retarders, insulation, drainage and sump discharge, flood openings, radon, mold, asbestos and lead checks, and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-09 (built 2026-12-09 early morning). Home PC DESKTOP-B69F181 board-intake inbox checked read-only by parent: newest packets 2026-12-08 and older; none for 2026-12-09; no board post packet used. Topic: crawl space moisture control and encapsulation in Mountlake Terrace WA (Snohomish County; in scope under the Dec 4 2026 editorial scope; not in last 14 daily slugs; the 2026-10-26 Auburn crawl space post is linked as related reading). Sources read 2026-12-09: City of Mountlake Terrace Building Permits page, Construction Permit FAQ, Building Permit Steps, Building Residential checklist, Mechanical Residential checklist, Electrical Work Affidavit for Homeowners, Inspection Information, flood hazard areas page, eTRAKiT portal; MTMC chapters 15.05, 16.18, 16.21 (ecode360); WAC 51-51-0408 (chapter 51-51 PDF and app.leg.wa.gov, 200); chapter 51-11R WAC; L&I city electrical permit list, asbestos, hiring a contractor and Verify; Puget Sound Clean Air Agency contractor renovation; WA DOH radon; EPA mold and RRP; WA Commerce lead-based paint; FEMA Flood Map Service Center; Viaflex, Polyguard, Johns Manville, Liberty Pumps, Therma-Stor. No generator change (Mountlake Terrace already in _SLUG_PLACES and _PLACE_NAMES). codepublishing.com MTMC 15.05 returned 403 to box curl 2026-12-09; cited ecode360 instead. 4 Board YouTube links plus one embedded crawl space encapsulation video (vK8k-S_HGzw). No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}
