@@ -1,0 +1,296 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Mountlake Terrace",
+    "service": "Crawl space moisture control and encapsulation: City permits, WAC 51-51-0408 vented and unvented crawl spaces, vapor retarders, energy code floor insulation, drainage and sump discharge, flood openings, radon, mold, asbestos and lead checks, hiring and L&I verification",
+    "slug": "crawl-space-moisture-control-mountlake-terrace-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Washington State Energy Code, Residential"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0408",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0408",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "WAC 51-51-0408 under-floor space (crawl spaces)"
+    },
+    {
+      "url": "https://doh.wa.gov/community-and-environment/contaminants/radon",
+      "title": "https://doh.wa.gov/community-and-environment/contaminants/radon",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "WA DOH radon"
+    },
+    {
+      "url": "https://ecode360.com/48217328",
+      "title": "https://ecode360.com/48217328",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Mountlake Terrace Municipal Code chapter 15.05 building code"
+    },
+    {
+      "url": "https://ecode360.com/48219467",
+      "title": "https://ecode360.com/48219467",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Mountlake Terrace Municipal Code chapter 16.18 floodplain management"
+    },
+    {
+      "url": "https://ecode360.com/48219913",
+      "title": "https://ecode360.com/48219913",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Mountlake Terrace Municipal Code chapter 16.21 illicit discharge"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "L&I list of cities issuing electrical permits"
+    },
+    {
+      "url": "https://lni.wa.gov/safety-health/safety-topics/topics/asbestos/",
+      "title": "https://lni.wa.gov/safety-health/safety-topics/topics/asbestos/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "L&I asbestos good faith inspection"
+    },
+    {
+      "url": "https://mltw-trk.aspgov.com/eTRAKiT/",
+      "title": "https://mltw-trk.aspgov.com/eTRAKiT/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Board page"
+    },
+    {
+      "url": "https://msc.fema.gov/portal/home",
+      "title": "https://msc.fema.gov/portal/home",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "FEMA Flood Map Service Center"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://polyguard.com/",
+      "title": "https://polyguard.com/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Waterproofing barrier maker"
+    },
+    {
+      "url": "https://pscleanair.gov/189/Contractor-Renovation",
+      "title": "https://pscleanair.gov/189/Contractor-Renovation",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Puget Sound Clean Air Agency asbestos survey"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://thermastor.com/",
+      "title": "https://thermastor.com/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Dehumidifier maker"
+    },
+    {
+      "url": "https://www.cityofmlt.com/175/Inspection-Information",
+      "title": "https://www.cityofmlt.com/175/Inspection-Information",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace page"
+    },
+    {
+      "url": "https://www.cityofmlt.com/177/Building-Permits",
+      "title": "https://www.cityofmlt.com/177/Building-Permits",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace page"
+    },
+    {
+      "url": "https://www.cityofmlt.com/1901/FEMA-Flood-Insurance-Information",
+      "title": "https://www.cityofmlt.com/1901/FEMA-Flood-Insurance-Information",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace page"
+    },
+    {
+      "url": "https://www.cityofmlt.com/DocumentCenter/View/21045/Construction-Permit-Frequently-Asked-Questions",
+      "title": "https://www.cityofmlt.com/DocumentCenter/View/21045/Construction-Permit-Frequently-Asked-Questions",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace permit document"
+    },
+    {
+      "url": "https://www.cityofmlt.com/DocumentCenter/View/37426/Mechanical-Residential",
+      "title": "https://www.cityofmlt.com/DocumentCenter/View/37426/Mechanical-Residential",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace permit document"
+    },
+    {
+      "url": "https://www.cityofmlt.com/DocumentCenter/View/37434/Building-Residential",
+      "title": "https://www.cityofmlt.com/DocumentCenter/View/37434/Building-Residential",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace permit document"
+    },
+    {
+      "url": "https://www.cityofmlt.com/DocumentCenter/View/38120/Electrical-Work-Affidavit-for-Homeowners",
+      "title": "https://www.cityofmlt.com/DocumentCenter/View/38120/Electrical-Work-Affidavit-for-Homeowners",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace permit document"
+    },
+    {
+      "url": "https://www.cityofmlt.com/DocumentCenter/View/38297/Building-Permit-Steps",
+      "title": "https://www.cityofmlt.com/DocumentCenter/View/38297/Building-Permit-Steps",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace permit document"
+    },
+    {
+      "url": "https://www.cityofmlt.com/FormCenter/Development-Services-14/Ask-A-Permit-Specialist-99",
+      "title": "https://www.cityofmlt.com/FormCenter/Development-Services-14/Ask-A-Permit-Specialist-99",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "City of Mountlake Terrace Ask a Permit Specialist form"
+    },
+    {
+      "url": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/",
+      "title": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "WA Commerce lead-based paint program"
+    },
+    {
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "title": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "EPA RRP lead-safe program"
+    },
+    {
+      "url": "https://www.epa.gov/mold",
+      "title": "https://www.epa.gov/mold",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "EPA mold and moisture"
+    },
+    {
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "title": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "EPA mold and moisture"
+    },
+    {
+      "url": "https://www.jm.com/en/",
+      "title": "https://www.jm.com/en/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Insulation maker"
+    },
+    {
+      "url": "https://www.libertypumps.com/",
+      "title": "https://www.libertypumps.com/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Sump pump maker"
+    },
+    {
+      "url": "https://www.viaflex.com/",
+      "title": "https://www.viaflex.com/",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Vapor barrier film maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vK8k-S_HGzw",
+      "title": "https://www.youtube.com/watch?v=vK8k-S_HGzw",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Crawl space encapsulation video"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/Oh2DZQYQrJo",
+      "title": "https://youtu.be/Oh2DZQYQrJo",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/aD1aZG5Rl2M",
+      "title": "https://youtu.be/aD1aZG5Rl2M",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-09",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://www.codepublishing.com/WA/MountlakeTerrace/html/MountlakeTerrace15/MountlakeTerrace1505.html",
+      "reason": "403 to box curl 2026-12-09; cited the ecode360 copy of MTMC 15.05 instead"
+    },
+    {
+      "url": "https://doh.wa.gov/community-and-environment/contaminants/radon/radon-zone-map",
+      "reason": "404; not used (Zone 1 county list taken from WAC 51-51 Appendix F table)"
+    },
+    {
+      "url": "https://lni.wa.gov/safety-health/safety-topics/topics/lead/",
+      "reason": "404; lead cited from EPA RRP and WA Commerce"
+    },
+    {
+      "url": "https://www.zoellerpumps.com/",
+      "reason": "403 to box curl; not used (Liberty Pumps used instead)"
+    },
+    {
+      "url": "https://www.crawlspace-depot.com/",
+      "reason": "no response to box curl; not used"
+    },
+    {
+      "url": "https://www.dri-eaz.com/",
+      "reason": "no response to box curl; not used"
+    }
+  ],
+  "notes": "Box curl 2026-12-09 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}

@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-09-crawl-space-moisture-control-mountlake-terrace-wa",
+  "idempotency_key": "sha256:c032ced5a239acbcbbc1a367497a25265f6a8338dd85a32bc2bb332d635fbc1e",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-09T12:00:34Z",
+  "outputs": [
+    "assets/images/posts/2026-12-09-mlt-crawlspace-1.webp",
+    "assets/images/posts/2026-12-09-mlt-crawlspace-2.webp",
+    "assets/images/posts/2026-12-09-mlt-crawlspace-3.webp",
+    "assets/images/posts/2026-12-09-mlt-crawlspace-4.webp",
+    "assets/images/posts/2026-12-09-mlt-crawlspace-5.webp",
+    "assets/images/posts/2026-12-09-mlt-crawlspace-6.webp",
+    "assets/images/posts/2026-12-09-mlt-crawlspace-7.webp",
+    "assets/images/posts/2026-12-09-mlt-crawlspace-8.webp",
+    "assets/images/posts/2026-12-09-mlt-crawlspace-9.webp",
+    "posts/2026-12-09-crawl-space-moisture-control-mountlake-terrace-wa.md",
+    "posts/2026-12-09-crawl-space-moisture-control-mountlake-terrace-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 127
+}
