@@ -20,6 +20,8 @@ Adding space in Shoreline — family room bump-outs, primary-suite wings, or sec
 
 Lots along the I-5 corridor differ from quieter residential pockets near parks and schools. Some homes have crawlspaces that complicate foundation extensions; others have slabs. A credible addition proposal explains how new structure lands on your specific foundation type.
 
+![Shoreline, Washington rambler with a home addition framed and wrapped in weather barrier](../assets/images/posts/2026-09-10-shoreline-home-addition-street-6.webp "On Shoreline's tree-lined streets, a single-story addition often stages its dumpster in the driveway while the new framing is wrapped against the rain.")
+
 ## Climate and permitting
 
 The old-to-new joint is where leaks start. Flashing, weather barriers, and roof integrations deserve detail drawings, not verbal assurances. [Shoreline](../shoreline.html) building permits apply to structural additions; electrical, plumbing, and mechanical permits follow when those systems expand. Energy-code compliance for new conditioned space is part of modern packages.
@@ -49,11 +51,15 @@ Scope, exclusions, allowance schedule, permit ownership, [change-order](../chang
 
 The joint where new Shoreline addition walls meet old roofs is where water tests your project. Ask for detail drawings of step flashing, kickout flashing at roof-to-wall intersections, and weather barrier transitions. Site supervisors should photograph these details before siding closes them.
 
+![Kickout and step flashing on a Shoreline, Washington home addition wall before siding](../assets/images/posts/2026-09-10-shoreline-home-addition-kickout-7.webp "A kickout flashing at the roof-to-wall joint sends water away from the new Shoreline addition wall; photograph it before siding covers it.")
+
 Matching roof slopes may require creative cricket or valley design. Budget for roofing beyond the new footprint if blending requires running courses further than the addition alone.
 
 ## Energy and comfort in the new volume
 
 New conditioned space needs a heating/cooling story. Undersized systems leave additions clammy or noisy. Have HVAC addressed in design, including returns and supply paths that do not orphan the new rooms.
+
+![Ducts and air handler in the open ceiling of a new Shoreline, Washington home addition](../assets/images/posts/2026-09-10-shoreline-home-addition-hvac-8.webp "Planning ducts and returns before drywall keeps a new Shoreline addition from feeling clammy or cut off from the home's heating and cooling.")
 
 ## Putting it together for homeowners
 
@@ -61,9 +67,13 @@ For **Shoreline additions**, the durable projects share a pattern: respect **roo
 
 When you interview firms, ask them to walk a recent project chronologically: discovery, design freeze, permit submission, rough-in, inspections, weatherproofing or waterproofing documentation, and closeout. Vague storytelling is a signal; specific sequencing is a better one. Re-check every company at [L&I Verify](https://secure.lni.wa.gov/verify/) even if a friend referred them, and treat licensing as a living status rather than a one-time screenshot.
 
+![Permit drawings for a Shoreline, Washington home addition on a kitchen table](../assets/images/posts/2026-09-10-shoreline-home-addition-plans-9.webp "Shoreline homeowners can ask to see the roof tie-in and flashing detail sheets in the permit set before an addition contract is signed.")
+
 Use the Board directories as a starting shortlist — especially [additions](../additions.html) — then verify fit on a site visit. Where Pacific Pro Group appears as the Board’s editorial #1 for kitchen, bath, or additions work, you can review their process overview at [pacificprogroup.com](https://pacificprogroup.com/) (license PACIFPG765OF) and still run the same verification steps you would for any other bidder. Public review listings change; read current sources yourself rather than relying on secondhand counts.
 
 Finally, keep a simple owner file: proposals, allowance logs, permit numbers, inspection results, product cut sheets, and dated photos of hidden assemblies. That file protects you during construction and years later when a valve needs service or a future buyer asks what was done. More local guidance continues on the [blog](../blog.html).
+
+![Finished vaulted family room addition in a mid-century Shoreline, Washington home](../assets/images/posts/2026-09-10-shoreline-home-addition-finished-10.webp "A finished Shoreline family room addition with a vaulted ceiling and big windows onto the evergreens, with oak flooring carried in from the original house.")
 
 **Related on the Board:** [Second Story Addition Shoreline](2026-08-24-second-story-addition-shoreline.html) and [home addition cost factors](../addition-cost-factors.html).
 
