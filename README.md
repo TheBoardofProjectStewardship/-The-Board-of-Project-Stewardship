@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-10-bathroom-remodel-brier-wa.html` | Bathroom Remodel Brier WA — Permits, L&I Electrical, Plumbing, Exhaust Fans, Waterproofing, Asbestos and Lead Checks and Hiring |
 | `posts/2026-12-09-crawl-space-moisture-control-mountlake-terrace-wa.html` | Crawl Space Moisture Control Mountlake Terrace WA — Encapsulation, Vapor Retarders, Drainage, Sump Pumps, Radon and Hiring |
 | `posts/2026-12-08-earthquake-retrofit-shoreline-wa.html` | Earthquake Retrofit Shoreline WA — Permits, Foundation Bolting, Cripple Walls, Chimneys, Water Heaters and Hiring |
 | `posts/2026-12-07-kitchen-remodel-lake-forest-park-wa.html` | Kitchen Remodel Lake Forest Park WA — Permits, L&I Electrical, Range Hood Ventilation, Asbestos and Lead Checks and Hiring |

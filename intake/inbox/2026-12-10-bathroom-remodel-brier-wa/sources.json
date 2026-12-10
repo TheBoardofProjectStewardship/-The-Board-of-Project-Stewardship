@@ -1,0 +1,248 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Brier",
+    "service": "Bathroom remodel: City of Brier building, plumbing and mechanical permits, L&I electrical permits, WAC 51-51-0303 and M1505 bathroom exhaust, shower waterproofing, energy code, asbestos good faith inspection, lead RRP, hiring and L&I verification",
+    "slug": "bathroom-remodel-brier-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Washington State Energy Code, Residential"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Chapter 51-51 WAC residential code"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0303",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0303",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "WAC 51-51-0303 R303 light and ventilation (R303.3 not adopted)"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-1505",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-1505",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "WAC 51-51-1505 M1505 mechanical ventilation"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-56",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-56",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Chapter 51-56 WAC plumbing code"
+    },
+    {
+      "url": "https://ecode360.com/49138007",
+      "title": "https://ecode360.com/49138007",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Brier Municipal Code chapter 15.04 city building code"
+    },
+    {
+      "url": "https://ecode360.com/BR4364",
+      "title": "https://ecode360.com/BR4364",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Brier Municipal Code (eCode360)"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "L&I electrical permits, fees and inspections"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "L&I list of cities issuing electrical permits (Brier not listed)"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/other-licenses-permits/asbestos-certification",
+      "title": "https://lni.wa.gov/licensing-permits/other-licenses-permits/asbestos-certification",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "L&I asbestos certification"
+    },
+    {
+      "url": "https://lni.wa.gov/safety-health/safety-topics/topics/asbestos",
+      "title": "https://lni.wa.gov/safety-health/safety-topics/topics/asbestos",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "L&I asbestos good faith inspection"
+    },
+    {
+      "url": "https://msc.fema.gov/portal/home",
+      "title": "https://msc.fema.gov/portal/home",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "FEMA Flood Map Service Center"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://pscleanair.gov/185/Asbestos",
+      "title": "https://pscleanair.gov/185/Asbestos",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Puget Sound Clean Air Agency asbestos"
+    },
+    {
+      "url": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code/energy-code",
+      "title": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code/energy-code",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "SBCC energy code page"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://tileredi.com/",
+      "title": "https://tileredi.com/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Board page"
+    },
+    {
+      "url": "https://www.ardexamericas.com/",
+      "title": "https://www.ardexamericas.com/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Tile installation and membrane maker"
+    },
+    {
+      "url": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/",
+      "title": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "WA Commerce lead-based paint program"
+    },
+    {
+      "url": "https://www.deltabreez.com/",
+      "title": "https://www.deltabreez.com/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Bathroom exhaust fan maker"
+    },
+    {
+      "url": "https://www.energystar.gov/products/ventilation_fans",
+      "title": "https://www.energystar.gov/products/ventilation_fans",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "ENERGY STAR ventilation fans"
+    },
+    {
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "title": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "EPA RRP lead-safe program"
+    },
+    {
+      "url": "https://www.gerber-us.com/",
+      "title": "https://www.gerber-us.com/",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Plumbing fixture maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wAKfLIN79pY",
+      "title": "https://www.youtube.com/watch?v=wAKfLIN79pY",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Shower membrane waterproofing video"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/RYwHxlgN0ck",
+      "title": "https://youtu.be/RYwHxlgN0ck",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/SAcc8lZf_wE",
+      "title": "https://youtu.be/SAcc8lZf_wE",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p_-PeeU8o3E",
+      "title": "https://youtu.be/p_-PeeU8o3E",
+      "retrieved": "2026-12-10",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "http://ci.brier.wa.us/publicworks/forms.htm",
+      "reason": "HTTP 500 to box curl 2026-12-10 (whole ci.brier.wa.us host); not linked"
+    },
+    {
+      "url": "http://ci.brier.wa.us/Brier_Forms/2026/Residential%20Commercial%20Building%20Permit.pdf",
+      "reason": "HTTP 500 to box curl 2026-12-10; facts stated without link"
+    },
+    {
+      "url": "http://ci.brier.wa.us/Brier_Forms/building/newresidentialconditions.pdf",
+      "reason": "HTTP 500 to box curl 2026-12-10; facts stated without link"
+    },
+    {
+      "url": "https://www.codepublishing.com/WA/Brier/",
+      "reason": "403 to box browser-UA curl; code moved to ecode360, cited ecode360 instead"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/homeowners-doing-electrical-work",
+      "reason": "404; not used"
+    },
+    {
+      "url": "https://www.mapei.com/us/en-us/home-page",
+      "reason": "intermittent 403 to box curl 2026-12-10 (bot protection); replaced by Tile Redi"
+    },
+    {
+      "url": "https://www.goboard.com/",
+      "reason": "no response; not used"
+    },
+    {
+      "url": "https://www.hydro-blok.us/",
+      "reason": "no response; not used"
+    }
+  ],
+  "notes": "Box curl 2026-12-10 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
