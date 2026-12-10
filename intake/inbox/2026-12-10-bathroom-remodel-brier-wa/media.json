@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-10-brier-bath-1.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-1.webp",
+      "alt": "Brier, WA bathroom remodel: a 1970s-1980s brown two-story split-level home on a wooded lot with tall evergreens under a gray winter sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "9ef4bb7d9bb25f80392aaa388d045d60",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-10-brier-bath-2.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-2.webp",
+      "alt": "Brier, WA bathroom remodel planning: printed remodel plans, five tile samples, a plumbing fixture catalog and a tape measure on a wood table, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "be5d1470b21c257498f339816915f6d9",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-10-brier-bath-3.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-3.webp",
+      "alt": "Brier, WA bathroom remodel demolition: a gutted bathroom stripped to studs and subfloor with a plastic dust barrier at the doorway and a work light, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "d563b4c35ee0adbedd2085f26b54f23e",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-10-brier-bath-4.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-4.webp",
+      "alt": "Brier, WA bathroom remodel plumbing rough-in: red and blue PEX supply lines, a brass shower valve and a white PVC drain in an open stud wall, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "46e1cf4edc2dfd4e6bc6d665809aea73",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-10-brier-bath-5.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-5.webp",
+      "alt": "Brier, WA bathroom remodel ventilation: a new ceiling bathroom exhaust fan with foil flex duct in an open ceiling, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "3f7580a247c35b2f16d4c23f4097b04e",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-10-brier-bath-6.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-6.webp",
+      "alt": "Brier, WA bathroom remodel waterproofing: orange sheet waterproofing membrane on shower walls above a sloped mortar shower pan with a center drain, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "cc2997be13261daa1792e66f69b9bca5",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-10-brier-bath-7.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-7.webp",
+      "alt": "Brier, WA bathroom remodel tile installation: gray large-format wall tile going up in a shower with a notched trowel and a bucket of thinset, a gloved hand at work \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "119bcba668f605b8fb1b6332b62aad26",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-10-brier-bath-8.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-8.webp",
+      "alt": "Brier, WA bathroom remodel inspection-ready: a walk-in shower with a frameless glass panel, matte black fixtures, a tiled niche and a white vanity, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "abdb04ee0babe938c800200262b20299",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-10-brier-bath-9.webp",
+      "repo_path": "assets/images/posts/2026-12-10-brier-bath-9.webp",
+      "alt": "Brier, WA bathroom remodel complete: a finished bright bathroom with a wood vanity, a glass shower, a soaking tub and a large window onto evergreens, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "7f2a493fbc401a418dd3c68130eb3b4f",
+      "source": "Newly generated image (built-in image generator, 2026-12-10), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "wAKfLIN79pY",
+      "url": "https://www.youtube.com/watch?v=wAKfLIN79pY",
+      "title": "How to Use a Membrane System to Prep a Shower for Tiling | This Old House",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

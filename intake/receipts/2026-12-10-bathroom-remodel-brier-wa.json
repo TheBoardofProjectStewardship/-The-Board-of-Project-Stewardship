@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-10-bathroom-remodel-brier-wa",
+  "idempotency_key": "sha256:a61da22c11a551e0d4fa3474b76e5715cc28dbde449770741ee986d7e3cc42fc",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-10T11:54:48Z",
+  "outputs": [
+    "assets/images/posts/2026-12-10-brier-bath-1.webp",
+    "assets/images/posts/2026-12-10-brier-bath-2.webp",
+    "assets/images/posts/2026-12-10-brier-bath-3.webp",
+    "assets/images/posts/2026-12-10-brier-bath-4.webp",
+    "assets/images/posts/2026-12-10-brier-bath-5.webp",
+    "assets/images/posts/2026-12-10-brier-bath-6.webp",
+    "assets/images/posts/2026-12-10-brier-bath-7.webp",
+    "assets/images/posts/2026-12-10-brier-bath-8.webp",
+    "assets/images/posts/2026-12-10-brier-bath-9.webp",
+    "posts/2026-12-10-bathroom-remodel-brier-wa.md",
+    "posts/2026-12-10-bathroom-remodel-brier-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 128
+}

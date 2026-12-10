@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-10-bathroom-remodel-brier-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-10T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Bathroom Remodel Brier WA \u2014 Permits, L&I Electrical, Plumbing, Exhaust Fans, Waterproofing, Asbestos and Lead Checks and Hiring",
+    "date": "2026-12-10",
+    "slug": "bathroom-remodel-brier-wa",
+    "description": "A Brier guide to bathroom remodels: which City of Brier permits apply, why electrical permits come from Washington L&I, plumbing and mechanical permits, exhaust fan rules, shower waterproofing, asbestos and lead checks, and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-10 (built 2026-12-10 early morning). Home PC DESKTOP-B69F181 board-intake inbox checked read-only by parent: no packets for 2026-12-10; no board post packet used. Topic: bathroom remodel in Brier WA (small Snohomish County city; in scope under the Dec 4 2026 editorial scope; no prior Brier post). Sources read 2026-12-10: Brier Municipal Code chapter 15.04 city building code and code index (ecode360); L&I city electrical permit list (Brier not listed -> L&I issues electrical permits) and L&I electrical permits page; WAC 51-51-0303, 51-51-1505, chapter 51-51, chapter 51-56, chapter 51-11R; SBCC energy code page; L&I asbestos and asbestos certification; Puget Sound Clean Air Agency asbestos; EPA RRP; WA Commerce lead-based paint; ENERGY STAR ventilation fans; FEMA Flood Map Service Center; L&I hiring a contractor and Verify; Tile Redi, ARDEX Americas, Delta Breez, Gerber. City of Brier website (ci.brier.wa.us, forms page and permit PDFs) returned HTTP 500 to box curl 2026-12-10, so it is not linked; City permit facts (separate plumbing/mechanical permits, electrical by L&I, inspections by appointment 24h ahead, City business license for contractors, PDF email submittals) were read from the City's permit application and residential requirements PDFs via search index text and are stated without links. Generator change: Brier added to generate_site.py _SLUG_PLACES and _PLACE_NAMES (was absent on base). 4 Board YouTube links plus one embedded shower membrane video (wAKfLIN79pY, This Old House). No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}
