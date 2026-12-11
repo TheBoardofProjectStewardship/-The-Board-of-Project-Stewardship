@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-11-garage-conversion-edmonds-wa",
+  "idempotency_key": "sha256:de1022b0fce4d66b7fcca0eeb78439d99b247c7291296d792fa644561508a020",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-11T11:52:14Z",
+  "outputs": [
+    "assets/images/posts/2026-12-11-edmonds-garage-1.webp",
+    "assets/images/posts/2026-12-11-edmonds-garage-2.webp",
+    "assets/images/posts/2026-12-11-edmonds-garage-3.webp",
+    "assets/images/posts/2026-12-11-edmonds-garage-4.webp",
+    "assets/images/posts/2026-12-11-edmonds-garage-5.webp",
+    "assets/images/posts/2026-12-11-edmonds-garage-6.webp",
+    "assets/images/posts/2026-12-11-edmonds-garage-7.webp",
+    "assets/images/posts/2026-12-11-edmonds-garage-8.webp",
+    "assets/images/posts/2026-12-11-edmonds-garage-9.webp",
+    "posts/2026-12-11-garage-conversion-edmonds-wa.md",
+    "posts/2026-12-11-garage-conversion-edmonds-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 129
+}
