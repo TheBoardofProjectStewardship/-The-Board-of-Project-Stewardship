@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-11-edmonds-garage-1.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-1.webp",
+      "alt": "Edmonds, WA garage conversion: a gray single-story home with an attached single-car garage and tan garage door on a sloping street, tall evergreens, distant water and snow-capped mountains under a gray winter sky, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "51dec24c4b5a2e15bb31f43f3fafafba",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-11-edmonds-garage-2.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-2.webp",
+      "alt": "Edmonds, WA garage conversion planning: printed floor plans, a fiberglass insulation sample, a tape measure and a laptop on a plywood work table inside an open garage with a concrete floor, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "f5a669d56afb35020a372cf3a7618195",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-11-edmonds-garage-3.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-3.webp",
+      "alt": "Edmonds, WA garage conversion existing condition: an empty garage with a bare concrete slab, open stud walls, exposed ceiling joists, a row of small high windows and a closed sectional garage door, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "9ec1f1171387f13150fc7ce0de72feff",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-11-edmonds-garage-4.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-4.webp",
+      "alt": "Edmonds, WA garage conversion framing: the old garage door opening framed in with new wood studs, a header and a window rough opening, looking out to a wooded backyard on a gray day, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "fcb19c995ed2a3a699792a01bce96574",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-11-edmonds-garage-5.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-5.webp",
+      "alt": "Edmonds, WA garage conversion slab prep: blue rigid foam insulation boards and clear plastic sheeting laid on a concrete garage floor with wood sleepers in rows, the garage door and block walls behind, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "6dbb70a22cb185bd3f9955a81eaacd4e",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-11-edmonds-garage-6.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-6.webp",
+      "alt": "Edmonds, WA garage conversion insulation: pink fiberglass batts filling the wall studs and ceiling joists of a garage being converted to living space, with a new large window and a bare concrete floor, before drywall, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "31b2d84d14e20b9da7ca4ae59979f97b",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-11-edmonds-garage-7.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-7.webp",
+      "alt": "Edmonds, WA garage conversion fire separation: new taped and patched gypsum board on the wall between the house and the converted garage, with an unfinished door frame opening onto a carpeted room, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "c670a65b36503ea7dc3e93c8c9d58d66",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-11-edmonds-garage-8.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-8.webp",
+      "alt": "Edmonds, WA garage conversion egress: a new white double-hung window in a freshly painted converted garage room looking out to trees and a wood fence, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "351247ba13f376c6b4b1fe04f213ea81",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-11-edmonds-garage-9.webp",
+      "repo_path": "assets/images/posts/2026-12-11-edmonds-garage-9.webp",
+      "alt": "Edmonds, WA garage conversion complete: a finished family room with wood-look plank flooring, a sofa and armchair, wood ceiling beams, a wall-mounted ductless heat pump unit and a large window onto evergreens, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "7d2b4720b4bb216a66c38a2c20ec7900",
+      "source": "Newly generated image (built-in image generator, 2026-12-11), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "I7GD0MB8SzY",
+      "url": "https://www.youtube.com/watch?v=I7GD0MB8SzY",
+      "title": "INSULATING A CONCRETE SLAB - DIY Garage Conversion Floating Floor | The Restoration Couple",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

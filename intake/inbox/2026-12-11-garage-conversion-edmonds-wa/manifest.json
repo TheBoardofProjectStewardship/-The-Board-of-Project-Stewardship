@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-11-garage-conversion-edmonds-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-11T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Garage Conversion Edmonds WA \u2014 Permits, Parking Rules, Slab Insulation, Egress, Fire Separation, Energy Code and Hiring",
+    "date": "2026-12-11",
+    "slug": "garage-conversion-edmonds-wa",
+    "description": "An Edmonds guide to garage conversions: which City of Edmonds permits apply, how the parking and ADU rules in the development code read, slab insulation and the energy code, egress windows, garage fire separation, L&I electrical permits and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-11 (built 2026-12-11 early morning). Home PC DESKTOP-B69F181 board-intake inbox checked read-only by parent: newest packet openclaw-seo-2026-12-10; no packets for 2026-12-11; no board post packet used. Topic: garage conversion in Edmonds WA (in scope under the Dec 4 2026 editorial scope; earlier related posts garage-conversion-everett-wa, adu-planning-edmonds-wa and gutter-downspout-replacement-edmonds-wa are linked, not copied). Sources read 2026-12-11: City of Edmonds building information, permit assistance and pre-approved DADU pages; City work-exempt-from-permit handout; City LDR ADU standards PDF and Ordinance 4360 PDF; MyBuildingPermit; RCW 36.70A.681; L&I city electrical permit list (Edmonds not listed -> L&I issues electrical permits) and L&I electrical permits page; chapter 51-51 WAC and WAC 51-51-0302; ICC 2021 IRC chapter 3 (R302.5, R302.6, R310, R305); chapter 51-11R WAC and WAC 51-11R-50500, -40213, -40220, -40241; SBCC energy code page; L&I asbestos; Puget Sound Clean Air Agency asbestos; EPA RRP; L&I hiring a contractor and Verify; Barricade, Amvic, National Gypsum, Homasote. Edmonds code site edmonds.municipal.codes returned 403 to box curl 2026-12-11, so ECDC 16.20.045, 16.20.060 and 17.50.020 are named and quoted without links (text read via fetch provider 2026-12-11); ADU standards are linked via the City-hosted PDFs. May 3, 2027 state code date and the empty pre-approved DADU catalog cited to the City staff report for the Dec 8 2026 Council meeting (primegov compiled document). No generator change (Edmonds already in generate_site.py place lists). 4 Board YouTube links plus one embedded garage slab insulation video (I7GD0MB8SzY, The Restoration Couple). No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}
