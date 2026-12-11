@@ -21,15 +21,21 @@ Lynnwood’s housing mix includes suburban two-stories, townhomes, and updated r
 
 Material staging is often easier than in dense Seattle neighborhoods, but HOA rules in some communities restrict dumpsters and parking. Clarify association requirements before you sign a start date.
 
+![Lynnwood, Washington two-story home with a dumpster and boxed cabinets staged on the driveway for a kitchen remodel](../assets/images/posts/2026-09-09-lynnwood-kitchen-remodel-staging-6.webp "In many Lynnwood neighborhoods a kitchen remodel can stage a dumpster and boxed cabinets in the driveway; check HOA rules on placement and timing first.")
+
 ## Climate and permitting
 ![Kitchen remodel on a home in Lynnwood](../assets/images/posts/2026-09-09-lynnwood-kitchen-2.webp)
 
 
 Specify outdoor-exhaust range ventilation when possible. Under-sink waterproofing trays and moisture-tolerant flooring transitions help in the PNW. Electrical capacity checks precede induction ranges and extra microwave circuits. Substantive plumbing and electrical changes typically need permits — know which jurisdiction covers your parcel.
 
+![Open stud walls and a metal range hood duct during a Lynnwood, Washington kitchen remodel](../assets/images/posts/2026-09-09-lynnwood-kitchen-remodel-hood-7.webp "With the walls open in a Lynnwood kitchen remodel, the range hood duct route and new countertop circuit boxes are easy to see and inspect.")
+
 ## Materials and process
 
 Design around how you cook and store, not only showroom islands. Confirm refrigerator depth, hood duct route, and dishwasher clearances before cabinet orders. Soft-close hardware and mid-grade box construction usually beat the cheapest SKUs over a decade of [Lynnwood](../lynnwood.html) humidity and use.
+
+![Tape measure across the refrigerator opening between new shaker cabinets in a Lynnwood, Washington kitchen](../assets/images/posts/2026-09-09-lynnwood-kitchen-remodel-cabinets-8.webp "Measuring the refrigerator opening and dishwasher gap in a Lynnwood kitchen before countertops are templated avoids costly re-orders.")
 
 **Pacific Pro Group** ranks Board #1 for kitchen remodels in our editorial directories — [pacificprogroup.com](https://pacificprogroup.com/), PACIFPG765OF. Browse [kitchen.html](../kitchen.html), verify licenses at [L&I Verify](https://secure.lni.wa.gov/verify/), and use [blog.html](../blog.html) for related hiring guides.
 
@@ -67,11 +73,15 @@ Allowances are budgets for selections not yet chosen; overages are usually owner
 
 Lynnwood households often need homework seating, lunch assembly space, and backpack drop zones adjacent to the kitchen. Consider a modest command center with outlets and charging without turning the island into an electronics pile. Durable finishes around the most-used sink bay matter more than exotic materials on a rarely used bar.
 
+![Finished Lynnwood, Washington family kitchen with an island for homework seating and a small desk nook](../assets/images/posts/2026-09-09-lynnwood-kitchen-remodel-island-9.webp "A finished Lynnwood family kitchen pairs island seating for homework with a small desk nook and cubbies by the doorway.")
+
 If your home has an open great room, acoustic softening (rugs, felt panels, or cabinet interiors that reduce clatter) can make open kitchens more livable.
 
 ## Appliance logistics
 
 Confirm delivery paths for ranges and refrigerators — including door removals and stair turns. Measure twice. Owner-furnished appliances that do not fit create expensive idle labor. Align delivery dates with install readiness, not with the day you found a sale.
+
+![Refrigerator on a dolly coming through a doorway with the door removed in a Lynnwood, Washington townhome kitchen remodel](../assets/images/posts/2026-09-09-lynnwood-kitchen-remodel-delivery-10.webp "In Lynnwood townhomes, taking a door off its hinges and protecting the floor is often what gets a new refrigerator past the entry and stair turn.")
 
 ## Putting it together for homeowners
 
