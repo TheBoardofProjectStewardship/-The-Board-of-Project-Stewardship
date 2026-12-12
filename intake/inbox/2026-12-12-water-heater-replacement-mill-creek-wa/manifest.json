@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-12-water-heater-replacement-mill-creek-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-12T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Water Heater Replacement Mill Creek WA \u2014 Permits, Heat Pump Water Heaters, Seismic Strapping, Expansion Tanks, Venting and Hiring",
+    "date": "2026-12-12",
+    "slug": "water-heater-replacement-mill-creek-wa",
+    "description": "A Mill Creek guide to replacing a water heater: why the City requires a permit, how OpenGov applications and inspections work, L&I electrical permits, heat pump water heater fit, seismic straps, expansion tanks, venting, PUD rebates and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-12 (built 2026-12-12 early morning). Home PC DESKTOP-B69F181 board-intake inbox checked read-only via wsl ~3:45 AM PT: newest packets dated 2026-12-11 (openclaw-seo, another-story-draft, edmonds-news-draft/sources, grok-build-media, hermes-sources, ollama-draft); none dated 2026-12-12; no board post packet used. Topic: water heater replacement in Mill Creek WA (in scope under the Dec 4 2026 editorial scope; Mill Creek not used in the last 14 posts; earlier water-heater-replacement-marysville-wa is a different city and not copied). Sources read 2026-12-12: City of Mill Creek permits page, building permits page, building codes and guidance page and Do I Need a Permit? quick guide (water heater replacement requires a permit); OpenGov portal; L&I city electrical permit list (Mill Creek not listed -> L&I issues electrical permits) and L&I electrical permits page; MyBuildingPermit Construction Tip Sheet 07 Water Heaters; WAC 51-56-0500 and chapter 51-56 WAC; WAC 51-11R-50300; ENERGY STAR heat pump water heaters; Snohomish County PUD rebates, HPWH rebate and hot water temperature pages; L&I plumber certification and plumber program pages; RCW 18.106.150; L&I hiring a contractor and Verify; Stiebel Eltron, SANCO2 (eco2waterheater.com), State Water Heaters, Caleffi. No generator change (Mill Creek already in generate_site.py place lists). 4 Board YouTube links plus one embedded heat pump water heater installation video (hMiMC2Eq9WQ, Community Energy Project). No dollar figures or prices (PUD rebate amount intentionally omitted). No email addresses in body. Producer role fields kept per intake contract."
+}

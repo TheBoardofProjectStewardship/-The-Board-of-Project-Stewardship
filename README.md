@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-12-water-heater-replacement-mill-creek-wa.html` | Water Heater Replacement Mill Creek WA — Permits, Heat Pump Water Heaters, Seismic Strapping, Expansion Tanks, Venting and Hiring |
 | `posts/2026-12-11-garage-conversion-edmonds-wa.html` | Garage Conversion Edmonds WA — Permits, Parking Rules, Slab Insulation, Egress, Fire Separation, Energy Code and Hiring |
 | `posts/2026-12-10-bathroom-remodel-brier-wa.html` | Bathroom Remodel Brier WA — Permits, L&I Electrical, Plumbing, Exhaust Fans, Waterproofing, Asbestos and Lead Checks and Hiring |
 | `posts/2026-12-09-crawl-space-moisture-control-mountlake-terrace-wa.html` | Crawl Space Moisture Control Mountlake Terrace WA — Encapsulation, Vapor Retarders, Drainage, Sump Pumps, Radon and Hiring |
