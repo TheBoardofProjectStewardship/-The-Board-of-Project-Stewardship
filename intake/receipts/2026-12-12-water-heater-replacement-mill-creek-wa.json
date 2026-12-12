@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-12-water-heater-replacement-mill-creek-wa",
+  "idempotency_key": "sha256:e9bb19a57defdbbc83716c2e6ee3215fc16380410845d04ad64c42b6849dd927",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-12T11:49:21Z",
+  "outputs": [
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-1.webp",
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-2.webp",
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-3.webp",
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-4.webp",
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-5.webp",
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-6.webp",
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-7.webp",
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-8.webp",
+    "assets/images/posts/2026-12-12-mill-creek-water-heater-9.webp",
+    "posts/2026-12-12-water-heater-replacement-mill-creek-wa.md",
+    "posts/2026-12-12-water-heater-replacement-mill-creek-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 130
+}

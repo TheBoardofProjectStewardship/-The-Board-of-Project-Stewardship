@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-1.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-1.webp",
+      "alt": "Mill Creek, WA water heater replacement: a two-story suburban home with a front garage, neat lawn and tall evergreens on a gray winter morning in a quiet planned neighborhood, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "d54505f8788cbedee7f9e790cc267ec3",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-2.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-2.webp",
+      "alt": "Mill Creek, WA water heater replacement planning: a homeowner's notepad, tape measure, product brochure and a printed permit checklist on a workbench beside an older tank water heater in a garage, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "b0f0e378539adaf6925b213cc4fb17ba",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-3.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-3.webp",
+      "alt": "Mill Creek, WA water heater replacement: the existing older tank water heater in a garage corner with rusty fittings, a drain pan and copper supply lines on a gray concrete floor, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "db8860438f8d27b87a2434283fdbdf2a",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-4.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-4.webp",
+      "alt": "Mill Creek, WA water heater replacement: a new white heat pump water heater installed in a clean utility room with insulated copper pipes, an expansion tank and a condensate line, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "ff8eeaa68c5510168be0d051374f26b0",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-5.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-5.webp",
+      "alt": "Mill Creek, WA water heater replacement: close-up of new seismic straps wrapped around the upper and lower thirds of a water heater tank and lagged into wall studs through a wood cross brace, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e27f69c4e6a05247a27a737b57769dee",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-6.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-6.webp",
+      "alt": "Mill Creek, WA water heater replacement: a temperature and pressure relief valve discharge pipe running down the side of a new water heater to a drain, with a pan and leak sensor on the floor, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "239d6403401b951aa9dd7921f631e168",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-7.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-7.webp",
+      "alt": "Mill Creek, WA water heater replacement: an inspector's clipboard checklist on a newly installed gas water heater showing a vent pipe, gas shutoff valve and sediment trap, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "4a3d0092ae9cd0fc6f0c2fff8d7672d9",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-8.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-8.webp",
+      "alt": "Mill Creek, WA water heater replacement: a homeowner-facing view of a completed basement utility room with a new heat pump water heater, labeled shutoff valves and a tidy drain pan, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "451a8f1940ffc8b0bed5e69413927e9b",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-12-mill-creek-water-heater-9.webp",
+      "repo_path": "assets/images/posts/2026-12-12-mill-creek-water-heater-9.webp",
+      "alt": "Mill Creek, WA water heater replacement complete: a bright modern bathroom with a running faucet and steam rising from a filled sink, morning light through a window with evergreen trees outside, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "0afa6492523a7a1a51a64b9c13bf7a55",
+      "source": "Newly generated image (built-in image generator, 2026-12-12), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "hMiMC2Eq9WQ",
+      "url": "https://www.youtube.com/watch?v=hMiMC2Eq9WQ",
+      "title": "Hybrid Water Heater Professional Installation Guide | Community Energy Project",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}

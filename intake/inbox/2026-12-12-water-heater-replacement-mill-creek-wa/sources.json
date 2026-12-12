@@ -1,0 +1,239 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Mill Creek",
+    "service": "Water heater replacement: City of Mill Creek plumbing/mechanical permit via OpenGov, L&I electrical permits, UPC chapter 5 as amended by WAC 51-56-0500, MyBuildingPermit tip sheet inspection items, heat pump water heaters and WSEC, Snohomish County PUD rebates, plumber certification and RCW 18.106.150 owner exemption, hiring and L&I verification",
+    "slug": "water-heater-replacement-mill-creek-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.106.150",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.106.150",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "RCW 18.106.150 plumbing certification exemptions"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-50300",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-50300",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "WSEC R503 alterations"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-56",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-56",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Chapter 51-56 WAC plumbing code"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-56-0500",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-56-0500",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "WAC 51-56-0500 UPC chapter 5 water heater amendments"
+    },
+    {
+      "url": "https://eco2waterheater.com/",
+      "title": "https://eco2waterheater.com/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "CO2 split heat pump water heater maker"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "L&I electrical permits, fees and inspections"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "L&I list of cities issuing electrical permits (Mill Creek not listed)"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/plumbing/about-the-plumber-program",
+      "title": "https://lni.wa.gov/licensing-permits/plumbing/about-the-plumber-program",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "L&I plumber program"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/",
+      "title": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "L&I plumber certification (water heaters are plumbing; PL04)"
+    },
+    {
+      "url": "https://millcreekwa.gov/permits",
+      "title": "https://millcreekwa.gov/permits",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "City of Mill Creek permits and licensing"
+    },
+    {
+      "url": "https://millcreekwa.gov/sites/default/files/2025-08/do-i-need-a-permit-flyer-updated-2025-08-27.pdf",
+      "title": "https://millcreekwa.gov/sites/default/files/2025-08/do-i-need-a-permit-flyer-updated-2025-08-27.pdf",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "City of Mill Creek Do I Need a Permit? quick guide (water heater replacement requires permit)"
+    },
+    {
+      "url": "https://millcreekwa.gov/topics/building-codes-and-guidance",
+      "title": "https://millcreekwa.gov/topics/building-codes-and-guidance",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "City of Mill Creek adopted codes, design criteria, L&I electrical note"
+    },
+    {
+      "url": "https://millcreekwa.gov/topics/building-permits-0",
+      "title": "https://millcreekwa.gov/topics/building-permits-0",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "City of Mill Creek building permits and inspections"
+    },
+    {
+      "url": "https://millcreekwa.portal.opengov.com/",
+      "title": "https://millcreekwa.portal.opengov.com/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "City of Mill Creek OpenGov permit portal"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://www.caleffi.com/en-us",
+      "title": "https://www.caleffi.com/en-us",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Mixing valves and expansion tank maker"
+    },
+    {
+      "url": "https://www.energystar.gov/products/heat_pump_water_heaters",
+      "title": "https://www.energystar.gov/products/heat_pump_water_heaters",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "ENERGY STAR heat pump water heaters"
+    },
+    {
+      "url": "https://www.mybuildingpermit.com/sites/default/files/TS_07_Water%20Heaters_2021_Final.pdf",
+      "title": "https://www.mybuildingpermit.com/sites/default/files/TS_07_Water%20Heaters_2021_Final.pdf",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "MyBuildingPermit Construction Tip Sheet 07 Water Heaters"
+    },
+    {
+      "url": "https://www.snopud.com/outages-safety/staying-safe/hot-water-temperatures/",
+      "title": "https://www.snopud.com/outages-safety/staying-safe/hot-water-temperatures/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Snohomish County PUD hot water temperature guidance"
+    },
+    {
+      "url": "https://www.snopud.com/save-energy/residential/rebates/",
+      "title": "https://www.snopud.com/save-energy/residential/rebates/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Snohomish County PUD residential rebates"
+    },
+    {
+      "url": "https://www.snopud.com/save-energy/residential/rebates/heat-pump-water-heaters/",
+      "title": "https://www.snopud.com/save-energy/residential/rebates/heat-pump-water-heaters/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Snohomish County PUD HPWH rebates"
+    },
+    {
+      "url": "https://www.statewaterheaters.com/",
+      "title": "https://www.statewaterheaters.com/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Residential water heater maker"
+    },
+    {
+      "url": "https://www.stiebel-eltron-usa.com/",
+      "title": "https://www.stiebel-eltron-usa.com/",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Heat pump and tankless water heater maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hMiMC2Eq9WQ",
+      "title": "https://www.youtube.com/watch?v=hMiMC2Eq9WQ",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Heat pump water heater installation video"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/FVdR21znRRY",
+      "title": "https://youtu.be/FVdR21znRRY",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-12",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://epubs.iapmo.org/2021/UPC/",
+      "reason": "202 to box curl 2026-12-12; UPC named without link"
+    },
+    {
+      "url": "https://www.energy.gov/energysaver/heat-pump-water-heaters",
+      "reason": "404 2026-12-12; not used"
+    },
+    {
+      "url": "https://www.codepublishing.com/WA/MillCreek/",
+      "reason": "403 to box curl 2026-12-12; MCMC not cited"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.130",
+      "reason": "recodified (dispositions page); temperature fact cited to Snohomish PUD page instead"
+    }
+  ],
+  "notes": "Box curl 2026-12-12 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
