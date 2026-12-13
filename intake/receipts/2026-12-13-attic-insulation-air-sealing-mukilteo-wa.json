@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-13-attic-insulation-air-sealing-mukilteo-wa",
+  "idempotency_key": "sha256:dffd22d4b426692a10938b0c27e0111218202fb70629b61cff869d9b6aa68c98",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-13T11:48:40Z",
+  "outputs": [
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-1.webp",
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-2.webp",
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-3.webp",
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-4.webp",
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-5.webp",
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-6.webp",
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-7.webp",
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-8.webp",
+    "assets/images/posts/2026-12-13-mukilteo-attic-insulation-9.webp",
+    "posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.md",
+    "posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 131
+}

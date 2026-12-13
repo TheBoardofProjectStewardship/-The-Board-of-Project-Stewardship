@@ -1,0 +1,261 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Mukilteo",
+    "service": "Attic insulation and air sealing: City of Mukilteo permit portal and inspections, WSEC ceilings/baffles/hatches/air barrier, vermiculite and asbestos checks, ENERGY STAR guidance, Snohomish County PUD weatherization rebates, hiring and L&I verification",
+    "slug": "attic-insulation-air-sealing-mukilteo-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40211",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40211",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "WSEC Table R402.1.2 ceiling U-factor"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40220",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40220",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "WSEC R402.2 ceilings, loose fill, eave baffle, access hatches"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40240",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40240",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "WSEC R402.4 air leakage, recessed lighting"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40241",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-40241",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "WSEC Table R402.4.1.1 air barrier and insulation installation"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-50300",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-11R-50300",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "WSEC R503 alterations"
+    },
+    {
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0806",
+      "title": "https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0806",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "WAC 51-51-0806 IRC R806 reserved"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "title": "https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "L&I electrical permits"
+    },
+    {
+      "url": "https://lni.wa.gov/safety-health/safety-topics/topics/asbestos",
+      "title": "https://lni.wa.gov/safety-health/safety-topics/topics/asbestos",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "L&I asbestos requirements"
+    },
+    {
+      "url": "https://mukilteowa.gov/207/Building-Permits",
+      "title": "https://mukilteowa.gov/207/Building-Permits",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "City of Mukilteo Building & Permits (portal, hours, inspections)"
+    },
+    {
+      "url": "https://mukilteowa.gov/210/Do-You-Need-a-Permit-for-That",
+      "title": "https://mukilteowa.gov/210/Do-You-Need-a-Permit-for-That",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "City of Mukilteo Do You Need a Permit for That?"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
+      "title": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "CPSC carbon monoxide information"
+    },
+    {
+      "url": "https://www.energystar.gov/saveathome/seal_insulate",
+      "title": "https://www.energystar.gov/saveathome/seal_insulate",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "ENERGY STAR seal and insulate"
+    },
+    {
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project",
+      "title": "https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "ENERGY STAR attic air sealing project"
+    },
+    {
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/attic-insulation-project",
+      "title": "https://www.energystar.gov/saveathome/seal_insulate/attic-insulation-project",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "ENERGY STAR attic insulation project"
+    },
+    {
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/certified_insulation",
+      "title": "https://www.energystar.gov/saveathome/seal_insulate/certified_insulation",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "ENERGY STAR certified insulation"
+    },
+    {
+      "url": "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+      "title": "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "EPA vermiculite insulation guidance"
+    },
+    {
+      "url": "https://www.greenfiber.com/",
+      "title": "https://www.greenfiber.com/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Cellulose insulation maker"
+    },
+    {
+      "url": "https://www.owenscorning.com/en-us/insulation/products/atticat",
+      "title": "https://www.owenscorning.com/en-us/insulation/products/atticat",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Blown-in fiberglass attic insulation maker"
+    },
+    {
+      "url": "https://www.pscleanair.gov/185/Asbestos",
+      "title": "https://www.pscleanair.gov/185/Asbestos",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "PSCAA asbestos notification"
+    },
+    {
+      "url": "https://www.rockwool.com/north-america/products-and-applications/products/comfortbatt/",
+      "title": "https://www.rockwool.com/north-america/products-and-applications/products/comfortbatt/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Stone wool batt insulation maker"
+    },
+    {
+      "url": "https://www.snopud.com/doing-business/construction-remodel/",
+      "title": "https://www.snopud.com/doing-business/construction-remodel/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Snohomish County PUD construction and remodel"
+    },
+    {
+      "url": "https://www.snopud.com/save-energy/residential/rebates/",
+      "title": "https://www.snopud.com/save-energy/residential/rebates/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Snohomish County PUD rebates"
+    },
+    {
+      "url": "https://www.snopud.com/save-energy/residential/rebates/weatherization/",
+      "title": "https://www.snopud.com/save-energy/residential/rebates/weatherization/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Snohomish County PUD weatherization rebates"
+    },
+    {
+      "url": "https://www.tremcosealants.com/",
+      "title": "https://www.tremcosealants.com/",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Air barrier and sealant maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XOlocRsuUds",
+      "title": "https://www.youtube.com/watch?v=XOlocRsuUds",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Blown cellulose insulation video (This Old House)"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/FVdR21znRRY",
+      "title": "https://youtu.be/FVdR21znRRY",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-13",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://www.energy.gov/energysaver/insulation",
+      "reason": "404 2026-12-13; not used"
+    },
+    {
+      "url": "https://www.energystar.gov/saveathome/seal_insulate/find-and-seal-air-leaks",
+      "reason": "404 2026-12-13; not used"
+    },
+    {
+      "url": "https://www.mybuildingpermit.com/Mukilteo",
+      "reason": "404 2026-12-13; MyBuildingPermit not cited (no Mukilteo page found)"
+    },
+    {
+      "url": "https://www.snopud.com/save-energy/residential/rebates/insulation/",
+      "reason": "404 2026-12-13; cited weatherization rebates page instead"
+    },
+    {
+      "url": "https://www.greenfiber.com/insulation-products/",
+      "reason": "404; cited Greenfiber home page"
+    },
+    {
+      "url": "https://www.3m.com/3M/en_US/p/c/tapes/air-sealing/",
+      "reason": "403 to box curl"
+    }
+  ],
+  "notes": "Box curl 2026-12-13 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
