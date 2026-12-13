@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-13-attic-insulation-air-sealing-mukilteo-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-13T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Attic Insulation and Air Sealing Mukilteo WA \u2014 Permits, Energy Code R-Values, Ventilation, Vermiculite and Asbestos, Rebates and Hiring",
+    "date": "2026-12-13",
+    "slug": "attic-insulation-air-sealing-mukilteo-wa",
+    "description": "A Mukilteo guide to attic insulation and air sealing: how the City permit portal and inspections work, what the Washington energy code says about ceilings, baffles and hatches, vermiculite and asbestos checks, Snohomish County PUD weatherization rebates and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-13 (built 2026-12-13 ~4 AM PT). Home PC DESKTOP-B69F181 board-intake inbox checked read-only via wsl ~3:50 AM PT: newest packets dated 2026-12-13 (another-story-draft, edmonds-news-draft/sources, grok-build-media, hermes-sources, ollama-draft, openclaw-seo); none dated 2026-12-13; no board post packet used. Topic: attic insulation and air sealing in Mukilteo WA (in scope under the Dec 4 2026 editorial scope; Mukilteo not used in the last 14 posts; earlier attic-insulation-air-sealing-lynnwood-wa is a different city and was not copied). Sources read 2026-12-13: City of Mukilteo Building & Permits and Do You Need a Permit for That pages; WAC 51-11R-40211 (Table R402.1.2), 51-11R-40220 (R402.2), 51-11R-40240, 51-11R-40241, 51-11R-50300; WAC 51-51-0806 (R806 reserved); ENERGY STAR seal and insulate, attic air sealing, attic insulation and certified insulation pages; EPA vermiculite page; L&I asbestos and hiring pages and Verify; PSCAA asbestos page; CPSC carbon monoxide page; Snohomish County PUD weatherization rebates, rebates and construction-remodel pages; Owens Corning AttiCat, Greenfiber, ROCKWOOL Comfortbatt, Tremco sealants. No generator change (Mukilteo already in generate_site.py place lists). 4 Board YouTube links plus one embedded insulation video (XOlocRsuUds, This Old House). No dollar figures or prices (PUD rebate amounts intentionally omitted). No email addresses in body. Producer role fields kept per intake contract."
+}
