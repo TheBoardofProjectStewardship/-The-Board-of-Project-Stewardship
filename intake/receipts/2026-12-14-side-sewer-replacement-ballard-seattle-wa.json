@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-14-side-sewer-replacement-ballard-seattle-wa",
+  "idempotency_key": "sha256:52ec2c33c4bf94f274b86535468d3a854187ade29c1d10a1081f2ae24f4a86ae",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-14T11:54:18Z",
+  "outputs": [
+    "assets/images/posts/2026-12-14-ballard-side-sewer-1.webp",
+    "assets/images/posts/2026-12-14-ballard-side-sewer-2.webp",
+    "assets/images/posts/2026-12-14-ballard-side-sewer-3.webp",
+    "assets/images/posts/2026-12-14-ballard-side-sewer-4.webp",
+    "assets/images/posts/2026-12-14-ballard-side-sewer-5.webp",
+    "assets/images/posts/2026-12-14-ballard-side-sewer-6.webp",
+    "assets/images/posts/2026-12-14-ballard-side-sewer-7.webp",
+    "assets/images/posts/2026-12-14-ballard-side-sewer-8.webp",
+    "assets/images/posts/2026-12-14-ballard-side-sewer-9.webp",
+    "posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.md",
+    "posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 132
+}

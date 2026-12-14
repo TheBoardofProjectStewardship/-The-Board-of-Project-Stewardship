@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-1.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-1.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement: an early 1900s Craftsman-style house on a tree-lined Ballard street on a gray winter morning, with a planting strip, a mature street tree and a concrete sidewalk in front, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e272ed30dc938a72d9edef5482e673b0",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-2.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-2.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement planning: a printed side sewer card drawing, a property plat sketch, a tape measure and a flashlight on a basement workbench beside a cast iron cleanout, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "137ee2e3f18b36a54d08b7f4a9f0c563",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-3.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-3.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement inspection: a sewer inspection camera monitor showing tree roots entering a cracked clay pipe joint, with the camera reel and push cable on a basement floor next to an open cleanout, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "458d0c93548230305757e709dc92c800",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-4.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-4.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement right-of-way work: a neat excavation in a residential planting strip with shoring, orange traffic cones, a small excavator and steel road plates beside a concrete sidewalk on a gray day, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "0a684b1c444ff16a2eecbe553aedc03b",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-5.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-5.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement by pipe bursting: an entry pit in a back yard with a bursting head and a length of new black fused polyethylene pipe ready to be pulled through the old line, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "fdd077c95e8153c0f5fd855b36d9cafc",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-6.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-6.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement: new white PVC sewer pipe with a 45-degree wye and a cleanout riser bedded in angular crushed rock in an open trench in a Ballard back yard, ready for inspection, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "67638566a41e7479245ee1a88ff81011",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-7.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-7.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement restoration: a freshly poured concrete sidewalk panel and replanted planting strip in front of a Ballard house after sewer work, with a new cleanout cap visible near the foundation, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "f6696ed9dbd698491b22aca2ed269cbe",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-8.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-8.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement records: a homeowner's folder with a permit card, a printed sewer scope report, a USB drive and a site sketch on a kitchen table by a rainy window, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "8b6062f2bae844805a2a6a3f59484da4",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-14-ballard-side-sewer-9.webp",
+      "repo_path": "assets/images/posts/2026-12-14-ballard-side-sewer-9.webp",
+      "alt": "Ballard, Seattle, WA side sewer replacement result: a calm Ballard home at dusk in light rain with warm lit windows, a tidy front yard, a restored sidewalk and a mature street tree, no people \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "153fde2feee20e8fd93d7b7c52ac67ea",
+      "source": "Newly generated image (built-in image generator, 2026-12-14), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "W-Lpm8Xl7Y0",
+      "url": "https://www.youtube.com/watch?v=W-Lpm8Xl7Y0",
+      "title": "Pipe Bursting: The Full Process | Roddie Inc.",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}
