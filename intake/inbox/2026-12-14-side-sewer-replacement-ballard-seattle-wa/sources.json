@@ -1,0 +1,240 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Ballard, Seattle",
+    "service": "Side sewer repair and replacement: ownership, side sewer cards, SPU permits and portal, SDOT right-of-way permits, video scopes, spot repair/lining/pipe bursting/open trench, pipe and bedding rules, shared side sewers, Side Sewer Assistance Program, hiring and L&I verification",
+    "slug": "side-sewer-replacement-ballard-seattle-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.122",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.122",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "RCW 19.122 underground utilities"
+    },
+    {
+      "url": "https://envirosight.com/",
+      "title": "https://envirosight.com/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Sewer inspection camera maker"
+    },
+    {
+      "url": "https://jmeagle.com/",
+      "title": "https://jmeagle.com/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "PVC and PE pipe maker"
+    },
+    {
+      "url": "https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping",
+      "title": "https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Seattle-King County Public Health plumbing"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://maps.seattle.gov/sidesewercardviewer/",
+      "title": "https://maps.seattle.gov/sidesewercardviewer/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Seattle side sewer card lookup"
+    },
+    {
+      "url": "https://nuflow.com/",
+      "title": "https://nuflow.com/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Pipe lining systems maker"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://seattlegov.zendesk.com/hc/en-us/articles/1500004813821-SDOT-Right-of-Way-Work-Side-Sewer-FAQs",
+      "title": "https://seattlegov.zendesk.com/hc/en-us/articles/1500004813821-SDOT-Right-of-Way-Work-Side-Sewer-FAQs",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SDOT side sewer right-of-way FAQ"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "title": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Seattle Services Portal"
+    },
+    {
+      "url": "https://www.fernco.com/",
+      "title": "https://www.fernco.com/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Flexible coupling maker"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/SPU_Taking-Care-of-Your-Sewer-Pipe.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/SPU_Taking-Care-of-Your-Sewer-Pipe.pdf",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU Taking Care of Your Sewer Pipe (inspection interval, cleaning permit)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/SPU_Troubleshooting-Your-Sewer-Problem.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/SPU_Troubleshooting-Your-Sewer-Problem.pdf",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU Troubleshooting Your Sewer Problem (who to call, PSE gas line, ROW contractor)"
+    },
+    {
+      "url": "https://www.seattle.gov/housing/homeowners/home-repair/side-sewer-assistance-program",
+      "title": "https://www.seattle.gov/housing/homeowners/home-repair/side-sewer-assistance-program",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Office of Housing Side Sewer Assistance Program"
+    },
+    {
+      "url": "https://www.seattle.gov/neighborhoods/historic-preservation/historic-districts/ballard-avenue-landmark-district",
+      "title": "https://www.seattle.gov/neighborhoods/historic-preservation/historic-districts/ballard-avenue-landmark-district",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Ballard Avenue Landmark District history (1907 annexation, sewage)"
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/about/policies",
+      "title": "https://www.seattle.gov/utilities/about/policies",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU policies (DR 2011-004)"
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits",
+      "title": "https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU Side Sewer Permits (types, boundaries, SDOT, processing, 18 months, construction FAQ)"
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits/documents-definitions-and-resources",
+      "title": "https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits/documents-definitions-and-resources",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU Documents, Definitions and Resources (cards, map links, agreements)"
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits/how-to-apply",
+      "title": "https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits/how-to-apply",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU How to Apply (portal steps, SPU since Oct 1 2025, permit not transferable)"
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/construction-resources/standards-and-guidelines/standard-specs-and-plans",
+      "title": "https://www.seattle.gov/utilities/construction-resources/standards-and-guidelines/standard-specs-and-plans",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU standard specifications and plans"
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/construction-resources/water-and-sewer-map",
+      "title": "https://www.seattle.gov/utilities/construction-resources/water-and-sewer-map",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU Water and Sewer Map"
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers",
+      "title": "https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "SPU Your Side Sewer (ownership, shared lines, SPU help)"
+    },
+    {
+      "url": "https://www.washington811.com/",
+      "title": "https://www.washington811.com/",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Washington 811 locates"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=W-Lpm8Xl7Y0",
+      "title": "https://www.youtube.com/watch?v=W-Lpm8Xl7Y0",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Pipe bursting process video (Roddie Inc.)"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/FVdR21znRRY",
+      "title": "https://youtu.be/FVdR21znRRY",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-14",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://seattle.gov/sdci/codes/codes-we-enforce-(a-z)/side-sewer-to-spu",
+      "reason": "404 2026-12-14; SPU How to Apply page cited for the Oct 1 2025 change"
+    },
+    {
+      "url": "https://library.municode.com/wa/seattle/codes/municipal_code?nodeId=TIT21UT_SUBTITLE_IISE_CH21.16SISE",
+      "reason": "403 to box curl; SMC 21.16 named in text, not linked"
+    },
+    {
+      "url": "https://www.seattle.gov/dpd/publications/cam/cam503.pdf",
+      "reason": "pre-Oct 2025 SDCI tip; superseded by SPU pages; not used"
+    },
+    {
+      "url": "https://streetsillustrated.seattle.gov/design-standards/drainage/sanitary-and-combined-sewers/",
+      "reason": "last updated 2017, references SDCI; not used"
+    },
+    {
+      "url": "https://www.perma-liner.com/",
+      "reason": "no response to box curl"
+    },
+    {
+      "url": "https://www.tttechnologies.com/",
+      "reason": "no response to box curl"
+    }
+  ],
+  "notes": "Box curl 2026-12-14 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}

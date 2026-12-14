@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.html` | Side Sewer Replacement Ballard Seattle WA — SPU Permits, Side Sewer Cards, Pipe Bursting and Lining, Right-of-Way Work and Hiring |
 | `posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.html` | Attic Insulation and Air Sealing Mukilteo WA — Permits, Energy Code R-Values, Ventilation, Vermiculite and Asbestos, Rebates and Hiring |
 | `posts/2026-12-12-water-heater-replacement-mill-creek-wa.html` | Water Heater Replacement Mill Creek WA — Permits, Heat Pump Water Heaters, Seismic Strapping, Expansion Tanks, Venting and Hiring |
 | `posts/2026-12-11-garage-conversion-edmonds-wa.html` | Garage Conversion Edmonds WA — Permits, Parking Rules, Slab Insulation, Egress, Fire Separation, Energy Code and Hiring |

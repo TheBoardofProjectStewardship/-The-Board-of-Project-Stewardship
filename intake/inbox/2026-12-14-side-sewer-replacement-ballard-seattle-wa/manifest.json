@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-14-side-sewer-replacement-ballard-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-14T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Side Sewer Replacement Ballard Seattle WA \u2014 SPU Permits, Side Sewer Cards, Pipe Bursting and Lining, Right-of-Way Work and Hiring",
+    "date": "2026-12-14",
+    "slug": "side-sewer-replacement-ballard-seattle-wa",
+    "description": "A Ballard guide to side sewer repair and replacement: what you own, how to find your side sewer card, when Seattle Public Utilities and SDOT permits apply, camera inspections, pipe bursting and lining, pipe and bedding rules, shared lines and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-14 (built 2026-12-14 ~4 AM PT). Home PC DESKTOP-B69F181 was OFFLINE at build time, so no 2026-12-14 board-intake packets were reachable; source: box-written (home PC offline; no D packets reachable). Topic: side sewer repair and replacement in Ballard, Seattle WA (in scope under the Dec 4 2026 editorial scope; Ballard and side sewers not used in the last 14 posts; earlier side-sewer-repair-replacement-bellevue-wa is a different city and was not copied). Sources read 2026-12-14: SPU Side Sewer Permits, How to Apply, Documents/Definitions/Resources, Your Side Sewer, Troubleshooting Your Sewer Problem and Taking Care of Your Sewer Pipe; SDOT side sewer FAQ; Seattle side sewer card viewer and water/sewer map; SPU policies and standard specs; Seattle-King County Public Health plumbing; Office of Housing Side Sewer Assistance Program; Ballard Avenue Landmark District page; RCW 19.122; Washington 811; L&I Verify and hiring; Fernco, JM Eagle, Nu Flow, Envirosight. No generator change (Ballard already in generate_site.py place lists). 4 Board YouTube links plus one embedded pipe bursting video (W-Lpm8Xl7Y0, Roddie Inc.). No dollar figures or prices (SPU fee amounts intentionally omitted). No email addresses in body. Producer role fields kept per intake contract."
+}
