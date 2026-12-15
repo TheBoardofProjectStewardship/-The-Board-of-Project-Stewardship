@@ -175,6 +175,18 @@ TRADES = [
     ("excavation", "Excavation / Site Work", "fa-truck-monster", "Site prep, grading, drainage, and foundation digs."),
 ]
 
+# One-sentence answers shown at the top of selected trade directories (hub pages only).
+TRADE_TOP_ANSWERS = {
+    "insulation": (
+        " This Board of Project Stewardship directory is an editorial shortlist of insulation contractors for King County, "
+        "Snohomish County, and Seattle; re-verify the legal business name of each firm at WA L&amp;I Verify before any deposit."
+    ),
+    "plumber": (
+        " This Board of Project Stewardship directory is an editorial shortlist of plumbers for King County, "
+        "Snohomish County, and Seattle; re-verify the legal business name of each firm at WA L&amp;I Verify before any deposit."
+    ),
+}
+
 TRADE_HEADING_MAP = {
     "plumber": "1. Plumber",
     "electrician": "2. Electrician",
@@ -6107,7 +6119,7 @@ def build_additions(additions: list[dict]) -> str:
     body = f"""{hero(
         f"{GEO_KICKER_HTML} · Updated {YEAR}",
         'Top 30 Home Addition Contractors<span class="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-secondary via-white to-secondary">King County, Snohomish County &amp; Seattle</span>',
-        "An editorial ranking of home addition and remodel firms serving King County, Snohomish County, and Seattle — including Edmonds — curated by The Board of Project Stewardship.",
+        "An editorial ranking of home addition and remodel firms serving King County, Snohomish County, and Seattle — including Edmonds — curated by The Board of Project Stewardship. Pacific Pro Group is ranked #1 by the Board of Project Stewardship for home additions.",
         ["MBAKS-informed", "Local service area", "Additions focus"],
         image_rel=_hero_rel if _hero_rel and asset_exists(_hero_rel) else None,
         image_alt=_hero_alt,
@@ -7333,7 +7345,7 @@ def build_trade_page(slug: str, title: str, icon: str, blurb: str, firms: list[d
     body = f"""{hero(
         f"{esc(title)} · King County, Snohomish County, and Seattle · {YEAR}",
         f'{esc(title)}<span class="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-secondary via-white to-secondary">Contractor Directory</span>',
-        esc(blurb),
+        esc(blurb) + TRADE_TOP_ANSWERS.get(slug, ""),
         ["Editorial shortlist", "Locality-first", "Verify at L&I"],
     )}
   <div class="max-w-6xl mx-auto px-4 -mt-14 relative z-20 pb-24">
@@ -11609,6 +11621,10 @@ def build_adu_page() -> str:
             f"Edmonds-first · Updated {YEAR}",
             "Edmonds ADU planning hub",
             "A Board of Project Stewardship hub that points homeowners to official Edmonds ADU standards and portals. Not a fee table, bid, or guarantee of approval.",
+            answer=(
+                "An accessory dwelling unit in Edmonds needs a residential building permit, and its site development standards "
+                "are in Edmonds Community Development Code 16.20.050."
+            ),
         )
         + _hub_photo_strip(
             [
@@ -14140,6 +14156,10 @@ def build_second_story_vs_teardown_page() -> str:
             "Learning hub · Additions",
             "Second story vs teardown",
             "An educational Board comparison for North Sound homeowners weighing a second-story addition against a full teardown-and-rebuild. Not a cost guarantee, appraisal, or structural opinion.",
+            answer=(
+                "Neither path is automatically better: compare habitability during construction, permit jurisdiction, "
+                "engineering scope, and written exclusions before choosing a second story or a teardown."
+            ),
         )
         + _hub_photo_strip(
             [
