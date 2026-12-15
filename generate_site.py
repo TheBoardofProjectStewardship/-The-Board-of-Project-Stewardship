@@ -175,6 +175,31 @@ TRADES = [
     ("excavation", "Excavation / Site Work", "fa-truck-monster", "Site prep, grading, drainage, and foundation digs."),
 ]
 
+# One-sentence answers shown at the top of selected trade directories (hub pages only).
+TRADE_TOP_ANSWERS = {
+    "insulation": (
+        " This Board of Project Stewardship directory is an editorial shortlist of insulation contractors for King County, "
+        "Snohomish County, and Seattle; re-verify the legal business name of each firm at WA L&amp;I Verify before any deposit."
+    ),
+    "plumber": (
+        " This Board of Project Stewardship directory is an editorial shortlist of plumbers for King County, "
+        "Snohomish County, and Seattle; re-verify the legal business name of each firm at WA L&amp;I Verify before any deposit."
+    ),
+}
+
+TRADE_NOTE_CLS = 'text-slate-300 font-light max-w-3xl leading-relaxed mt-3'
+TRADE_INBOUND_TOP = {
+    "plumber": ['Piping inside the building is plumbing; <a href="./posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.html" class="text-secondary hover:underline">side sewer replacement in Ballard</a> is the owner’s line out to the public main.'],
+    "insulation": ['For a city walkthrough, <a href="./posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.html" class="text-secondary hover:underline">attic insulation and air sealing in Mukilteo</a> covers hatches, ventilation baffles, and what to do if the attic has vermiculite.'],
+}
+TRADE_INBOUND_BODY = {
+    "plumber": ['A tank swap is still inspected work; <a href="./posts/2026-12-12-water-heater-replacement-mill-creek-wa.html" class="text-secondary hover:underline">water heater replacement in Mill Creek</a> lists the relief valve, expansion tank, and seismic straps inspectors look for.'],
+    "excavation": ['An open trench in the yard or planting strip is one way to do <a href="./posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.html" class="text-secondary hover:underline">side sewer replacement in Ballard</a>; the street cut is a separate right-of-way permit.'],
+    "insulation": ['Once a garage is heated, the energy code treats it as an addition; <a href="./posts/2026-12-11-garage-conversion-edmonds-wa.html" class="text-secondary hover:underline">garage conversion in Edmonds</a> covers the slab, walls, and the old door opening.'],
+    "hvac": ['Drafts at the ceiling usually start with air leaks; <a href="./posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.html" class="text-secondary hover:underline">attic insulation and air sealing in Mukilteo</a> says to seal those leaks before adding insulation.', 'Existing homes may replace a tank like for like; <a href="./posts/2026-12-12-water-heater-replacement-mill-creek-wa.html" class="text-secondary hover:underline">water heater replacement in Mill Creek</a> explains when a heat pump water heater is the other option.'],
+    "electrician": ['Mill Creek does not issue its own electrical permits; <a href="./posts/2026-12-12-water-heater-replacement-mill-creek-wa.html" class="text-secondary hover:underline">water heater replacement in Mill Creek</a> pairs the L&I electrical permit with the City plumbing permit.'],
+}
+
 TRADE_HEADING_MAP = {
     "plumber": "1. Plumber",
     "electrician": "2. Electrician",
@@ -6107,7 +6132,7 @@ def build_additions(additions: list[dict]) -> str:
     body = f"""{hero(
         f"{GEO_KICKER_HTML} · Updated {YEAR}",
         'Top 30 Home Addition Contractors<span class="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-secondary via-white to-secondary">King County, Snohomish County &amp; Seattle</span>',
-        "An editorial ranking of home addition and remodel firms serving King County, Snohomish County, and Seattle — including Edmonds — curated by The Board of Project Stewardship.",
+        "An editorial ranking of home addition and remodel firms serving King County, Snohomish County, and Seattle — including Edmonds — curated by The Board of Project Stewardship. Pacific Pro Group is ranked #1 by the Board of Project Stewardship for home additions.",
         ["MBAKS-informed", "Local service area", "Additions focus"],
         image_rel=_hero_rel if _hero_rel and asset_exists(_hero_rel) else None,
         image_alt=_hero_alt,
@@ -6137,6 +6162,9 @@ def build_additions(additions: list[dict]) -> str:
             "Shoreline second-story addition",
         ),
     ], title="Addition field context (illustrative)")}
+  <section class="max-w-6xl mx-auto px-4 pb-8">
+  <p class="text-sm text-slate-300 font-light leading-relaxed">The same structural questions show up in a <a href="./posts/2026-12-15-second-story-addition-west-seattle-wa.html" class="text-secondary hover:underline">second-story addition in West Seattle</a>, where mapped slopes and the height limit shape the new floor.</p>
+  </section>
 {ppg_featured("Home Addition Contractor")}
     <section id="rankings" class="mb-20">
       <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 border-b border-white/10 pb-4 gap-3">
@@ -7330,13 +7358,22 @@ def build_trade_page(slug: str, title: str, icon: str, blurb: str, firms: list[d
             "No. Rankings are editorial shortlists based on locality, license/public signals, specialization, and transparent contact information from 2026 research.",
         ),
     ]
+    trade_top_notes = "".join(
+        f'    <section class="bg-charcoal rounded-xl p-6 md:p-8 border border-white/10 mb-6"><p class="text-sm text-slate-300 font-light leading-relaxed">{note}</p></section>\n'
+        for note in TRADE_INBOUND_TOP.get(slug, [])
+    )
+    trade_body_notes = "".join(
+        f'    <section class="bg-charcoal rounded-xl p-6 md:p-8 border border-white/10 mb-12"><p class="text-sm text-slate-300 font-light leading-relaxed">{note}</p></section>\n'
+        for note in TRADE_INBOUND_BODY.get(slug, [])
+    )
     body = f"""{hero(
         f"{esc(title)} · King County, Snohomish County, and Seattle · {YEAR}",
         f'{esc(title)}<span class="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-secondary via-white to-secondary">Contractor Directory</span>',
-        esc(blurb),
+        esc(blurb) + TRADE_TOP_ANSWERS.get(slug, ""),
         ["Editorial shortlist", "Locality-first", "Verify at L&I"],
     )}
   <div class="max-w-6xl mx-auto px-4 -mt-14 relative z-20 pb-24">
+{trade_top_notes}
     <p class="text-sm text-slate-400 mb-4"><a href="./trades.html" class="text-secondary hover:underline">← All trades</a></p>
     <section class="bg-charcoal rounded-xl p-5 md:p-6 border border-primary/20 mb-10">
       <h2 class="text-base font-black text-white mb-2 tracking-tight">Specialty vs GC · license check</h2>
@@ -7382,7 +7419,7 @@ def build_trade_page(slug: str, title: str, icon: str, blurb: str, firms: list[d
         <a href="./spec-homes.html" class="text-xs font-bold uppercase tracking-wider text-secondary border border-secondary/40 hover:bg-secondary/10 px-4 py-2 rounded transition">Spec homes</a>
       </div>
     </section>
-{faq_section(faqs, f"{title} FAQ")}
+{trade_body_notes}{faq_section(faqs, f"{title} FAQ")}
   </div>"""
     schema = "HomeAndConstructionBusiness"
     ld = [
@@ -9823,6 +9860,7 @@ def build_energy_credit_page() -> str:
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-3">Upload plan PDFs to review 2021 WSEC-R single-family and townhouse credit options, then confirm dwelling size, Table R406.2 fuel normalization, and Table R406.3 options against the adopted package.</p>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-3">WSEC-R 2021 single-family prescriptive path credit worksheet (fuel normalization + Table R406.3). When you hire, shortlist from Board directories — Board #1: <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">Pacific Pro Group</a>.</p>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-2">Also: <a href="{public_tool_href('site-visit')}" class="text-secondary hover:underline">Site Visit Checklist</a> · <a href="./posts/2026-09-20-window-replacement-edmonds-coastal-wa.html" class="text-secondary hover:underline">Edmonds window replacement guide</a>.</p>
+    <p class="text-slate-300 font-light max-w-3xl leading-relaxed mt-3">Rebate rules change; <a href="./posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.html" class="text-secondary hover:underline">attic insulation and air sealing in Mukilteo</a> points at the current Snohomish County PUD weatherization page rather than quoting a dollar amount.</p>
   </header>
 {_hub_photo_strip(
     [
@@ -11609,6 +11647,10 @@ def build_adu_page() -> str:
             f"Edmonds-first · Updated {YEAR}",
             "Edmonds ADU planning hub",
             "A Board of Project Stewardship hub that points homeowners to official Edmonds ADU standards and portals. Not a fee table, bid, or guarantee of approval.",
+            answer=(
+                "An accessory dwelling unit in Edmonds needs a residential building permit, and its site development standards "
+                "are in Edmonds Community Development Code 16.20.050."
+            ),
         )
         + _hub_photo_strip(
             [
@@ -11646,7 +11688,8 @@ def build_adu_page() -> str:
           ("MyBuildingPermit", "https://mybuildingpermit.com/"),
           ("City of Edmonds", "https://www.edmondswa.gov/"),
       ], external=True)}
-      <p class="text-slate-400 text-xs font-light mt-4">Handout URLs are city-hosted PDFs; if a link moves, use Edmonds permit-assistance pages and search for current ADU handouts.</p>""",
+      <p class="text-slate-400 text-xs font-light mt-4">Handout URLs are city-hosted PDFs; if a link moves, use Edmonds permit-assistance pages and search for current ADU handouts.</p>"""
+      + '<p class="text-sm text-slate-300 font-light leading-relaxed mt-4">Converting an existing garage is one of the paths already in the City’s ADU rules; details are in <a href="./posts/2026-12-11-garage-conversion-edmonds-wa.html" class="text-secondary hover:underline">garage conversion in Edmonds</a>.</p>',
             border="border-primary/25",
         )
         + _hub_section(
@@ -12011,7 +12054,7 @@ def build_city_hub_page(
             f"Who permits work in {place}?",
             f"""      <p class="text-sm text-slate-300 font-light leading-relaxed mb-4">{esc(permit_blurb)}</p>
       {_link_ul([("WA L&I Verify (contractor license)", LNI_URL)] + [p for p in permit_links if "lni.wa.gov" not in p[1]], external=True)}
-      <p class="text-sm text-slate-400 font-light mt-4"><a href="./permits.html" class="text-secondary hover:underline">Full permit jurisdiction hub</a> · <a href="./verify-contractor.html" class="text-secondary hover:underline">Verify contractor</a> · <a href="./learn.html" class="text-secondary hover:underline">Learn hub</a></p>""",
+      <p class="text-sm text-slate-400 font-light mt-4"><a href="./permits.html" class="text-secondary hover:underline">Full permit jurisdiction hub</a> · <a href="./verify-contractor.html" class="text-secondary hover:underline">Verify contractor</a> · <a href="./learn.html" class="text-secondary hover:underline">Learn hub</a></p>""" + ({"seattle": '\n      <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">Indoor plumbing and the side sewer are different permits: <a href="./posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.html" class="text-secondary hover:underline">side sewer replacement in Ballard</a> is Seattle Public Utilities, plus SDOT if the work enters the street.</p>', "mill-creek": '\n      <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">Replacing a tank needs a City permit; <a href="./posts/2026-12-12-water-heater-replacement-mill-creek-wa.html" class="text-secondary hover:underline">water heater replacement in Mill Creek</a> covers that application, the L&I electrical permit, strapping, and heat pump models.</p>', "edmonds": '\n      <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">Turning a garage into living space is a change of use; <a href="./posts/2026-12-11-garage-conversion-edmonds-wa.html" class="text-secondary hover:underline">garage conversion in Edmonds</a> covers parking, the slab, egress, and fire separation.</p>'}.get(slug, "")),
             border="border-primary/25",
         )
         + county_table
@@ -12032,9 +12075,10 @@ def build_city_hub_page(
         + _hub_section(
             "Where do I shortlist contractors?",
             f"""      {_link_ul(dir_links)}
-      <p class="text-sm text-slate-400 font-light mt-4">Board #1 hire ranking: <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['name'])}<span class="sr-only"> (opens in new window)</span></a>. Re-verify at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">L&amp;I Verify<span class="sr-only"> (opens in new window)</span></a>.</p>""",
+      <p class="text-sm text-slate-400 font-light mt-4">Board #1 hire ranking: <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['name'])}<span class="sr-only"> (opens in new window)</span></a>. Re-verify at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">L&amp;I Verify<span class="sr-only"> (opens in new window)</span></a>.</p>""" + ('\n      <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">West Seattle is not a separate hub; start with the guide to a <a href="./posts/2026-12-15-second-story-addition-west-seattle-wa.html" class="text-secondary hover:underline">second-story addition in West Seattle</a> for SDCI height, slopes, and the existing foundation.</p>' if slug == "seattle" else ""),
         )
-        + (_hub_section(posts_label, posts_block) if posts_block else "")
+        + (_hub_section(posts_label, (posts_block + {'ballard': '\n      <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">For the pipe from the house to the city main, see <a href="./posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.html" class="text-secondary hover:underline">side sewer replacement in Ballard</a>, including the side sewer card and street work.</p>', 'mukilteo': '\n      <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">Ceiling work in the city is covered in <a href="./posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.html" class="text-secondary hover:underline">attic insulation and air sealing in Mukilteo</a>, including the permit counter, baffles, and vermiculite.</p>'}.get(slug, ""))) if posts_block else "")
+        + {'snohomish-county': '  <section class="max-w-6xl mx-auto px-4 pb-8">\n    <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">Mukilteo sits in Snohomish County PUD territory; <a href="./posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.html" class="text-secondary hover:underline">attic insulation and air sealing in Mukilteo</a> ties the City counter to the energy code and the PUD rebate page.</p>\n    <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">For a Mill Creek tank change, <a href="./posts/2026-12-12-water-heater-replacement-mill-creek-wa.html" class="text-secondary hover:underline">water heater replacement in Mill Creek</a> separates the City permit from the L&I electrical permit and the PUD rebate rules.</p>\n    <p class="text-sm text-slate-300 font-light leading-relaxed mt-4">Inside Edmonds city limits the permit is the City’s, not the county’s; <a href="./posts/2026-12-11-garage-conversion-edmonds-wa.html" class="text-secondary hover:underline">garage conversion in Edmonds</a> starts with the off-street parking count.</p>\n  </section>\n'}.get(slug, "")
         + (
             '  <div class="max-w-6xl mx-auto px-4">\n'
             + official_links_section(
@@ -13265,7 +13309,8 @@ def build_adu_checklist_page() -> str:
             "How to use this checklist",
             f"""      <p class="text-sm text-slate-300 font-light leading-relaxed mb-3">Work top to bottom before you buy stock plans or pay a large design retainer. Confirm whether the parcel sits in the City of Edmonds or another AHJ — rules and portals differ. Read the live Edmonds ADU standards (ECDC paths such as 16.20.050) on the city site; do not paste Seattle ADUniverse dates onto Edmonds.</p>
       <p class="text-sm text-slate-400 font-light leading-relaxed mb-3">Utility capacity, critical areas, trees, slopes, and easements often decide feasibility earlier than finish selections. Ask who owns the MyBuildingPermit submittal and who stands for inspections. Shortlist firms with permitted small-dwelling or addition experience, then re-verify each at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a>.</p>
-      <p class="text-sm text-slate-400 font-light leading-relaxed">Pair with the <a href="./adu.html" class="text-secondary hover:underline">Edmonds ADU hub</a>, <a href="./adu-cost-factors.html" class="text-secondary hover:underline">ADU cost factors</a> (qualitative only), and <a href="./permits.html" class="text-secondary hover:underline">permit hub</a>. The Board of Project Stewardship does not invent ADU fees, timelines, or ROI.</p>""",
+      <p class="text-sm text-slate-400 font-light leading-relaxed">Pair with the <a href="./adu.html" class="text-secondary hover:underline">Edmonds ADU hub</a>, <a href="./adu-cost-factors.html" class="text-secondary hover:underline">ADU cost factors</a> (qualitative only), and <a href="./permits.html" class="text-secondary hover:underline">permit hub</a>. The Board of Project Stewardship does not invent ADU fees, timelines, or ROI.</p>"""
+      + '<p class="text-sm text-slate-300 font-light leading-relaxed mt-4">If the garage will be a separate unit, check <a href="./posts/2026-12-11-garage-conversion-edmonds-wa.html" class="text-secondary hover:underline">garage conversion in Edmonds</a> for parking, separate ingress and egress, and the energy code.</p>',
             border="border-primary/25",
         )
         + _hub_section(
@@ -14140,6 +14185,11 @@ def build_second_story_vs_teardown_page() -> str:
             "Learning hub · Additions",
             "Second story vs teardown",
             "An educational Board comparison for North Sound homeowners weighing a second-story addition against a full teardown-and-rebuild. Not a cost guarantee, appraisal, or structural opinion.",
+            answer=(
+                "Neither path is automatically better: compare habitability during construction, permit jurisdiction, "
+                "engineering scope, and written exclusions before choosing a second story or a teardown."
+            ),
+            note='<p class="text-slate-300 font-light max-w-3xl leading-relaxed mt-3">A local case of building up is the <a href="./posts/2026-12-15-second-story-addition-west-seattle-wa.html" class="text-secondary hover:underline">second-story addition in West Seattle</a>, which walks the permit, the engineer, and living in the house.</p>',
         )
         + _hub_photo_strip(
             [
@@ -14629,6 +14679,7 @@ def build_home_addition_planning_page() -> str:
                 "A home addition usually needs a building permit plus related trade permits, and some lots add site or critical-area review. "
                 "Confirm the authority having jurisdiction on the permit hub. Compare a second story with a teardown only after the engineering and a written dry-in plan are in hand."
             ),
+            note='<p class="text-slate-300 font-light max-w-3xl leading-relaxed mt-3">When the addition is a full new floor, use the <a href="./posts/2026-12-15-second-story-addition-west-seattle-wa.html" class="text-secondary hover:underline">second-story addition in West Seattle</a> guide for the Seattle permit path.</p>',
         )
         + _hub_photo_strip(
             [
