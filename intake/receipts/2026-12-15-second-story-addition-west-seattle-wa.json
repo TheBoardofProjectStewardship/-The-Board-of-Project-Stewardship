@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-15-second-story-addition-west-seattle-wa",
+  "idempotency_key": "sha256:2274b79b65a4f222300a47d49017b81b1abe953e79d46a6d3b3a759722e8b018",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-15T11:48:27Z",
+  "outputs": [
+    "assets/images/posts/2026-12-15-west-seattle-second-story-1.webp",
+    "assets/images/posts/2026-12-15-west-seattle-second-story-2.webp",
+    "assets/images/posts/2026-12-15-west-seattle-second-story-3.webp",
+    "assets/images/posts/2026-12-15-west-seattle-second-story-4.webp",
+    "assets/images/posts/2026-12-15-west-seattle-second-story-5.webp",
+    "assets/images/posts/2026-12-15-west-seattle-second-story-6.webp",
+    "assets/images/posts/2026-12-15-west-seattle-second-story-7.webp",
+    "assets/images/posts/2026-12-15-west-seattle-second-story-8.webp",
+    "assets/images/posts/2026-12-15-west-seattle-second-story-9.webp",
+    "posts/2026-12-15-second-story-addition-west-seattle-wa.md",
+    "posts/2026-12-15-second-story-addition-west-seattle-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 133
+}

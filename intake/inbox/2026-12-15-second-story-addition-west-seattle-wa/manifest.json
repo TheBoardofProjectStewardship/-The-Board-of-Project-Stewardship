@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-15-second-story-addition-west-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-15T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Second-Story Addition West Seattle WA \u2014 SDCI Permits, Structural Engineering, Foundation Upgrades, Height Limits, Living at Home and Hiring",
+    "date": "2026-12-15",
+    "slug": "second-story-addition-west-seattle-wa",
+    "description": "A West Seattle guide to adding a second story: SDCI permit paths, Neighborhood Residential height and floor area rules, steep slope and other critical areas, structural engineering and foundation upgrades, seismic and energy code, living at home during the work and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-15 (built 2026-12-15 ~4 AM PT). Home PC DESKTOP-B69F181 was online but the board-intake inbox newest packets were dated 2026-12-14 (none for 2026-12-15, checked ~3:45 AM PT); source: box-written. Topic: second-story additions in West Seattle, Seattle WA (in scope under the Dec 4 2026 editorial scope; West Seattle and second stories not used in the last 14 posts; earlier second-story posts for Shoreline 2026-08-24, Woodinville 2026-09-28 and Edmonds are linked as related, not copied). Sources read 2026-12-15: SDCI House Additions & Remodels, Construction Permit Addition or Alteration, How Do You Get a Permit, Tips 101/103/303/316/327A/331, SF add/alt checklist, Neighborhood Residential summary and code page, OPCD NR Jan 2026 summary, Ordinance 127376, ECA code, steep slope relief, SDCI Services coaching, Residential/Existing Building/Energy/Noise code pages, SBCC energy code, Seattle Services Portal, Seattle GIS map, HistoryLink essays 3428/3317/8725, EPA RRP, L&I Verify and hiring; Roseburg, Nordic Structures, Hardy Frame, Weather Shield. CODE CHANGE: generate_site.py adds west-seattle / West Seattle to _SLUG_PLACES, _PLACE_NAMES and the Seattle-neighborhood set in detect_photo_place (3 lines added, 1 changed). 4 Board YouTube links plus one embedded second-story framing video (qBD-qd1pnew, Jarod Coffman). No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}

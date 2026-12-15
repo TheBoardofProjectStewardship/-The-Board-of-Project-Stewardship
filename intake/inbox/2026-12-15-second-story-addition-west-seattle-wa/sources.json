@@ -1,0 +1,313 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "West Seattle, Seattle",
+    "service": "Second-story additions: zoning height/FAR/setbacks, ECA steep slopes, structural engineering, foundation upgrades, SDCI permit path, energy code, weather plan, living at home during construction, hiring and L&I verification",
+    "slug": "second-story-addition-west-seattle-wa"
+  },
+  "sources": [
+    {
+      "url": "https://clerk.seattle.gov/~archives/Ordinances/Ord_127376.pdf",
+      "title": "https://clerk.seattle.gov/~archives/Ordinances/Ord_127376.pdf",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Ordinance 127376 pitched roof rule"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code/energy-code",
+      "title": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code/energy-code",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Seattle / WA energy code"
+    },
+    {
+      "url": "https://seattlecitygis.maps.arcgis.com/apps/webappviewer/index.html?id=f822b2c6498c4163b0cf908e2241e9c2",
+      "title": "https://seattlecitygis.maps.arcgis.com/apps/webappviewer/index.html?id=f822b2c6498c4163b0cf908e2241e9c2",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Seattle GIS map (zoning/ECA)"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "title": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Seattle Services Portal"
+    },
+    {
+      "url": "https://weathershield.com/",
+      "title": "https://weathershield.com/",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Window maker"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=101",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=101",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI Tip 101"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=103",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=103",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI Tip 103 site plans"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=303",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=303",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI Tip 303"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=316",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=316",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI Tip 316 STFI"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=327A",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=327A",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI Tip 327A ECA exemptions"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=331",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=331",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI Tip 331 ECA trees"
+    },
+    {
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "title": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "EPA lead RRP"
+    },
+    {
+      "url": "https://www.hardyframe.com/",
+      "title": "https://www.hardyframe.com/",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Prefab shear wall / moment frame maker"
+    },
+    {
+      "url": "https://www.historylink.org/File/3317",
+      "title": "https://www.historylink.org/File/3317",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "HistoryLink 1907 annexation"
+    },
+    {
+      "url": "https://www.historylink.org/File/8725",
+      "title": "https://www.historylink.org/File/8725",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "HistoryLink West Seattle Junction"
+    },
+    {
+      "url": "https://www.historylink.org/file/3428",
+      "title": "https://www.historylink.org/file/3428",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "HistoryLink West Seattle thumbnail history"
+    },
+    {
+      "url": "https://www.nordic.ca/en",
+      "title": "https://www.nordic.ca/en",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Engineered wood maker"
+    },
+    {
+      "url": "https://www.roseburg.com/",
+      "title": "https://www.roseburg.com/",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Engineered wood maker"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/about-us/who-we-are/sdci-services",
+      "title": "https://www.seattle.gov/construction-and-inspections/about-us/who-we-are/sdci-services",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI free coaching"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/energy-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/energy-code",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Seattle / WA energy code"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/environmentally-critical-areas-%28eca%29-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/environmentally-critical-areas-%28eca%29-code",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI ECA code"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/existing-building-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/existing-building-code",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Seattle Existing Building Code"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/neighborhood-residential-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/neighborhood-residential-code",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI NR code page"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/noise-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/noise-code",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI noise code construction hours"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/residential-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/residential-code",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Seattle Residential Code"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/house-additions-and-remodels",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/house-additions-and-remodels",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI House Additions & Remodels (second story listed; structural upgrades; lot coverage)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/exemptions-from-code-requirements/eca-steep-slope-development-relief",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/exemptions-from-code-requirements/eca-steep-slope-development-relief",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI steep slope development relief"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/how-do-you-get-a-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/how-do-you-get-a-permit",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI How Do You Get a Permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI Addition/Alteration permit (additional story = regular permit; ECA survey/geotech; review times; fees)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/OPCD/SeattlePlan/OneSeattlePlanUpdatedNRZoneStandardsJanuary2026.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/OPCD/SeattlePlan/OneSeattlePlanUpdatedNRZoneStandardsJanuary2026.pdf",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "OPCD NR Jan 2026 summary (CB 120993, HB 1110)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SDCI/Codes/NeighborhoodResidentialSummary.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SDCI/Codes/NeighborhoodResidentialSummary.pdf",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI NR zone summary (32 ft height, FAR, setbacks)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/departments/sdci/forms/constpermitcklistsfaddalt.pdf",
+      "title": "https://www.seattle.gov/documents/departments/sdci/forms/constpermitcklistsfaddalt.pdf",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "SDCI SF add/alt checklist"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qBD-qd1pnew",
+      "title": "https://www.youtube.com/watch?v=qBD-qd1pnew",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Second-story framing crane day video (Jarod Coffman)"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/FVdR21znRRY",
+      "title": "https://youtu.be/FVdR21znRRY",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-15",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://pscleanair.gov/155/Asbestos",
+      "reason": "redirected off-topic to box curl; asbestos survey requirement described without link"
+    },
+    {
+      "url": "https://www.pacificwoodtech.com/",
+      "reason": "no response to box curl"
+    },
+    {
+      "url": "https://www.uspconnectors.com/",
+      "reason": "no response to box curl"
+    },
+    {
+      "url": "https://www.henry.com/",
+      "reason": "302 auth redirect"
+    },
+    {
+      "url": "https://library.municode.com/wa/seattle/codes/municipal_code?nodeId=TIT23LAUSCO_SUBTITLE_IIILAUSRE_CH23.44NERE",
+      "reason": "municode 403 to box curl; SDCI NR summary and Ordinance 127376 cited instead"
+    }
+  ],
+  "notes": "Box curl 2026-12-15 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}

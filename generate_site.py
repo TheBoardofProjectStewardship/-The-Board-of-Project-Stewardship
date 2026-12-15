@@ -1543,6 +1543,7 @@ _SLUG_PLACES: tuple[tuple[str, str], ...] = (
     ("redmond", "Redmond"),
     ("renton", "Renton"),
     ("ballard", "Ballard, Seattle"),
+    ("west-seattle", "West Seattle, Seattle"),
     ("seattle", "Seattle"),
     ("eastside", "Puget Sound"),
     ("coastal", "Puget Sound"),
@@ -1587,6 +1588,7 @@ _PLACE_NAMES: tuple[str, ...] = tuple(
             "Redmond",
             "Renton",
             "Ballard",
+            "West Seattle",
             "Seattle",
             "Puget Sound",
             "Pacific Northwest",
@@ -1659,7 +1661,7 @@ def detect_photo_place(text: str) -> str:
     name = found[0][1]
     if name == "Pacific Northwest":
         return "Puget Sound"
-    if name in {"Queen Anne", "Phinney Ridge", "Magnolia", "Greenwood", "Ballard"}:
+    if name in {"Queen Anne", "Phinney Ridge", "Magnolia", "Greenwood", "Ballard", "West Seattle"}:
         return f"{name}, Seattle"
     return name
 
