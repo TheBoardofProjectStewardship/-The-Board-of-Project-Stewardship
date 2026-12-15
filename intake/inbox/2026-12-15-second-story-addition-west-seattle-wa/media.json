@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-1.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-1.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition starting point: a 1920s one-story Craftsman bungalow on a hilly West Seattle residential street on a gray winter morning, with a low pitched roof, a front porch, a mature street tree and a view of distant Olympic Mountains between houses \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e42d7898e4b1ef27eb2c959be2e13f11",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-2.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-2.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition planning: a printed architectural plan set showing a proposed second-story addition elevation, a structural engineering sheet, a scale ruler and a laptop on a kitchen table in an older Seattle bungalow, soft daylight \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "e4ca1d28e890dce17a44456862bf2f5c",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-3.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-3.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition foundation work: a concrete foundation being upgraded in a crawl space under an older house, new reinforced concrete footing with rebar and anchor bolts beside the original foundation, work lights, clean site \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "0716e9d4a6f10072bca446a27c2a6891",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-4.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-4.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition framing: a one-story Craftsman house wrapped in white weather-resistant house wrap with new second-floor wall framing and roof trusses going up on top, scaffolding around it, gray overcast sky, residential street \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "a69d57ca9904b2409095de490314d44e",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-5.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-5.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition interior framing: interior view of new second-floor framing with engineered lumber floor joists, plywood subfloor, framed window openings and a temporary blue tarp on part of the roof, overcast light coming through \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "0875b065613749dcb27c7609e803e0e3",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-6.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-6.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition stair: a framed stair opening and new staircase being built between the first floor and a new second story inside an older bungalow, sawhorses, framing lumber and a laser level \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "5ed2a283c9562739e2cfd27a4dc76bbf",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-7.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-7.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition exterior: exterior of a finished two-story Craftsman-style house with a newly added second floor, matching cedar shingle siding and trim, double-hung windows, front porch, landscaped yard, soft winter afternoon light on a sloped Seattle street \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "ccf07371ff3b49442295a5292ecea661",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-8.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-8.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition upstairs bedroom: a bright finished upstairs primary bedroom in a new second-story addition with sloped ceiling sections, wood floors, large windows looking out at evergreen trees and rooftops, minimal furniture \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "968830db1b2dcf4dac1e75a5320919d2",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-15-west-seattle-second-story-9.webp",
+      "repo_path": "assets/images/posts/2026-12-15-west-seattle-second-story-9.webp",
+      "alt": "West Seattle, Seattle, WA second-story addition under construction: a permit notice posted on a plastic-covered front window of a house under construction with a second-story addition, a ladder and a construction dumpster in the driveway, rainy Seattle day \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "8fdcab72aadfce7f1ce46b64b0122fa4",
+      "source": "Newly generated image (built-in image generator, 2026-12-15), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "qBD-qd1pnew",
+      "url": "https://www.youtube.com/watch?v=qBD-qd1pnew",
+      "title": "Second Story Addition PT2 || Roof OFF, Floor ON! | Jarod Coffman",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}
