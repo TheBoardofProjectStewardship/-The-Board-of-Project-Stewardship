@@ -517,6 +517,7 @@ ARTICLES = [
         "body": [
             p("Supply pipes bring water under pressure. A heater stores it or heats it as it passes. Fixtures use it, then the drain carries waste by gravity. Each trap needs a vent so the water seal is not sucked out. Vents rise to open air. Drains slope. Under-slab drains have to be in place before the slab is poured."),
             p("On this plan the wet rooms are the kitchen, the powder room, the upper baths, and the laundry. Stacking them shortens the drains. The utility room is a likely heater location. The drawing names the rooms. It does not route a pipe or pick copper or cross-linked polyethylene."),
+            '<p>Waste inside the house is not the side sewer: <a href="../../posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.html">side sewer replacement in Ballard</a> covers the line from the house to the main.</p>',
         ],
         "related": [("../sequence/#slab", "Under-slab work"), ("../electrical/", "Electrical")],
     },
