@@ -23,6 +23,12 @@ Permits are not paperwork theater — they are how Seattle confirms safe plumbin
 - Removing or altering load-bearing walls, expanding room size (building)
 - Water heater replacements in many cases (confirm current rules)
 
+![Seattle, Washington bathroom expanded into a former closet, with a new header over the opening and a temporary support post](../assets/images/posts/2026-09-06-seattle-bathroom-permits-framing-8.webp "Opening a wall to grow a Seattle bathroom can turn a trade-permit job into building review, especially when a header carries load.")
+
+![Seattle, Washington bathroom ceiling mid-remodel with a new exhaust fan housing and electrical cable run along the joists before drywall](../assets/images/posts/2026-09-06-seattle-bathroom-permits-electrical-7.webp "A new bath fan or circuit in a Seattle remodel falls under electrical permitting, so rough wiring stays open until it is inspected.")
+
+![Open stud wall in a Seattle, Washington bathroom remodel showing new PEX supply lines, a shower valve rough-in and drain pipe with an inspection tag](../assets/images/posts/2026-09-06-seattle-bathroom-permits-plumbing-6.webp "Moving a shower valve or drain in a Seattle bathroom is plumbing work that needs a permit and a rough-in inspection before the wall closes.")
+
 Cosmetic surface swaps without fixture or wiring changes may have a lighter path — but “we will just move the shower slightly” is rarely cosmetic. Confirm expectations with [Seattle Department of Construction & Inspections](https://www.seattle.gov/sdci) guidance for your exact scope.
 
 ![Seattle, Washington — a bathroom floor of charcoal porcelain, vanity in white oak, detail from the doorway](../assets/images/posts/2026-09-06-bathroom-permits-4.webp)
@@ -34,6 +40,12 @@ Cosmetic surface swaps without fixture or wiring changes may have a lighter path
 3. Submit the correct trade permits before demolition when required.
 4. Schedule inspections at rough-in and final; do not cover work early.
 5. Keep approved documents on site for inspectors.
+
+![Permit card and approved plans taped inside a window of a Seattle, Washington house during a bathroom remodel, with a hard hat and level on the sill](../assets/images/posts/2026-09-06-seattle-bathroom-permits-permit-card-10.webp "Keeping the Seattle permit card and approved plans posted on site makes every bathroom inspection visit simpler.")
+
+![Shower walls and floor in a Seattle, Washington bathroom remodel covered in orange bonded waterproofing membrane with a linear drain before tile](../assets/images/posts/2026-09-06-seattle-bathroom-permits-waterproof-9.webp "Seattle bathroom waterproofing should be documented with photos and a flood test before tile covers it.")
+
+![Dated Seattle, Washington bathroom with pink tile, a pedestal sink and a clawfoot tub, with a tape measure and clipboard for documenting existing conditions before a permitted remodel](../assets/images/posts/2026-09-06-seattle-bathroom-permits-existing-5.webp "Photos and measurements of the existing Seattle bathroom come first, before anyone draws rough-in plans or applies for permits.")
 
 Neighborhoods like Magnolia, Ballard, Queen Anne, and Phinney Ridge share [Seattle](../seattle.html)’s permitting umbrella but differ in access and housing age — your contractor should still know local inspection realities.
 
