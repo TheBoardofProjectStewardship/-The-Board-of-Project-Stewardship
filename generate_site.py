@@ -70,10 +70,10 @@ BOARD_ONE_LINER = (
     "The Board of Project Stewardship publishes construction standards and contractor "
     f"directories for {GEO_FOOTPRINT} — shortlists firms homeowners can hire with confidence."
 )
-HOME_TITLE = f"Puget Sound Feasibility & 3D{TITLE_SUFFIX}"
+HOME_TITLE = f"Seattle & Edmonds Remodel Guides{TITLE_SUFFIX}"
 HOME_DESCRIPTION = (
-    "Free address feasibility reports and a 3D build walkthrough for Puget Sound and Seattle-area remodels, "
-    "plus contractor directories for King County and Snohomish County."
+    "Free address feasibility reports, a 3D build walkthrough and contractor directories "
+    "for Seattle, Edmonds and King and Snohomish County remodels."
 )
 # Search-console verification. Codes arrive later — do not invent them.
 # Uncomment and paste both values when Alex supplies them:
@@ -2077,6 +2077,9 @@ def rewrite_mp4_urls(html: str) -> str:
     return re.sub(r'\b(src|href)="([^"]+\.mp4)"', repl, html)
 
 
+from tools.revamp_pass import apply_revamp  # noqa: E402  (Dec 2026 revamp)
+
+
 def apply_performance_pass(html: str) -> str:
     if re.search(r"http-equiv=[\"']refresh[\"']", html, re.I):
         return html
@@ -2086,6 +2089,7 @@ def apply_performance_pass(html: str) -> str:
     html = rewrite_mp4_urls(html)
     html = apply_image_pass(html)
     html = decorate_icons(html)
+    html = apply_revamp(html)
     return html
 
 
