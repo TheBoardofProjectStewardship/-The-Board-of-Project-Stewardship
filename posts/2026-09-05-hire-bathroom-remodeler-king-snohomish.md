@@ -18,6 +18,8 @@ Hiring a bathroom remodeler in King and Snohomish Counties means evaluating mois
 
 ## What to look for
 
+![Pre-bid walkthrough of a dated bathroom in a Snohomish County, Washington home, with a tape measure and clipboard on the vanity](../assets/images/posts/2026-09-05-hire-bathroom-remodeler-walkthrough-5.webp "A good bathroom remodeler in Snohomish County measures and documents the existing room before pricing anything.")
+
 - Active contractor registration and appropriate specialty licensing
 - Portfolio of completed baths with similar wet-area complexity
 - Clear ownership of permits and inspections
@@ -27,6 +29,10 @@ Hiring a bathroom remodeler in King and Snohomish Counties means evaluating mois
 ![Snohomish County, Washington — a corner soaking tub and a pebble floor at the threshold, detail in Puget Sound](../assets/images/posts/2026-09-05-hire-bathroom-remodeler-king-snohomish-4.webp)
 
 ## Interview questions that matter
+
+![Shower in a King County, Washington bathroom remodel coated in blue waterproofing membrane over a sloped shower pan before tile](../assets/images/posts/2026-09-05-hire-bathroom-remodeler-membrane-6.webp "Ask every King County bathroom remodeler who installs the shower waterproofing and who stands behind it.")
+
+![Open bathroom ceiling in a Washington remodel showing a new exhaust fan housing and foil duct running toward the roof before drywall](../assets/images/posts/2026-09-05-hire-bathroom-remodeler-fan-duct-7.webp "Where the bath fan duct ends matters in the Puget Sound climate, so ask your remodeler to show the exhaust route.")
 
 1. Who waterproofs the shower — your crew or a sub — and who warranties it?
 2. Where does the fan exhaust terminate?
@@ -71,11 +77,17 @@ Owner-furnished fixtures can save margin but create delay and warranty splits. D
 
 ## Comparing apples-to-apples bids
 
+![Bathroom remodel design options, a scope sheet, tile samples and a calculator on a kitchen table in a Puget Sound, Washington home](../assets/images/posts/2026-09-05-hire-bathroom-remodeler-bids-8.webp "Lining up King and Snohomish County bathroom bids against one shared scope sheet shows what each price really covers.")
+
 Build a shared scope sheet: demolition, substrate repair allowance, membrane system, tile labor assumptions, glass, fixtures list, fan model, permits, plumbing/electrical, cleanup, and warranty terms. Send it to each bidder. Prices that still diverge widely then reveal true philosophy differences — or omissions.
 
 Visit a finished bath if possible, ideally one at least a year old. Fresh installs all look good; year-old caulk lines tell stories.
 
 ## Putting it together for homeowners
+
+![Bathroom remodel at rough-in in a Snohomish County, Washington home with open stud walls, new supply lines, a shower valve, drain and electrical boxes](../assets/images/posts/2026-09-05-hire-bathroom-remodeler-roughin-9.webp "Rough-in is the inspection gate a Snohomish County bathroom remodeler should schedule before any wall is closed.")
+
+![Finished bathroom in a King County, Washington home with a white tile walk-in shower, glass door, oak vanity and black fixtures](../assets/images/posts/2026-09-05-hire-bathroom-remodeler-finished-10.webp "Visiting a King County bathroom remodeler's finished job that is a year old shows how caulk, grout and the fan have held up.")
 
 For **King & Snohomish bath hiring**, the durable projects share a pattern: respect **waterproofing accountability and local climate fluency**, put **L&I verification before deposits** in writing, and keep **apples-to-apples scope sheets across two or three bids** on the critical path instead of the punch list. Style selections still matter — they just should not outrun the envelope, the wet assembly, or the inspection sequence.
 
