@@ -1,0 +1,299 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Queen Anne, Seattle",
+    "service": "Retaining wall replacement: SDCI building/grading permits, ECA steep slope and landslide areas, geotechnical reports, drainage and stormwater, SDOT right-of-way permits, 811, wet-season erosion control, hiring and L&I verification",
+    "slug": "retaining-wall-replacement-queen-anne-seattle-wa"
+  },
+  "sources": [
+    {
+      "url": "https://allanblock.com/",
+      "title": "https://allanblock.com/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Segmental retaining wall block maker"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.122.030",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.122.030",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "RCW 19.122.030 locate notice timing"
+    },
+    {
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=19.122",
+      "title": "https://app.leg.wa.gov/rcw/default.aspx?cite=19.122",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "RCW 19.122 damage prevention"
+    },
+    {
+      "url": "https://dnr.wa.gov/washington-geological-survey/geologic-hazards-and-environment/landslides",
+      "title": "https://dnr.wa.gov/washington-geological-survey/geologic-hazards-and-environment/landslides",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "WA Geological Survey landslides"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "L&I contractor registration"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://seattlecitygis.maps.arcgis.com/apps/webappviewer/index.html?id=f822b2c6498c4163b0cf908e2241e9c2",
+      "title": "https://seattlecitygis.maps.arcgis.com/apps/webappviewer/index.html?id=f822b2c6498c4163b0cf908e2241e9c2",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Seattle GIS map (zoning/ECA)"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "title": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Seattle Services Portal"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=103",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=103",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI Tip 103 site plans"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=327A",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=327A",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI Tip 327A ECA exemptions/relief"
+    },
+    {
+      "url": "https://www.historylink.org/file/3414",
+      "title": "https://www.historylink.org/file/3414",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "HistoryLink Queen Anne Hill thumbnail history"
+    },
+    {
+      "url": "https://www.keystonewalls.com/",
+      "title": "https://www.keystonewalls.com/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Segmental retaining wall unit maker"
+    },
+    {
+      "url": "https://www.prestogeo.com/",
+      "title": "https://www.prestogeo.com/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Geocell maker"
+    },
+    {
+      "url": "https://www.redi-rock.com/",
+      "title": "https://www.redi-rock.com/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Large precast modular block maker"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/about-us/who-we-are/sdci-services",
+      "title": "https://www.seattle.gov/construction-and-inspections/about-us/who-we-are/sdci-services",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI free coaching incl. geotechnical/drainage reviewers"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/environmentally-critical-areas-%28eca%29-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/environmentally-critical-areas-%28eca%29-code",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI ECA code (SMC 25.09 geologic hazard areas)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/stormwater-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/stormwater-code",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI Stormwater Code (review triggers; 2026 code effective July 1 2026)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/trees-and-codes",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/trees-and-codes",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Seattle Tree Protection Code"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/exemptions-from-code-requirements/eca-steep-slope-development-relief",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/exemptions-from-code-requirements/eca-steep-slope-development-relief",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI ECA steep slope development relief"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/how-do-you-get-a-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/how-do-you-get-a-permit",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI How Do You Get a Permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI Addition/Alteration permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/grading-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/grading-permit",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI Grading Permit (4 ft walls/rockeries/shoring -> building permit; grading thresholds)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/resources/research-a-project",
+      "title": "https://www.seattle.gov/construction-and-inspections/resources/research-a-project",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI Research a Project map tools"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/HistoricResourcesSurvey/context-queen-anne.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/HistoricResourcesSurvey/context-queen-anne.pdf",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Queen Anne Historic Context Statement"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SDCI/Codes/DrainageReviewChecklist.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SDCI/Codes/DrainageReviewChecklist.pdf",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDCI drainage review checklist (side sewer review moved to SPU Oct 1 2025)"
+    },
+    {
+      "url": "https://www.seattle.gov/emergency-management/disaster-impacts/all-hazards/landslides",
+      "title": "https://www.seattle.gov/emergency-management/disaster-impacts/all-hazards/landslides",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Seattle OEM landslides"
+    },
+    {
+      "url": "https://www.seattle.gov/transportation/permits-and-services/permits",
+      "title": "https://www.seattle.gov/transportation/permits-and-services/permits",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDOT permits (Street Use for ROW work)"
+    },
+    {
+      "url": "https://www.seattle.gov/transportation/permits-and-services/permits/applicant-guides/ag-1090",
+      "title": "https://www.seattle.gov/transportation/permits-and-services/permits/applicant-guides/ag-1090",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDOT AG 1090"
+    },
+    {
+      "url": "https://www.seattle.gov/transportation/permits-and-services/permits/private-structures-in-the-right-of-way",
+      "title": "https://www.seattle.gov/transportation/permits-and-services/permits/private-structures-in-the-right-of-way",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "SDOT private structures in ROW (Long Term Use permit)"
+    },
+    {
+      "url": "https://www.tensarinternational.com/",
+      "title": "https://www.tensarinternational.com/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Geogrid maker"
+    },
+    {
+      "url": "https://www.washington811.com/",
+      "title": "https://www.washington811.com/",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Washington 811"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=y9_eB5CICiU",
+      "title": "https://www.youtube.com/watch?v=y9_eB5CICiU",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Retaining wall drain tile video (Techo-Bloc)"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/FVdR21znRRY",
+      "title": "https://youtu.be/FVdR21znRRY",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-16",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/retaining-walls",
+      "reason": "404"
+    },
+    {
+      "url": "https://www.carlisleccw.com/",
+      "reason": "302 auth redirect"
+    },
+    {
+      "url": "https://www.jdrain.com/",
+      "reason": "parked domain"
+    },
+    {
+      "url": "https://callbeforeyoudig.org/",
+      "reason": "no response to box curl"
+    },
+    {
+      "url": "SPU side sewer / drainage pages under seattle.gov/utilities/construction-resources",
+      "reason": "404 at tested URLs; SDCI stormwater page and drainage checklist cited instead"
+    }
+  ],
+  "notes": "Box curl 2026-12-16 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}
