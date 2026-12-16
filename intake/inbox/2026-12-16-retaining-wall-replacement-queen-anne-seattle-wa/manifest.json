@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-16-retaining-wall-replacement-queen-anne-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-16T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Retaining Wall Replacement Queen Anne Seattle WA \u2014 SDCI Permits, Steep-Slope ECAs, Geotechnical Reports, Drainage and Hiring",
+    "date": "2026-12-16",
+    "slug": "retaining-wall-replacement-queen-anne-seattle-wa",
+    "description": "A Queen Anne, Seattle guide to replacing a failing retaining wall: when SDCI requires a building or grading permit, steep slope and landslide-prone critical areas, geotechnical reports, drainage and stormwater rules, walls at the sidewalk, calling 811, wet-season work and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-16 (built 2026-12-16 ~4 AM PT). Home PC DESKTOP-B69F181 was online but the board-intake inbox newest packets were openclaw-seo-2026-12-15 (none for 2026-12-16, checked ~3:35 AM PT per parent); source: box-written. Topic: retaining wall replacement in Queen Anne, Seattle WA (in scope under the Dec 4 2026 editorial scope; editorial_scope check in_scope matched queen anne/seattle; Queen Anne and retaining walls not used in the last 14 posts; the earlier Mukilteo retaining wall post 2026-10-30 is linked as related, not copied). Sources read 2026-12-16: SDCI Grading Permit (4 ft wall/rockery -> building permit; grading thresholds incl. 25 cy in steep slope/landslide ECAs), ECA code, ECA steep slope development relief, Tip 327A, Tip 103, How Do You Get a Permit, Addition/Alteration, SDCI Services coaching, Research a Project, Seattle GIS map, Stormwater Code page and drainage review checklist, Tree Protection Code, SDOT private structures in ROW + AG 1090 + permits page, RCW 19.122 and 19.122.030, Washington 811, OEM landslides, WA Geological Survey landslides, HistoryLink 3414, Queen Anne Historic Context Statement, L&I Verify/hiring/registration; Allan Block, Keystone Walls, Redi-Rock, Tensar, Presto Geosystems. NO CODE CHANGE: generate_site.py already maps queen-anne -> Queen Anne, Seattle. 4 Board YouTube links plus one embedded retaining wall drain tile video (y9_eB5CICiU, Techo-Bloc). No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}

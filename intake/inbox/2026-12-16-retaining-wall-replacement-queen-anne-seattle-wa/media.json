@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-1.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-1.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement starting point: an old timber railroad-tie retaining wall leaning and bulging along a steep front yard below a Craftsman house on Queen Anne Hill, with wet soil, moss and city views in the distance on a gray winter day \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "f5827fe1ecb7011c3ccf1e7733e6c4c8",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-2.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-2.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement planning: a printed geotechnical report with soil boring logs and a site plan of a retaining wall and steep slope, a laptop and a scale ruler on a dining table in an older Seattle home \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "7dfe99917ac1adf56006d907605d7d84",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-3.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-3.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement excavation: a cut slope behind a retaining wall on a steep hillside lot showing layered brown glacial soil, orange safety fencing, plastic sheeting over part of the slope and a small excavator parked on site \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "4027c4b0285742cb6028fbef2e12f540",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-4.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-4.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement under construction: a new cast-in-place reinforced concrete retaining wall with plywood forms, a rebar grid and a footing on a sloped residential lot, wet ground after rain and older hillside houses behind \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "03db1f054186b42d6e22465cac11f91e",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-5.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-5.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement drainage detail: perforated drain pipe in filter fabric at the base of a new wall, clean washed drain rock and dimpled drainage board against the wall on a rainy site \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "340877f9786c6979d9e2ca8c59bae945",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-6.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-6.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement finished: a new segmental concrete block retaining wall with capstones stepping up a steep front yard beside concrete stairs of an early 1900s house on Queen Anne Hill, with fresh low plantings and wet pavement \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "1633ae86263d94c2a175d2ae5116e10a",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-7.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-7.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement at the right-of-way: an old stone retaining wall along a public sidewalk and steep curving residential street on Queen Anne Hill, with a planting strip, a parked car and older houses stepping up the hill \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "b8449ea531c25d1b9eddd4b2a9a427e9",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-8.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-8.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement inspection: a clipboard with an inspection card and a tape measure resting on fresh concrete wall forms and rebar on a residential job site with the Seattle skyline in the drizzle beyond \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "2f106e3edba2e049bfcc2df505cf359f",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-16-queen-anne-retaining-wall-9.webp",
+      "repo_path": "assets/images/posts/2026-12-16-queen-anne-retaining-wall-9.webp",
+      "alt": "Queen Anne, Seattle, WA retaining wall replacement permit and erosion control: a permit placard in a plastic sleeve on a temporary construction fence in front of a hillside house, with straw wattles along the slope and a new wall going in on a gray day \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "2566caeaeb9f8e71fbde00890a2b8ef5",
+      "source": "Newly generated image (built-in image generator, 2026-12-16), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "y9_eB5CICiU",
+      "url": "https://www.youtube.com/watch?v=y9_eB5CICiU",
+      "title": "Segmental Retaining Wall - Drain Tile | Techo-Bloc",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}
