@@ -975,9 +975,9 @@ nav[aria-label="Breadcrumb"] a { color: var(--text-2); text-decoration: underlin
 .rv-hero img { border-radius: var(--r-2); width: 100%; aspect-ratio: 16 / 9; height: auto !important; object-fit: cover; }
 .rv-hero figcaption { padding: var(--s-2) 0 0 !important; font-size: var(--fs-small) !important; color: var(--text-3) !important; line-height: 1.5; }
 @media (max-width: 639px) {
-  .prose-board .post-figure, .rv-hero { margin-left: calc(-1 * var(--s-4)) !important; margin-right: calc(-1 * var(--s-4)) !important; }
-  .prose-board .post-figure img, .rv-hero img { border-radius: 0 !important; }
-  .prose-board .post-figure figcaption, .rv-hero figcaption { padding-left: var(--s-4) !important; padding-right: var(--s-4) !important; }
+  .px-4 > .prose-board .post-figure, .px-4 > .rv-hero { margin-left: calc(-1 * var(--s-4)) !important; margin-right: calc(-1 * var(--s-4)) !important; }
+  .px-4 > .prose-board .post-figure img, .px-4 > .rv-hero img { border-radius: 0 !important; }
+  .px-4 > .prose-board .post-figure figcaption, .px-4 > .rv-hero figcaption { padding-left: var(--s-4) !important; padding-right: var(--s-4) !important; }
   main > .max-w-3xl.py-16 { padding-top: var(--s-5) !important; }
 }
 
@@ -1037,3 +1037,11 @@ a.card-hover.block.no-underline h3 { font-weight: 650 !important; }
 .rv-real-photo figcaption a { color: var(--accent-strong); text-decoration: underline; text-underline-offset: 3px; }
 #pacific-pro-group .bg-gradient-to-r { background: var(--accent) !important; height: 3px !important; }
 #pacific-pro-group { border-color: rgba(108, 199, 146, 0.35) !important; }
+
+/* ---------- news article: phone gutters (was edge-to-edge text) ---------- */
+@media (max-width: 767px) {
+  main .news-article { padding-left: var(--s-4) !important; padding-right: var(--s-4) !important; }
+  main .news-article .news-figure { margin-left: calc(-1 * var(--s-4)) !important; margin-right: calc(-1 * var(--s-4)) !important; }
+  main .news-article .news-figure figcaption { padding-left: var(--s-4); padding-right: var(--s-4); }
+}
+.news-body h2 { font-family: var(--font-display); font-weight: 600; }
