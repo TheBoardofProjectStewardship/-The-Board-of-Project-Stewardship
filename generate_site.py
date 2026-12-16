@@ -70,7 +70,7 @@ BOARD_ONE_LINER = (
     "The Board of Project Stewardship publishes construction standards and contractor "
     f"directories for {GEO_FOOTPRINT} — shortlists firms homeowners can hire with confidence."
 )
-HOME_TITLE = f"Seattle & Edmonds Remodel Guides{TITLE_SUFFIX}"
+HOME_TITLE = f"Seattle & Edmonds Remodels{TITLE_SUFFIX}"
 HOME_DESCRIPTION = (
     "Free address feasibility reports, a 3D build walkthrough and contractor directories "
     "for Seattle, Edmonds and King and Snohomish County remodels."

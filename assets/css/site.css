@@ -1030,3 +1030,10 @@ a, button, summary { transition: color var(--dur) var(--ease), background-color 
 a.card-hover p.text-xs.uppercase.tracking-widest { text-transform: none !important; letter-spacing: 0 !important; font-size: var(--fs-small) !important; font-weight: 600 !important; }
 a.card-hover.block.no-underline h3 { font-weight: 650 !important; }
 @media (max-width: 639px) { a.card-hover.block.no-underline.p-5 { padding: var(--s-4) !important; } }
+
+/* ---------- Board #1 card: real job photo ---------- */
+.rv-real-photo > div { height: auto !important; aspect-ratio: 4 / 3; border: 0 !important; }
+.rv-real-photo figcaption { color: var(--text-3) !important; font-size: var(--fs-small) !important; line-height: 1.5 !important; }
+.rv-real-photo figcaption a { color: var(--accent-strong); text-decoration: underline; text-underline-offset: 3px; }
+#pacific-pro-group .bg-gradient-to-r { background: var(--accent) !important; height: 3px !important; }
+#pacific-pro-group { border-color: rgba(108, 199, 146, 0.35) !important; }
