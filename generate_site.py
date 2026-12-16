@@ -3397,42 +3397,46 @@ def firm_card(firm: dict, show_rank: bool = True) -> str:
 
 
 def ppg_featured(context_label: str, note: str | None = None) -> str:
-    # Prefer CDN-backed URLs (local webp is gitignored and 404s on Netlify).
-    # Context-aware hero: bathroom/kitchen/addition pages get matching cool photos.
+    # Real Pacific Pro Group job photos (Magnolia, Seattle project; Dec 2026 revamp).
+    # These are the firm's own finished-job photos, so the caption may name the firm.
     label_l = (context_label or "").lower()
-    place = "Edmonds" if "edmonds" in label_l else "Puget Sound"
     if "bath" in label_l:
-        photo_rel = "assets/images/dir-bathrooms-hero.webp"
+        photo_rel = "assets/images/real/2026-12-15-magnolia-seattle-bathroom-remodel-1.webp"
         topic = "bathroom remodel"
-        alt = "walk-in shower in a bathroom remodel"
+        alt = "Finished bathroom vanity with a round mirror and tiled wall in a Magnolia, Seattle remodel"
+        lead = "Finished bathroom vanity"
     elif "kitchen" in label_l:
-        photo_rel = "assets/images/dir-kitchen-hero.webp"
+        photo_rel = "assets/images/real/2026-12-15-magnolia-seattle-kitchen-remodel-1.webp"
         topic = "kitchen remodel"
-        alt = "kitchen remodel with an island and garden window"
+        alt = "Finished kitchen with a gray island and tall view windows in a Magnolia, Seattle remodel"
+        lead = "Finished kitchen with island and view windows"
     elif "addition" in label_l or "home addition" in label_l:
-        photo_rel = "assets/images/dir-additions-hero.webp"
+        photo_rel = "assets/images/real/2026-12-15-magnolia-seattle-home-addition-1.webp"
         topic = "home addition"
-        alt = "home with a second-story addition"
+        alt = "Aerial view of a Magnolia, Seattle home addition under construction"
+        lead = "Aerial view of a home addition under construction"
     elif "custom" in label_l or "builder" in label_l:
-        photo_rel = "assets/images/dir-custom-homes-hero.webp"
+        photo_rel = "assets/images/real/2026-12-15-magnolia-seattle-living-room-1.webp"
         topic = "custom home"
-        alt = "custom home exterior in a forested setting"
+        alt = "Finished living room with floor-to-ceiling windows in a Magnolia, Seattle home"
+        lead = "Finished living room with floor-to-ceiling windows"
     else:
-        photo_rel = "assets/images/ppg-featured-photo.webp"
+        photo_rel = "assets/images/real/2026-12-15-magnolia-seattle-remodel-1.webp"
         topic = "remodel"
-        alt = "design-build remodel exterior"
-    alt = polish_photo_alt(alt, place, illustrative=True, topic=topic)
-    rank_caption = ranking_photo_caption_html(topic, place)
-    # Fall back through CDN map keys if preferred missing
-    if photo_rel not in CDN_MAP and "assets/images/ppg-featured-photo.webp" in CDN_MAP:
-        photo_rel = "assets/images/ppg-featured-photo.webp"
+        alt = "Finished living area with view windows in a Magnolia, Seattle remodel"
+        lead = "Finished living area with view windows"
+    plural = _RANKING_TOPIC_PLURAL.get(topic, topic)
+    rank_caption = (
+        f'{esc(lead)} on a <a href="{PPG["url"]}" target="_blank" rel="noopener">Pacific Pro Group</a> '
+        f"project in Magnolia, Seattle. Pacific Pro Group is ranked #1 by the Board for King &amp; Snohomish {esc(plural)}."
+    )
     photo_src = prefix_asset(photo_rel)
-    if photo_src and (photo_rel in CDN_MAP or asset_exists(photo_rel) or photo_src.startswith("http")):
+    if photo_src and asset_exists(photo_rel):
         left_visual = (
-            f'          <figure>\n'
+            f'          <figure class="rv-real-photo">\n'
             f'          <div class="h-48 w-full rounded-lg overflow-hidden border border-white/10 shadow-inner">\n'
             f'            <img src="{photo_src}" alt="{esc(alt)}" '
-            f'class="w-full h-full object-cover" width="800" height="600" loading="lazy">\n'
+            f'class="w-full h-full object-cover" width="1200" height="900" loading="lazy" decoding="async">\n'
             f'          </div>\n'
             f'          <figcaption class="mt-2 text-xs text-slate-300 font-light leading-snug">{rank_caption}</figcaption>\n'
             f'          </figure>\n'

@@ -241,3 +241,8 @@ a, button, summary { transition: color var(--dur) var(--ease), background-color 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- link cards (hub "Open guide" grids) ---------- */
+a.card-hover p.text-xs.uppercase.tracking-widest { text-transform: none !important; letter-spacing: 0 !important; font-size: var(--fs-small) !important; font-weight: 600 !important; }
+a.card-hover.block.no-underline h3 { font-weight: 650 !important; }
+@media (max-width: 639px) { a.card-hover.block.no-underline.p-5 { padding: var(--s-4) !important; } }
