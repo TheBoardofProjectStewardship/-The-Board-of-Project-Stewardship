@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-17-basement-finishing-greenwood-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-17T12:00:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Basement Finishing Greenwood Seattle WA \u2014 SDCI Permits, Moisture Control, Egress Windows, Ceiling Height, Insulation and Hiring",
+    "date": "2026-12-17",
+    "slug": "basement-finishing-greenwood-seattle-wa",
+    "description": "A Greenwood, Seattle guide to finishing a basement: which SDCI permit fits, why moisture comes first on old boggy ground, egress window and ceiling height rules in the Seattle Residential Code, below-grade insulation under the Seattle Energy Code, radon, bathrooms and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-17 (built 2026-12-17 ~4 AM PT). Home PC board-intake inbox had no 2026-12-17 packets (per parent); source: box-written. Topic: basement finishing in Greenwood, Seattle WA (in scope under the Dec 4 2026 editorial scope; editorial_scope check in_scope matched greenwood/seattle; Greenwood and basement finishing not used in the last 14 posts; earlier basement finishing posts Mukilteo 2026-11-26 and Renton 2026-10-14, Greenwood kitchen 2026-08-14 and Monroe egress 2026-11-16 are linked as related, not copied). Sources read 2026-12-17: SDCI Addition/Alteration (basement conversion example), STFI permit page + criteria infographic, single-family STFI checklist (egress, ceiling heights incl. existing basements, 70 sf rooms, alarms, stairs, below-grade insulation options, substantial alteration), 2021 SRC Chapter 3 (R305, R310, R310.4, R310.6, R303), SDCI Residential Code and Energy Code pages, Electrical permit, ADU page, SDCI services coaching, How Do You Get a Permit, Research a Project, GIS map, ECA code, RCW 19.27.031, RCW 19.27A, RCW 18.27, HistoryLink 3456 (Greenwood bog, flooding, 1954 annexation, housing stock), EPA mold + moisture guide, EPA radon + health risk, Building Science Corp BSD-103, L&I Verify/hiring/registration; Rmax, Wagner Meters, Tramex, Mohawk Flooring, WAC Lighting. NO CODE CHANGE: generate_site.py already maps greenwood -> Greenwood, Seattle. 4 Board YouTube links plus one embedded basement wall insulation video (aSbp_jx1ScI, Against the Grain). No dollar figures or prices. No email addresses in body. Producer role fields kept per intake contract."
+}

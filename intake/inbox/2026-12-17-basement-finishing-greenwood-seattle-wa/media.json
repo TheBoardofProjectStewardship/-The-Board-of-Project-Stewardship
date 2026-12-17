@@ -1,0 +1,92 @@
+{
+  "producer": "grok-build",
+  "status": "ready",
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-17-greenwood-basement-1.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-1.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing starting point: the unfinished basement of a 1920s Craftsman bungalow with bare concrete foundation walls streaked with water and mineral stains, exposed floor joists overhead, a small window and an old utility sink \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "8d86daf8b919f41e108797088fff3b08",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-17-greenwood-basement-2.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-2.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing moisture test: a square of clear plastic sheeting taped to a bare concrete basement slab with a handheld moisture meter resting beside it \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "de700a139aee86cf5dbed0498277bb05",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-17-greenwood-basement-3.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-3.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing drainage: an interior perimeter drain trench cut along the basement slab edge with perforated pipe in clean gravel leading to a new sump basin \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "ea2c922af50ad4632a13bff9dde05147",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-17-greenwood-basement-4.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-4.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing insulation: rigid foam insulation boards with taped seams on a concrete foundation wall, a new stud wall in front of the foam and a pressure-treated bottom plate on the slab \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "d308a9841a7a976d214981493a4b6b53",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-17-greenwood-basement-5.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-5.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing egress window: an excavated window well beside the foundation of an older house with a new opening cut in the concrete wall, plastic sheeting over the soil and a corrugated metal well liner waiting nearby \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "da51527735cde280d2b9ecc75a1874d8",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-17-greenwood-basement-6.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-6.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing rough-in: new stud walls with blue electrical boxes, wiring and plumbing lines in place and ready for the inspector before insulation and drywall \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "c84bf805c7c9fc15cd1871c170777e39",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-17-greenwood-basement-7.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-7.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing result: a finished basement family room with luxury vinyl plank flooring, recessed ceiling lights, a sectional sofa, built-in shelves and light painted walls \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "bfa488161e818b9e3bcbd9207add919a",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-17-greenwood-basement-8.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-8.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing bathroom: a new basement bathroom with a glass walk-in shower, light tile, a wood vanity and a mirror \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "d8fd901e775235e84d7d1d3d4ee23a6c",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-17-greenwood-basement-9.webp",
+      "repo_path": "assets/images/posts/2026-12-17-greenwood-basement-9.webp",
+      "alt": "Greenwood, Seattle, WA basement finishing exterior: a Craftsman bungalow with a stone porch base on a rainy December day, wet sidewalk, evergreen shrubs and bare street trees \u2014 not a real Board of Project Stewardship job photo",
+      "md5": "c49d3d20fed3a762c968024e2696877c",
+      "source": "Newly generated image (built-in image generator, 2026-12-17), source gen-9 converted to 1600x900 webp q82"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "aSbp_jx1ScI",
+      "url": "https://www.youtube.com/watch?v=aSbp_jx1ScI",
+      "title": "How To Insulate A Basement Wall | Against the Grain",
+      "oembed_status": 200
+    }
+  ],
+  "rules": [
+    "Public markdown images use ../assets/images/posts/*.webp only",
+    "No CloudFront URLs",
+    "Free image sources first; no paid media credits"
+  ],
+  "notes": "9 newly generated images (built-in generator), 0 regraded stills, 0 paid media."
+}
