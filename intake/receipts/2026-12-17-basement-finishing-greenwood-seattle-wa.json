@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-17-basement-finishing-greenwood-seattle-wa",
+  "idempotency_key": "sha256:12dbd92e92e143c53168609cd5b465f446add293abe3b22586280717bdfdf661",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-17T11:51:10Z",
+  "outputs": [
+    "assets/images/posts/2026-12-17-greenwood-basement-1.webp",
+    "assets/images/posts/2026-12-17-greenwood-basement-2.webp",
+    "assets/images/posts/2026-12-17-greenwood-basement-3.webp",
+    "assets/images/posts/2026-12-17-greenwood-basement-4.webp",
+    "assets/images/posts/2026-12-17-greenwood-basement-5.webp",
+    "assets/images/posts/2026-12-17-greenwood-basement-6.webp",
+    "assets/images/posts/2026-12-17-greenwood-basement-7.webp",
+    "assets/images/posts/2026-12-17-greenwood-basement-8.webp",
+    "assets/images/posts/2026-12-17-greenwood-basement-9.webp",
+    "posts/2026-12-17-basement-finishing-greenwood-seattle-wa.md",
+    "posts/2026-12-17-basement-finishing-greenwood-seattle-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 135
+}

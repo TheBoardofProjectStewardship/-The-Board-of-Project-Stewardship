@@ -1,0 +1,307 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Greenwood, Seattle",
+    "service": "Basement finishing: SDCI permits (Addition/Alteration, STFI, electrical, ADU), moisture testing and drainage, radon, ceiling height, egress windows and area wells, below-grade insulation, life safety, bathrooms, hiring and L&I verification",
+    "slug": "basement-finishing-greenwood-seattle-wa"
+  },
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.031",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.031",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "RCW 19.27.031 state building code adoption"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.27A",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.27A",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "RCW 19.27A state energy code"
+    },
+    {
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.27",
+      "title": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.27",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "RCW 18.27 contractor registration"
+    },
+    {
+      "url": "https://buildingscience.com/documents/digests/bsd-103-understanding-basements",
+      "title": "https://buildingscience.com/documents/digests/bsd-103-understanding-basements",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Building Science Corp BSD-103 Understanding Basements"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "L&I hiring guidance"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "L&I contractor registration"
+    },
+    {
+      "url": "https://pacificprogroup.com/",
+      "title": "https://pacificprogroup.com/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Board #1 contractor link"
+    },
+    {
+      "url": "https://seattlecitygis.maps.arcgis.com/apps/webappviewer/index.html?id=f822b2c6498c4163b0cf908e2241e9c2",
+      "title": "https://seattlecitygis.maps.arcgis.com/apps/webappviewer/index.html?id=f822b2c6498c4163b0cf908e2241e9c2",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Seattle GIS map (zoning/ECA)"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "L&I contractor verification"
+    },
+    {
+      "url": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "title": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Seattle Services Portal"
+    },
+    {
+      "url": "https://tramexmeters.com/",
+      "title": "https://tramexmeters.com/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Moisture meter maker"
+    },
+    {
+      "url": "https://waclighting.com/",
+      "title": "https://waclighting.com/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Recessed lighting maker"
+    },
+    {
+      "url": "https://www.epa.gov/mold",
+      "title": "https://www.epa.gov/mold",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "EPA mold"
+    },
+    {
+      "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "title": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "EPA mold and moisture guide"
+    },
+    {
+      "url": "https://www.epa.gov/radon",
+      "title": "https://www.epa.gov/radon",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "EPA radon"
+    },
+    {
+      "url": "https://www.epa.gov/radon/health-risk-radon",
+      "title": "https://www.epa.gov/radon/health-risk-radon",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "EPA radon health risk"
+    },
+    {
+      "url": "https://www.historylink.org/file/3456",
+      "title": "https://www.historylink.org/file/3456",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "HistoryLink Greenwood thumbnail history"
+    },
+    {
+      "url": "https://www.mohawkflooring.com/",
+      "title": "https://www.mohawkflooring.com/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Flooring maker (LVP)"
+    },
+    {
+      "url": "https://www.rmax.com/",
+      "title": "https://www.rmax.com/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Polyiso foam insulation maker"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/about-us/who-we-are/sdci-services",
+      "title": "https://www.seattle.gov/construction-and-inspections/about-us/who-we-are/sdci-services",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI free coaching"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/energy-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/energy-code",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI Energy Code (2021 SEC)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/environmentally-critical-areas-%28eca%29-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/environmentally-critical-areas-%28eca%29-code",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI ECA code (peat-settlement-prone areas)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/residential-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/residential-code",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI Residential Code (2021 IRC adopted with amendments)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/accessory-dwelling-units",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/accessory-dwelling-units",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI ADU page (AADU)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/how-do-you-get-a-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/how-do-you-get-a-permit",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI How Do You Get a Permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI Addition/Alteration permit (basement conversion example)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---subject-to-field-inspection",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---subject-to-field-inspection",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI STFI permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/electrical-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/electrical-permit",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI electrical permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/resources/research-a-project",
+      "title": "https://www.seattle.gov/construction-and-inspections/resources/research-a-project",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI Research a Project"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCChapter3.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCChapter3.pdf",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "2021 Seattle Residential Code Chapter 3 (R303, R305, R310)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SDCI/Forms/BuildingEnergyCodeSTFICklist.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SDCI/Forms/BuildingEnergyCodeSTFICklist.pdf",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI single-family STFI checklist (egress, ceiling height, rooms, alarms, stairs, insulation, substantial alteration)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SDCI/Permits/STFICriteriaInfographic.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SDCI/Permits/STFICriteriaInfographic.pdf",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "SDCI STFI criteria infographic"
+    },
+    {
+      "url": "https://www.wagnermeters.com/",
+      "title": "https://www.wagnermeters.com/",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Moisture meter / concrete moisture testing maker"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aSbp_jx1ScI",
+      "title": "https://www.youtube.com/watch?v=aSbp_jx1ScI",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Basement wall insulation video (Against the Grain)"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/FVdR21znRRY",
+      "title": "https://youtu.be/FVdR21znRRY",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-17",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/do-i-need-a-permit",
+      "reason": "404"
+    },
+    {
+      "url": "https://doh.wa.gov/community-and-environment/radon",
+      "reason": "404 (EPA radon pages cited instead)"
+    },
+    {
+      "url": "https://www.energy.gov/energysaver/basement-insulation",
+      "reason": "404"
+    },
+    {
+      "url": "https://www.zoellerpumps.com/",
+      "reason": "403 to box curl"
+    },
+    {
+      "url": "https://www.lutron.com/",
+      "reason": "403 to box curl"
+    },
+    {
+      "url": "https://www.drylok.com/",
+      "reason": "redirects to usa.sika.com (Sika already in rotation)"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oKQdo88Ne74",
+      "reason": "already in used_youtube_ids"
+    }
+  ],
+  "notes": "Box curl 2026-12-17 with browser UA. All cited = 200 (see cited-status.txt; YouTube via oEmbed). No dollar figures; no prices. No email addresses in body."
+}

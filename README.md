@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-17-basement-finishing-greenwood-seattle-wa.html` | Basement Finishing Greenwood Seattle WA — SDCI Permits, Moisture Control, Egress Windows, Ceiling Height, Insulation and Hiring |
 | `posts/2026-12-16-retaining-wall-replacement-queen-anne-seattle-wa.html` | Retaining Wall Replacement Queen Anne Seattle WA — SDCI Permits, Steep-Slope ECAs, Geotechnical Reports, Drainage and Hiring |
 | `posts/2026-12-15-second-story-addition-west-seattle-wa.html` | Second-Story Addition West Seattle WA — SDCI Permits, Structural Engineering, Foundation Upgrades, Height Limits, Living at Home and Hiring |
 | `posts/2026-12-14-side-sewer-replacement-ballard-seattle-wa.html` | Side Sewer Replacement Ballard Seattle WA — SPU Permits, Side Sewer Cards, Pipe Bursting and Lining, Right-of-Way Work and Hiring |
