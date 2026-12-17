@@ -18,15 +18,21 @@ Ballard’s mix of classic homes, newer infill, and lively commercial streets cr
 
 ## Neighborhood context
 
+![Compact galley kitchen in a Ballard, Seattle bungalow mid-remodel with old upper cabinets removed and blue tape marking the new cabinet layout](../assets/images/posts/2026-09-04-kitchen-ballard-galley-8.webp "Many Ballard kitchen remodels start in a tight galley, so the new layout gets taped out on the wall before cabinets are ordered.")
+
 Street parking, shared walls, and limited staging space are normal. Contractors who already work [Ballard](../ballard.html) and nearby Crown Hill or Phinney understand dumpster logistics and neighbor communication. Many kitchens share walls with baths — coordinate plumbing stacks early if both rooms are in play.
 
 ![Ballard, Seattle — a breakfast nook with a built-in bench and fir trees outside, from the side yard](../assets/images/posts/2026-09-04-kitchen-ballard-6.webp)
 
 ## Climate and permitting
 
+![Open kitchen wall in a Ballard, Seattle home at electrical rough-in with new outlet boxes, cable runs through the studs and sink supply stubs](../assets/images/posts/2026-09-04-kitchen-ballard-panel-10.webp "Rewiring a Ballard kitchen usually means a Seattle electrical permit and a rough-in inspection before the walls close.")
+
 Outdoor-exhaust hoods help manage moisture in tight volumes. Electrical upgrades are common in older Ballard panels. Seattle trade permits apply to most real kitchen rewires and sink moves; structural openings need engineering and building review. Ask who submits and who meets inspectors. Start with [Seattle SDCI](https://www.seattle.gov/sdci) for current permit pathways.
 
 ## Materials and process
+
+![Remodeled Seattle kitchen range wall with an induction range, a stainless range hood ducted to the outdoors and a white tile backsplash](../assets/images/posts/2026-09-04-kitchen-ballard-hood-11.webp "An outdoor-vented hood helps a compact Ballard kitchen handle cooking moisture through Seattle's damp seasons.")
 
 Prioritize traffic-tolerant flooring, well-sealed window details near sinks, and lighting that compensates for gray seasons. Islands need clearances that still let two people pass. Soft-close cabinetry and thoughtful pantry design often beat decorative open shelving for daily function.
 
@@ -63,15 +69,21 @@ Require sealed barriers, filtered air strategies, and a cleaning protocol in the
 
 ## Ballard open-concept tradeoffs
 
+![New wood beam with temporary shoring over a kitchen-to-dining wall opening in an older Ballard, Seattle house, with a plastic dust barrier](../assets/images/posts/2026-09-04-kitchen-ballard-beam-9.webp "Opening a Ballard kitchen to the dining room often needs an engineered beam and Seattle building review, not just demolition.")
+
 Removing a wall between kitchen and living space can brighten a classic Ballard floor plan — and remove storage, quiet, and cooking smell containment. Counter with a butler pantry, taller cabinets, or a partial opening with a beam that preserves some separation. Price the structural solution before deleting upper cabinets for aesthetics alone.
 
 Alley-loaded homes may allow discreet dumpster placement; others rely on street RPZ strategies. Put logistics in the preconstruction meeting agenda.
 
 ## Finish choices for rainy entries
 
+![Side entry into a remodeled Ballard, Seattle kitchen with porcelain tile, a walk-off mat, a bench and a raincoat on a hook](../assets/images/posts/2026-09-04-kitchen-ballard-entry-12.webp "Ballard kitchens near a back door need flooring and a walk-off zone that can handle wet Seattle shoes.")
+
 If the kitchen sits near the front door or a frequently used side entry, choose flooring transitions that tolerate wet shoes. Rug plans and walk-off zones are lifestyle design, not afterthoughts. Under-sink shutoffs should remain reachable after waste pullouts are installed — a small detail with outsized annoyance when ignored.
 
 ## Putting it together for homeowners
+
+![Finished kitchen remodel in a Ballard, Seattle house with sage green shaker cabinets, a tall pantry, quartz counters and a compact island](../assets/images/posts/2026-09-04-kitchen-ballard-finished-13.webp "A finished Ballard kitchen can keep its storage with a tall pantry even after a wall comes out.")
 
 For **Ballard kitchens**, the durable projects share a pattern: respect **compact footprints, alley staging, and bearing-wall surprises**, put **Seattle permits when rewiring or moving sinks** in writing, and keep **storage plans that replace deleted walls** on the critical path instead of the punch list. Style selections still matter — they just should not outrun the envelope, the wet assembly, or the inspection sequence.
 
