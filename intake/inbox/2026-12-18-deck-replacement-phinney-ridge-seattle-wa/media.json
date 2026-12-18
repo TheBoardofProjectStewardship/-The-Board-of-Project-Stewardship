@@ -1,0 +1,86 @@
+{
+  "producer": "grok-build",
+  "youtube": [
+    {
+      "id": "5R3RPFcQDS4",
+      "url": "https://www.youtube.com/watch?v=5R3RPFcQDS4",
+      "title": "Avoid Disasters: How To Properly Flash A Deck || Dr Decks",
+      "channel": "drdecks",
+      "verified_oembed": 200
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-1.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-1.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement hero view: an elevated backyard deck with warm composite boards and matte-black aluminum guardrails attached to a 1920s Craftsman house overlooking Douglas firs",
+      "md5": "9f950b9eec0b66a87f0b560804b28ad0",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-2.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-2.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement inspection: an aging cedar ledger board against painted Craftsman lap siding showing dark moisture staining, moss along the seam and corroded lag bolts",
+      "md5": "c495b02c08bbabb127cf244328b707e4",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-3.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-3.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement ledger flashing: a pressure-treated ledger bolted to the rim joist over self-adhering butyl membrane with crisp aluminum Z-flashing tucked under housewrap",
+      "md5": "fab1a193fc0ffac3a3150d8e4136b9c0",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-4.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-4.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement footings: newly poured cylindrical concrete pier footings with galvanized standoff post bases set into a sloped Seattle backyard hillside",
+      "md5": "1c7a77c455453ac1d91f1a8557acfb57",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-5.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-5.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement framing: pressure-treated joists and beams protected with black butyl joist tape along every top edge and galvanized steel joist hangers",
+      "md5": "e3247f309b4c2bcafe161f314dae842c",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-6.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-6.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement lateral hardware: heavy galvanized steel tension-tie hold-downs and a through-bolted guardrail post blocked tightly inside doubled rim joists",
+      "md5": "b4fb7cf76cfb14be09e848adcdfa8648",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-7.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-7.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement decking installation: capped PVC deck boards laid with uniform drainage gaps and concealed stainless fasteners over taped joists",
+      "md5": "22f173683d53e4dc75f7412478978411",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-8.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-8.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement stairs and railing: exterior deck stairs descending to a stone patio with matte-black aluminum balusters and a continuous graspable handrail",
+      "md5": "b96ed65bb2af3fc28b29e24010939aa2",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-18-phinney-ridge-deck-9.webp",
+      "repo_path": "assets/images/posts/2026-12-18-phinney-ridge-deck-9.webp",
+      "alt": "Phinney Ridge, Seattle, WA deck replacement finished project: a completed elevated Craftsman backyard deck with low-maintenance decking, dark aluminum railing, step lights and evergreen ridge views",
+      "md5": "2fdb72b890eaad6100e19cd501c9cab3",
+      "source": "Newly generated image (built-in image generator, 2026-12-18), source gen-9 converted to 1600x900 webp q82"
+    }
+  ]
+}

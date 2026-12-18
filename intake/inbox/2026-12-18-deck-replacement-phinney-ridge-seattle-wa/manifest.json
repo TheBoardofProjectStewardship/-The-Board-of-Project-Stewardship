@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-18-deck-replacement-phinney-ridge-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-18T11:45:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Deck Replacement Phinney Ridge Seattle WA — SDCI Permits, Steep-Slope ECAs, Ledger Flashing, 60-PSF Framing, Guardrails and Hiring",
+    "date": "2026-12-18",
+    "slug": "deck-replacement-phinney-ridge-seattle-wa",
+    "description": "A Phinney Ridge, Seattle guide to replacing a residential deck: when Seattle SDCI requires an STFI or Addition/Alteration permit, steep-slope ECA rules, 60-psf live-load framing, ledger flashing, guardrail and stair code, materials and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-18 (built ~3:45 AM PT). DESKTOP-B69F181 online; board-intake inbox newest packets dated 2026-12-17, none for 2026-12-18. Topic: deck replacement in Phinney Ridge, Seattle WA (in scope under Dec 4 2026 editorial scope; editorial_scope check in_scope matched phinney ridge/seattle; neither Phinney Ridge nor deck replacement used in last 14 posts). 9 genuinely new images generated via built-in image generator. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}

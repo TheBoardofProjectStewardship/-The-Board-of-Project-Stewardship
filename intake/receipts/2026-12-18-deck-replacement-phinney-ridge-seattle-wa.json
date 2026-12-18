@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-18-deck-replacement-phinney-ridge-seattle-wa",
+  "idempotency_key": "sha256:f240be28ceab8f8a29496bbd4f476031d740945fd2ed343dedad230e24ff5bf8",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-18T11:51:50Z",
+  "outputs": [
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-1.webp",
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-2.webp",
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-3.webp",
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-4.webp",
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-5.webp",
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-6.webp",
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-7.webp",
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-8.webp",
+    "assets/images/posts/2026-12-18-phinney-ridge-deck-9.webp",
+    "posts/2026-12-18-deck-replacement-phinney-ridge-seattle-wa.md",
+    "posts/2026-12-18-deck-replacement-phinney-ridge-seattle-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 136
+}
