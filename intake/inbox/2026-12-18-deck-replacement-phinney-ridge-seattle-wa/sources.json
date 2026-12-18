@@ -1,0 +1,220 @@
+{
+  "producer": "hermes",
+  "topic": {
+    "city": "Phinney Ridge, Seattle",
+    "service": "Deck replacement: SDCI permits (STFI vs Addition/Alteration), steep-slope ECAs, lot coverage and setbacks, 60-psf live load framing, ledger flashing, guardrails and stairs, materials, hiring and L&I verification",
+    "slug": "deck-replacement-phinney-ridge-seattle-wa"
+  },
+  "sources": [
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/decks",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/common-projects/decks",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI Decks permit requirements, 60-psf live load, setbacks, lot coverage, guardrails and stairs"
+    },
+    {
+      "url": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=312",
+      "title": "https://web.seattle.gov/dpd/cams/CamDetail.aspx?cn=312",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI Tip 312, Decks, Fences and Arbors for Single Family Homes in Seattle"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---subject-to-field-inspection",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---subject-to-field-inspection",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI Subject-to-Field-Inspection (STFI) construction permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/construction-permit---addition-or-alteration",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI Addition or Alteration construction permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/electrical-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-%28a-z%29/electrical-permit",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI electrical permit"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/how-do-you-get-a-permit",
+      "title": "https://www.seattle.gov/construction-and-inspections/permits/how-do-you-get-a-permit",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI How Do You Get a Permit"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SDCI/Permits/STFICriteriaInfographic.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SDCI/Permits/STFICriteriaInfographic.pdf",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI STFI Criteria Infographic"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/environmentally-critical-areas-%28eca%29-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/environmentally-critical-areas-%28eca%29-code",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI Environmentally Critical Areas (ECA) Code"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/residential-code",
+      "title": "https://www.seattle.gov/construction-and-inspections/codes/codes-we-enforce-%28a-z%29/residential-code",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI Seattle Residential Code"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCChapter5.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCChapter5.pdf",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "2021 Seattle Residential Code Chapter 5 (R507 exterior decks and R507.9.1.3 ledger connections)"
+    },
+    {
+      "url": "https://www.seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCChapter3.pdf",
+      "title": "https://www.seattle.gov/documents/Departments/SDCI/Codes/SeattleResidentialCode/2021SRCChapter3.pdf",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "2021 Seattle Residential Code Chapter 3 (guards and stairways)"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/resources/research-a-project",
+      "title": "https://www.seattle.gov/construction-and-inspections/resources/research-a-project",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI Research a Project"
+    },
+    {
+      "url": "https://www.seattle.gov/construction-and-inspections/about-us/who-we-are/sdci-services",
+      "title": "https://www.seattle.gov/construction-and-inspections/about-us/who-we-are/sdci-services",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "SDCI Services coaching"
+    },
+    {
+      "url": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "title": "https://services.seattle.gov/Portal/Customization/SEATTLE/welcome.aspx",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Seattle Services Portal"
+    },
+    {
+      "url": "https://historylink.org/File/3285",
+      "title": "https://historylink.org/File/3285",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "HistoryLink Essay 3285: Woodland Park Railway and Guy Phinney development"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.031",
+      "title": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.031",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "RCW 19.27.031 state building code adoption"
+    },
+    {
+      "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.27",
+      "title": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.27",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "RCW 18.27 Washington contractor registration"
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Washington L&I Contractor Verify"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Washington L&I hiring a contractor guide"
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "title": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Washington L&I contractor registration"
+    },
+    {
+      "url": "https://diggerspecialties.com/",
+      "title": "https://diggerspecialties.com/",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Digger Specialties / Westbury aluminum railings"
+    },
+    {
+      "url": "https://www.fortressbp.com/",
+      "title": "https://www.fortressbp.com/",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Fortress Building Products steel framing and railings"
+    },
+    {
+      "url": "https://www.wolfhomeproducts.com/",
+      "title": "https://www.wolfhomeproducts.com/",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Wolf Home Products capped PVC decking"
+    },
+    {
+      "url": "https://www.azekexteriors.com/",
+      "title": "https://www.azekexteriors.com/",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "AZEK Exteriors cellular PVC deck fascia and trim"
+    },
+    {
+      "url": "https://www.barretteoutdoorliving.com/",
+      "title": "https://www.barretteoutdoorliving.com/",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Barrette Outdoor Living aluminum and composite railings"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5R3RPFcQDS4",
+      "title": "https://www.youtube.com/watch?v=5R3RPFcQDS4",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Dr Decks YouTube: Avoid Disasters: How To Properly Flash A Deck"
+    },
+    {
+      "url": "https://youtu.be/p9EkSxB2660",
+      "title": "https://youtu.be/p9EkSxB2660",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/FVdR21znRRY",
+      "title": "https://youtu.be/FVdR21znRRY",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/EvOh_7_3za4",
+      "title": "https://youtu.be/EvOh_7_3za4",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    },
+    {
+      "url": "https://youtu.be/3Pb8_vxJrrA",
+      "title": "https://youtu.be/3Pb8_vxJrrA",
+      "retrieved": "2026-12-18",
+      "http_status": 200,
+      "supports": "Board of Project Stewardship YouTube video"
+    }
+  ]
+}
