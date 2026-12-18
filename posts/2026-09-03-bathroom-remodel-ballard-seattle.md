@@ -24,7 +24,11 @@ Older stacks, quirky framing, and limited crawl access show up mid-demo. Budget 
 
 ## Climate and permits
 
+![Shower waterproofing membrane, sloped pan, and wall niche in a Ballard, Seattle bath](../assets/images/posts/2026-09-03-bathroom-ballard-waterproofing-4.webp "Continuous wet-area waterproofing and a sloped pan protect older Ballard framing before any tile goes up.")
+
 Specify continuous [waterproofing](../bathroom-waterproofing-guide.html), correct slopes, and outdoor fan termination. Seattle’s cool damp climate punishes decorative tile installed over weak assemblies. Confirm permit path before demo. GFCI protection and proper lighting are part of a modern, inspectable bath.
+
+![Insulated bath exhaust duct to exterior and GFCI rough-in in a Ballard, Seattle home](../assets/images/posts/2026-09-03-bathroom-ballard-exhaust-5.webp "Dedicated exterior exhaust ducting and GFCI circuit rough-in keep Seattle bath remodels dry and inspectable.")
 
 ## Materials and process
 
@@ -63,11 +67,17 @@ Get written workmanship terms and understand manufacturer warranties for valves,
 
 ## Stacks, re-routes, and Ballard basements/crawls
 
+![Upstairs bath floor joists with PEX, ABS stack reroute, and valve in Ballard, Seattle](../assets/images/posts/2026-09-03-bathroom-ballard-plumbing-6.webp "Opening the floor in an older Ballard home reveals joist direction and vent paths before plumbing rough-in locks.")
+
 Ballard’s older housing often means limited crawl access and creative prior plumbing. Before celebrating a new shower location across the room, have a plumber assess vent paths and joist direction. A cheap tile allowance cannot offset a complex re-route discovered mid-demo.
 
 If the home has a basement ADU or finished lower level, upstairs bath leaks become tenancy and finish disasters. Mandate flood tests or equivalent quality-control steps appropriate to the pan system before tile.
 
+![Waterproofed shower pan holding standing water for a flood test in Ballard, Seattle](../assets/images/posts/2026-09-03-bathroom-ballard-floodtest-7.webp "A 24-hour shower pan flood test verifies watertight assembly above finished living space before tile installation.")
+
 ## Style versus service clearances
+
+![Floating white oak vanity with deep drawers and quartz top in a Ballard, Seattle bath](../assets/images/posts/2026-09-03-bathroom-ballard-vanity-8.webp "Wall-hung vanities with full-depth drawers preserve floor clearance and daily storage in compact Ballard baths.")
 
 Boutique vanities look great and sometimes omit usable drawer space or sink size. Test faucet reach and splash against the mirror. In powder rooms, wall-hung toilets can ease cleaning but need careful carrier framing and future access planning.
 
@@ -76,6 +86,8 @@ Boutique vanities look great and sometimes omit usable drawer space or sink size
 Seattle inspectors expect work to match the permit. Scope creep — “while we are open, move the toilet” — needs permit updates, not silent field changes. Keep your GC honest about that boundary.
 
 ## Putting it together for homeowners
+
+![Finished Ballard, Seattle primary bath with curbless glass shower, tile, and skylight](../assets/images/posts/2026-09-03-bathroom-ballard-finished-9.webp "A finished Ballard primary bath pairs daylight, curbless drainage, and clean wet-area detailing.")
 
 For **Ballard bathrooms**, the durable projects share a pattern: respect **upstairs leak risk over finished living spaces**, put **Seattle trade permits and stack re-route realism** in writing, and keep **curbless feasibility checked against joists — not catalogs** on the critical path instead of the punch list. Style selections still matter — they just should not outrun the envelope, the wet assembly, or the inspection sequence.
 
