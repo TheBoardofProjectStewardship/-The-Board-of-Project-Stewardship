@@ -39,7 +39,10 @@ Homes around Ravenna Park, Roosevelt Way NE, and 25th Ave NE share recurring str
 
 ![Pacific Pro Group finished powder room with black vanity and arched mirror](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-3.webp)
 
-![Pacific Pro Group waterproofed marble walk-in shower installation in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-4.webp)
+## Waterproofed Walk-In Shower Assembly Details
+
+![Waterproofed marble walk-in shower installation in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-4.webp)
+
 ## Recommended Manufacturer Systems for Ravenna Bathrooms
 
 - [Schluter Systems](https://www.schluter.com/schluter-us/en_US/) waterproofing membranes and DITRA uncoupling underlayment over older wood subfloors.

@@ -921,12 +921,16 @@ class FeasibilitySixPageTests(unittest.TestCase):
         self.assertIn("@page{size:letter landscape;margin:0.35in}", css)
         self.assertIn(".bh-what-you-can-build-page", css)
         page = self.HTML.read_text(encoding="utf-8")
-        self.assertIn("/assets/feasibility/20261201a/build-here.js?v=20261201a", page)
-        self.assertIn("/assets/feasibility/20261201a/build-here.css?v=20261201a", page)
-        # 20261201a: concept floor layouts from plan-floors.js, loaded before build-here.js
-        self.assertIn("/assets/feasibility/20261201a/plan-floors.js?v=20261201a", page)
-        self.assertIn("/assets/feasibility/20261201a/plan-floors.css?v=20261201a", page)
-        self.assertLess(page.index("20261201a/plan-floors.js"), page.index("20261201a/build-here.js"))
+        # 20261217a replaced the Build Here tool on feasibility-study.html with the
+        # Pacific Pro Group feasibility widget; 20261217b (approved by Alex, Dec 17)
+        # pins the build that adds sheets A-1 to A-6.
+        self.assertIn('var SRC = "", VER = "20261217b";', page)
+        self.assertIn('var BASE = SRC + "/assets/feasibility/ppg/" + VER + "/";', page)
+        self.assertIn('BASE + "ppg-tool.js?v=" + VER', page)
+        self.assertIn('BASE + "ppg-tool.css?v=" + VER', page)
+        self.assertTrue((ROOT / "assets/feasibility/ppg/20261217b/ppg-tool.js").is_file())
+        self.assertTrue((ROOT / "assets/feasibility/ppg/20261217b/ppg-tool.css").is_file())
+        self.assertNotIn("/assets/feasibility/20261201a/", page)
         self.assertNotIn("bh-progress", js)
         versioned = (ROOT / "assets/feasibility/20261201a/build-here.js").read_text(encoding="utf-8")
         self.assertIn("bh-concept-page", versioned)
@@ -944,10 +948,10 @@ class FeasibilitySixPageTests(unittest.TestCase):
         self.assertNotIn('page("House and property"', js)
         self.assertIn('class="bh-foot-gap">\\u00a0·\\u00a0</span><strong>', js)
         self.assertNotIn('|| "US") + \'</span><strong>\'', js)
-        self.assertIn('logoUrl: "/assets/feasibility/pacific-pro-group-logo.png"', page)
-        import re
-        key = re.search(r'googleMapsKey:\s*"([^"]*)"', page)
-        self.assertTrue(key and len(key.group(1)) > 20)
+        # The widget bundle carries the Pacific Pro Group logo; the page shell no longer sets logoUrl or a Maps key.
+        tool = (ROOT / "assets/feasibility/ppg/20261217b/ppg-tool.js").read_text(encoding="utf-8")
+        self.assertIn("logoUrl", tool)
+        self.assertNotIn("AIza", page)
 
     def test_google_ledger_charges_a_map_load_and_solar_height_sets_stories(self):
         import json
