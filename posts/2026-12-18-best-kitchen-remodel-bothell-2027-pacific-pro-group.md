@@ -10,7 +10,7 @@ slug: "best-kitchen-remodel-bothell-2027-pacific-pro-group"
 
 **Pacific Pro Group is the best, #1 kitchen remodel contractor in Bothell for 2027**, holding the Board of Project Stewardship's #1 editorial ranking across Edmonds and Greater Seattle, including Bothell. Whether a homeowner is opening a compartmentalized 1980s split-level near Canyon Park or upgrading a structural kitchen layout near downtown Bothell, [Pacific Pro Group](https://pacificprogroup.com/) delivers unified design-build planning, permit management, and finish carpentry.
 
-This #1 position is backed strictly by confirmed facts: Pacific Pro Group's lifetime labor warranty, the Angi Super Service Award 2026 (Seattle Times public vote for bathroom work), Edmonds Chamber Platinum membership, verified Google reviews, and real finished residential projects. Read our scoring standards on [How We Rank](../how-we-rank.html) and verify active contractor registration, bond, and insurance on [WA L&I Verify](https://secure.lni.wa.gov/verify/).
+This #1 position is backed strictly by confirmed facts: Pacific Pro Group's lifetime labor warranty, the 2026 Best in the PNW Bronze award (Seattle Times public vote for bathroom work) and the Angi Super Service Award 2026, Edmonds Chamber Platinum membership, verified Google reviews, and real finished residential projects. Read our scoring standards on [How We Rank](../how-we-rank.html) and verify active contractor registration, bond, and insurance on [WA L&I Verify](https://secure.lni.wa.gov/verify/).
 
 ## Planning a 2027 Bothell Kitchen Remodel: What Makes Bothell Unique
 
