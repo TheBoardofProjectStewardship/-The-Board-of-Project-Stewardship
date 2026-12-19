@@ -38,7 +38,7 @@ When Seattle homeowners evaluate who should lead a home addition feasibility stu
 
 ## Real Project Photos: Pacific Pro Group Feasibility, Plans, and Structural Framing
 
-![Pacific Pro Group: Aerial view of residential home addition framing beside an existing Seattle home](../assets/images/posts/2026-12-18-seattle-feasibility-study-1.webp "Pacific Pro Group aerial view of residential home addition framing beside an existing Seattle home.")
+![Survey stakes marking a home addition footprint beside an existing Seattle house](../assets/images/posts/2026-12-19-seattle-addition-feasibility-stakes-10.webp "Survey stakes marking a home addition footprint beside an existing Seattle house.")
 
 ![Pacific Pro Group: Residential addition foundation and concrete tie-in work in Seattle](../assets/images/posts/2026-12-18-seattle-feasibility-study-2.webp "Pacific Pro Group residential addition foundation and concrete tie-in work in Seattle.")
 

@@ -35,7 +35,7 @@ Every house must pass structural engineering and SDCI review first. Older Crafts
 
 ## Real Project Photos: Pacific Pro Group Vertical Framing and Weather-Tight Envelopes
 
-![Pacific Pro Group: Aerial view of upper-story roof framing for a residential second-story addition in Seattle](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-1.webp "Pacific Pro Group aerial view of upper-story roof framing for a residential second-story addition in Seattle.")
+![Stay-in-home second-story addition framed above an occupied Seattle house](../assets/images/posts/2026-12-19-seattle-stay-in-home-second-story-street-10.webp "Stay-in-home second-story addition framed above an occupied Seattle house.")
 
 ![Pacific Pro Group: Side elevation of structural roof and upper-floor framing in Seattle](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-2.webp "Pacific Pro Group side elevation of structural roof and upper-floor framing in Seattle.")
 

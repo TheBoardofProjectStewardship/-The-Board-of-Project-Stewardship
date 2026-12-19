@@ -41,7 +41,7 @@ Bothell straddles the King County and Snohomish County line, and the City of Bot
 
 ## Real Project Photos: Pacific Pro Group Remodel and Structural Execution
 
-![Pacific Pro Group: Open-plan kitchen and living area remodel with structural beam opening in Bothell](../assets/images/posts/2026-12-18-bothell-kitchen-remodel-1.webp "Pacific Pro Group open-plan kitchen and living area remodel with structural beam opening in Bothell.")
+![Open-plan kitchen and living area remodel with a structural beam opening in Bothell](../assets/images/posts/2026-12-19-bothell-kitchen-remodel-open-plan-10.webp "Open-plan kitchen and living area remodel with a structural beam opening in Bothell.")
 
 ![Pacific Pro Group: Custom kitchen island with farmhouse sink and daylight windows in Bothell](../assets/images/posts/2026-12-18-bothell-kitchen-remodel-2.webp "Pacific Pro Group custom kitchen island with farmhouse sink and daylight windows in Bothell.")
 
