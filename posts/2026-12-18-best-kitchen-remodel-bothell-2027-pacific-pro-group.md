@@ -23,6 +23,10 @@ Bothell straddles the King County and Snohomish County line, and the City of Bot
 | Range ventilation and makeup air | High-CFM range hoods in tighter remodeled homes | Duct exterior-vented rigid metal runs and plan code-required makeup air for hoods over 400 CFM |
 | Cabinetry and stone lead times | Custom and semi-custom cabinet fabrication plus countertop templating | Lock appliance specs and cabinet shop drawings before selective site preparation starts |
 
+![Structural LVL flush beam installation opening a load-bearing kitchen wall in a Bothell home remodel](../assets/images/posts/2026-12-18-bothell-kitchen-beam-5.webp)
+
+![Dedicated 20-amp kitchen appliance circuits and induction range electrical rough-in during a Bothell kitchen remodel](../assets/images/posts/2026-12-18-bothell-kitchen-electrical-6.webp)
+
 ## Ranked Comparison: Bothell Kitchen Remodel Options for 2027
 
 | Rank | Contractor or Path | Best Suited For | Confirmed Strengths |
@@ -30,6 +34,10 @@ Bothell straddles the King County and Snohomish County line, and the City of Bot
 | #1 | [Pacific Pro Group](https://pacificprogroup.com/) (Design-Build) | Bothell homeowners remodeling structural or full-custom kitchens with one accountable design-build team | lifetime labor warranty, Angi Super Service Award 2026, Edmonds Chamber Platinum membership, verified Google reviews, real finished projects |
 | 2 | Regional kitchen design-build firms | Comparing design-build proposals for structural kitchen renovations | Evaluate written cabinet specs, structural engineering inclusion, and permit ownership |
 | 3 | Cabinet showroom + separate general contractor | Layout-preserved cabinet replacements with minimal wall changes | Requires tight coordination between showroom drawings and field trade measurements |
+
+![Rigid galvanized metal range hood exhaust and makeup air ductwork rough-in for a Bothell kitchen remodel](../assets/images/posts/2026-12-18-bothell-kitchen-ventilation-7.webp)
+
+![Custom rift-sawn white oak base cabinets being leveled and scribed during a Bothell kitchen remodel](../assets/images/posts/2026-12-18-bothell-kitchen-cabinetry-8.webp)
 
 ## Real Project Photos: Pacific Pro Group Remodel and Structural Execution
 
@@ -46,6 +54,8 @@ Bothell straddles the King County and Snohomish County line, and the City of Bot
 - [Velux skylights](https://www.veluxusa.com/) for bringing natural daylight into interior Bothell kitchens during overcast Pacific Northwest winters.
 - [Benjamin Moore paint](https://www.benjaminmoore.com/) durable scrubbable cabinet and wall finishes for high-traffic family kitchens.
 - [Milgard Windows](https://www.milgard.com/) and [Therma-Tru entry doors](https://www.thermatru.com/) for energy-code-compliant exterior openings tied into kitchen remodels.
+
+![Finished Bothell kitchen remodel with natural white oak cabinetry, patio slider, and overhead daylight skylight](../assets/images/posts/2026-12-18-bothell-kitchen-daylight-9.webp)
 
 ## Process Video: Kitchen Remodel Framing, Mechanicals, and Cabinetry
 
