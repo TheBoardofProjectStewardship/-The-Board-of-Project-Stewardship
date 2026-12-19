@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-19T11:42:00Z",
+  "youtube": [
+    {
+      "id": "ji-of-4WYMI",
+      "url": "https://www.youtube.com/watch?v=ji-of-4WYMI",
+      "title": "How to Frame a 625 sq ft ADU - Plans, Walls, Trusses And Conventional Roof",
+      "channel": "gregvancom"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-19-kenmore-adu-1.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-1.webp",
+      "alt": "Kenmore, WA ADU construction hero view: a newly built detached backyard cottage with cedar accents, charcoal fiber-cement lap siding, standing-seam metal roof and black-framed windows surrounded by Douglas firs",
+      "md5": "f3115327115fef20115aa5dbcaea6152",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-19-kenmore-adu-2.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-2.webp",
+      "alt": "Kenmore, WA ADU construction foundation: freshly poured concrete stem walls and footing forms with anchor bolts, compacted gravel drainage base and perimeter footing drain pipe in a residential backyard",
+      "md5": "703c5545a0388f8d099337c298fd8545",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-19-kenmore-adu-3.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-3.webp",
+      "alt": "Kenmore, WA ADU construction framing: Douglas fir wall studs, engineered roof trusses and taped structural sheathing panels erected on a backyard cottage foundation surrounded by evergreens",
+      "md5": "5e1985b2136783612c4eca9ac8c13137",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-19-kenmore-adu-4.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-4.webp",
+      "alt": "Kenmore, WA ADU construction utility trenching: an excavated backyard trench with bedded PVC sewer lateral pipe, blue PEX water supply line and electrical conduit running toward the new cottage foundation",
+      "md5": "bf8a9f75445a23767380e3e9131ad293",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-19-kenmore-adu-5.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-5.webp",
+      "alt": "Kenmore, WA ADU construction interior rough-in: exposed stud framing with a neat PEX plumbing manifold, mineral wool wall insulation and a newly installed black-trimmed casement window",
+      "md5": "0014d1b09619b2b0aa1d632da9ba3488",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-19-kenmore-adu-6.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-6.webp",
+      "alt": "Kenmore, WA ADU construction finished kitchen: compact modern white oak cabinetry, matte quartz countertops, stainless appliances, tile backsplash and a daylight window looking onto evergreens",
+      "md5": "8a16ee62f38017333845cbc4a8d7dd77",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-19-kenmore-adu-7.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-7.webp",
+      "alt": "Kenmore, WA ADU construction finished bathroom: a curbless tiled walk-in shower with frameless glass, floating oak vanity, quiet ceiling exhaust fan and frosted operable window",
+      "md5": "1db19c547ad89afb7eb4de835045f1f6",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-19-kenmore-adu-8.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-8.webp",
+      "alt": "Kenmore, WA ADU construction weatherproofing detail: dark aluminum Z-flashing over a black-framed window, fiber-cement lap siding on a ventilated rainscreen gap and cedar soffits",
+      "md5": "f7fa5e286095e80c90e791bde000cc25",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-19-kenmore-adu-9.webp",
+      "repo_path": "assets/images/posts/2026-12-19-kenmore-adu-9.webp",
+      "alt": "Kenmore, WA ADU construction site layout: an existing mid-century Kenmore home and a finished detached backyard cottage connected by a permeable paver walkway and cedar privacy fencing",
+      "md5": "544b051cae6b1dd5fc8eb0246af2460d",
+      "source": "Newly generated image (built-in image generator, 2026-12-19), source gen-9 converted to 1600x900 webp q82"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-19-adu-construction-kenmore-wa",
+  "idempotency_key": "sha256:311bcef3c3a45276c3329fa9a52ba72466944c49d96a7a88831c5eaadf48af5d",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-19T11:51:18Z",
+  "outputs": [
+    "assets/images/posts/2026-12-19-kenmore-adu-1.webp",
+    "assets/images/posts/2026-12-19-kenmore-adu-2.webp",
+    "assets/images/posts/2026-12-19-kenmore-adu-3.webp",
+    "assets/images/posts/2026-12-19-kenmore-adu-4.webp",
+    "assets/images/posts/2026-12-19-kenmore-adu-5.webp",
+    "assets/images/posts/2026-12-19-kenmore-adu-6.webp",
+    "assets/images/posts/2026-12-19-kenmore-adu-7.webp",
+    "assets/images/posts/2026-12-19-kenmore-adu-8.webp",
+    "assets/images/posts/2026-12-19-kenmore-adu-9.webp",
+    "posts/2026-12-19-adu-construction-kenmore-wa.md",
+    "posts/2026-12-19-adu-construction-kenmore-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 142
+}
