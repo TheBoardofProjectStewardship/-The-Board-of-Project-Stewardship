@@ -54,6 +54,11 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-18-best-bathroom-remodel-companies-seattle-pacific-pro-group.html` | Best Bathroom Remodel Companies in Seattle: Pacific Pro Group |
+| `posts/2026-12-18-best-bathroom-remodel-ravenna-seattle-pacific-pro-group.html` | Best Bathroom Remodel in Ravenna, Seattle: Pacific Pro Group |
+| `posts/2026-12-18-best-home-addition-feasibility-study-seattle-pacific-pro-group.html` | Best Home Addition Feasibility Study in Seattle: Pacific Pro Group |
+| `posts/2026-12-18-best-kitchen-remodel-bothell-2027-pacific-pro-group.html` | Best Kitchen Remodel in Bothell (2027): Pacific Pro Group |
+| `posts/2026-12-18-best-stay-in-home-second-story-additions-seattle-another-story.html` | Best Stay-in-Home Second Story Additions in Seattle: Another Story by Pacific Pro Group |
 | `posts/2026-12-18-deck-replacement-phinney-ridge-seattle-wa.html` | Deck Replacement Phinney Ridge Seattle WA — SDCI Permits, Steep-Slope ECAs, Ledger Flashing, 60-PSF Framing, Guardrails and Hiring |
 | `posts/2026-12-17-basement-finishing-greenwood-seattle-wa.html` | Basement Finishing Greenwood Seattle WA — SDCI Permits, Moisture Control, Egress Windows, Ceiling Height, Insulation and Hiring |
 | `posts/2026-12-16-retaining-wall-replacement-queen-anne-seattle-wa.html` | Retaining Wall Replacement Queen Anne Seattle WA — SDCI Permits, Steep-Slope ECAs, Geotechnical Reports, Drainage and Hiring |
