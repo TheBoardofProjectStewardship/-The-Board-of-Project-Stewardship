@@ -1,0 +1,55 @@
+{
+  "producer": "hermes",
+  "agent": "research-verifier",
+  "checked_at": "2026-12-19T11:42:00Z",
+  "sources": [
+    {
+      "title": "Accessory Dwelling Units (ADUs) — City of Kenmore, WA",
+      "url": "https://www.kenmorewa.gov/government/departments/development-services/permits/accessory-dwelling-units-adus",
+      "retrieved": "2026-12-19",
+      "supports": "Ord. 25-0630 adoption (June 23, 2025), Resolution No. 23-400 building permit fee waiver active in 2026 and 2027 Fee Schedules, MyBuildingPermit Checklists #407 and #403"
+    },
+    {
+      "title": "Chapter 18.73 Accessory Dwelling Units — Kenmore Municipal Code (eCode360)",
+      "url": "https://ecode360.com/49603661",
+      "retrieved": "2026-12-19",
+      "supports": "KMC 18.73.100: up to 2 ADUs per lot, no min lot size, 1,000 sf attached / 1,000 sf or 17% up to 1,500 sf DADU, 35 ft max height, no parking, alley zero setback, notice to title, separate sale"
+    },
+    {
+      "title": "Permits & Inspections — City of Kenmore, WA",
+      "url": "https://www.kenmorewa.gov/government/departments/development-services/permits",
+      "retrieved": "2026-12-19",
+      "supports": "MyBuildingPermit portal, WA L&I electrical permit authority in Kenmore, critical areas & clearing/grading, King County C&D recycling requirement"
+    },
+    {
+      "title": "Framing the Future of Housing (Middle Housing & ADUs) — City of Kenmore, WA",
+      "url": "https://www.kenmorewa.gov/government/housing-and-human-services/missing-middle-housing",
+      "retrieved": "2026-12-19",
+      "supports": "Ordinance No. 25-0630 effective July 1, 2025, Middle Housing & ADU Guidebook context"
+    },
+    {
+      "title": "Electrical Permits, Fees & Inspections — Washington State L&I",
+      "url": "https://www.lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "retrieved": "2026-12-19",
+      "supports": "State electrical permitting and inspection rules applicable to Kenmore ADU builds"
+    },
+    {
+      "title": "Verify a Contractor, Tradesperson or Business — Washington State L&I",
+      "url": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-19",
+      "supports": "Contractor registration, bond, insurance and infraction verification prior to hiring"
+    },
+    {
+      "title": "Water & Sewer Availability — Northshore Utility District",
+      "url": "https://www.nud.net/permits-construction/water-sewer-availability/",
+      "retrieved": "2026-12-19",
+      "supports": "Water and wastewater availability, connection standards, and King County sewage capacity charge in Kenmore"
+    },
+    {
+      "title": "Kenmore -- Thumbnail History — HistoryLink Essay 11127",
+      "url": "https://www.historylink.org/file/11127",
+      "retrieved": "2026-12-19",
+      "supports": "Local Kenmore history along northernmost shore of Lake Washington, mill-town origins and 1998 incorporation"
+    }
+  ]
+}

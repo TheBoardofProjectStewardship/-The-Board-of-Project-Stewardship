@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-19-adu-construction-kenmore-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-19T11:45:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "ADU and Backyard Cottage Construction Kenmore WA — KMC 18.73 Rules, Fee Waivers, Permits, Utilities and Hiring",
+    "date": "2026-12-19",
+    "slug": "adu-construction-kenmore-wa",
+    "description": "A Kenmore, WA homeowner guide to building an attached ADU or detached backyard cottage: KMC 18.73.100 size and height rules, the active building permit fee waiver, MyBuildingPermit checklists, Northshore Utility District connections, WA L&I electrical permits, materials and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-19 (built ~3:42 AM PT). DESKTOP-B69F181 offline at 3:37 AM PT; no 2026-12-19 PC packet. Topic: ADU and backyard cottage construction in Kenmore, WA (in scope under Dec 4 2026 editorial scope; editorial_scope check in_scope matched kenmore; neither Kenmore nor ADU used in last 14 posts). 9 genuinely new images generated via built-in image generator. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}
