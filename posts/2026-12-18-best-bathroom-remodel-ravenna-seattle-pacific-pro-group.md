@@ -33,11 +33,11 @@ Homes around Ravenna Park, Roosevelt Way NE, and 25th Ave NE share recurring str
 
 ## Real Project Photos: Pacific Pro Group Bathroom Craftsmanship and Remodel Execution
 
-![Pacific Pro Group: Dark green tiled walk-in shower with built-in bench for Greater Seattle bathroom remodeling](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-1.webp "Pacific Pro Group dark green tiled walk-in shower with built-in bench for Greater Seattle bathroom remodeling.")
+![Finished bathroom remodel with a freestanding soaking tub in Ravenna, Seattle](../assets/images/posts/2026-12-19-ravenna-bathroom-remodel-soaking-tub-10.webp "Finished bathroom remodel with a freestanding soaking tub in Ravenna, Seattle.")
 
 ![Pacific Pro Group: Custom wood bathroom vanity with oval mirror and warm finish trim in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-2.webp "Pacific Pro Group custom wood bathroom vanity with oval mirror and warm finish trim in Seattle.")
 
-![Pacific Pro Group: Finished powder room with black vanity and arched mirror in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-3.webp "Pacific Pro Group finished powder room with black vanity and arched mirror in Seattle.")
+![Finished powder room with a light wood vanity and rectangular mirror in Ravenna, Seattle](../assets/images/posts/2026-12-19-ravenna-powder-room-oak-vanity-10.webp "Finished powder room with a light wood vanity and rectangular mirror in Ravenna, Seattle.")
 
 ## Waterproofed Walk-In Shower Assembly Details
 

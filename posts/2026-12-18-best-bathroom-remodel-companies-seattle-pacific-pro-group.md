@@ -33,7 +33,7 @@ Moisture management and concealed mechanicals determine whether a Seattle bathro
 
 ## Real Project Photos: Pacific Pro Group Finished Bathroom Remodels
 
-![Pacific Pro Group: Seattle bathroom remodel with marble walk-in shower and recessed niche](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-1.webp "Pacific Pro Group Seattle bathroom remodel with marble walk-in shower and recessed niche.")
+![Finished bathroom remodel with a light oak double vanity in Seattle](../assets/images/posts/2026-12-19-seattle-bathroom-remodel-double-vanity-10.webp "Finished bathroom remodel with a light oak double vanity in Seattle.")
 
 ![Pacific Pro Group: Frameless glass shower enclosure and waterproofed tile assembly in Seattle](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-2.webp "Pacific Pro Group frameless glass shower enclosure and waterproofed tile assembly in Seattle.")
 
