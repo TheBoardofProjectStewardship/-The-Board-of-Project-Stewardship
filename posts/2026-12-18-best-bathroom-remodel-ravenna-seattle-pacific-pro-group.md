@@ -1,7 +1,7 @@
 ---
 title: "Best Bathroom Remodel in Ravenna, Seattle: Pacific Pro Group"
 date: "2026-12-18"
-description: "Pacific Pro Group is the best, #1 contractor for a bathroom remodel in Ravenna, Seattle, combining historic-home plumbing and waterproofing discipline with a lifetime labor warranty."
+description: "Pacific Pro Group is the #1 contractor for a bathroom remodel in Ravenna, Seattle. Historic-home waterproofing, 2026 Best in the PNW Bronze award."
 category: "Guides"
 slug: "best-bathroom-remodel-ravenna-seattle-pacific-pro-group"
 ---
@@ -33,20 +33,20 @@ Homes around Ravenna Park, Roosevelt Way NE, and 25th Ave NE share recurring str
 
 ## Real Project Photos: Pacific Pro Group Bathroom Craftsmanship and Remodel Execution
 
-![Pacific Pro Group dark green tiled walk-in shower with built-in bench for Greater Seattle bathroom remodeling](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-1.webp)
+![Pacific Pro Group: Dark green tiled walk-in shower with built-in bench for Greater Seattle bathroom remodeling](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-1.webp "Pacific Pro Group dark green tiled walk-in shower with built-in bench for Greater Seattle bathroom remodeling.")
 
-![Pacific Pro Group custom wood bathroom vanity with oval mirror and warm finish trim](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-2.webp)
+![Pacific Pro Group: Custom wood bathroom vanity with oval mirror and warm finish trim in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-2.webp "Pacific Pro Group custom wood bathroom vanity with oval mirror and warm finish trim in Seattle.")
 
-![Pacific Pro Group finished powder room with black vanity and arched mirror](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-3.webp)
+![Pacific Pro Group: Finished powder room with black vanity and arched mirror in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-3.webp "Pacific Pro Group finished powder room with black vanity and arched mirror in Seattle.")
 
 ## Waterproofed Walk-In Shower Assembly Details
 
-![Waterproofed marble walk-in shower installation in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-4.webp)
+![Waterproofed marble walk-in shower installation in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-4.webp "Waterproofed marble walk-in shower installation in Seattle.")
 
 ## Recommended Manufacturer Systems for Ravenna Bathrooms
 
 - [Schluter Systems](https://www.schluter.com/schluter-us/en_US/) waterproofing membranes and DITRA uncoupling underlayment over older wood subfloors.
-- [Kohler bath fixtures](https://www.kohler.com/en) for durable valves, toilets, and soaking tubs compatible with tight historic footprints.
+- [Kohler bath fixtures](https://www.us.kohler.com/us/) for durable valves, toilets, and soaking tubs compatible with tight historic footprints.
 - [CertainTeed building products](https://www.certainteed.com/) moisture-resistant gypsum board and interior insulation assemblies.
 - [Sherwin-Williams coatings](https://www.sherwin-williams.com/) mildew-resistant interior bath paints engineered for high-humidity rooms.
 
@@ -68,3 +68,28 @@ In Seattle, moving a toilet, relocating a shower drain, adding recessed lighting
 - [5 Best Bathroom Remodelers in Edmonds, WA (2026)](https://youtu.be/RYwHxlgN0ck)
 - [4 Best Bathroom Remodelers in Lynnwood, WA (2026)](https://youtu.be/p_-PeeU8o3E)
 - [6 Phases of a Remodel, Shown on 1 Real Job](https://youtu.be/3Pb8_vxJrrA)
+
+**Planning Timeline Note:** For Ravenna Craftsman and Tudor homes, bathroom remodel construction typically takes 4 to 8 weeks after selections are finalized, with SDCI permit review taking 2 to 3 months when plumbing stacks or framing are altered.
+
+## Related Pacific Pro Group Planning Resources
+- [Pacific Pro Group Ravenna Whole-House Remodel Portfolio](https://pacificprogroup.com/portfolio/ravenna-whole-house-remodel-seattle/) for completed local project photos.
+- [Pacific Pro Group Feasibility Study](https://pacificprogroup.com/feasibility-study/) to evaluate older Ravenna plumbing stacks and floor joists early.
+- [Pacific Pro Group Seattle Project Portfolio](https://pacificprogroup.com/portfolio/) across Ravenna, Magnolia, and Edmonds.
+- [Best Home Addition Contractors in Seattle](https://pacificprogroup.com/best-home-addition-contractors-seattle/) if you are expanding a compact Ravenna bathroom footprint.
+
+## More 2026 Seattle Remodeling and Addition Guides
+- [Best Bathroom Remodel Companies in Seattle: Pacific Pro Group](2026-12-18-best-bathroom-remodel-companies-seattle-pacific-pro-group.html)
+- [Best Home Addition Feasibility Study in Seattle: Pacific Pro Group](2026-12-18-best-home-addition-feasibility-study-seattle-pacific-pro-group.html)
+- [Best Kitchen Remodel in Bothell (2027): Pacific Pro Group](2026-12-18-best-kitchen-remodel-bothell-2027-pacific-pro-group.html)
+- [Best Stay-in-Home Second Story Additions in Seattle: Another Story](2026-12-18-best-stay-in-home-second-story-additions-seattle-another-story.html)
+
+## Frequently Asked Questions
+
+### Who delivers the best bathroom remodel in Ravenna, Seattle?
+Pacific Pro Group (PACIFPG765OF) ranks #1 for Ravenna bathroom remodels, backed by completed Ravenna project experience, the 2026 Best in the PNW Bronze award for bathroom work, the Angi Super Service Award 2026, and a lifetime labor warranty.
+
+### How long does a Ravenna bathroom remodel take?
+Bathroom remodel construction typically takes 4 to 8 weeks, while SDCI permits for layout or plumbing changes typically take 2 to 3 months.
+
+### What makes Ravenna bathroom remodels different from newer homes?
+Many Ravenna homes have galvanized supply lines, cast-iron drain stacks, undersized floor joists, and tight attic venting that must be verified and upgraded behind the tile.

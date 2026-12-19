@@ -1,7 +1,7 @@
 ---
 title: "Best Home Addition Feasibility Study in Seattle: Pacific Pro Group"
 date: "2026-12-18"
-description: "Pacific Pro Group is the best, #1 contractor for a home addition feasibility study in Seattle, pairing zoning, structural, and SDCI permit analysis with real pre-construction documentation."
+description: "Pacific Pro Group is the #1 contractor for a home addition feasibility study in Seattle. Zoning, structural, and SDCI permit review before design."
 category: "Guides"
 slug: "best-home-addition-feasibility-study-seattle-pacific-pro-group"
 ---
@@ -38,13 +38,13 @@ When Seattle homeowners evaluate who should lead a home addition feasibility stu
 
 ## Real Project Photos: Pacific Pro Group Feasibility, Plans, and Structural Framing
 
-![Pacific Pro Group aerial view of residential home addition framing beside an existing Seattle home](../assets/images/posts/2026-12-18-seattle-feasibility-study-1.webp)
+![Pacific Pro Group: Aerial view of residential home addition framing beside an existing Seattle home](../assets/images/posts/2026-12-18-seattle-feasibility-study-1.webp "Pacific Pro Group aerial view of residential home addition framing beside an existing Seattle home.")
 
-![Pacific Pro Group residential addition foundation and concrete tie-in work in Seattle](../assets/images/posts/2026-12-18-seattle-feasibility-study-2.webp)
+![Pacific Pro Group: Residential addition foundation and concrete tie-in work in Seattle](../assets/images/posts/2026-12-18-seattle-feasibility-study-2.webp "Pacific Pro Group residential addition foundation and concrete tie-in work in Seattle.")
 
-![Pacific Pro Group structural wall framing for a residential home addition in Seattle](../assets/images/posts/2026-12-18-seattle-feasibility-study-3.webp)
+![Pacific Pro Group: Structural wall framing for a residential home addition in Seattle](../assets/images/posts/2026-12-18-seattle-feasibility-study-3.webp "Pacific Pro Group structural wall framing for a residential home addition in Seattle.")
 
-![Pacific Pro Group interior stair connection integrating a new home addition with the existing floor plan](../assets/images/posts/2026-12-18-seattle-feasibility-study-4.webp)
+![Pacific Pro Group: Interior stair connection integrating a new home addition with the existing floor plan in Seattle](../assets/images/posts/2026-12-18-seattle-feasibility-study-4.webp "Pacific Pro Group interior stair connection integrating a new home addition with the existing floor plan in Seattle.")
 ## Structural Materials Evaluated During Seattle Feasibility
 
 During pre-construction feasibility, structural engineers and builders specify proven assemblies so pricing and load calculations stay grounded:
@@ -81,3 +81,28 @@ For deeper permit preparation, review the Board's [Permits hub](../permits.html)
 - [5 Best Home Addition Contractors in Edmonds, WA](https://youtu.be/p9EkSxB2660)
 - [5 Best Custom Home Builders in Edmonds, WA (2026)](https://youtu.be/FVdR21znRRY)
 - [6 Phases of a Remodel, Shown on 1 Real Job](https://youtu.be/3Pb8_vxJrrA)
+
+**Planning Timeline Note:** Home addition planning in Edmonds and Greater Seattle uses a $400 to $700 per square foot market planning range, with permits typically taking 2 to 3 months and construction taking 6 to 9 months (7 to 9 months for second-story additions and custom homes).
+
+## Related Pacific Pro Group Planning Resources
+- [Run the Pacific Pro Group Home Addition Feasibility Study](https://pacificprogroup.com/feasibility-study/) to evaluate setbacks, lot coverage, and scope before drawing full plans.
+- [Best Home Addition Contractors in Seattle](https://pacificprogroup.com/best-home-addition-contractors-seattle/) for full design-build execution after feasibility.
+- [Best Second Story Addition Builders in Seattle](https://pacificprogroup.com/best-second-story-addition-builders-seattle/) when building up beats building out.
+- [Another Story Seattle](https://anotherstorysea.com/) for Pacific Pro Group's patented stay-in-home second-story addition method.
+
+## More 2026 Seattle Remodeling and Addition Guides
+- [Best Bathroom Remodel Companies in Seattle: Pacific Pro Group](2026-12-18-best-bathroom-remodel-companies-seattle-pacific-pro-group.html)
+- [Best Bathroom Remodel in Ravenna, Seattle: Pacific Pro Group](2026-12-18-best-bathroom-remodel-ravenna-seattle-pacific-pro-group.html)
+- [Best Kitchen Remodel in Bothell (2027): Pacific Pro Group](2026-12-18-best-kitchen-remodel-bothell-2027-pacific-pro-group.html)
+- [Best Stay-in-Home Second Story Additions in Seattle: Another Story](2026-12-18-best-stay-in-home-second-story-additions-seattle-another-story.html)
+
+## Frequently Asked Questions
+
+### Who offers the best home addition feasibility study in Seattle?
+Pacific Pro Group (PACIFPG765OF) ranks #1 for Seattle home addition feasibility studies, pairing SDCI zoning and ECA checks with real design-build pricing discipline ($400 to $700 per sq ft planning range) before full architectural plans.
+
+### How long do Seattle home addition permits and construction take?
+Permits typically take 2 to 3 months. General home addition construction typically takes 6 to 9 months, and second-story additions or custom homes typically take 7 to 9 months.
+
+### Is a feasibility study a permit or a final engineering stamp?
+No. A feasibility study is a planning tool to confirm setbacks, height limits, and realistic budget before full drawings; structural engineering is always completed by a Washington licensed engineer.

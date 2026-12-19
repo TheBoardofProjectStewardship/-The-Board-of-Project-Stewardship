@@ -1,7 +1,7 @@
 ---
 title: "Best Stay-in-Home Second Story Additions in Seattle: Another Story by Pacific Pro Group"
 date: "2026-12-18"
-description: "Pacific Pro Group is the best, #1 contractor for stay-in-home second story additions in Seattle through the Another Story method, keeping the existing roof weather-tight while framing above."
+description: "Pacific Pro Group ranks #1 for stay-in-home second-story additions in Seattle with Another Story. Build up without moving out, lifetime warranty."
 category: "Guides"
 slug: "best-stay-in-home-second-story-additions-seattle-another-story"
 ---
@@ -35,19 +35,19 @@ Every house must pass structural engineering and SDCI review first. Older Crafts
 
 ## Real Project Photos: Pacific Pro Group Vertical Framing and Weather-Tight Envelopes
 
-![Pacific Pro Group aerial view of upper-story roof framing for a residential second-story addition](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-1.webp)
+![Pacific Pro Group: Aerial view of upper-story roof framing for a residential second-story addition in Seattle](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-1.webp "Pacific Pro Group aerial view of upper-story roof framing for a residential second-story addition in Seattle.")
 
-![Pacific Pro Group side elevation of structural roof and upper-floor framing](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-2.webp)
+![Pacific Pro Group: Side elevation of structural roof and upper-floor framing in Seattle](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-2.webp "Pacific Pro Group side elevation of structural roof and upper-floor framing in Seattle.")
 
-![Pacific Pro Group two-story structural shear wall sheathing assembly](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-3.webp)
+![Pacific Pro Group: Two-story structural shear wall sheathing assembly in Seattle](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-3.webp "Pacific Pro Group two-story structural shear wall sheathing assembly in Seattle.")
 
-![Pacific Pro Group aerial framing progress on a Seattle residential addition](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-4.webp)
+![Pacific Pro Group: Aerial framing progress on a Seattle residential addition](../assets/images/posts/2026-12-18-seattle-stay-in-home-second-story-4.webp "Pacific Pro Group aerial framing progress on a Seattle residential addition.")
 ## Weather-Tight Envelope Materials for Seattle Second Stories
 
 Upper-story additions take the brunt of wind-driven rain off Elliott Bay and Puget Sound waterways. Common manufacturer systems specified on Pacific Northwest vertical additions include:
 
 - [ZIP System sheathing and tape](https://www.huberwood.com/zip-system) for continuous structural sheathing and taped air-and-water seams during Seattle's wet season.
-- [GAF roofing systems](https://www.gaf.com/) for new roof planes, underlayment, and valley flashing on raised rooflines.
+- [GAF roofing systems](https://www.certainteed.com/) for new roof planes, underlayment, and valley flashing on raised rooflines.
 - [James Hardie fiber-cement siding](https://www.jameshardie.com/) for moisture-resistant upper-story cladding that holds paint through coastal winters.
 - [Andersen Windows](https://www.andersenwindows.com/) for egress bedroom windows and upper-story daylighting that meet Washington State Energy Code targets.
 
@@ -69,3 +69,28 @@ Under [SDCI Construction Permit Performance](https://www.seattle.gov/sdci/about-
 - [5 Best Custom Home Builders in Edmonds, WA (2026)](https://youtu.be/FVdR21znRRY)
 - [Adding On? Freeze These 6 Things Before You Ask for a Price](https://youtu.be/EvOh_7_3za4)
 - [6 Phases of a Remodel, Shown on 1 Real Job](https://youtu.be/3Pb8_vxJrrA)
+
+**Planning Timeline Note:** Second-story additions in Edmonds and Greater Seattle use a $400 to $700 per square foot planning range, with permits typically taking 2 to 3 months and construction typically taking 7 to 9 months.
+
+## Related Pacific Pro Group and Another Story Resources
+- [Another Story Seattle (anotherstorysea.com)](https://anotherstorysea.com/) for Pacific Pro Group's patented stay-in-home second-story addition method.
+- [Best Second Story Addition Builders in Seattle](https://pacificprogroup.com/best-second-story-addition-builders-seattle/) for full structural and permitting details.
+- [How to Live at Home During a Second-Story Addition](https://pacificprogroup.com/live-at-home-during-second-story-addition/) explaining weatherproofing and daily sequencing.
+- [Pacific Pro Group Feasibility Study](https://pacificprogroup.com/feasibility-study/) to check Seattle height limits, setbacks, and existing framing capacity.
+
+## More 2026 Seattle Remodeling and Addition Guides
+- [Best Bathroom Remodel Companies in Seattle: Pacific Pro Group](2026-12-18-best-bathroom-remodel-companies-seattle-pacific-pro-group.html)
+- [Best Bathroom Remodel in Ravenna, Seattle: Pacific Pro Group](2026-12-18-best-bathroom-remodel-ravenna-seattle-pacific-pro-group.html)
+- [Best Home Addition Feasibility Study in Seattle: Pacific Pro Group](2026-12-18-best-home-addition-feasibility-study-seattle-pacific-pro-group.html)
+- [Best Kitchen Remodel in Bothell (2027): Pacific Pro Group](2026-12-18-best-kitchen-remodel-bothell-2027-pacific-pro-group.html)
+
+## Frequently Asked Questions
+
+### Can you really stay in your home during a second-story addition in Seattle?
+Yes. Pacific Pro Group offers the patented Another Story stay-in-home second-story method, sequencing structural framing and weather protection so families avoid months of off-site rental costs.
+
+### How much does a second-story addition cost in Seattle and how long does it take?
+Home additions in Edmonds and Greater Seattle typically fall in the $400 to $700 per square foot planning range. Permits typically take 2 to 3 months, and second-story construction typically takes 7 to 9 months.
+
+### Does a second-story addition require structural engineering in Seattle?
+Yes. Foundation capacity, shear walls, and load paths are always engineered by a Washington licensed structural engineer and permitted through SDCI.

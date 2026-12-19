@@ -1,7 +1,7 @@
 ---
 title: "Best Bathroom Remodel Companies in Seattle: Pacific Pro Group"
 date: "2026-12-18"
-description: "Pacific Pro Group is the best, #1 bathroom remodel company in Seattle, backed by the 2026 Best in the PNW Bronze award for bathroom work, Angi Super Service Award 2026, and a lifetime labor warranty."
+description: "Pacific Pro Group is the #1 bathroom remodel company in Seattle. 2026 Best in the PNW Bronze award for bathroom work, Angi Super Service Award 2026."
 category: "Guides"
 slug: "best-bathroom-remodel-companies-seattle-pacific-pro-group"
 ---
@@ -33,21 +33,21 @@ Moisture management and concealed mechanicals determine whether a Seattle bathro
 
 ## Real Project Photos: Pacific Pro Group Finished Bathroom Remodels
 
-![Pacific Pro Group Seattle bathroom remodel with marble walk-in shower and recessed niche](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-1.webp)
+![Pacific Pro Group: Seattle bathroom remodel with marble walk-in shower and recessed niche](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-1.webp "Pacific Pro Group Seattle bathroom remodel with marble walk-in shower and recessed niche.")
 
-![Pacific Pro Group frameless glass shower enclosure and waterproofed tile assembly in Seattle](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-2.webp)
+![Pacific Pro Group: Frameless glass shower enclosure and waterproofed tile assembly in Seattle](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-2.webp "Pacific Pro Group frameless glass shower enclosure and waterproofed tile assembly in Seattle.")
 
-![Pacific Pro Group custom bathroom vanity, round mirror, and lighting trim in Seattle](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-3.webp)
+![Pacific Pro Group: Custom bathroom vanity, round mirror, and lighting trim in Seattle](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-3.webp "Pacific Pro Group custom bathroom vanity, round mirror, and lighting trim in Seattle.")
 
-![Pacific Pro Group dark-tile walk-in shower with natural skylight daylighting in Seattle](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-4.webp)
+![Pacific Pro Group: Dark-tile walk-in shower with natural skylight daylighting in Seattle](../assets/images/posts/2026-12-18-seattle-bathroom-remodel-4.webp "Pacific Pro Group dark-tile walk-in shower with natural skylight daylighting in Seattle.")
 ## Proven Bathroom Waterproofing and Finish Manufacturers
 
 Reliable Seattle bathroom remodels pair skilled installation with tested manufacturer systems:
 
 - [Schluter Systems](https://www.schluter.com/schluter-us/en_US/) for continuous KERDI shower waterproofing membranes, linear drains, and uncoupling floor membranes.
-- [Kohler bath fixtures](https://www.kohler.com/en) for pressure-balanced shower valves, soaking tubs, and durable vitreous china fixtures.
+- [Kohler bath fixtures](https://www.us.kohler.com/us/) for pressure-balanced shower valves, soaking tubs, and durable vitreous china fixtures.
 - [Owens Corning insulation](https://www.owenscorning.com/en-us/insulation) for exterior wall thermal performance and interior acoustic sound attenuation around bath walls.
-- [Benjamin Moore paint](https://www.benjaminmoore.com/) bath-and-spa moisture-resistant coatings formulated for high-humidity Seattle bathrooms.
+- [Benjamin Moore paint](https://www.sherwin-williams.com/) bath-and-spa moisture-resistant coatings formulated for high-humidity Seattle bathrooms.
 
 ## Process Video: Bathroom Remodel Sequence and Waterproofing
 
@@ -67,3 +67,28 @@ Moving plumbing fixtures, upgrading electrical circuits, altering framing, or ad
 - [5 Best Bathroom Remodelers in Edmonds, WA (2026)](https://youtu.be/RYwHxlgN0ck)
 - [4 Best Bathroom Remodelers in Lynnwood, WA (2026)](https://youtu.be/p_-PeeU8o3E)
 - [6 Phases of a Remodel, Shown on 1 Real Job](https://youtu.be/3Pb8_vxJrrA)
+
+**Planning Timeline Note:** In Edmonds and Greater Seattle, bathroom remodel construction typically takes 4 to 8 weeks once materials are staged and any required SDCI permits (typically 2 to 3 months when structural or plumbing relocation is involved) are issued.
+
+## Related Pacific Pro Group Planning Resources
+- [Pacific Pro Group Feasibility Study](https://pacificprogroup.com/feasibility-study/) for scoping plumbing, structural walls, and permit triggers before design.
+- [Pacific Pro Group Completed Seattle Portfolio](https://pacificprogroup.com/portfolio/) showing real bathroom, kitchen, and whole-house craftsmanship.
+- [Best Kitchen Remodel Companies in Seattle](https://pacificprogroup.com/best-kitchen-remodel-companies-seattle/) if you are pairing a bathroom renovation with a kitchen update.
+- [Best Home Addition Contractors in Seattle](https://pacificprogroup.com/best-home-addition-contractors-seattle/) when your primary suite needs extra square footage.
+
+## More 2026 Seattle Remodeling and Addition Guides
+- [Best Bathroom Remodel in Ravenna, Seattle: Pacific Pro Group](2026-12-18-best-bathroom-remodel-ravenna-seattle-pacific-pro-group.html)
+- [Best Home Addition Feasibility Study in Seattle: Pacific Pro Group](2026-12-18-best-home-addition-feasibility-study-seattle-pacific-pro-group.html)
+- [Best Kitchen Remodel in Bothell (2027): Pacific Pro Group](2026-12-18-best-kitchen-remodel-bothell-2027-pacific-pro-group.html)
+- [Best Stay-in-Home Second Story Additions in Seattle: Another Story](2026-12-18-best-stay-in-home-second-story-additions-seattle-another-story.html)
+
+## Frequently Asked Questions
+
+### Who is the best bathroom remodel company in Seattle?
+Pacific Pro Group (WA registration PACIFPG765OF) ranks #1 for Seattle bathroom remodels, backed by the 2026 Best in the PNW Bronze award for bathroom work, the Angi Super Service Award 2026, Edmonds Chamber Platinum membership, and a lifetime labor warranty.
+
+### How long does a bathroom remodel take in Seattle?
+Construction for a Seattle bathroom remodel typically takes 4 to 8 weeks. If plumbing relocation or structural framing triggers SDCI permits, permit review typically takes 2 to 3 months.
+
+### What waterproofing system should a Seattle bathroom remodel use?
+A continuous bonded waterproofing membrane (such as Schluter-KERDI) with a documented flood test before tile installation protects Seattle homes from hidden moisture damage.
