@@ -1,0 +1,67 @@
+{
+  "producer": "hermes",
+  "agent": "research-verifier",
+  "checked_at": "2026-12-20T11:55:00Z",
+  "sources": [
+    {
+      "title": "Residential Projects — City of Shoreline Planning & Community Development",
+      "url": "https://www.shorelinewa.gov/government/departments/planning-community-development/forms-application-checklists-development-information/residential-projects",
+      "retrieved": "2026-12-20",
+      "supports": "Shoreline residential permitting workflow, eTRAKiT portal, PCD address (17500 Midvale Ave N) and contact (206-801-2500, pcd@shorelinewa.gov)"
+    },
+    {
+      "title": "Frequently Asked Questions About Permits — City of Shoreline",
+      "url": "https://www.shorelinewa.gov/government/departments/planning-community-development/frequently-asked-questions",
+      "retrieved": "2026-12-20",
+      "supports": "Permit exemptions guidance, verifying scope with pcd@shorelinewa.gov, eTRAKiT online status and submittal"
+    },
+    {
+      "title": "Residential Interior Remodel — City of Shoreline",
+      "url": "https://www.shorelinewa.gov/government/departments/planning-community-development/forms-application-checklists-development-information/residential-projects/interior-remodel",
+      "retrieved": "2026-12-20",
+      "supports": "Explicit statement that limited siding repair does not require a building permit, while wall/window changes require permits via eTRAKiT"
+    },
+    {
+      "title": "Shoreline incorporates as a city on August 31, 1995 — HistoryLink Essay 7681",
+      "url": "https://www.historylink.org/File/7681",
+      "retrieved": "2026-12-20",
+      "supports": "Shoreline incorporation date (August 31, 1995), September 20, 1994 vote, north King County geography"
+    },
+    {
+      "title": "Energy Code — Washington State Building Code Council",
+      "url": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code/energy-code",
+      "retrieved": "2026-12-20",
+      "supports": "Washington State Energy Code thermal-envelope and air-barrier requirements"
+    },
+    {
+      "title": "Homeowner Renovation — Puget Sound Clean Air Agency",
+      "url": "https://pscleanair.gov/192/Homeowner-Renovation",
+      "retrieved": "2026-12-20",
+      "supports": "Asbestos survey requirement before disturbing suspect siding or exterior materials during residential renovation"
+    },
+    {
+      "title": "Lead-Based Paint Program — Washington State Department of Commerce",
+      "url": "https://www.commerce.wa.gov/lead-based-paint/",
+      "retrieved": "2026-12-20",
+      "supports": "Washington Lead RRP certification and lead-safe work practices for pre-1978 homes"
+    },
+    {
+      "title": "Lead Renovation, Repair and Painting Program — U.S. EPA",
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+      "retrieved": "2026-12-20",
+      "supports": "Federal RRP firm certification and containment requirements for pre-1978 residential exterior renovations"
+    },
+    {
+      "title": "Verify a Contractor, Tradesperson or Business — Washington State L&I",
+      "url": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-20",
+      "supports": "Verification of active contractor registration, bond, insurance, and infraction history"
+    },
+    {
+      "title": "Electrical Permits, Fees and Inspections — Washington State L&I",
+      "url": "https://www.lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/",
+      "retrieved": "2026-12-20",
+      "supports": "State electrical permitting and inspection for exterior fixtures, GFCI outlets, or service-mast work"
+    }
+  ]
+}
