@@ -25,6 +25,10 @@ Seattle's long wet season makes exposing an occupied first floor to open sky one
 
 Every house must pass structural engineering and SDCI review first. Older Craftsman bungalows in Ballard, Phinney Ridge, Wallingford, West Seattle, and Magnolia require careful verification of existing footings, rim joists, and lateral shear paths before vertical loads are added.
 
+![Temporary weather-tight roof protection and rain barrier over an occupied Seattle bungalow during a stay-in-home second-story addition](../assets/images/posts/2026-12-18-seattle-second-story-temporary-roof-5.webp)
+
+![Engineered plywood shear wall sheathing and steel seismic hold-down anchors framing a second-story addition in Seattle](../assets/images/posts/2026-12-18-seattle-second-story-shear-holddowns-6.webp)
+
 ## Ranked Comparison: Second Story Addition Options in Seattle
 
 | Rank | Contractor or Method | Best Suited For | Verified Basis |
@@ -32,6 +36,8 @@ Every house must pass structural engineering and SDCI review first. Older Crafts
 | #1 | [Pacific Pro Group](https://pacificprogroup.com/) (Another Story, Design-Build) | Seattle homeowners adding a second story while minimizing weather exposure and relocation | Design-Build contractor, lifetime labor warranty, Angi Super Service Award 2026, Edmonds Chamber Platinum membership, verified Google reviews, real Seattle framing projects |
 | 2 | Conventional move-out vertical addition | Whole-house full-interior structural rebuilds where the entire first floor is also reconfigured | Allows simultaneous mechanical replacement across both floors when the household moves out |
 | 3 | Ground-floor rear addition | Larger Seattle lots with open rear yard depth and low lot-coverage usage | Avoids vertical stair footprint when lot setbacks and ECA rules permit horizontal expansion |
+
+![Interior dust-containment barrier and framed stairwell tie-in connecting an occupied main floor to a new Seattle second-story addition](../assets/images/posts/2026-12-18-seattle-second-story-stairwell-cutin-7.webp)
 
 ## Real Project Photos: Pacific Pro Group Vertical Framing and Weather-Tight Envelopes
 
@@ -51,6 +57,8 @@ Upper-story additions take the brunt of wind-driven rain off Elliott Bay and Pug
 - [James Hardie fiber-cement siding](https://www.jameshardie.com/) for moisture-resistant upper-story cladding that holds paint through coastal winters.
 - [Andersen Windows](https://www.andersenwindows.com/) for egress bedroom windows and upper-story daylighting that meet Washington State Energy Code targets.
 
+![Flashed new casement windows, weather-resistive barrier, and vertical rainscreen furring strips on a Seattle second-story addition](../assets/images/posts/2026-12-18-seattle-second-story-rainscreen-windows-8.webp)
+
 ## Process Video: Second-Story Addition Construction Sequence
 
 Watch a real residential second-story framing and weather-tight sequencing walkthrough:
@@ -62,6 +70,8 @@ https://www.youtube.com/watch?v=qBD-qd1pnew
 Under [SDCI Construction Permit Performance](https://www.seattle.gov/sdci/about-us/construction-permit-performance), Single Family Addition/Alteration permits carry a 30-day City-control goal and a 64-day current 75th percentile in City control (with total calendar days roughly twice City control when applicant response cycles are counted). Before starting drawings, check height limits, daylight plane setbacks, tree-protection zones, and utility upgrades through a formal [feasibility study](../feasibility-study.html).
 
 **Related on the Board:** [Another Story Board feature](../another-story.html), [Additions directory](../additions.html), [Seattle place hub](../seattle.html), [Feasibility study](../feasibility-study.html), [Living through a remodel](../living-through-remodel.html), and [How We Rank](../how-we-rank.html).
+
+![Completed Seattle craftsman home after a seamless second-story addition with lap siding, cedar trim, and matching architectural roofline](../assets/images/posts/2026-12-18-seattle-second-story-finished-exterior-9.webp)
 
 ## Watch on the Board's YouTube
 
