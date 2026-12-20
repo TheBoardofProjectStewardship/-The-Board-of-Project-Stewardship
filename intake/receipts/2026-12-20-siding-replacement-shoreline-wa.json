@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-20-siding-replacement-shoreline-wa",
+  "idempotency_key": "sha256:bb13bc207cd03e7532f05ca27ac47cfcd56c920b49e5c9758cb1b6f0ca091bbd",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-20T11:56:25Z",
+  "outputs": [
+    "assets/images/posts/2026-12-20-shoreline-siding-1.webp",
+    "assets/images/posts/2026-12-20-shoreline-siding-2.webp",
+    "assets/images/posts/2026-12-20-shoreline-siding-3.webp",
+    "assets/images/posts/2026-12-20-shoreline-siding-4.webp",
+    "assets/images/posts/2026-12-20-shoreline-siding-5.webp",
+    "assets/images/posts/2026-12-20-shoreline-siding-6.webp",
+    "assets/images/posts/2026-12-20-shoreline-siding-7.webp",
+    "assets/images/posts/2026-12-20-shoreline-siding-8.webp",
+    "assets/images/posts/2026-12-20-shoreline-siding-9.webp",
+    "posts/2026-12-20-siding-replacement-shoreline-wa.md",
+    "posts/2026-12-20-siding-replacement-shoreline-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 143
+}

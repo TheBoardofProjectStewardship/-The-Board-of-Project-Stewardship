@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-20T11:55:00Z",
+  "youtube": [
+    {
+      "id": "aLbBrItcr6M",
+      "url": "https://www.youtube.com/watch?v=aLbBrItcr6M",
+      "title": "Install Fiber Cement Board siding using Rainscreen!",
+      "channel": "E.R. Long Assoc Inc: Specialty Building Materials"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-20-shoreline-siding-1.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-1.webp",
+      "alt": "Shoreline, WA siding replacement hero view: a newly resided mid-century home with deep slate-blue horizontal fiber-cement lap siding, natural western red cedar soffits, black-framed windows and surrounding Douglas firs",
+      "md5": "ccbb69cf31cec939c7f5c1c35d005ba8",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-20-shoreline-siding-2.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-2.webp",
+      "alt": "Shoreline, WA siding replacement tear-off stage: old exterior cladding stripped down to clean structural plywood wall sheathing with aluminum pump-jack scaffolding and landscape protection tarps",
+      "md5": "5b90780dc66788dca4a43785bbcb9f53",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-20-shoreline-siding-3.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-3.webp",
+      "alt": "Shoreline, WA siding replacement weather-resistive barrier: continuous vapor-permeable housewrap with shingled self-adhered black flashing tape and a sloped sill pan around a black-framed window rough opening",
+      "md5": "197e19fa88455618182fde8083c8fa48",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-20-shoreline-siding-4.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-4.webp",
+      "alt": "Shoreline, WA siding replacement rainscreen assembly: vertical pressure-treated furring strips fastened over weather-resistive barrier sheathing with a perforated aluminum bottom insect vent screen",
+      "md5": "44ffe416d8fe059a4ef95e79397a92f6",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-20-shoreline-siding-5.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-5.webp",
+      "alt": "Shoreline, WA siding replacement lap installation: primed horizontal fiber-cement siding courses hung over ventilated rainscreen furring strips with corrosion-resistant fasteners and metal Z-flashing above window trim",
+      "md5": "f9c30f0d45078dfcc84edb54af2e5033",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-20-shoreline-siding-6.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-6.webp",
+      "alt": "Shoreline, WA siding replacement kickout flashing detail: dark anodized aluminum diverter flashing channeling rainwater from roof shingles into a seamless metal gutter clear of new gray fiber-cement siding",
+      "md5": "72520f60419e6f104d146c67417ca206",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-20-shoreline-siding-7.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-7.webp",
+      "alt": "Shoreline, WA siding replacement gable and soffit detail: vertical charcoal board-and-batten fiber-cement siding meeting warm tongue-and-groove western red cedar soffits and continuous vented eaves",
+      "md5": "b739c6953666c1b6e7a31aa42170ec6e",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-20-shoreline-siding-8.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-8.webp",
+      "alt": "Shoreline, WA siding replacement foundation clearance detail: slate-gray fiber-cement lap siding terminating six inches above a smooth concrete stem wall with a perforated metal starter vent and river-rock drainage border",
+      "md5": "941127f73b916e3e647d84049026dfe9",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-20-shoreline-siding-9.webp",
+      "repo_path": "assets/images/posts/2026-12-20-shoreline-siding-9.webp",
+      "alt": "Shoreline, WA siding replacement finished exterior: a completed two-story home with pewter-gray fiber-cement lap siding, board-and-batten gable accents, natural cedar porch ceiling and Pacific Northwest evergreen landscaping",
+      "md5": "b1a78e801dcf52a8b528082bb3bd93fe",
+      "source": "Newly generated image (built-in image generator, 2026-12-20), source gen-9 converted to 1600x900 webp q82"
+    }
+  ]
+}

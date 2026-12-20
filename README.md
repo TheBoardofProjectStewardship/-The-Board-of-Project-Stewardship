@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-20-siding-replacement-shoreline-wa.html` | Siding Replacement Shoreline WA — Permits, Rainscreen Drainage, Flashing, Energy Code, Lead and Asbestos Checks and Hiring |
 | `posts/2026-12-19-adu-construction-kenmore-wa.html` | ADU and Backyard Cottage Construction Kenmore WA — KMC 18.73 Rules, Fee Waivers, Permits, Utilities and Hiring |
 | `posts/2026-12-18-best-bathroom-remodel-companies-seattle-pacific-pro-group.html` | Best Bathroom Remodel Companies in Seattle: Pacific Pro Group |
 | `posts/2026-12-18-best-bathroom-remodel-ravenna-seattle-pacific-pro-group.html` | Best Bathroom Remodel in Ravenna, Seattle: Pacific Pro Group |
