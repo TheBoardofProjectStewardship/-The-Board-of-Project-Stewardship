@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-21T11:45:00Z",
+  "youtube": [
+    {
+      "id": "AC4E0HHxG28",
+      "url": "https://www.youtube.com/watch?v=AC4E0HHxG28",
+      "title": "How to Shingle a Valley | BEGINNERS Step-by-Step GUIDE (California Style)",
+      "channel": "The Excellent Laborer"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-1.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-1.webp",
+      "alt": "Lake Forest Park, WA roof replacement hero view: a newly reroofed mid-century home surrounded by tall Douglas firs and western red cedars with charcoal architectural shingles, matte black drip edge, clean roof valleys, skylight flashing and seamless gutters",
+      "md5": "48e2008015f3b4677e72f5f0d7e89e8b",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-2.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-2.webp",
+      "alt": "Lake Forest Park, WA roof replacement tear-off stage: old moss-weathered shingles stripped away to expose plywood roof sheathing with water-stained panels marked for replacement and tarps protecting foundation landscaping",
+      "md5": "30779f285b2ac15297ce67d963db41be",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-3.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-3.webp",
+      "alt": "Lake Forest Park, WA roof replacement sheathing and edge stage: freshly installed CDX plywood roof deck panels nailed squarely to rafters with dark pre-finished metal drip edge fastened along the eave fascia",
+      "md5": "c7bccd22e26e02796bc903b47c515b89",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-4.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-4.webp",
+      "alt": "Lake Forest Park, WA roof replacement underlayment stage: self-adhered ice-and-water barrier membrane rolled along eaves and valleys overlapped cleanly by woven synthetic underlayment secured with plastic cap fasteners",
+      "md5": "394902a45a05ea4639c84f01222124b5",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-5.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-5.webp",
+      "alt": "Lake Forest Park, WA roof replacement sidewall flashing detail: dark metal step flashing interlaced course by course along a fiber-cement wall terminating in an angled kickout diverter directing water into the gutter",
+      "md5": "288f2e1c69da58bf6e95707d9b2d87f1",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-6.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-6.webp",
+      "alt": "Lake Forest Park, WA roof replacement penetration flashing detail: brick chimney and curb-mounted skylight wrapped with waterproofing membrane, custom-bent metal apron flashing, step flashing and mortared reglet counterflashing",
+      "md5": "3643c5fad4cb24adbd90f278fc099f39",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-7.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-7.webp",
+      "alt": "Lake Forest Park, WA roof replacement shingling stage: dimensional charcoal architectural asphalt shingles installed in straight courses forming a clean California-cut closed roof valley beneath evergreen treetops",
+      "md5": "c8e7d76f187427b47253129afab5991c",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-8.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-8.webp",
+      "alt": "Lake Forest Park, WA roof replacement attic ventilation stage: externally baffled continuous ridge vent fastened over the cut peak slot and capped with matching hip-and-ridge shingles for balanced airflow",
+      "md5": "a6f55963f9f1121209cd129d1a41f29e",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-21-lake-forest-park-roof-9.webp",
+      "repo_path": "assets/images/posts/2026-12-21-lake-forest-park-roof-9.webp",
+      "alt": "Lake Forest Park, WA roof replacement completed accent view: matte charcoal architectural shingles paired with a dark bronze standing-seam metal porch roof, cedar soffits and seamless aluminum gutters",
+      "md5": "486c67890c8c598e0dd54abfc26e7dce",
+      "source": "Newly generated image (built-in image generator, 2026-12-21), source gen-9 converted to 1600x900 webp q82"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "producer": "hermes",
+  "agent": "research-verifier",
+  "checked_at": "2026-12-21T11:45:00Z",
+  "sources": [
+    {
+      "title": "Permit Center — City of Lake Forest Park",
+      "url": "https://www.cityoflfp.gov/165/Permit-Center",
+      "retrieved": "2026-12-21",
+      "supports": "City of Lake Forest Park Permit Center contact (206-957-2813, bldpermits@cityoflfp.gov), online-only permit portal policy, and @iworq.net invoicing notice"
+    },
+    {
+      "title": "Permit Center FAQs — City of Lake Forest Park",
+      "url": "https://www.cityoflfp.gov/faq.aspx?TID=17",
+      "retrieved": "2026-12-21",
+      "supports": "Reroof permit threshold (like-for-like with no structural change and no plywood replacement exempt; material change, structural change, or plywood replacement requires a permit), 6-inch DBH significant tree rule, and iWorQ portal URL"
+    },
+    {
+      "title": "Permit Portal (iWorQ) — City of Lake Forest Park",
+      "url": "https://lakeforestparkwa.portal.iworq.net/portalhome/lakeforestparkwa",
+      "retrieved": "2026-12-21",
+      "supports": "Online permit application and status portal for Lake Forest Park"
+    },
+    {
+      "title": "Tree Permits and Information — City of Lake Forest Park",
+      "url": "https://www.cityoflfp.gov/163/Tree-Permits-and-Information",
+      "retrieved": "2026-12-21",
+      "supports": "LFPMC Chapter 16.14 tree regulations, Minor vs Major Tree Permits, ISA Certified Arborist report and City Arborist site visit requirements, and Shoreline Master Program jurisdiction"
+    },
+    {
+      "title": "Lake Forest Park — Thumbnail History (HistoryLink Essay 419)",
+      "url": "https://www.historylink.org/File/419",
+      "retrieved": "2026-12-21",
+      "supports": "Lake Forest Park location at the northern tip of Lake Washington and status as one of King County's first planned communities"
+    },
+    {
+      "title": "Asbestos — Puget Sound Clean Air Agency",
+      "url": "https://pscleanair.gov/185/Asbestos",
+      "retrieved": "2026-12-21",
+      "supports": "Asbestos survey and renovation rules for suspect roofing mastics, coatings, and cement-asbestos materials"
+    },
+    {
+      "title": "Regulating Asbestos — Puget Sound Clean Air Agency",
+      "url": "https://pscleanair.gov/186/Regulating-Asbestos",
+      "retrieved": "2026-12-21",
+      "supports": "Regional asbestos regulation and notification requirements before disturbing suspect building materials"
+    },
+    {
+      "title": "Asbestos Certification — Washington State L&I",
+      "url": "https://lni.wa.gov/licensing-permits/other-licenses-permits/asbestos-certification",
+      "retrieved": "2026-12-21",
+      "supports": "Washington L&I certified asbestos abatement requirements"
+    },
+    {
+      "title": "Lead Renovation, Repair and Painting Program — U.S. EPA",
+      "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program",
+      "retrieved": "2026-12-21",
+      "supports": "Federal Lead RRP certification and containment rules for pre-1978 painted fascia, soffits, and trim"
+    },
+    {
+      "title": "Lead-Based Paint Program — Washington Department of Commerce",
+      "url": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/",
+      "retrieved": "2026-12-21",
+      "supports": "Washington state lead-safe renovation requirements for pre-1978 residential structures"
+    },
+    {
+      "title": "Washington State Energy Code — Residential (WAC 51-11R)",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=51-11R",
+      "retrieved": "2026-12-21",
+      "supports": "Residential energy code standards for skylights and roof insulation continuity"
+    },
+    {
+      "title": "City Electrical Permits & Inspections — Washington State L&I",
+      "url": "https://www.lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections",
+      "retrieved": "2026-12-21",
+      "supports": "WA L&I electrical permit oversight for service masts, solar detach/reset, and exhaust fan wiring"
+    },
+    {
+      "title": "Verify a Contractor, Tradesperson or Business — Washington State L&I",
+      "url": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-21",
+      "supports": "Verification of active contractor registration, surety bond, insurance, and workers' compensation coverage"
+    },
+    {
+      "title": "Hiring a Contractor — Washington State L&I",
+      "url": "https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-21",
+      "supports": "Washington homeowner checklist for verifying roofing contractors and written contracts"
+    }
+  ]
+}
