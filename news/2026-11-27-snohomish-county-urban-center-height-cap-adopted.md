@@ -35,7 +35,7 @@ EVERETT -- The Snohomish County Council on Nov. 25 voted 5-0 to change how tall 
 
 Councilmember Nate Nehring moved to approve Ordinance 26-062, and Councilmember Jared Mead seconded the motion. The roll call vote was unanimous, [the hearing minutes show](https://snohomish.legistar.com/View.ashx?M=M&ID=1463246&GUID=E7AF3F0C-EF96-481E-B6AC-0BA589C684B4).
 
-The hearing was held in the Jackson Board Room on the eighth floor of the Robert J. Drewel Building in Everett and remotely. Vice-Chair Sam Low ran the hearing, and Council Chair Megan Dunn attended remotely. Councilmembers Nehring, Mead and Strom Peterson were also present. Legislative analyst Hilary McGowan gave the staff report. No members of the public testified, according to the [minutes](https://snohomish.legistar.com/View.ashx?M=M&ID=1463246&GUID=E7AF3F0C-EF96-481E-B6AC-0BA589C684B4).
+The hearing was held in the Jackson Board Room on the eighth floor of the Robert J. Drewel Building in [Everett](../everett.html) and remotely. Vice-Chair Sam Low ran the hearing, and Council Chair Megan Dunn attended remotely. Councilmembers Nehring, Mead and Strom Peterson were also present. Legislative analyst Hilary McGowan gave the staff report. No members of the public testified, according to the [minutes](https://snohomish.legistar.com/View.ashx?M=M&ID=1463246&GUID=E7AF3F0C-EF96-481E-B6AC-0BA589C684B4).
 
 As of Nov. 27, the [legislative record](https://snohomish.legistar.com/LegislationDetail.aspx?GUID=D1CA8867-564F-4603-B16A-AF7298BA5DCF&ID=8213243&Options=&Search=) lists the ordinance's status as "Pending Executive Signature."
 
@@ -89,6 +89,12 @@ The UC zone's 90-foot maximum and the bonus of up to 35 more feet near high capa
 
 The ordinance was still awaiting the county executive's signature as of Nov. 27, according to the [legislative record](https://snohomish.legistar.com/LegislationDetail.aspx?GUID=D1CA8867-564F-4603-B16A-AF7298BA5DCF&ID=8213243&Options=&Search=).
 
-**Related on the Board:** [Snohomish County Council sets Nov. 25 hearing on urban center height limits next to neighborhoods](snohomish-county-urban-center-height-limits.html).
+**Related on the Board:** [Snohomish County Council sets Nov. 25 hearing on urban center height limits next to neighborhoods](snohomish-county-urban-center-height-limits.html) and [Snohomish County remodel and addition hub](../snohomish-county.html).
+
+## Watch on the Board's YouTube
+
+- [5 Best Home Addition Contractors in Edmonds, WA](https://youtu.be/p9EkSxB2660)
+- [5 Best Bathroom Remodelers in Edmonds, WA (2026)](https://youtu.be/RYwHxlgN0ck)
+- [4 Best Bathroom Remodelers in Lynnwood, WA (2026)](https://youtu.be/p_-PeeU8o3E)
 
 Questions or corrections: editorial@boardofprojectstewardship.com
