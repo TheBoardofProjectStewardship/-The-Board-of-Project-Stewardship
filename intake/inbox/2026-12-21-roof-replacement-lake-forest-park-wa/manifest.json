@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-21-roof-replacement-lake-forest-park-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-21T11:45:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Roof Replacement Lake Forest Park WA — Permits, iWorQ Portal, Tree Canopy, Flashing, Ventilation and Hiring",
+    "date": "2026-12-21",
+    "slug": "roof-replacement-lake-forest-park-wa",
+    "description": "A Lake Forest Park, WA homeowner guide to residential roof replacement: City of Lake Forest Park reroof permit triggers and iWorQ filing, Chapter 16.14 tree canopy rules, ice-and-water underlayment, valley and kickout flashing, attic ventilation, asbestos and lead checks, materials and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-21. DESKTOP-B69F181 online at 3:41 AM PT; board-intake inbox newest real packets dated 2026-12-20 (none for 2026-12-21). Topic: Roof replacement in Lake Forest Park, WA (in scope under Dec 4 2026 editorial scope; editorial_scope check in_scope matched lake forest park; neither Lake Forest Park nor roof replacement used in last 14 posts). 9 genuinely new images generated via built-in image generator. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}

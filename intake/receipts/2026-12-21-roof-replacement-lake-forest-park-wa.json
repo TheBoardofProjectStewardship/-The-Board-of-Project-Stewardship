@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-21-roof-replacement-lake-forest-park-wa",
+  "idempotency_key": "sha256:ddebc6f752c9a441d7a4419f4f1fd7999774ce05a84a5971903b7e92f30bfb42",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-21T11:46:25Z",
+  "outputs": [
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-1.webp",
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-2.webp",
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-3.webp",
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-4.webp",
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-5.webp",
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-6.webp",
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-7.webp",
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-8.webp",
+    "assets/images/posts/2026-12-21-lake-forest-park-roof-9.webp",
+    "posts/2026-12-21-roof-replacement-lake-forest-park-wa.md",
+    "posts/2026-12-21-roof-replacement-lake-forest-park-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 144
+}
