@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-22T11:50:00Z",
+  "youtube": [
+    {
+      "id": "waVyIO0pYY4",
+      "url": "https://www.youtube.com/watch?v=waVyIO0pYY4",
+      "title": "How To Wire A Main Electrical Panel With An Exterior Disconnect | START TO FINISH!",
+      "channel": "The Excellent Laborer"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-1.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-1.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade hero view: a 1920s Craftsman bungalow exterior with a newly installed gray steel utility meter base, weatherproof exterior emergency disconnect switch, and rigid galvanized steel service mast rising neatly beside painted cedar siding",
+      "md5": "59d06a9453c1d77a5fe3136724513aa6",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-1 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-2.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-2.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade assessment stage: an aging 100-amp basement breaker panel with crowded older circuit breakers and legacy branch cables entering top knockouts prior to service replacement",
+      "md5": "54fae2d9a1a9fee083f3278119d7e88d",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-2 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-3.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-3.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade main load center: a newly installed 200-amp residential breaker panel mounted cleanly on a painted plywood backboard in a finished basement utility room with neat steel conduit runs above",
+      "md5": "d1c4a66e7d51732056d4201f2907c8d7",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-3 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-4.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-4.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade exterior disconnect: a weatherproof NEMA 3R emergency disconnect enclosure and utility meter socket mounted on painted cedar lap siding with clean flashing and sealed wall penetration",
+      "md5": "54c7c439a8ac1031a599b6fb8a48a2f7",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-4 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-5.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-5.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade grounding system: a copper-bonded ground rod driven into gravel beside a concrete foundation wall with a brass acorn clamp and bare copper grounding electrode conductor entering protective sleeve",
+      "md5": "a4d8d68e166fab20763cc34fa2c61a9c",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-5 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-6.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-6.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade rough-in interior: neatly bent copper conductors, organized neutral and ground bus bars, modern AFCI and GFCI breakers, and a whole-house surge protective device inside a de-energized 200-amp load center",
+      "md5": "a3fd042be92cdabc257d268f0ea0609c",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-6 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-7.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-7.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade service mast: a rigid galvanized steel electrical mast and weatherhead rising cleanly through architectural shingle roof eaves with a properly flashed roof boot and support straps",
+      "md5": "3d546606690320fc03afd3c0f4f4880c",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-7 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-8.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-8.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade high-demand loads: a modern quiet outdoor heat pump condenser on a concrete pad and a wall-mounted Level 2 electric vehicle charger fed by weatherproof conduit along a remodeled Craftsman side yard",
+      "md5": "d5477017b634cf5429e05cd0ba8c6540",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-8 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-22-wallingford-electrical-panel-9.webp",
+      "repo_path": "assets/images/posts/2026-12-22-wallingford-electrical-panel-9.webp",
+      "alt": "Wallingford, Seattle, WA electrical panel upgrade interior finish: freshly patched and primed drywall surrounding a flush-mounted gray steel panel cover in a Craftsman hallway utility alcove with protected wood flooring",
+      "md5": "deff820fbba0bc803cfb7a0ca97047d3",
+      "source": "Newly generated image (built-in image generator, 2026-12-22), source gen-9 converted to 1600x900 webp q85"
+    }
+  ]
+}

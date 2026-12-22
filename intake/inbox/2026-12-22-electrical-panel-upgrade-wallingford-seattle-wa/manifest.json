@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-22-electrical-panel-upgrade-wallingford-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-22T11:50:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Electrical Panel Upgrade Wallingford Seattle WA — SDCI Permits, Seattle City Light, 200-Amp Service, Older Home Wiring and Hiring",
+    "date": "2026-12-22",
+    "slug": "electrical-panel-upgrade-wallingford-seattle-wa",
+    "description": "A Wallingford, Seattle, WA homeowner guide to residential electrical panel upgrades: Seattle SDCI electrical permits, Seattle City Light 200-amp service coordination and load studies, exterior disconnects, grounding, older Craftsman wiring, pre-1978 lead-safe wall repair, materials and how to hire.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-22. DESKTOP-B69F181 online at 3:45 AM PT; board-intake inbox newest real packets dated 2026-12-21 (none for 2026-12-22). Topic: Electrical panel upgrade in Wallingford, Seattle, WA (in scope under Dec 4 2026 editorial scope; editorial_scope check in_scope matched wallingford and seattle; neither Wallingford nor electrical panel upgrade used in last 14 posts). 9 genuinely new images generated via built-in image generator. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}
