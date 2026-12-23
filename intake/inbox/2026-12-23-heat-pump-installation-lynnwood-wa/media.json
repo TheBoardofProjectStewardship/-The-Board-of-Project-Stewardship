@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-23T11:55:00Z",
+  "youtube": [
+    {
+      "id": "tuFeAgALZNo",
+      "url": "https://www.youtube.com/watch?v=tuFeAgALZNo",
+      "title": "Mini Split Installation \u2014 Watch The Pros Install a Ductless Cold-Climate Heat Pump",
+      "channel": "EnergySage"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-1.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-1.webp",
+      "alt": "Lynnwood, WA heat pump installation hero view: a 1970s Pacific Northwest split-level home exterior with a newly installed slim side-discharge inverter heat pump condenser on snow-stand risers over a level composite pad, rigid painted line-set cover, and weatherproof exterior disconnect",
+      "md5": "a17df9c9a2554f882ea3a6ccc6a20cee",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-1 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-2.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-2.webp",
+      "alt": "Lynnwood, WA heat pump installation assessment stage: an older residential utility closet showing an aging forced-air furnace and galvanized sheet-metal supply plenum being measured before a residential heat pump retrofit",
+      "md5": "6f33e6bc66ca9ffff67d778d93c4478c",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-2 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-3.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-3.webp",
+      "alt": "Lynnwood, WA heat pump installation electrical setup: a weatherproof gray steel 60-amp pull-out electrical disconnect box, liquid-tight flexible conduit whip, and surge protection device mounted neatly on painted horizontal lap siding",
+      "md5": "f72667a6755a58ec3a96ebf8eff720ab",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-3 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-4.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-4.webp",
+      "alt": "Lynnwood, WA heat pump installation outdoor pad and clearance: a variable-speed heat pump outdoor condenser elevated on four black aluminum snow-stand risers over a level composite pad and compacted gravel with clear airflow clearance",
+      "md5": "6de24254047b0e4dacd7eb0a65e8cef6",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-4 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-5.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-5.webp",
+      "alt": "Lynnwood, WA heat pump installation refrigerant line set: insulated copper refrigerant lines wrapped in closed-cell elastomeric foam entering a painted rigid PVC line-set cover channel with a weather-sealed wall entry hood on lap siding",
+      "md5": "d59ab3e8109ed727007a45110618cf10",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-5 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-6.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-6.webp",
+      "alt": "Lynnwood, WA heat pump installation indoor air handler: a newly installed variable-speed residential heat pump air handler tied into mastic-sealed galvanized sheet-metal plenums with an inline media filter cabinet and trapped PVC condensate drain",
+      "md5": "8df6be3bb1b8ed859046a08559d631b9",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-6 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-7.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-7.webp",
+      "alt": "Lynnwood, WA heat pump installation ductless zone option: a bright Pacific Northwest living room with wood window trim and a white high-wall ductless mini-split indoor head mounted cleanly near the ceiling",
+      "md5": "49cee5365c0af7d25f21a419ca1ba5d1",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-7 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-8.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-8.webp",
+      "alt": "Lynnwood, WA heat pump installation commissioning check: brass outdoor service valves connected to digital manifold gauges and an inline micron vacuum gauge verifying a dry, leak-free refrigerant line set before startup",
+      "md5": "217057f79a8d873f808e009f9f1bbad3",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-8 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-23-lynnwood-heat-pump-9.webp",
+      "repo_path": "assets/images/posts/2026-12-23-lynnwood-heat-pump-9.webp",
+      "alt": "Lynnwood, WA heat pump installation finished controls: a minimalist smart thermostat mounted cleanly on a painted hallway wall configured for heat pump staging and auxiliary heat lockout",
+      "md5": "f5c943fc6599fc10b27c80dd338b6fc9",
+      "source": "Newly generated image (built-in image generator, 2026-12-23), source gen-9 converted to 1600x900 webp q85"
+    }
+  ]
+}

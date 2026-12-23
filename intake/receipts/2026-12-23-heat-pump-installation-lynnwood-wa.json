@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-23-heat-pump-installation-lynnwood-wa",
+  "idempotency_key": "sha256:faee4d335a79827a4752ea8dfbe40c584f22186c39f4aa0fafce1581c29ec59e",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-23T11:52:58Z",
+  "outputs": [
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-1.webp",
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-2.webp",
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-3.webp",
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-4.webp",
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-5.webp",
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-6.webp",
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-7.webp",
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-8.webp",
+    "assets/images/posts/2026-12-23-lynnwood-heat-pump-9.webp",
+    "posts/2026-12-23-heat-pump-installation-lynnwood-wa.md",
+    "posts/2026-12-23-heat-pump-installation-lynnwood-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 146
+}
