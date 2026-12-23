@@ -1,0 +1,43 @@
+{
+  "producer": "hermes",
+  "agent": "research-verifier",
+  "generated_at": "2026-12-23T11:55:00Z",
+  "sources": [
+    {
+      "title": "Guide to Getting a Permit — City of Lynnwood",
+      "url": "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit/Guide-to-Getting-a-Permit",
+      "retrieved": "2026-12-23",
+      "supports": "City of Lynnwood Development and Business Services responsibility for residential building, mechanical, and electrical permits, plus city-limits address verification"
+    },
+    {
+      "title": "Applications & Checklists — City of Lynnwood",
+      "url": "https://www.lynnwoodwa.gov/Services/Apply-for-a-Permit/Applications-Checklists",
+      "retrieved": "2026-12-23",
+      "supports": "Online Permit Portal submittal process, mechanical and electrical checklists, and permits@lynnwoodwa.gov contact"
+    },
+    {
+      "title": "Heating Rebates — Snohomish County PUD",
+      "url": "https://www.snopud.com/save-energy/residential/rebates/heating/",
+      "retrieved": "2026-12-23",
+      "supports": "Snohomish County PUD residential heat pump rebate eligibility, PUD-registered contractor requirement, published ducted conversion and inverter-driven ducted rebate tiers (7.5/8.5 HSPF2, 13.8 SEER2 minimums), and Energy Hotline 425-783-1700"
+    },
+    {
+      "title": "Washington State Energy Code — Washington State Building Code Council",
+      "url": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code/energy-code",
+      "retrieved": "2026-12-23",
+      "supports": "Washington State Energy Code (WSEC) Residential space-heating, duct sealing, and efficiency standards"
+    },
+    {
+      "title": "Verify a Contractor, Tradesperson or Business — Washington State L&I",
+      "url": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-23",
+      "supports": "Verification of active Washington contractor registration, bond, insurance, and electrical contractor licensing"
+    },
+    {
+      "title": "Section 608 Technician Certification — U.S. EPA",
+      "url": "https://www.epa.gov/section608",
+      "retrieved": "2026-12-23",
+      "supports": "Federal EPA Section 608 certification requirement for handling, recovering, and charging HVAC refrigerants"
+    }
+  ]
+}
