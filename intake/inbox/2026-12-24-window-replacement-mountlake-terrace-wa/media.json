@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-24T11:50:00Z",
+  "youtube": [
+    {
+      "id": "IwJcaun13Ww",
+      "url": "https://www.youtube.com/watch?v=IwJcaun13Ww",
+      "title": "Part 3: Flash a Nail Fin Window Over Housewrap",
+      "channel": "Fine Homebuilding"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-1.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-1.webp",
+      "alt": "Mountlake Terrace, WA window replacement hero view: a 1960s Pacific Northwest rambler exterior with newly installed dark-bronze fiberglass double-pane picture and casement windows, crisp painted exterior trim, and metal head drip flashing under overcast morning light",
+      "md5": "55077a68835ffa5554db341d6bba0b08",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-1 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-2.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-2.webp",
+      "alt": "Mountlake Terrace, WA window replacement assessment stage: an older single-pane aluminum sliding window with condensation along the bottom rail beside a steel tape measure and laser distance meter on a painted wood sill",
+      "md5": "1997e489dbf6bf58c6d6ed49583fd89c",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-2 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-3.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-3.webp",
+      "alt": "Mountlake Terrace, WA window replacement rough opening preparation: an exposed wood-framed residential window opening showing clean sheathing, folded weather-resistive barrier housewrap, and flexible sill pan flashing tape formed across the bottom sill",
+      "md5": "f976a6bba05c67029b492edf815c6c25",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-3 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-4.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-4.webp",
+      "alt": "Mountlake Terrace, WA window replacement nail-fin flashing detail: a newly set replacement window with high-tack flashing tape shingled cleanly over the side mounting fins and head flange beneath a metal drip cap",
+      "md5": "1b7967e231aabc2f5a5e1e775b74a47d",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-4 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-5.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-5.webp",
+      "alt": "Mountlake Terrace, WA window replacement perimeter air sealing: an interior view of a newly set window frame shimmed plumb and insulated with low-expansion closed-cell window-and-door polyurethane foam before casing trim",
+      "md5": "5dce192894c839737e879507615a744f",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-5 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-6.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-6.webp",
+      "alt": "Mountlake Terrace, WA window replacement bedroom egress upgrade: a bright finished daylight-basement bedroom featuring a newly installed wide-opening casement egress window with crisp painted wood casing overlooking a landscaped yard",
+      "md5": "406999ce8fef6a9032c5fbfe39318263",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-6 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-7.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-7.webp",
+      "alt": "Mountlake Terrace, WA window replacement glazing and hardware detail: a close-up of a newly installed insulated low-E casement window showing warm-edge glass spacers, satin nickel multi-point locking hardware, and clean wood trim",
+      "md5": "a0fb655091af71922151dfc5600ee541",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-7 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-8.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-8.webp",
+      "alt": "Mountlake Terrace, WA window replacement pre-1978 jobsite preparation: heavy plastic floor protection taped along baseboards with a commercial HEPA dust extractor, padded blankets, and boxed replacement window units staged indoors",
+      "md5": "e1862eccb3ea8bb883866ac92f79f2b5",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-8 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-24-mountlake-terrace-window-replacement-9.webp",
+      "repo_path": "assets/images/posts/2026-12-24-mountlake-terrace-window-replacement-9.webp",
+      "alt": "Mountlake Terrace, WA window replacement completed living room: a remodeled 1960s rambler living room with a wide bank of new low-E picture and flanking casement windows framing tall Pacific Northwest evergreens",
+      "md5": "93e9eccf1a0aced33e384ccd7ced7268",
+      "source": "Newly generated image (built-in image generator, 2026-12-24), source gen-9 converted to 1600x900 webp q85"
+    }
+  ]
+}
