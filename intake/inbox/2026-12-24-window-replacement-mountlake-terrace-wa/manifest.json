@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-24-window-replacement-mountlake-terrace-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-24T11:50:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Window Replacement Mountlake Terrace WA — eTRAKiT Permits, Energy Code, Snohomish County PUD Rebates, Flashing and Hiring",
+    "date": "2026-12-24",
+    "slug": "window-replacement-mountlake-terrace-wa",
+    "description": "A Mountlake Terrace, WA homeowner guide to residential window replacement: eTRAKiT building permits, Washington State Energy Code U-factor rules, Snohomish County PUD rebates, full-frame flashing, egress, lead-safe work, materials and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-24. DESKTOP-B69F181 online at 3:42 AM PT; board-intake inbox had no 2026-12-24 packets. Topic: Window replacement in Mountlake Terrace, WA (in scope under Dec 4 2026 editorial scope; editorial_scope check in_scope matched mountlake terrace; neither Mountlake Terrace nor window replacement used in last 14 posts). 9 genuinely new images generated via built-in image generator. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}

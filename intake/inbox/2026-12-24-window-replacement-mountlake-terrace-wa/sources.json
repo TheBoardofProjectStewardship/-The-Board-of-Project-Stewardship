@@ -1,0 +1,43 @@
+{
+  "producer": "hermes",
+  "agent": "source-verifier",
+  "generated_at": "2026-12-24T11:50:00Z",
+  "sources": [
+    {
+      "title": "Building Permits — City of Mountlake Terrace, WA",
+      "url": "https://www.cityofmlt.com/177/Building-Permits",
+      "retrieved": "2026-12-24",
+      "supports": "City of Mountlake Terrace residential building permit process, online-only inspection scheduling, permit staff hours, and buildingquestions@mltwa.gov / permitspecialist@mltwa.gov contacts"
+    },
+    {
+      "title": "eTRAKiT Permit Portal — City of Mountlake Terrace",
+      "url": "https://mltw-trk.aspgov.com/eTRAKiT/",
+      "retrieved": "2026-12-24",
+      "supports": "Official City of Mountlake Terrace eTRAKiT portal for permit applications and inspection scheduling"
+    },
+    {
+      "title": "Weatherization Rebates (Windows & Sliding Glass Doors) — Snohomish County PUD",
+      "url": "https://www.snopud.com/save-energy/residential/rebates/weatherization/",
+      "retrieved": "2026-12-24",
+      "supports": "Snohomish County PUD residential window rebate amounts (single-pane and double-pane frame tiers), U-0.30 maximum U-factor, electric-heat eligibility, PUD-registered contractor requirement, and Energy Hotline 425-783-1700"
+    },
+    {
+      "title": "Washington State Energy Code — Washington State Building Code Council",
+      "url": "https://sbcc.wa.gov/state-codes-regulations-guidelines/state-building-code/energy-code",
+      "retrieved": "2026-12-24",
+      "supports": "Washington State Energy Code (WSEC) Residential fenestration U-factor and NFRC labeling compliance"
+    },
+    {
+      "title": "EPA Lead-Safe Certification Program (RRP) — U.S. EPA",
+      "url": "https://www.epa.gov/lead/getcertified",
+      "retrieved": "2026-12-24",
+      "supports": "Federal EPA Renovation, Repair, and Painting (RRP) lead-safe certification and containment rules for pre-1978 residential homes"
+    },
+    {
+      "title": "Verify a Contractor, Tradesperson or Business — Washington State L&I",
+      "url": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-24",
+      "supports": "Verification of active Washington contractor registration, surety bond, general liability insurance, and workers' compensation status"
+    }
+  ]
+}
