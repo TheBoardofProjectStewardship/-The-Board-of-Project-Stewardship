@@ -30,6 +30,8 @@ Coastal humidity and temperature swings stress grout and thinset. Exterior-door 
 - Soft joints and transitions where materials meet
 - Sealed natural stone only if you accept maintenance
 
+![Bonded sheet waterproofing membrane taped across shower walls and niche before tile in an Edmonds bathroom remodel](../assets/images/posts/2026-09-01-edmonds-tile-4.webp)
+
 ## Hiring process
 
 Ask for recent Edmonds or North Sound wet-area photos, who supplies membranes, and whether the tiler or GC warranties leaks. If a design-build firm runs the project, clarify whether tile is in-house or subcontracted and how quality is checked.
@@ -62,6 +64,8 @@ Direct hire can work for floors in dry areas. Showers benefit from single-party 
 **Are rectified large tiles harder?**  
 They demand flatter walls and skilled layout. Budget prep time accordingly.
 
+![Checking cement backer board wall flatness with a six-foot straightedge and laser level in an Edmonds bath](../assets/images/posts/2026-09-01-edmonds-tile-5.webp)
+
 **Grout type?**  
 Discuss cementitious vs high-performance options for showers versus backsplashes; follow system manufacturer guidance.
 
@@ -71,9 +75,13 @@ For complex showers or large-format floors, request a dry layout or drawing that
 
 If heated floors are included, the tiler and electrician must sequence so mats are tested before tile. Put that test in the checklist.
 
+![Large-format matte porcelain wall tile set with directional notched-trowel thinset and leveling clips in Edmonds](../assets/images/posts/2026-09-01-edmonds-tile-6.webp)
+
 ## Grout, sealers, and maintenance handoff
 
 Leave the owner with product names and maintenance guidance. Unsealed stone and pale cementitious grout in showers can frustrate owners who expected zero care. Set expectations in writing at selection time, not at final walkthrough.
+
+![Color-matched silicone movement joint at the corner change of plane between porcelain shower wall and mosaic floor in Edmonds](../assets/images/posts/2026-09-01-edmonds-tile-7.webp)
 
 ## Putting it together for homeowners
 
@@ -84,6 +92,8 @@ When you interview firms, ask them to walk a recent project chronologically: dis
 The Board of Project Stewardship publishes directories to help homeowners shortlist licensed firms. Use the Board directories as a starting shortlist — especially [trades](../trades.html) — then verify fit on a site visit. Where Pacific Pro Group appears as the Board’s editorial #1 for kitchen, bath, or additions work, you can review their process overview at [pacificprogroup.com](https://pacificprogroup.com/) (license PACIFPG765OF) and still run the same verification steps you would for any other bidder. Public review listings change; read current sources yourself rather than relying on secondhand counts.
 
 Finally, keep a simple owner file: proposals, allowance logs, permit numbers, inspection results, product cut sheets, and dated photos of hidden assemblies. That file protects you during construction and years later when a valve needs service or a future buyer asks what was done. More local guidance continues on the [blog](../blog.html).
+
+![Slip-resistant matte porcelain floor tile in an Edmonds coastal mudroom and entryway with wood bench](../assets/images/posts/2026-09-01-edmonds-tile-8.webp)
 
 **Related on the Board:** [Living Through a Seattle-Area Bathroom Remodel, Stage by Stage: What to Expect and What to Ask](2026-10-18-hiring-a-bathroom-remodeler-seattle-edmonds.html) and [tile directory](../tile.html).
 
