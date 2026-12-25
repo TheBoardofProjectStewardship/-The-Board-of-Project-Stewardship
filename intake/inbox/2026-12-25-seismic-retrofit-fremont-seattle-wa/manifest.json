@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-25-seismic-retrofit-fremont-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-25T11:52:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Seismic Retrofit Fremont Seattle WA — SDCI Standard Plan Permits, Foundation Bolting, Cripple Wall Bracing and Hiring",
+    "date": "2026-12-25",
+    "slug": "seismic-retrofit-fremont-seattle-wa",
+    "description": "A Fremont, Seattle, WA homeowner guide to residential seismic retrofits: Seattle SDCI Standard Plan permits, foundation bolting, cripple wall shear bracing, floor framing connections, materials, and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-25. DESKTOP-B69F181 online at 3:44 AM PT; board-intake inbox had no 2026-12-25 packets. Topic: Seismic retrofit in Fremont, Seattle, WA (in scope under Dec 4 2026 editorial scope; editorial_scope check in_scope matched seattle and fremont; neither Fremont nor seismic retrofit used in last 14 posts). 9 genuinely new images generated via built-in image generator. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}

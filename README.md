@@ -54,6 +54,7 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-25-seismic-retrofit-fremont-seattle-wa.html` | Seismic Retrofit Fremont Seattle WA — SDCI Standard Plan Permits, Foundation Bolting, Cripple Wall Bracing and Hiring |
 | `posts/2026-12-24-window-replacement-mountlake-terrace-wa.html` | Window Replacement Mountlake Terrace WA — eTRAKiT Permits, Energy Code, Snohomish County PUD Rebates, Flashing and Hiring |
 | `posts/2026-12-23-heat-pump-installation-lynnwood-wa.html` | Heat Pump Installation Lynnwood WA — Mechanical & Electrical Permits, Snohomish County PUD Rebates, Cold-Climate Sizing and Hiring |
 | `posts/2026-12-22-electrical-panel-upgrade-wallingford-seattle-wa.html` | Electrical Panel Upgrade Wallingford Seattle WA — SDCI Permits, Seattle City Light, 200-Amp Service, Older Home Wiring and Hiring |
