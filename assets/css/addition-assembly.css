@@ -91,15 +91,18 @@
 }
 .aa-jumps {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.4rem;
   margin: 0;
   padding: 0 0 0.15rem;
   list-style: none;
   overflow-x: auto;
+  max-width: 100%;
 }
 .aa-jumps button {
-  flex: 0 0 auto;
-  min-height: 2.5rem;
+  flex: 0 1 auto;
+  min-height: 44px;
+  min-width: 44px;
   padding: 0.4rem 0.7rem;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.16);

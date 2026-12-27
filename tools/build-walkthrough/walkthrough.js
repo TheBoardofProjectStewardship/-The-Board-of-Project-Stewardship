@@ -259,7 +259,7 @@ wireChrome();
 updateStageUi();
 updateToggles();
 
-const THREE = await import("three").catch(() => null);
+const THREE = hasWebGL() ? await import("three").catch(() => null) : null;
 
 if (!THREE || !hasWebGL()) {
   document.body.classList.add("no-webgl");
@@ -296,7 +296,7 @@ function start(THREE) {
   renderer.toneMappingExposure = 1.04;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-  renderer.setClearColor(0xf3efe6, 1);
+    renderer.setClearColor(0x0a0a0a, 1);
 
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0xf3efe6);

@@ -211,8 +211,8 @@ h1 {
   gap: 0.4rem;
   margin: 0.7rem 0;
 }
-.learn-rail { flex-wrap: nowrap; overflow-x: auto; margin: 0.35rem 0; padding: 0 0 0.15rem; list-style: none; }
-.learn-rail li { flex: 0 0 auto; }
+.learn-rail { flex-wrap: wrap; overflow-x: hidden; margin: 0.35rem 0; padding: 0 0 0.15rem; list-style: none; max-width: 100%; }
+.learn-rail li { flex: 0 1 auto; }
 .learn-btn {
   min-height: 44px;
   min-width: 44px;
@@ -262,6 +262,7 @@ h1 {
 .learn-prose p, .learn-read li p, .learn-choice p { margin: 0.4rem 0; }
 .learn-prose h2 { font-size: 1.05rem; font-weight: 500; margin: 1.1rem 0 0.3rem; }
 .learn-poster { margin: 0.85rem 0 0.15rem; }
+body:has(canvas[data-ready="1"]) .learn-poster { display: none; }
 .learn-poster img {
   width: 100%;
   height: auto;

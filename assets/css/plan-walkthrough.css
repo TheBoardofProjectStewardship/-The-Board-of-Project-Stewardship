@@ -2,13 +2,13 @@
 #pw { color: #e2e8f0; }
 #pw .pw-btn, #pw .pw-file, #pw .pw-stage, #pw .pw-field { scroll-margin-top: 8.5rem; }
 #pw * { box-sizing: border-box; }
-#pw .pw-steps { display: flex; gap: 0.4rem; overflow-x: auto; margin: 0 0 0.9rem; padding: 0; list-style: none; }
-#pw .pw-steps li { flex: 0 0 auto; min-height: 2.4rem; display: flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.7rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); color: #cbd5e1; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; }
+#pw .pw-steps { display: flex; flex-wrap: wrap; gap: 0.4rem; overflow-x: auto; margin: 0 0 0.9rem; padding: 0; list-style: none; max-width: 100%; }
+#pw .pw-steps li { flex: 0 1 auto; min-height: 44px; display: flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.7rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); color: #cbd5e1; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; }
 #pw .pw-steps li[aria-current="step"] { border-color: #4ade80; color: #fff; background: #14532d; }
 #pw .pw-steps b { display: inline-flex; width: 1.25rem; height: 1.25rem; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,255,255,0.08); font-size: 0.68rem; }
 #pw .pw-note { border: 1px solid rgba(251,191,36,0.45); background: rgba(120,53,15,0.35); color: #fde68a; border-radius: 0.75rem; padding: 0.75rem 0.9rem; font-size: 0.9rem; line-height: 1.45; margin: 0 0 0.9rem; }
-#pw .pw-bar, #pw .pw-sub { display: flex; gap: 0.4rem; overflow-x: auto; padding-bottom: 0.35rem; margin-bottom: 0.45rem; align-items: center; }
-#pw .pw-btn, #pw .pw-file { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-height: 2.75rem; padding: 0.4rem 0.75rem; border-radius: 0.5rem; border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.04); color: #e2e8f0; font: inherit; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; }
+#pw .pw-bar, #pw .pw-sub { display: flex; flex-wrap: wrap; gap: 0.4rem; overflow-x: auto; padding-bottom: 0.35rem; margin-bottom: 0.45rem; align-items: center; max-width: 100%; }
+#pw .pw-btn, #pw .pw-file { flex: 0 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-height: 44px; min-width: 44px; padding: 0.4rem 0.75rem; border-radius: 0.5rem; border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.04); color: #e2e8f0; font: inherit; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; }
 #pw .pw-btn[aria-pressed="true"] { background: #166534; border-color: #4ade80; color: #fff; }
 #pw .pw-btn:hover, #pw .pw-file:hover { border-color: #4ade80; color: #4ade80; }
 #pw .pw-btn:disabled { opacity: 0.4; cursor: not-allowed; }

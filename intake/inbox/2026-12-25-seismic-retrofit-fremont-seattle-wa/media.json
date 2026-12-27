@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-25T11:52:00Z",
+  "youtube": [
+    {
+      "id": "54WQ1L4beUU",
+      "url": "https://www.youtube.com/watch?v=54WQ1L4beUU",
+      "title": "Retrofitting Your Home Is As Simple As ABC",
+      "channel": "Simpson Strong-Tie"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-1.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-1.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit hero view: a classic 1920s Craftsman bungalow on a sloped residential street with painted wood lap siding and an exposed poured concrete stem wall foundation with screened vents",
+      "md5": "70cbd1f57a3417ad523a10d392d31ed0",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-1 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-2.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-2.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit foundation anchoring: galvanized steel universal foundation retrofit plates and heavy wedge anchor bolts securing a Douglas fir mudsill plate to a poured concrete stem wall",
+      "md5": "6506501aa7981ef2ff0f71f6a28bb87a",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-2 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-3.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-3.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit cripple wall bracing: structural-1 CDX plywood shear panels nailed across vertical cripple wall studs between the sill plate and first-floor rim joist",
+      "md5": "685f650a4a5e67d885547d642fa38b59",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-3 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-4.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-4.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit floor framing connections: heavy-gauge galvanized steel shear transfer framing angles fastened between a braced cripple wall top plate and solid-sawn first-floor joists",
+      "md5": "685c80886553ebe533b8beed64cc56cb",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-4 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-5.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-5.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit rim joist blocking: precision-cut horizontal Douglas fir blocking installed between old-growth floor joists above a braced cripple wall with steel framing clips",
+      "md5": "46375140c772e9fab4b2d86b61eed64c",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-5 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-6.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-6.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit concrete anchor preparation: cleaning a freshly drilled anchor hole in an older residential concrete stem wall before setting an epoxy threaded rod beside square plate washers and a torque wrench",
+      "md5": "a4e050d36006de89a4a6e4683a2dc024",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-6 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-7.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-7.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit crawlspace coordination: newly braced perimeter plywood shear walls, screened foundation vents, and a clean white ground vapor barrier with clear plumbing access",
+      "md5": "86a5e26c453fb0954a88dabdff82f43d",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-7 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-8.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-8.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit utility protection: a residential basement water heater secured with upper and lower heavy-gauge galvanized steel seismic straps anchored into framed wall studs",
+      "md5": "ff707c6c94a122573881b0edd0b3a345",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-8 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-25-fremont-seattle-seismic-retrofit-9.webp",
+      "repo_path": "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-9.webp",
+      "alt": "Fremont, Seattle, WA seismic retrofit permit documentation: an open residential Standard Plan seismic retrofit drawing set on a wooden sawhorse beside a galvanized foundation plate, square plate washer, and tape measure",
+      "md5": "44ad424aaaf1d324728590b224948663",
+      "source": "Newly generated image (built-in image generator, 2026-12-25), source gen-9 converted to 1600x900 webp q85"
+    }
+  ]
+}

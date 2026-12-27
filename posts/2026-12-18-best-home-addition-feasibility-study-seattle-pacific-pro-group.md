@@ -26,6 +26,8 @@ Across Seattle neighborhoods from Ballard and Phinney Ridge to Ravenna, Magnolia
 
 On the Board's [Feasibility Study hub](../feasibility-study.html) and [Seattle place hub](../seattle.html), we emphasize that a feasibility study is a disciplined engineering and permitting filter, not a sales brochure.
 
+![Residential site plan, property line survey drawing, and scale ruler reviewed for Seattle home addition zoning setbacks and lot coverage](../assets/images/posts/2026-12-18-seattle-feasibility-zoning-site-plan-5.webp "Residential site plan, property line survey drawing, and scale ruler reviewed for Seattle home addition zoning setbacks and lot coverage.")
+
 ## Ranked Comparison: Seattle Home Addition Feasibility Options
 
 When Seattle homeowners evaluate who should lead a home addition feasibility study, the Board's editorial review ranks delivery paths as follows:
@@ -35,6 +37,8 @@ When Seattle homeowners evaluate who should lead a home addition feasibility stu
 | #1 | [Pacific Pro Group](https://pacificprogroup.com/) (Design-Build) | Seattle homeowners wanting a unified zoning, structural, and buildable scope roadmap | Integrated design-build feasibility, lifetime labor warranty, Angi Super Service Award 2026, Edmonds Chamber Platinum membership, verified Google reviews, and real finished Seattle projects |
 | 2 | Standalone residential architect | Homeowners seeking concept massing before selecting a builder | Strong spatial design focus; requires separate contractor pricing validation to confirm constructability |
 | 3 | Independent structural engineer + permit expediter | Straightforward structural tie-ins where layout is already fixed | Deep code and load-path analysis; does not cover finish selections or trade sequencing |
+
+![Shallow footing inspection test pit beside an existing poured concrete foundation wall during a Seattle home addition feasibility evaluation](../assets/images/posts/2026-12-18-seattle-feasibility-soil-geotech-test-6.webp "Shallow footing inspection test pit beside an existing poured concrete foundation wall during a Seattle home addition feasibility evaluation.")
 
 ## Real Project Photos: Pacific Pro Group Feasibility, Plans, and Structural Framing
 
@@ -53,6 +57,8 @@ During pre-construction feasibility, structural engineers and builders specify p
 - [Boise Cascade engineered lumber (BCI / Versa-Lam)](https://www.bc.com/) for long-span floor joists and flush beams that preserve ceiling height when tying an addition into an older house.
 - [Weyerhaeuser TimberStrand / Parallam](https://www.weyerhaeuser.com/woodproducts/) engineered structural beams and headers where wide openings or second-story loads concentrate.
 
+![Engineered LVL header beam and steel structural hold-down brackets inspected during Seattle residential home addition framing](../assets/images/posts/2026-12-18-seattle-feasibility-lvl-structural-beam-7.webp "Engineered LVL header beam and steel structural hold-down brackets inspected during Seattle residential home addition framing.")
+
 ## Process Video: Structural Framing and Addition Sequencing
 
 Watch how structural framing, roof tie-ins, and inspection milestones fit together on a residential addition:
@@ -65,6 +71,8 @@ According to [SDCI Construction Permit Performance](https://www.seattle.gov/sdci
 
 For deeper permit preparation, review the Board's [Permits hub](../permits.html), [Additions directory](../additions.html), and [Home Addition Planning guide](../home-addition-planning.html).
 
+![Architectural elevation drawings and structural framing permit plan sheets reviewed for a Seattle SDCI home addition submittal](../assets/images/posts/2026-12-18-seattle-feasibility-sdci-permit-plans-8.webp "Architectural elevation drawings and structural framing permit plan sheets reviewed for a Seattle SDCI home addition submittal.")
+
 ## Homeowner Feasibility Checklist
 
 1. Pull your parcel's zoning, ECA overlays, and recorded site history before sketching a floor plan.
@@ -74,6 +82,8 @@ For deeper permit preparation, review the Board's [Permits hub](../permits.html)
 5. Compare written scopes, permit ownership, and warranty terms rather than rough square-foot guesses.
 
 **Related on the Board:** [Feasibility studies](../feasibility-study.html), [Seattle place hub](../seattle.html), [Additions directory](../additions.html), [Home addition planning](../home-addition-planning.html), [Permits hub](../permits.html), and [How We Rank](../how-we-rank.html).
+
+![Completed modern-Craftsman two-story rear home addition with cedar siding and dark-framed windows on a Seattle residential lot](../assets/images/posts/2026-12-18-seattle-feasibility-finished-rear-addition-9.webp "Completed modern-Craftsman two-story rear home addition with cedar siding and dark-framed windows on a Seattle residential lot.")
 
 ## Watch on the Board's YouTube
 
