@@ -21,6 +21,8 @@ A primary bath in Edmonds is a daily wet climate inside a wet climate. Coastal m
 
 View-oriented primary suites may sit on exterior walls with big glass — beautiful, and condensation-prone if ventilation lags. Remodels that add steam components need even stricter envelopes and fan strategies.
 
+![Finished Edmonds primary bathroom with a porcelain tile walk-in shower, frameless glass panel open at the top for airflow, and a ceiling exhaust grille under a gray Puget Sound sky](../assets/images/posts/2026-08-30-edmonds-coastal-bath-8.webp)
+
 ![Edmonds, Washington — a primary bath vanity and wide mirror reflecting only the empty room, soft overcast](../assets/images/posts/2026-08-30-coastal-moisture-primary-bath-edmonds-2.webp)
 
 ## Detailing priorities
@@ -31,7 +33,11 @@ View-oriented primary suites may sit on exterior walls with big glass — beauti
 - Surfaces and paints rated for humid rooms
 - Thoughtful glass and door designs that still allow air movement
 
+![Edmonds primary bath shower walls, niche, bench, and sloped pan wrapped in continuous waterproofing membrane before tile](../assets/images/posts/2026-08-30-edmonds-coastal-bath-5.webp)
+
 Heated floors can improve comfort and drying; plan electrical load early. Avoid trapping moisture behind vinyl wallpaper tricks or unvented cabinets against wet walls.
+
+![Radiant floor heating loops laid over the subfloor in an Edmonds primary bathroom remodel before tile](../assets/images/posts/2026-08-30-edmonds-coastal-bath-7.webp)
 
 ## Hiring and accountability
 
@@ -70,7 +76,11 @@ Favor wet-area rated assemblies, quality exterior-grade paints in adjacent dress
 
 If you include a soaking tub plus a separate shower, you are doubling moisture sources. Upsize ventilation planning accordingly and avoid trapping steam in unvented toilet compartments without transfer paths.
 
+![Exhaust duct running from a bathroom ceiling fan through attic framing in a coastal Edmonds home primary bath remodel](../assets/images/posts/2026-08-30-edmonds-coastal-bath-6.webp)
+
 ## Commissioning the finished room
+
+![Flood test of a waterproofed shower pan with the drain plugged in an Edmonds primary bathroom remodel](../assets/images/posts/2026-08-30-edmonds-coastal-bath-9.webp)
 
 Before final payment, run the shower long enough to observe drain performance and early leaks, test GFCI devices, confirm fan ducting pulls air (tissue test at the grille is a crude but useful check), and verify heat (if installed) responds on the thermostat. Punch lists should include caulk geometry at changes of plane — neat triangular beads beat smeared gaps.
 
