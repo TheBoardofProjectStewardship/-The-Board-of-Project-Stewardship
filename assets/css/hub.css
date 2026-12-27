@@ -1,0 +1,177 @@
+/* Mobile-first hub rebuild: cream, forest green, cedar. Scoped to body.hub-page. */
+body.hub-page {
+  background: #f6f1e7;
+  color: #243028;
+}
+body.hub-page .site-header,
+body.hub-page .site-mobile-nav,
+body.hub-page .site-footer {
+  background: #f6f1e7 !important;
+  color: #243028;
+  border-color: #d9cbb6 !important;
+}
+body.hub-page .site-brand-name,
+body.hub-page .site-footer-brand span,
+body.hub-page h1,
+body.hub-page h2,
+body.hub-page h3 {
+  color: #1b3d2a;
+}
+body.hub-page .site-nav-desktop a,
+body.hub-page .site-mobile-nav a,
+body.hub-page .site-footer a,
+body.hub-page .text-slate-300,
+body.hub-page .text-slate-400,
+body.hub-page .text-slate-200 {
+  color: #3d4a40 !important;
+}
+body.hub-page .text-secondary,
+body.hub-page a.text-secondary {
+  color: #1f6b3a !important;
+}
+body.hub-page .hub-wrap {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1rem 1rem 5.5rem;
+}
+body.hub-page .hub-kicker {
+  color: #8a4b28;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 0 0 0.4rem;
+}
+body.hub-page .hub-answer {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #243028;
+  margin: 0 0 1rem;
+}
+body.hub-page .hub-card,
+body.hub-page .feas-card,
+body.hub-page .compare-card {
+  background: #fffaf2;
+  border: 1px solid #e2d3bc;
+  border-radius: 1rem;
+  padding: 1rem;
+  margin: 0 0 1rem;
+  color: #243028;
+}
+body.hub-page .feas-card h2,
+body.hub-page .compare-card h2,
+body.hub-page .hub-card h2 {
+  color: #1b3d2a;
+  font-size: 1.25rem;
+  margin: 0 0 0.6rem;
+}
+body.hub-page .feas-note,
+body.hub-page .feas-status,
+body.hub-page .board-managed-by {
+  color: #4b584e !important;
+}
+body.hub-page .feas-card input[type="text"],
+body.hub-page .feas-card input[type="tel"],
+body.hub-page .feas-card select,
+body.hub-page .lni-lookup input[type="text"] {
+  background: #fff;
+  color: #243028;
+  border-color: #cbb89a;
+}
+body.hub-page .feas-call a,
+body.hub-page .feas-card button,
+body.hub-page .lni-lookup button,
+body.hub-page .hub-btn {
+  background: #1f6b3a;
+  color: #fff;
+}
+body.hub-page .hub-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+body.hub-page .hub-steps li {
+  background: #fffaf2;
+  border: 1px solid #e2d3bc;
+  border-radius: 0.9rem;
+  padding: 0.9rem 1rem;
+  margin: 0 0 0.65rem;
+}
+body.hub-page .hub-steps strong {
+  color: #8a4b28;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+body.hub-page .hub-links {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0 0 1rem;
+}
+body.hub-page .hub-links a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 48px;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #e2d3bc;
+  border-radius: 0.8rem;
+  background: #fffaf2;
+  color: #1b3d2a;
+  text-decoration: none;
+  font-weight: 650;
+}
+body.hub-page .hub-photo {
+  margin: 0 0 1rem;
+}
+body.hub-page .hub-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.9rem;
+  display: block;
+}
+body.hub-page .hub-photo figcaption {
+  color: #5c675e;
+  font-size: 0.8rem;
+  margin-top: 0.35rem;
+}
+body.hub-page .hub-sticky {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  padding: 0.55rem 0.75rem calc(0.55rem + env(safe-area-inset-bottom));
+  background: rgba(246, 241, 231, 0.96);
+  border-top: 1px solid #d9cbb6;
+}
+body.hub-page .hub-sticky a {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.7rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+body.hub-page .hub-sticky .hub-call {
+  border: 1px solid #1f6b3a;
+  color: #1f6b3a;
+  background: #fff;
+}
+body.hub-page .hub-sticky .hub-check {
+  background: #1f6b3a;
+  color: #fff;
+}
+body.hub-page .seo-link-strip,
+body.hub-page #another-story-cta .bg-charcoal {
+  background: #fffaf2 !important;
+  color: #243028;
+  border-color: #e2d3bc !important;
+}
+@media (min-width: 800px) {
+  body.hub-page .hub-wrap { max-width: 68rem; }
+  body.hub-page .hub-sticky { display: none; }
+}
