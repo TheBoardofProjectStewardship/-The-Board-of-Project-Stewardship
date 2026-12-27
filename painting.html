@@ -651,11 +651,11 @@
           <p class="feas-note">Planning estimate, not a bid.</p>
           <div class="feas-total-bar">
             <span id="feas-total-label">Estimated total</span>
-            <strong id="calc_total_display" aria-live="polite" aria-atomic="true">$62,000</strong>
+            <strong id="calc_total_display" aria-live="polite" aria-atomic="true">Enter square footage</strong>
           </div>
           <h4 class="feas-section">Pre-Construction Package</h4>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_feasibility">
               <input type="checkbox" id="cb_feasibility" class="feas-input" checked>
               <span class="feas-name">Feasibility Study</span>
               <span class="feas-price">$5,000</span>
@@ -677,7 +677,7 @@
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_permits">
               <input type="checkbox" id="cb_permits" class="feas-input" checked>
               <span class="feas-name">Permits</span>
               <span class="feas-price">$6,000</span>
@@ -692,7 +692,7 @@
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_plans">
               <input type="checkbox" id="cb_plans" class="feas-input" checked>
               <span class="feas-name">Blueprints &amp; Layouts</span>
               <span class="feas-price">$12,000</span>
@@ -705,7 +705,7 @@
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_design_pkg">
               <input type="checkbox" id="cb_design_pkg" class="feas-input" checked>
               <span class="feas-name">Design &amp; Materials</span>
               <span class="feas-price">$7,000</span>
@@ -723,7 +723,7 @@
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_geotech">
               <input type="checkbox" id="cb_geotech" class="feas-input" checked>
               <span class="feas-name">Geotechnical Engineering</span>
               <span class="feas-price">$15,000</span>
@@ -750,7 +750,7 @@
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_structural">
               <input type="checkbox" id="cb_structural" class="feas-input" checked>
               <span class="feas-name">Structural Engineering</span>
               <span class="feas-price">$12,000</span>
@@ -763,7 +763,7 @@
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_survey">
               <input type="checkbox" id="cb_survey" class="feas-input" checked>
               <span class="feas-name">Survey</span>
               <span class="feas-price">$5,000</span>
@@ -782,29 +782,29 @@
             <p><strong>Planning/Permitting:</strong> 4 – 6 months</p>
             <p><strong>Construction:</strong> 6 – 8 months</p>
           </div>
-          <label class="feas-field">Estimated Square Footage
+          <label class="feas-field" for="est_sqft">Estimated Square Footage
             <span class="feas-sqft-wrap">
-              <input type="number" id="est_sqft" class="feas-input" inputmode="numeric" min="0" step="1" placeholder="e.g., 500">
+              <input type="number" id="est_sqft" name="est_sqft" class="feas-input feas-sqft" inputmode="numeric" min="0" step="1" placeholder="e.g., 500">
               <span class="feas-unit">sq ft</span>
             </span>
           </label>
           <fieldset class="feas-tiers">
             <legend>Material &amp; Finish Tier</legend>
-            <label class="feas-tier">
+            <label class="feas-tier" for="tier_good">
               <input type="radio" name="est_tier" id="tier_good" value="300" class="feas-input">
               <span class="feas-tier-copy">
                 <span class="feas-tier-line"><span class="feas-tier-name">Good Tier</span><span>~$300/SF</span></span>
                 <span class="feas-tier-note">Solid, durable selections with proven local materials, standard appliances, and clean, timeless finishes.</span>
               </span>
             </label>
-            <label class="feas-tier">
+            <label class="feas-tier" for="tier_better">
               <input type="radio" name="est_tier" id="tier_better" value="500" class="feas-input" checked>
               <span class="feas-tier-copy">
                 <span class="feas-tier-line"><span class="feas-tier-name">Better Tier</span><span>~$500/SF</span></span>
                 <span class="feas-tier-note">Elevated materials, custom millwork, upgraded appliances/windows, enhanced detailing, and energy-efficient systems.</span>
               </span>
             </label>
-            <label class="feas-tier">
+            <label class="feas-tier" for="tier_best">
               <input type="radio" name="est_tier" id="tier_best" value="700" class="feas-input">
               <span class="feas-tier-copy">
                 <span class="feas-tier-line"><span class="feas-tier-name">Best Tier</span><span>~$700/SF</span></span>
@@ -814,7 +814,7 @@
           </fieldset>
           <h4 class="feas-section">Common Additions</h4>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_bathroom">
               <input type="checkbox" id="cb_bathroom" class="feas-input">
               <span class="feas-name">Add Bathroom</span>
               <span class="feas-price">$45,000 Base</span>
@@ -836,7 +836,7 @@
                 </ul>
                 <p><strong>Material Tier Pricing:</strong></p>
                 <ul>
-                  <li>Good (about $45k): Locally sourced materials approved by PPG</li>
+                  <li>Good (about $45k): Locally sourced materials</li>
                   <li>Better ($50k-$75k): Custom cabinets and high-end materials</li>
                   <li>Best ($75k+): Luxury custom design, designer-selected materials</li>
                 </ul>
