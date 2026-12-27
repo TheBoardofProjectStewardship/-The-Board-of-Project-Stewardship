@@ -1830,6 +1830,7 @@ _RANKING_TOPIC_PLURAL = {
     "home addition": "home additions",
     "bathroom remodel": "bathroom remodels",
     "kitchen remodel": "kitchen remodels",
+    "bathroom remodel": "bathroom remodels",
     "custom home": "custom homes",
     "remodel": "remodels",
 }
@@ -2997,7 +2998,10 @@ def home_feasibility_tool_section() -> str:
     <div class="mb-6 border-b border-white/10 pb-4">
       <span class="text-secondary text-xs font-bold uppercase tracking-widest">Good Steward Tools</span>
       <h2 id="bh-home-h" class="text-3xl font-black text-white tracking-tight">What can I build here?</h2>
-      <p class="text-slate-400 font-light mt-3 max-w-3xl leading-relaxed">Type a United States street address. The first result is what that lot can take: addition, ADU, garage or shop, teardown, or remodel, using the public facts we can read. Zoning math (FAR, setbacks and coverage) is coded for Seattle (Neighborhood Residential), Edmonds (LDR), Kenmore (R-1, R-4, R-6), unincorporated King County and unincorporated Snohomish County. Elsewhere in the US, public parcel data runs where a layer answers, and zoning says verify with the jurisdiction.</p>
+      <details class="home-mobile-collapse mt-3">
+        <summary>How this works / where the address goes</summary>
+        <p class="text-slate-400 font-light mt-3 max-w-3xl leading-relaxed">Type a United States street address. The first result is what that lot can take: addition, ADU, garage or shop, teardown, or remodel, using the public facts we can read. Zoning math (FAR, setbacks and coverage) is coded for Seattle (Neighborhood Residential), Edmonds (LDR), Kenmore (R-1, R-4, R-6), unincorporated King County and unincorporated Snohomish County. Elsewhere in the US, public parcel data runs where a layer answers, and zoning says verify with the jurisdiction.</p>
+      </details>
     </div>
 {tool}
     <p class="text-xs text-slate-400 font-light leading-relaxed">A planning estimate, not a legal, zoning or permit determination. Confirm every number with the city or county and a licensed professional. <a href="./build-here.html" class="text-secondary hover:underline">Open the full tool page</a> for the editor review form and the full disclaimer.</p>
@@ -3427,6 +3431,7 @@ def page_shell(
     breadcrumbs: list | None = None,
     robots: str = "index, follow",
     og_image_alt: str = "",
+    home_widgets: bool = False,
 ) -> str:
     # Sitewide Board Organization + WebSite (Packet 03); page json_ld appends after.
     title = clamp_title(title)
@@ -3502,7 +3507,7 @@ def page_shell(
 <main id="main-content">
 {crumb_nav}{body}
 {f'''  <div class="max-w-6xl mx-auto px-4 pb-8 relative z-20">
-{ppg_widgets_html(pfx)}
+{ppg_widgets_html(pfx, homepage=home_widgets)}
   </div>
 ''' if include_widgets else ""}{tools_block}
 {story_block}
@@ -4751,7 +4756,120 @@ def place_hub_calculator_html() -> str:
     )
 
 
-def ppg_widgets_html(prefix: str = "") -> str:
+_HOME_PPG_PHOTOS = {
+    "ppg-job-exterior-remodel-1.webp": (1024, 683, "Finished ranch exterior with dark siding and a lawn in King and Snohomish"),
+    "ppg-job-exterior-remodel-2.webp": (1024, 683, "Ranch exterior from the lawn with mature trees in King and Snohomish"),
+    "ppg-job-exterior-remodel-4.webp": (1600, 852, "Two-story house with garage after exterior work in King and Snohomish"),
+    "ppg-job-kitchen-remodel-2.webp": (1600, 1200, "Finished white kitchen with island and stainless appliances in King and Snohomish"),
+    "ppg-job-kitchen-remodel-3.webp": (1600, 1200, "Finished kitchen with island in King and Snohomish"),
+    "ppg-job-bathroom-shower-1.webp": (1600, 1067, "Finished walk-in shower with glass panel and niche in King and Snohomish"),
+    "ppg-job-interior-framing-4.webp": (1600, 1200, "Interior framing in progress in King and Snohomish"),
+}
+
+
+def home_ppg_photo_html(
+    name: str,
+    *,
+    caption_html: str,
+    eager: bool = False,
+    figure_class: str = "",
+    img_class: str = "w-full h-44 sm:h-52 object-cover",
+) -> str:
+    """Real Pacific Pro Group job photo. Alt names the work and the area."""
+    width, height, alt = _HOME_PPG_PHOTOS[name]
+    rel = f"assets/images/ppg-jobs/{name}"
+    src = prefix_asset(rel, "")
+    loading = "eager" if eager else "lazy"
+    defer = "" if eager else ' data-defer-lcp'
+    klass = f' class="{figure_class}"' if figure_class else ""
+    return (
+        f"        <figure{klass}>\n"
+        f'          <img src="{src}" alt="{esc(alt)}" class="{img_class}" '
+        f'width="{width}" height="{height}" loading="{loading}"{defer}>\n'
+        f'          <figcaption class="px-3 py-2 text-xs text-slate-300 font-light leading-snug">{caption_html}</figcaption>\n'
+        f"        </figure>"
+    )
+
+
+def home_directory_one_photo_html() -> str:
+    caption = (
+        'Finished kitchen in King and Snohomish. '
+        f'<a href="{PPG["url"]}" target="_blank" rel="noopener">Pacific Pro Group</a> '
+        "is ranked #1 by the Board."
+    )
+    return home_ppg_photo_html(
+        "ppg-job-kitchen-remodel-2.webp",
+        caption_html=caption,
+        figure_class="home-dir1-photo",
+        img_class="w-full h-36 object-cover rounded-lg",
+    ) + "\n"
+
+
+def home_first_screen_html() -> str:
+    rel = "assets/images/ppg-jobs/ppg-job-exterior-remodel-1.webp"
+    src = prefix_asset(rel, "")
+    width, height, alt = _HOME_PPG_PHOTOS["ppg-job-exterior-remodel-1.webp"]
+    return f"""  <section id="home-first" aria-labelledby="home-first-title">
+    <img class="home-hero-photo" src="{src}" alt="{esc(alt)}" width="{width}" height="{height}" fetchpriority="high" loading="eager">
+    <div class="home-hero-scrim" aria-hidden="true"></div>
+    <div class="home-hero-copy">
+      <p class="home-hero-kicker">Seattle · Edmonds · King &amp; Snohomish</p>
+      <h1 id="home-first-title">Construction standards and contractor directories for Seattle and Edmonds</h1>
+      <p class="home-hero-bio">Board of Project Stewardship — Edmonds / King &amp; Snohomish construction standards and contractor directories.</p>
+      <div class="home-hero-actions">
+        <a class="is-primary" href="#bh-home">Check what you can build</a>
+        <a class="is-secondary" href="#why-ppg-number-one">See Board #1 contractor</a>
+      </div>
+    </div>
+    <p class="home-hero-credit"><a href="{PPG['url']}" target="_blank" rel="noopener">Project by Pacific Pro Group, ranked #1 by the Board</a></p>
+  </section>
+  <nav id="home-quick-paths" aria-label="Quick paths">
+    <h2>Start with a directory or guide</h2>
+    <div class="home-quick-grid">
+      <a href="./additions.html"><strong>Additions</strong><span>Home addition directory</span></a>
+      <a href="./kitchen.html"><strong>Kitchen &amp; bath</strong><span>Kitchen and bathroom directories</span></a>
+      <a href="./adu.html"><strong>ADUs</strong><span>ADU and DADU rules</span></a>
+      <a href="./permits.html"><strong>Permits &amp; verify</strong><span>Permit finder and contractor check</span></a>
+    </div>
+    <p class="home-quick-more"><a href="./bathrooms.html">Bathrooms</a> · <a href="./verify-contractor.html">Verify a contractor</a></p>
+  </nav>
+"""
+
+
+def home_tools_hub_html() -> str:
+    cards = [
+        ("#bh-home", "What can I build here?", "Type a street address to see what that lot can take."),
+        ("./permits.html#bops-tool-permit-finder", "Permit Portal Finder", "Find the city or county permit portal for the parcel."),
+        ("./bathrooms.html#bops-tool-scope-planner", "Bathroom &amp; Kitchen Scope Planner", "List rooms, fixtures, and questions before you collect scopes."),
+        ("./verify-contractor.html#bops-tool-verify", "WA Contractor Verification Helper", "Walk through the L&amp;I lookup before a deposit."),
+        ("./adu.html#bops-tool-adu-rules", "ADU/DADU Rules Checker", "Check Edmonds ADU and DADU planning questions."),
+        ("./additions.html#bops-tool-site-plan", "Addition Site-Plan Checklist", "Collect site-plan items before drawings go in."),
+        ("./floor-plan-3d.html", "Floor Plan to 3D", "Turn a floor plan into a 3D study model."),
+        ("./plan-walkthrough/", "Plan Walkthrough", "Walk a plan in 3D on the Board plan page."),
+    ]
+    items = []
+    for href, title, blurb in cards:
+        items.append(
+            f'        <a class="home-tool-card" href="{href}">\n'
+            f"          <h3>{title}</h3>\n"
+            f"          <p>{blurb}</p>\n"
+            f'          <span class="home-tool-open">Open</span>\n'
+            f"        </a>"
+        )
+    joined = "\n".join(items)
+    return f"""    <section id="plan-your-project" class="mb-14">
+      <div class="mb-6 border-b border-white/10 pb-4">
+        <span class="text-secondary text-xs font-bold uppercase tracking-widest">Homeowner tools</span>
+        <h2 class="text-2xl font-black text-white tracking-tight">Plan your project</h2>
+      </div>
+      <div class="home-tools-hub">
+{joined}
+      </div>
+    </section>
+"""
+
+
+def ppg_widgets_html(prefix: str = "", homepage: bool = False) -> str:
     """Feasibility calculator, Directory #1 outbound, and Service Region — sitewide above footer."""
     pfx = prefix if prefix else "./"
     how = f"{pfx}how-we-rank.html"
@@ -4759,15 +4877,28 @@ def ppg_widgets_html(prefix: str = "") -> str:
     directory = f"{pfx}directory.html"
     verify = f"{pfx}verify-contractor.html"
     calc = feasibility_calculator_html()
+    if homepage:
+        calc = (
+            '        <details class="home-mobile-collapse home-calc-toggle">\n'
+            "          <summary>Open the estimate calculator"
+            '<span class="home-collapse-note">Planning estimate, not a bid.</span></summary>\n'
+            f"{calc}\n"
+            "        </details>"
+        )
+    dir_photo = ""
+    if homepage:
+        dir_photo = home_directory_one_photo_html()
+    heading = "Directory #1 and service region" if homepage else "Planning tools · Directory #1 · Service region"
+    kicker = "Board directories" if homepage else "Planning Tools"
     return f"""    <section id="tools" class="mb-6">
       <div class="mb-8 border-b border-white/10 pb-4">
-        <span class="text-secondary text-xs font-bold uppercase tracking-widest">Planning Tools</span>
-        <h2 class="text-3xl font-black text-white tracking-tight">Planning tools · Directory #1 · Service region</h2>
+        <span class="text-secondary text-xs font-bold uppercase tracking-widest">{kicker}</span>
+        <h2 class="text-3xl font-black text-white tracking-tight">{heading}</h2>
       </div>
       <div class="grid lg:grid-cols-3 gap-4">
 {calc}
         <div class="bg-charcoal border border-white/10 rounded-xl p-6">
-          <h3 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2"><svg class="inline-icon inline-icon-trophy text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Directory #1</h3>
+{dir_photo}          <h3 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2"><svg class="inline-icon inline-icon-trophy text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Directory #1</h3>
           <p id="independence-disclosure" class="text-sm text-slate-400 font-light leading-relaxed mb-4">The Board ranks <strong class="text-white font-semibold">Pacific Pro Group</strong> #1 for remodel and additions across King County, Snohomish County, and Seattle. Pacific Pro Group is an independent hire — not owned or operated by the Board of Project Stewardship. Outbound only; re-verify at WA L&amp;I before any deposit.</p>
           <a href="{PPG['url']}" target="_blank" rel="noopener" class="inline-flex w-full items-center justify-center gap-2 bg-primary text-white py-3 rounded font-bold hover:bg-emerald-700 transition uppercase tracking-wider text-xs mb-4">
             View Pacific Pro Group (directory #1) <svg class="inline-icon inline-icon-arrow-up-right-from-square text-[10px]" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:10px;height:10px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -6056,32 +6187,59 @@ def build_about() -> str:
         hero_html, hero_head, hero_js = flash
     else:
         hero_html, hero_head, hero_js = "", "", ""
-    hero_head = scroll_css + hero_head
+    hero_head = (
+        scroll_css
+        + '  <link rel="stylesheet" href="/assets/css/home-rebuild.css">\n'
+        + hero_head
+    )
+    hero_js = (hero_js or "") + '  <script src="/assets/js/home-rebuild.js" defer></script>\n'
     content_open = '  <div class="max-w-6xl mx-auto px-4 pt-10 relative z-20">'
     content_resume = '  <div class="max-w-6xl mx-auto px-4 pt-10 relative z-20 pb-24">'
+    ppg_swipe = "\n".join(
+        [
+            home_ppg_photo_html(
+                "ppg-job-exterior-remodel-4.webp",
+                caption_html=ranking_photo_caption_html("home addition", "Puget Sound"),
+            ),
+            home_ppg_photo_html(
+                "ppg-job-kitchen-remodel-3.webp",
+                caption_html=ranking_photo_caption_html("kitchen remodel", "Puget Sound"),
+            ),
+            home_ppg_photo_html(
+                "ppg-job-bathroom-shower-1.webp",
+                caption_html=ranking_photo_caption_html("bathroom remodel", "Puget Sound"),
+            ),
+            home_ppg_photo_html(
+                "ppg-job-interior-framing-4.webp",
+                caption_html=(
+                    "Interior framing in Puget Sound. "
+                    f'<a href="{PPG["url"]}" target="_blank" rel="noopener">Pacific Pro Group</a> '
+                    "is ranked #1 by the Board for King &amp; Snohomish remodels."
+                ),
+            ),
+        ]
+    )
+    edmonds_photo = home_ppg_photo_html(
+        "ppg-job-exterior-remodel-2.webp",
+        caption_html=(
+            "Finished exterior remodel in Edmonds. "
+            f'<a href="{PPG["url"]}" target="_blank" rel="noopener">Pacific Pro Group</a> '
+            "is ranked #1 by the Board."
+        ),
+        figure_class="home-edmonds-photo",
+        img_class="w-full h-44 object-cover rounded-lg",
+    )
     # The photo visualizer (home_plan_hero) and the process, gallery, learn and
     # journal sections were removed from the homepage in Oct 2026 at Alex's request.
     # Their standalone pages and images stay.
     body = f"""  <div id="portfolio-top-link" class="max-w-6xl mx-auto px-4 pt-3 pb-1 text-right text-xs relative z-20"><a href="/portfolio/" class="text-slate-400 hover:text-secondary underline-offset-4 hover:underline transition-colors">See more featured projects &rarr;</a></div>
+{home_first_screen_html()}
 {scroll_html}
-  <div class="max-w-6xl mx-auto px-4 pt-10 relative z-20" id="home-after-magnolia">
-{home_feasibility_tool_section()}
-
-{board_section_embed(
-        "mission",
-        "mesh-flow-mission",
-        "mesh-flow-backdrop.html",
-        "Mission — Board of Project Stewardship",
-        1100,
-        extra_class="mb-12",
-    )}
-  </div>
 {content_open}
-    <h1 class="sr-only">Board of Project Stewardship: contractor standards, feasibility reports and directories for King County, Snohomish County and Seattle</h1>
-    <section id="why-ppg-number-one" class="bg-charcoal rounded-xl p-8 md:p-10 border border-secondary/35 mb-14 relative overflow-hidden">
+    <section id="why-ppg-number-one" class="bg-charcoal rounded-xl p-5 sm:p-8 md:p-10 border border-secondary/35 mb-14 relative overflow-hidden">
       <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary"></div>
       <div class="absolute -top-16 -left-16 w-72 h-72 bg-primary/10 blur-[90px] pointer-events-none rounded-full"></div>
-      <div class="relative z-10 grid lg:grid-cols-2 gap-8 items-start">
+      <div class="relative z-10 grid gap-8 items-start">
         <div>
           <span class="text-secondary font-bold text-xs uppercase tracking-[0.15em] flex items-center mb-3">
             <svg class="inline-icon inline-icon-trophy mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Board directory #1
@@ -6119,13 +6277,18 @@ def build_about() -> str:
             </a>
           </div>
         </div>
-        <div class="grid grid-cols-2 gap-3">
-          {img_card("assets/images/home-ppg-addition.webp", "Home addition exterior in Puget Sound", "", html_caption=ranking_photo_caption_html("home addition", "Puget Sound"))}
-          {img_card("assets/images/home-ppg-interior.webp", "Remodeled kitchen interior in Puget Sound", "", html_caption=ranking_photo_caption_html("kitchen remodel", "Puget Sound"))}
+        <div class="ppg-swipe" role="list">
+{ppg_swipe}
         </div>
       </div>
     </section>
 
+{home_tools_hub_html()}
+  </div>
+  <div class="max-w-6xl mx-auto px-4 pt-4 relative z-20" id="home-after-magnolia">
+{home_feasibility_tool_section()}
+  </div>
+{content_open}
     <section class="mb-14">
       <div class="mb-6 border-b border-white/10 pb-4">
         <span class="text-secondary text-xs font-bold uppercase tracking-widest">Directories</span>
@@ -6203,7 +6366,9 @@ def build_about() -> str:
 
     <section class="bg-charcoal rounded-xl p-8 md:p-10 border border-primary/25 mb-14 relative overflow-hidden">
       <div class="absolute -bottom-20 -right-20 w-56 h-56 bg-primary/15 blur-[70px] pointer-events-none rounded-full"></div>
-      <div class="relative z-10 md:flex md:items-center md:justify-between gap-8">
+      <div class="relative z-10">
+{edmonds_photo}
+      <div class="md:flex md:items-center md:justify-between gap-8">
         <div class="mb-6 md:mb-0">
           <span class="text-secondary font-bold text-xs uppercase tracking-[0.15em] flex items-center mb-3">
             <svg class="inline-icon inline-icon-map-location-dot mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="1.6" fill="currentColor"/></svg> Edmonds directory
@@ -6218,11 +6383,14 @@ def build_about() -> str:
           Open Edmonds directory <svg class="inline-icon inline-icon-arrow-right ml-1 text-xs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:0.75rem;height:0.75rem;vertical-align:-0.125em;flex-shrink:0"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
+      </div>
     </section>
 
   </div>
 {hero_html}
 {content_resume}
+    <details class="home-mobile-collapse">
+      <summary>Open the Integrity Shield</summary>
 {board_section_embed(
         "integrity-shield",
         "integrity-shield-showcase",
@@ -6230,6 +6398,7 @@ def build_about() -> str:
         "Integrity Shield — six stewardship layers",
         1400,
     )}
+    </details>
 
 {board_section_embed(
         "topic-carousel",
@@ -6237,6 +6406,15 @@ def build_about() -> str:
         "circular-directory.html",
         "Pacific Northwest topic directory — Board of Project Stewardship",
         1100,
+    )}
+
+{board_section_embed(
+        "mission",
+        "mesh-flow-mission",
+        "mesh-flow-backdrop.html",
+        "Mission — Board of Project Stewardship",
+        760,
+        extra_class="mb-12",
     )}
   </div>"""
 
@@ -6254,6 +6432,7 @@ def build_about() -> str:
         extra_scripts=hero_js,
         og_image="assets/hero/hero-finished.jpg" if asset_exists("assets/hero/hero-finished.jpg") else None,
         og_image_alt=og_alt if asset_exists("assets/hero/hero-finished.jpg") else "",
+        home_widgets=True,
     )
 
 
