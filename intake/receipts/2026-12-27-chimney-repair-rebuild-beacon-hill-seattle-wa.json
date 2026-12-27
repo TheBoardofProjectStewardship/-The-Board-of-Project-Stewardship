@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-27-chimney-repair-rebuild-beacon-hill-seattle-wa",
+  "idempotency_key": "sha256:cad41ee3bc2c44f256c3866430ea61214b5bfcfd7813b4b723e7ceb69522d338",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-27T12:11:28Z",
+  "outputs": [
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-1.webp",
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-2.webp",
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-3.webp",
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-4.webp",
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-5.webp",
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-6.webp",
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-7.webp",
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-8.webp",
+    "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-9.webp",
+    "posts/2026-12-27-chimney-repair-rebuild-beacon-hill-seattle-wa.md",
+    "posts/2026-12-27-chimney-repair-rebuild-beacon-hill-seattle-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 150
+}

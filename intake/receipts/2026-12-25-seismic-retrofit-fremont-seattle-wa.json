@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-25-seismic-retrofit-fremont-seattle-wa",
+  "idempotency_key": "sha256:da54f06e2dc11542b3a2477a7443bcda251201d4dddae91aa4efe77802cc682a",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-25T11:49:47Z",
+  "outputs": [
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-1.webp",
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-2.webp",
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-3.webp",
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-4.webp",
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-5.webp",
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-6.webp",
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-7.webp",
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-8.webp",
+    "assets/images/posts/2026-12-25-fremont-seattle-seismic-retrofit-9.webp",
+    "posts/2026-12-25-seismic-retrofit-fremont-seattle-wa.md",
+    "posts/2026-12-25-seismic-retrofit-fremont-seattle-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 148
+}

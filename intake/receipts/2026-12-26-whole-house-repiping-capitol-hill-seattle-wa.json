@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-26-whole-house-repiping-capitol-hill-seattle-wa",
+  "idempotency_key": "sha256:e999953a05971f82019ce6a51dee1e3ec9306830095d7f0776a2cd21b4a51acf",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-26T11:50:45Z",
+  "outputs": [
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-1.webp",
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-2.webp",
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-3.webp",
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-4.webp",
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-5.webp",
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-6.webp",
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-7.webp",
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-8.webp",
+    "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-9.webp",
+    "posts/2026-12-26-whole-house-repiping-capitol-hill-seattle-wa.md",
+    "posts/2026-12-26-whole-house-repiping-capitol-hill-seattle-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 149
+}

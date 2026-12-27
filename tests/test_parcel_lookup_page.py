@@ -23,11 +23,13 @@ class ParcelLookupPageTests(unittest.TestCase):
             html.index('id="client_address"'),
             html.index('id="parcel_lookup_btn"'),
         )
-        self.assertIn("https://cdn.jsdelivr.net/npm/chart.js", html)
+        self.assertNotIn("chart.js", html)
+        self.assertIn("bops-rebuild.css", html)
         self.assertIn("board.goodSteward.siteVisit.v1", html)
-        self.assertIn("$62,000", html)
-        self.assertIn("$5,000", html)
-        self.assertIn("$15,000", html)
+        self.assertNotIn("$62,000", html)
+        self.assertNotIn("$5,000", html)
+        self.assertNotIn("$15,000", html)
+        self.assertIn("Ask on the visit", html)
 
         lookup = LOOKUP.read_text(encoding="utf-8")
         self.assertIn("lookupParcel", lookup)
