@@ -6,14 +6,60 @@
       "engine": "magnolia",
       "title": "Magnolia house, basement ADU and garage",
       "card": "Remodel of a one-story house over a daylight basement, with a new 865 SF basement ADU and a detached one-car garage.",
-      "facts": ["Main level 75'-0\" wide", "865 SF basement ADU", "Detached garage"],
+      "facts": [
+        "Main level 75'-0\" wide",
+        "865 SF basement ADU",
+        "Detached garage"
+      ],
       "kicker": "Seattle, Magnolia",
       "projectPage": "/projects/magnolia-house-adu-garage/",
       "still": "/projects/magnolia-house-adu-garage/magnolia-still.png",
-      "thumb": "/portfolio/magnolia/thumb.png",
-      "stages": [["house", "House"], ["front", "Deck side"], ["roof", "Roof"], ["upper", "Main level"], ["plan", "ADU"], ["foundation", "Foundation"]],
+      "thumb": "/portfolio/magnolia/thumb.webp",
+      "stages": [
+        [
+          "house",
+          "House"
+        ],
+        [
+          "front",
+          "Deck side"
+        ],
+        [
+          "roof",
+          "Roof"
+        ],
+        [
+          "upper",
+          "Main level"
+        ],
+        [
+          "plan",
+          "ADU"
+        ],
+        [
+          "foundation",
+          "Foundation"
+        ]
+      ],
       "firstLine": "The finished house, the ADU below it, and the garage. Choose Explore to turn the model or go to a room.",
-      "rooms": {"main": ["ADU living", "ADU bedroom", "ADU kitchen", "ADU bath", "Laundry", "Existing basement"], "upper": ["Living", "Dining", "Kitchen", "Office / craft", "Bedrooms", "Deck"]},
+      "rooms": {
+        "main": [
+          "ADU living",
+          "ADU bedroom",
+          "ADU kitchen",
+          "ADU bath",
+          "Laundry",
+          "Existing basement"
+        ],
+        "upper": [
+          "Living",
+          "Dining",
+          "Kitchen",
+          "Office / craft",
+          "Bedrooms",
+          "Deck"
+        ]
+      },
       "dek": "Explore the Magnolia project layer by layer: the finished house, the roof, the main level, the basement ADU and the foundation.",
       "sourceNote": "Traced from the permit sets. Unprinted dimensions are scaled by eye from the sheets."
     },
@@ -23,12 +69,24 @@
       "config": "one-story-house-shop-garage.json",
       "title": "One-story house with shop and garage",
       "card": "A one-story layout, 6,720 SF total as printed: primary suite, two bedrooms, open kitchen, living and dining with a 14 foot ceiling, a den, and a large attached garage with a shop.",
-      "facts": ["6,720 SF total", "3 bedrooms and a den", "Garage 2,511 SF, shop 406 SF"],
+      "facts": [
+        "6,720 SF total",
+        "3 bedrooms and a den",
+        "Garage 2,511 SF, shop 406 SF"
+      ],
       "kicker": "Layout plan",
-      "thumb": "/portfolio/one-story-house-shop/thumb.png",
+      "thumb": "/portfolio/one-story-house-shop/thumb.webp",
       "dek": "Explore this one-story layout layer by layer: the finished house, the roof, the floor plan with every room, and the slab.",
       "sourceNote": "Modeled from a one-page layout plan. Walls, openings, room names, areas and ceiling heights come from the plan. The roof, window sills and heads, and door heights are not drawn on the plan and are shown as labeled assumptions.",
-      "assumptions": ["Roof: not drawn on the layout. Assumed hipped roofs at 4:12 with 18 inch overhangs over every wing, meeting in hips and valleys.", "Garage and shop walls are assumed at 16 feet; the layout prints no garage ceiling height. The whole garage and shop wing shares one roof with one ridge height: past the 16 foot wide north bay's ridge line the slope eases to a 1/2:12 deck, so nothing steps down mid garage.", "The house roof sits on its 9 foot walls and rises into the taller garage wall, so no pocket is left where they meet, and stays clear of the rear garage door by the walk-in closet.", "The covered patio roof runs unbroken along the whole north face at the 9 foot eave. The living and dining room roof is raised behind it over the 14 foot ceiling, with short clerestory walls.", "The layout prints 9 foot ceilings for the Primary Bedroom, Kitchen and Den, so those walls stay at 9 feet.", "Dining and sink bay sizes are scaled from the layout; bay sills and the bay roof height are assumed.", "Exterior door leaves are shown at an assumed 6 foot 8 inch height; the Primary Bedroom corner doors are shown as glazed French doors."]
+      "assumptions": [
+        "Roof: not drawn on the layout. Assumed hipped roofs at 4:12 with 18 inch overhangs over every wing, meeting in hips and valleys.",
+        "Garage and shop walls are assumed at 16 feet; the layout prints no garage ceiling height. The whole garage and shop wing shares one roof with one ridge height: past the 16 foot wide north bay's ridge line the slope eases to a 1/2:12 deck, so nothing steps down mid garage.",
+        "The house roof sits on its 9 foot walls and rises into the taller garage wall, so no pocket is left where they meet, and stays clear of the rear garage door by the walk-in closet.",
+        "The covered patio roof runs unbroken along the whole north face at the 9 foot eave. The living and dining room roof is raised behind it over the 14 foot ceiling, with short clerestory walls.",
+        "The layout prints 9 foot ceilings for the Primary Bedroom, Kitchen and Den, so those walls stay at 9 feet.",
+        "Dining and sink bay sizes are scaled from the layout; bay sills and the bay roof height are assumed.",
+        "Exterior door leaves are shown at an assumed 6 foot 8 inch height; the Primary Bedroom corner doors are shown as glazed French doors."
+      ]
     },
     {
       "slug": "snohomish-two-story",
@@ -42,7 +100,7 @@
         "42' x 46'-6\" footprint"
       ],
       "kicker": "Snohomish County, permit set",
-      "thumb": "/portfolio/snohomish-two-story/thumb.png",
+      "thumb": "/portfolio/snohomish-two-story/thumb.webp",
       "dek": "Explore this two-story house layer by layer: the finished house, the roof, the upper floor, the main floor with every room, and the slab.",
       "sourceNote": "Modeled from the approved permit set: both floor plans, the roof plan, four elevations, the building section and the window and door schedules. Walls, openings, room names, areas, ceiling heights, roof pitches and the overall height come from those sheets. Anything the sheets do not print is listed below as an assumption.",
       "learn": {
@@ -115,7 +173,7 @@
         "25'-8\" x 41'-2\" footprint"
       ],
       "kicker": "Seattle, second-story addition",
-      "thumb": "/portfolio/second-story-addition/thumb.png",
+      "thumb": "/portfolio/second-story-addition/thumb.webp",
       "dek": "Explore the addition layer by layer: the finished house, the roof, the new second floor, the existing first floor with its new mudroom and stair, and the floor platform.",
       "sourceNote": "Modeled from the plan set: the proposed first and second floor plans, the roof plan and four proposed elevations. Walls, openings, room names, the printed areas, floor and plate heights, the roof pitch and the overhangs come from those sheets. Anything the sheets do not print is listed below as an assumption.",
       "learn": {
@@ -180,7 +238,7 @@
         "1,179 SF lower-level ADU"
       ],
       "kicker": "Seattle, preliminary design",
-      "thumb": "/portfolio/hillside-lindal-adu/thumb.png",
+      "thumb": "/portfolio/hillside-lindal-adu/thumb.webp",
       "dek": "Explore the preliminary design layer by layer: the house on its slope, the entry side, the flat and planted roofs, the upper floor, the main floor and the lower-level ADU.",
       "sourceNote": "Preliminary design, modeled from the design drawings: the main, upper and lower level plans at 1/8 inch = 1 foot, four elevations and the 3D plan views. Walls, wall openings, room names, the level areas, the floor to floor heights and the roof outline come from those sheets. The design may still change. Anything the sheets do not print is listed below as an assumption.",
       "learn": {
@@ -248,7 +306,7 @@
         "15 riser U stair"
       ],
       "kicker": "Seattle, second-story addition",
-      "thumb": "/portfolio/attached-house-second-story/thumb.png",
+      "thumb": "/portfolio/attached-house-second-story/thumb.webp",
       "dek": "Explore the addition layer by layer: the finished house beside its neighbor unit, the entry side, the new roof, the new upper floor, the main floor with its new stair and the floor platform.",
       "sourceNote": "Modeled from the plan set: the proposed main and upper floor plans, the roof plan and the existing and proposed elevations at 1/4 inch = 1 foot. Walls, openings, window sizes, room names, the floor, plate and ridge heights, the roof pitch and the overhangs come from those sheets. Anything the sheets do not print is listed below as an assumption.",
       "learn": {
@@ -315,7 +373,7 @@
         "Basement bath remodel"
       ],
       "kicker": "North King County, as-built permit and bath remodel",
-      "thumb": "/portfolio/daylight-basement-house/thumb.png",
+      "thumb": "/portfolio/daylight-basement-house/thumb.webp",
       "dek": "Explore the house layer by layer: the house on its slope, the street side, the roof, the main floor, the finished basement and the basement slab.",
       "sourceNote": "Modeled from the plan set: the existing basement and main floor plans and the proposed basement plan at 1/4 inch = 1 foot. Walls, openings, room names, the stair, the decks and the bath remodel come from those sheets. The set has no elevations, roof plan, window schedule or ceiling heights, so every height and the roof are assumptions, listed below.",
       "learn": {
@@ -379,7 +437,7 @@
         "Three bedrooms, two baths"
       ],
       "kicker": "Seattle, infill addition and remodel",
-      "thumb": "/portfolio/one-story-house-bedroom-addition/thumb.png",
+      "thumb": "/portfolio/one-story-house-bedroom-addition/thumb.webp",
       "dek": "Explore the house layer by layer: the finished house, the entry side, the roof, the floor plan, the rooms and the floor.",
       "sourceNote": "Modeled from the approved plan set: the proposed floor plan, roof plan, elevations and section at 1/4 inch = 1 foot. Walls, openings, room names, window sizes, the roof shape and pitches and the printed plate, header and ridge heights come from those sheets. Anything the sheets do not show is an assumption, listed below.",
       "learn": {
@@ -440,7 +498,7 @@
         "Four bedrooms, two baths"
       ],
       "kicker": "Seattle, duplex conversion study",
-      "thumb": "/portfolio/split-level-duplex-conversion/thumb.png",
+      "thumb": "/portfolio/split-level-duplex-conversion/thumb.webp",
       "dek": "Explore the house layer by layer: the finished house, the street side, the roofs, the first floor, the ground floor and the basement.",
       "sourceNote": "Modeled from the architect's existing and demolition floor plans for all three levels at 3/16 inch = 1 foot, the site plan and the owner's marked-up conversion sketches. Walls, openings, stairs, room names and the printed room sizes come from those sheets. The set has no elevations, sections or roof plan, so every height and the roof are assumptions, listed below.",
       "learn": {
@@ -502,7 +560,7 @@
         "Outside stair to the apartment"
       ],
       "kicker": "Garage apartment addition",
-      "thumb": "/portfolio/two-story-house-garage-apartment/thumb.png",
+      "thumb": "/portfolio/two-story-house-garage-apartment/thumb.webp",
       "dek": "Explore the house layer by layer: the finished house, the garage side, the roofs, the upper floor, the main floor and the floor deck.",
       "sourceNote": "Modeled from the designer's draft floor plans and elevations for the addition at 1/4 inch = 1 foot, with the full plan set floor plans, elevations and sections for the two-story house. Walls, openings, stairs and room names come from those sheets, and the new ridge height and roof pitch are printed. Heights that are not printed are scaled from the elevations and sections and listed below.",
       "learn": {
@@ -565,7 +623,7 @@
         "West deck and a covered east porch"
       ],
       "kicker": "Addition and new basement",
-      "thumb": "/portfolio/two-level-city-house/thumb.png",
+      "thumb": "/portfolio/two-level-city-house/thumb.webp",
       "dek": "Explore the house layer by layer: the finished house, the entry side, the roofs, the second floor, the first floor and the basement.",
       "sourceNote": "Modeled from the architect's schematic design floor plans, elevations and sections at 1/4 inch = 1 foot. Walls, openings, stairs and room names come from those sheets, and the floor levels, grade, plate height, building height and new roof pitch are printed. Heights that are not printed are scaled from the elevations and sections and listed below.",
       "learn": {
@@ -627,7 +685,7 @@
         "Shed roof with clerestory windows over a 5 foot deck"
       ],
       "kicker": "New house with an accessory unit",
-      "thumb": "/portfolio/garage-house-with-adu/thumb.png",
+      "thumb": "/portfolio/garage-house-with-adu/thumb.webp",
       "dek": "Explore the house layer by layer: the finished house, the deck side, the roof, the second floor, the first floor and the floor deck.",
       "sourceNote": "Modeled from a designer's progress deck: a site plan, both floor plans, four elevations and a section. The overall size, floor levels, ceiling and roof heights, the grade on the deck side and the room areas are printed. The plans are images rather than scaled drawings, so walls and openings are scaled from them using the printed overall dimensions; other heights are scaled from the elevations and listed below.",
       "learn": {
@@ -689,7 +747,7 @@
         "Plan drawn to scale with printed dimensions"
       ],
       "kicker": "Interior remodel",
-      "thumb": "/portfolio/three-bedroom-interior-remodel/thumb.png",
+      "thumb": "/portfolio/three-bedroom-interior-remodel/thumb.webp",
       "dek": "Explore the remodel layer by layer: the finished house, the entry side, the roof, the remodeled floor plan, every room and the floor deck.",
       "sourceNote": "Modeled from the proposed main level plan, drawn to scale at 3/8 inch to the foot with printed dimensions, plus the framing plan and the new bath interior elevation. Walls, openings, new window sizes and room names come from the plan; the wall height comes from the bath elevation and the roof form from the framing plan's approximate roof layout. Values the sheets do not print are listed below as assumptions.",
       "learn": {
@@ -753,7 +811,7 @@
         "Plan, ceiling plan and interior elevations used"
       ],
       "kicker": "Floor plan model",
-      "thumb": "/portfolio/l-shaped-single-story-house/thumb.png",
+      "thumb": "/portfolio/l-shaped-single-story-house/thumb.webp",
       "dek": "Explore the house layer by layer: the finished house, the entry side, the roof, the floor plan, every room and the floor deck.",
       "sourceNote": "Modeled from the first floor plan, the ceiling plan and the interior elevations. Walls, openings and the printed opening widths come from the plan; the wall height comes from an interior elevation. The sheets show no roof and name no rooms, so the roof form and room names are listed below as assumptions.",
       "learn": {
@@ -815,7 +873,7 @@
         "Openings traced from the plan; the printed sizes are used where given"
       ],
       "kicker": "Floor plan model",
-      "thumb": "/portfolio/one-story-house-bathroom-remodel/thumb.png",
+      "thumb": "/portfolio/one-story-house-bathroom-remodel/thumb.webp",
       "dek": "Explore the house layer by layer: the finished house, the entry side, the roof, the floor plan, every room and the floor deck.",
       "sourceNote": "Modeled from the proposed main floor plan. Walls, openings and room names come from the plan; the wall height is not printed. The sheets show no roof, so the roof form and heights are listed below as assumptions.",
       "learn": {

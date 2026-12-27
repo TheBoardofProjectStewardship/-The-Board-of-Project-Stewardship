@@ -90,11 +90,18 @@
       <p id="b3-info" class="bh-help" role="status" aria-live="polite"></p>
       <div id="b3-mass">
         <div class="b3-tools">
-          <label>Add <select id="b3-kind" class="bh-input"><option value="house">House</option><option value="addition">Addition</option><option value="adu">ADU</option><option value="shop">Shop / garage</option><option value="deck">Deck / patio</option></select></label>
+          <label class="b3-field" for="b3-kind">Add a box <select id="b3-kind" class="bh-input"><option value="house">House</option><option value="addition">Addition</option><option value="adu">ADU</option><option value="shop">Shop / garage</option><option value="deck">Deck / patio</option></select></label>
           <button class="bh-btn" id="b3-add" type="button">Add box</button>
-          <span id="b3-sel" class="b3-sel" hidden>Selected: <b id="b3-sel-name"></b>
-            W <input id="b3-w" class="bh-input b3-n" type="number" min="4" step="1" aria-label="Width in feet"> ft · D <input id="b3-d" class="bh-input b3-n" type="number" min="4" step="1" aria-label="Depth in feet"> ft · Floors <input id="b3-f" class="bh-input b3-n" type="number" min="1" max="4" step="1" aria-label="Floors"> · Turn <input id="b3-r" class="bh-input b3-n" type="number" step="15" aria-label="Turn in degrees, clockwise"> deg · East <input id="b3-x" class="bh-input b3-n" type="number" step="1" aria-label="Feet east of the middle of the lot"> ft · North <input id="b3-y" class="bh-input b3-n" type="number" step="1" aria-label="Feet north of the middle of the lot"> ft
-            <button class="bh-btn" id="b3-del" type="button">Delete</button></span>
+          <div id="b3-sel" class="b3-sel" hidden>
+            <p class="b3-sel-name">Selected: <b id="b3-sel-name"></b></p>
+            <label class="b3-field" for="b3-w">Width in feet <input id="b3-w" class="bh-input b3-n" type="number" min="4" step="1" aria-label="Width in feet"></label>
+            <label class="b3-field" for="b3-d">Depth in feet <input id="b3-d" class="bh-input b3-n" type="number" min="4" step="1" aria-label="Depth in feet"></label>
+            <label class="b3-field" for="b3-f">Floors <input id="b3-f" class="bh-input b3-n" type="number" min="1" max="4" step="1" aria-label="Floors"></label>
+            <label class="b3-field" for="b3-r">Turn in degrees, clockwise <input id="b3-r" class="bh-input b3-n" type="number" step="15" aria-label="Turn in degrees, clockwise"></label>
+            <label class="b3-field" for="b3-x">Feet east of the middle of the lot <input id="b3-x" class="bh-input b3-n" type="number" step="1" aria-label="Feet east of the middle of the lot"></label>
+            <label class="b3-field" for="b3-y">Feet north of the middle of the lot <input id="b3-y" class="bh-input b3-n" type="number" step="1" aria-label="Feet north of the middle of the lot"></label>
+            <button class="bh-btn" id="b3-del" type="button">Delete</button>
+          </div>
         </div>
         <div id="b3-canvas" class="b3-canvas" role="img" aria-label="3D view of the lot and the boxes on it. The table under the view gives the same checks as text."></div>
         <p class="bh-help">Drag a box to move it, or select it and type its East and North position. Drag empty ground to orbit, right-drag to pan, scroll to zoom. Floors are 10 ft each. Diagram only, not a survey or a design.</p>
@@ -123,9 +130,13 @@
 
   <style>
     .b3-canvas{height:560px;border-radius:12px;overflow:hidden;background:#0b1220;margin:.75rem 0;touch-action:none}
-    .b3-tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
-    .b3-tools label{display:flex;gap:.4rem;align-items:center}
-    .b3-n{width:4.5rem;display:inline-block;padding:.3rem .4rem}
+    .b3-tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:stretch}
+    .b3-tools label, .b3-field{display:flex;flex-direction:column;gap:.25rem;min-width:min(100%,11rem);font-size:.82rem;font-weight:700;color:#e2e8f0}
+    .b3-n{width:100%;display:block;padding:.45rem .55rem;min-height:44px}
+    .b3-sel{display:flex;flex-wrap:wrap;gap:.6rem;width:100%}
+    .b3-sel[hidden]{display:none!important}
+    .b3-sel-name{flex:1 1 100%;margin:0;color:#fff}
+    .bh-btn, .bh-input{min-height:44px}
     .b3-bad{color:#f87171;font-weight:700}.b3-ok{color:#4ade80;font-weight:700}
   </style>
   <script src="/assets/js/site.js" defer></script>

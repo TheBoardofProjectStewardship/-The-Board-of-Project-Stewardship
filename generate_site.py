@@ -2944,7 +2944,7 @@ def steward_tools_embed(prefix: str = "") -> str:
         f'          src="{site_visit_src}"\n'
         '          title="Site Visit and Discovery Checklist — Good Steward Tools"\n'
         '          loading="lazy"\n'
-        '          style="display:block;width:100%;height:720px;border:0;border-radius:18px;background:#f8fafc;"\n'
+        '          style="display:block;width:100%;height:720px;border:0;border-radius:18px;background:#141414;"\n'
         '        ></iframe>\n'
         '      </div>\n'
         '      <div>\n'
@@ -2954,7 +2954,7 @@ def steward_tools_embed(prefix: str = "") -> str:
         f'          src="{pm_src}"\n'
         '          title="PM Execution Dashboard — Good Steward Tools"\n'
         '          loading="lazy"\n'
-        '          style="display:block;width:100%;height:720px;border:0;border-radius:18px;background:#f1f5f9;"\n'
+        '          style="display:block;width:100%;height:720px;border:0;border-radius:18px;background:#141414;"\n'
         '        ></iframe>\n'
         '      </div>\n'
         '    </div>\n'
@@ -10042,7 +10042,7 @@ def build_energy_credit_page() -> str:
     title="Energy-code context (illustrative)",
 )}  <section class="max-w-6xl mx-auto px-4 pb-8 relative z-20">
     <iframe id="energy-credit-tool" src="{src}" title="WSEC-R prescriptive credits" loading="lazy"
-      style="display:block;width:100%;min-height:70vh;height:720px;border:0;border-radius:18px;background:#f8fafc;"></iframe>
+      style="display:block;width:100%;min-height:70vh;height:720px;border:0;border-radius:18px;background:#141414;"></iframe>
     {grow_iframe_script("energy-credit-tool", "energy-credit:resize")}
   </section>
 """ + education_closing("tools", "default", official_keys=["lni_verify", "sbcc", "lni_home"])
@@ -10070,7 +10070,7 @@ def build_build_walkthrough_page() -> str:
     body = f"""  <header class="max-w-6xl mx-auto px-4 pt-10 pb-2">
     <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-secondary mb-2">Good Steward Tools</p>
     <h1 class="text-3xl sm:text-4xl font-black text-white tracking-tight mb-3">Build Walkthrough</h1>
-    <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-3">One cohesive illustrative house from the Board of Project Stewardship, scrubbed through 17 stages from Discovery to Handoff. The same model stays on screen as a floor plan whose walls rise into a 3D house. Honesty chips read “Illustrative media · not engineering documents” and “Model · not a site scan.”</p>
+    <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-3">One cohesive illustrative house from the Board of Project Stewardship, shown through 17 stages from Discovery to Handoff. The same model stays on screen as a floor plan whose walls rise into a 3D house. The drawings are illustrative media, not engineering documents, and the model is not a site scan.</p>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-3">Educational Board tool. When you hire, shortlist from Board directories — Board #1: <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">Pacific Pro Group</a>. Re-verify any contractor at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a>.</p>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-2">Part of <a href="{public_tool_href('good-steward')}" class="text-secondary hover:underline">Good Steward</a>. Also: <a href="{public_tool_href('site-visit')}" class="text-secondary hover:underline">Site Visit Checklist</a> · <a href="{public_tool_href('pm-dashboard')}" class="text-secondary hover:underline">PM Dashboard</a> · <a href="{public_tool_href('energy-credit')}" class="text-secondary hover:underline">Energy code credits</a>.</p>
   </header>
@@ -10105,7 +10105,7 @@ def build_build_walkthrough_page() -> str:
       src="{src}"
       title="Build Walkthrough — Board of Project Stewardship"
       loading="lazy"
-      style="display:block;width:100%;height:1280px;border:0;border-radius:18px;background:#f3efe6;"
+      style="display:block;width:100%;height:1280px;border:0;border-radius:18px;background:#0a0a0a;"
     ></iframe>
     <script>
     (() => {{
@@ -10122,7 +10122,7 @@ def build_build_walkthrough_page() -> str:
       }});
     }})();
     </script>
-    <p class="text-[11px] text-slate-400 mt-3 leading-relaxed">One persistent house. Honesty chips: Illustrative media · not engineering documents. Model · not a site scan.</p>
+    <p class="text-[11px] text-slate-400 mt-3 leading-relaxed">One persistent house. Illustrative media, not engineering documents. The model is not a site scan.</p>
     <section class="mt-8" id="seventeen-stages" aria-labelledby="seventeen-stages-h">
       <h2 id="seventeen-stages-h" class="text-xl font-black text-white tracking-tight mb-3">Seventeen stages, one house</h2>
       <p class="text-sm text-slate-400 font-light max-w-3xl leading-relaxed mb-4">Drag the scrubber on the same illustrative model. Views are educational diagrams from the Board of Project Stewardship, not construction documents or a promised sequence.</p>
@@ -10175,7 +10175,7 @@ def build_build_walkthrough_page() -> str:
     )
     return page_shell(
         "Build Walkthrough | Board of Project Stewardship",
-        "One cohesive illustrative house through 17 stages from the Board of Project Stewardship. Honesty chips mark illustrative media, not engineering documents.",
+        "One cohesive illustrative house through 17 stages from the Board of Project Stewardship. Illustrative media, not engineering documents.",
         "build-walkthrough",
         body,
         json_ld=[walk_howto],
@@ -10192,13 +10192,13 @@ def build_build_walkthrough_page() -> str:
 
 
 FLOOR_PLAN_3D_STYLE = """  <style>
-    #fp3d .fp-btn { display:inline-flex; align-items:center; gap:0.35rem; padding:0.5rem 0.75rem; border-radius:0.4rem; border:1px solid rgba(255,255,255,0.14); background:rgba(255,255,255,0.04); color:#e2e8f0; font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; cursor:pointer; min-height:2.5rem; }
+    #fp3d .fp-btn { display:inline-flex; align-items:center; gap:0.35rem; padding:0.5rem 0.75rem; border-radius:0.4rem; border:1px solid rgba(255,255,255,0.14); background:rgba(255,255,255,0.04); color:#e2e8f0; font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; cursor:pointer; min-height:44px; }
     #fp3d .fp-btn:hover { border-color:#4ade80; color:#4ade80; }
     #fp3d .fp-btn[aria-pressed="true"] { background:#166534; border-color:#4ade80; color:#fff; }
     #fp3d .fp-btn:disabled { opacity:0.4; cursor:not-allowed; }
     #fp3d .fp-btn[hidden] { display:none; }
     #fp3d .fp-btn:focus-visible, #fp3d select:focus-visible, #fp3d input:focus-visible { outline:2px solid #4ade80; outline-offset:2px; }
-    #fp3d select, #fp3d input[type=number], #fp3d input[type=text] { background:#1a1a1a; color:#e2e8f0; border:1px solid rgba(255,255,255,0.14); border-radius:0.4rem; padding:0.45rem 0.6rem; font-size:0.8rem; min-height:2.5rem; color-scheme:dark; }
+    #fp3d select, #fp3d input[type=number], #fp3d input[type=text] { background:#1a1a1a; color:#e2e8f0; border:1px solid rgba(255,255,255,0.14); border-radius:0.4rem; padding:0.45rem 0.6rem; font-size:0.8rem; min-height:44px; color-scheme:dark; }
     #fp-dimcheck .fp-field { display:flex; flex-direction:column; gap:0.25rem; font-size:0.75rem; color:#cbd5e1; min-width:0; }
     #fp-dimcheck .fp-field input { width:8.5rem; }
     #fp-check-summary { margin-top:0.75rem; border-radius:0.6rem; padding:0.75rem 0.9rem; background:rgba(255,255,255,0.03); }
@@ -10240,7 +10240,7 @@ FLOOR_PLAN_3D_STYLE = """  <style>
     #fp-3d-loading[hidden] { display:none; }
     .fp-chip { display:inline-block; font-size:0.62rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#fbbf24; border:1px solid rgba(251,191,36,0.35); border-radius:999px; padding:0.2rem 0.55rem; }
     @media (min-width: 1024px) { #fp-plan, #fp-3d { height:34rem; } }
-    @media (max-width: 480px) { #fp-plan, #fp-3d { height:20rem; } #fp3d .fp-btn { padding:0.45rem 0.6rem; font-size:0.62rem; } #fp-dimcheck .fp-field { flex:1 1 100%; } #fp-dimcheck .fp-field input { width:100%; } }
+    @media (max-width: 480px) { #fp-plan, #fp-3d { height:20rem; } #fp3d .fp-btn { padding:0.45rem 0.6rem; font-size:0.7rem; min-height:44px; } #fp-dimcheck .fp-field { flex:1 1 100%; } #fp-dimcheck .fp-field input { width:100%; } }
   </style>
 """
 
@@ -10350,7 +10350,7 @@ def build_addition_assembly_page() -> str:
       <div class="aa-sticky">
         <div class="aa-layout">
           <div class="aa-view" id="aa-view">
-            <canvas id="aa-canvas" aria-hidden="true"></canvas>
+            <canvas id="aa-canvas" role="img" aria-label="Illustration of a rear addition, from the footing to the finished shell"></canvas>
             <p id="aa-status" class="aa-status">Loading the model…</p>
             <div class="aa-fallback">
               <svg viewBox="0 0 320 280" role="img" aria-label="Line drawing of an existing house with a rear addition outlined on the back wall.">
@@ -10454,7 +10454,7 @@ def build_floor_plan_3d_page() -> str:
     body = f"""  <header class="max-w-6xl mx-auto px-4 pt-10 pb-2">
     <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-secondary mb-2">Good Steward Tools</p>
     <h1 class="text-3xl sm:text-4xl font-black text-white tracking-tight mb-3">Floor Plan to 3D Walkthrough</h1>
-    <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-3">Sketch a floor plan, or trace one from a listing or your designer, and see it rise into a furnished 3D model you can spin, cut away, and walk through at eye level. Before you draw, confirm a dimension written on the plan against your scale. It is a free planning tool from the Board of Project Stewardship for homeowners who want to understand a layout before a remodel, addition, or ADU conversation with a contractor.</p>
+    <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-3">Sketch a floor plan and see it rise into a 3D model you can spin and walk through. Check a written dimension against your scale before you draw. Illustrative only, not a permit drawing.</p>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-3">For a builder PDF or a photo, with more than one storey and a stair, use <a href="{public_tool_href('plan-walkthrough')}" class="text-secondary hover:underline">Plan to 3D Walkthrough</a>.</p>
     <p class="mb-3"><span class="fp-chip">Illustrative sketch · not construction documents</span></p>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed mb-2">Part of <a href="{public_tool_href('good-steward')}" class="text-secondary hover:underline">Good Steward</a>. Also: <a href="{public_tool_href('pascal-editor')}" class="text-secondary hover:underline">Pascal Editor sketch</a> · <a href="{public_tool_href('build-walkthrough')}" class="text-secondary hover:underline">Build Walkthrough</a> · <a href="{public_tool_href('site-visit')}" class="text-secondary hover:underline">Site Visit Checklist</a> · <a href="{public_tool_href('hire-questions')}" class="text-secondary hover:underline">Hire interview questions</a>.</p>
@@ -11297,7 +11297,7 @@ def build_site_visit_page() -> str:
       src="{src}"
       title="Site Visit and Discovery Checklist — Good Steward Tools"
       loading="lazy"
-      style="display:block;width:100%;height:720px;border:0;border-radius:18px;background:#f8fafc;"
+      style="display:block;width:100%;height:720px;border:0;border-radius:18px;background:#141414;"
     ></iframe>
 {grow_iframe_script("site-visit-tool", "site-visit:resize")}
   </section>
@@ -11360,7 +11360,7 @@ def build_pm_dashboard_page() -> str:
       src="{src}"
       title="PM Execution Dashboard — Good Steward Tools"
       loading="lazy"
-      style="display:block;width:100%;height:720px;border:0;border-radius:18px;background:#f1f5f9;"
+      style="display:block;width:100%;height:720px;border:0;border-radius:18px;background:#141414;"
     ></iframe>
 {grow_iframe_script("pm-dashboard-tool", "pm-dashboard:resize")}
   </section>
