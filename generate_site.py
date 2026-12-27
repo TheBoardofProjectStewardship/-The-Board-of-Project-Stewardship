@@ -9236,6 +9236,11 @@ def refresh_news_pages(stories: list[dict]) -> None:
         news_patched = apply_managed_by_disclosure(news_patched)
         if news_patched != news_html:
             news_path.write_text(news_patched, encoding="utf-8")
+        from scripts.apply_conversion_seo import apply_post_links
+        apply_post_links(news_path, rel)
+        disclosed = apply_managed_by_disclosure(news_path.read_text(encoding="utf-8"))
+        if disclosed != news_path.read_text(encoding="utf-8"):
+            news_path.write_text(disclosed, encoding="utf-8")
     generated_index = build_news_index(stories)
     published_index = _git_head_text("news.html")
     has_new_story = any(story["out_name"] not in published_index for story in stories)

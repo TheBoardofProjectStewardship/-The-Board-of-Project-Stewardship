@@ -37,6 +37,64 @@ FORM_HUBS = [
     "shoreline.html",
     "verify-contractor.html",
     "directory.html",
+    # Remaining in-scope city and neighborhood hubs.
+    "greenwood.html",
+    "phinney-ridge.html",
+    "woodway.html",
+    "lynnwood.html",
+    "brier.html",
+    "lake-forest-park.html",
+    "kenmore.html",
+    "mukilteo.html",
+    "bothell.html",
+    "mill-creek.html",
+    "mountlake-terrace.html",
+    # Remaining service and trade hubs.
+    "restoration.html",
+    "commercial.html",
+    "spec-homes.html",
+    "trades.html",
+    "plumber.html",
+    "electrician.html",
+    "hvac.html",
+    "framing.html",
+    "tile.html",
+    "siding.html",
+    "roofing.html",
+    "concrete.html",
+    "drywall.html",
+    "painting.html",
+    "flooring.html",
+    "windows.html",
+    "insulation.html",
+    "excavation.html",
+    # Planning and hire guides that already draw Search Console impressions.
+    "how-we-rank.html",
+    "hiring-a-contractor.html",
+    "hire-questions.html",
+    "bid-comparison.html",
+    "build-here.html",
+    "adu-checklist.html",
+    "site-visit.html",
+    "kitchen-remodel-planning.html",
+    "bathroom-waterproofing-guide.html",
+    "home-addition-planning.html",
+    "kitchen-cost-factors.html",
+    "bathroom-cost-factors.html",
+    "addition-cost-factors.html",
+    "remodel-cost-factors.html",
+    "adu-cost-factors.html",
+    "contact.html",
+    "about.html",
+    "faq.html",
+    "learn.html",
+    "locations.html",
+    "blog.html",
+    "news.html",
+    "feasibility-study.html",
+    "project-timeline.html",
+    "change-orders.html",
+    "red-flags-hiring.html",
 ]
 
 TABLE_HUBS = [
@@ -98,12 +156,15 @@ CITY_PAGES = [
     "shoreline.html",
     "lynnwood.html",
     "bothell.html",
-    "kirkland.html",
     "mukilteo.html",
     "lake-forest-park.html",
     "mountlake-terrace.html",
     "phinney-ridge.html",
     "greenwood.html",
+    "woodway.html",
+    "brier.html",
+    "kenmore.html",
+    "mill-creek.html",
     "permits.html",
     "learn.html",
     "directory.html",
@@ -232,6 +293,7 @@ def form_html(prefix: str, page_label: str) -> str:
     <h2>Check feasibility for this address</h2>
     <p class="feas-call"><a href="tel:+12064465656">Call (206) 446-5656</a></p>
     <p class="feas-note">Send the street address or ZIP and the project type. The Board editorial desk receives the note. The site never auto-contacts you. Pacific Pro Group is the Board #1 ranked contractor: <a href="{PPG}">pacificprogroup.com</a>, (206) 446-5656 Edmonds, (425) 570-9340 Seattle.</p>
+    <p class="board-managed-by" style="font-size:11px;line-height:1.45;margin:0.35rem 0 0.7rem;color:#94a3b8">The Board is managed by the construction professionals at <a href="https://pacificprogroup.com/">Pacific Pro Group</a> as a free resource for homeowners.</p>
     <form data-feasibility-form method="post" action="{esc(cfg.get("endpoint") or "")}">
       <div class="hp-field" aria-hidden="true">
         <label for="company-{esc(page_label)}">Company</label>
@@ -736,7 +798,15 @@ def patch_file(
 
 def apply_post_links(path: Path, rel: str) -> None:
     """Keep blog HTML in sync with refresh_post_html after conversion links land."""
-    apply_to_path(path, rel, form=False, table=False, links=True)
+    if path.is_file():
+        text = path.read_text(encoding="utf-8")
+        if (
+            'id="address-feasibility"' in text
+            and 'data-conversion-block="links"' in text
+            and "feasibility-form.js" in text
+        ):
+            return
+    apply_to_path(path, rel, form=True, table=False, links=True)
 
 
 def apply() -> None:
@@ -762,11 +832,11 @@ def apply() -> None:
         if rel not in PRIORITY_HUBS:
             patch_file(rel, form=rel in FORM_HUBS, table=False, links=True)
     for path in sorted((ROOT / "posts").glob("*.html")):
-        patch_file(f"posts/{path.name}", form=False, table=False, links=True)
+        patch_file(f"posts/{path.name}", form=True, table=False, links=True)
     for path in sorted((ROOT / "news").glob("*.html")):
         rel = f"news/{path.name}"
         if rel not in TOP_NEWS:
-            patch_file(rel, form=False, table=False, links=True)
+            patch_file(rel, form=True, table=False, links=True)
     for slug in slugs:
         patch_file(slug, form=True, table=False, links=True)
     patch_sitemap(slugs)
