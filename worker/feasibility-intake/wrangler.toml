@@ -1,0 +1,17 @@
+name = "bops-feasibility-intake"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+LEAD_NOTIFY_EMAIL = "editorial@boardofprojectstewardship.com"
+EMAIL_FROM = "Board of Project Stewardship <feasibility@mail.boardofprojectstewardship.com>"
+
+[[kv_namespaces]]
+binding = "LIMITS"
+id = "c3e0f9511dff4883b2b16eae43be13ea"
+
+[[send_email]]
+name = "EMAIL"
+destination_address = "editorial@boardofprojectstewardship.com"
+allowed_sender_addresses = ["feasibility@mail.boardofprojectstewardship.com"]
