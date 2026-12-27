@@ -4540,17 +4540,19 @@ def feasibility_calculator_html() -> str:
     """Live Feasibility & Estimate Calculator from the site-visit salesman guide.
 
     Line items and prices match tools/site-visit/index.html. Do not reprice them.
+    Alex, Dec 27: these are the Board's own planning figures. Do not add a source
+    or credit line on the numbers.
     """
     return """        <div class="feas-calc bg-charcoal border border-white/10 rounded-xl p-4 sm:p-5" id="feasibility-calculator">
           <h3 class="feas-title">Live Feasibility &amp; Estimate Calculator</h3>
           <p class="feas-note">Planning estimate, not a bid.</p>
           <div class="feas-total-bar">
             <span id="feas-total-label">Estimated total</span>
-            <strong id="calc_total_display" aria-live="polite" aria-atomic="true">$62,000</strong>
+            <strong id="calc_total_display" aria-live="polite" aria-atomic="true">Enter square footage</strong>
           </div>
           <h4 class="feas-section">Pre-Construction Package</h4>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_feasibility">
               <input type="checkbox" id="cb_feasibility" class="feas-input" checked>
               <span class="feas-name">Feasibility Study</span>
               <span class="feas-price">$5,000</span>
@@ -4572,7 +4574,7 @@ def feasibility_calculator_html() -> str:
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_permits">
               <input type="checkbox" id="cb_permits" class="feas-input" checked>
               <span class="feas-name">Permits</span>
               <span class="feas-price">$6,000</span>
@@ -4587,7 +4589,7 @@ def feasibility_calculator_html() -> str:
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_plans">
               <input type="checkbox" id="cb_plans" class="feas-input" checked>
               <span class="feas-name">Blueprints &amp; Layouts</span>
               <span class="feas-price">$12,000</span>
@@ -4600,7 +4602,7 @@ def feasibility_calculator_html() -> str:
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_design_pkg">
               <input type="checkbox" id="cb_design_pkg" class="feas-input" checked>
               <span class="feas-name">Design &amp; Materials</span>
               <span class="feas-price">$7,000</span>
@@ -4618,7 +4620,7 @@ def feasibility_calculator_html() -> str:
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_geotech">
               <input type="checkbox" id="cb_geotech" class="feas-input" checked>
               <span class="feas-name">Geotechnical Engineering</span>
               <span class="feas-price">$15,000</span>
@@ -4645,7 +4647,7 @@ def feasibility_calculator_html() -> str:
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_structural">
               <input type="checkbox" id="cb_structural" class="feas-input" checked>
               <span class="feas-name">Structural Engineering</span>
               <span class="feas-price">$12,000</span>
@@ -4658,7 +4660,7 @@ def feasibility_calculator_html() -> str:
             </details>
           </div>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_survey">
               <input type="checkbox" id="cb_survey" class="feas-input" checked>
               <span class="feas-name">Survey</span>
               <span class="feas-price">$5,000</span>
@@ -4677,29 +4679,29 @@ def feasibility_calculator_html() -> str:
             <p><strong>Planning/Permitting:</strong> 4 – 6 months</p>
             <p><strong>Construction:</strong> 6 – 8 months</p>
           </div>
-          <label class="feas-field">Estimated Square Footage
+          <label class="feas-field" for="est_sqft">Estimated Square Footage
             <span class="feas-sqft-wrap">
-              <input type="number" id="est_sqft" class="feas-input" inputmode="numeric" min="0" step="1" placeholder="e.g., 500">
+              <input type="number" id="est_sqft" name="est_sqft" class="feas-input feas-sqft" inputmode="numeric" min="0" step="1" placeholder="e.g., 500">
               <span class="feas-unit">sq ft</span>
             </span>
           </label>
           <fieldset class="feas-tiers">
             <legend>Material &amp; Finish Tier</legend>
-            <label class="feas-tier">
+            <label class="feas-tier" for="tier_good">
               <input type="radio" name="est_tier" id="tier_good" value="300" class="feas-input">
               <span class="feas-tier-copy">
                 <span class="feas-tier-line"><span class="feas-tier-name">Good Tier</span><span>~$300/SF</span></span>
                 <span class="feas-tier-note">Solid, durable selections with proven local materials, standard appliances, and clean, timeless finishes.</span>
               </span>
             </label>
-            <label class="feas-tier">
+            <label class="feas-tier" for="tier_better">
               <input type="radio" name="est_tier" id="tier_better" value="500" class="feas-input" checked>
               <span class="feas-tier-copy">
                 <span class="feas-tier-line"><span class="feas-tier-name">Better Tier</span><span>~$500/SF</span></span>
                 <span class="feas-tier-note">Elevated materials, custom millwork, upgraded appliances/windows, enhanced detailing, and energy-efficient systems.</span>
               </span>
             </label>
-            <label class="feas-tier">
+            <label class="feas-tier" for="tier_best">
               <input type="radio" name="est_tier" id="tier_best" value="700" class="feas-input">
               <span class="feas-tier-copy">
                 <span class="feas-tier-line"><span class="feas-tier-name">Best Tier</span><span>~$700/SF</span></span>
@@ -4709,7 +4711,7 @@ def feasibility_calculator_html() -> str:
           </fieldset>
           <h4 class="feas-section">Common Additions</h4>
           <div class="feas-item">
-            <label class="feas-row">
+            <label class="feas-row" for="cb_bathroom">
               <input type="checkbox" id="cb_bathroom" class="feas-input">
               <span class="feas-name">Add Bathroom</span>
               <span class="feas-price">$45,000 Base</span>
@@ -4731,7 +4733,7 @@ def feasibility_calculator_html() -> str:
                 </ul>
                 <p><strong>Material Tier Pricing:</strong></p>
                 <ul>
-                  <li>Good (about $45k): Locally sourced materials approved by PPG</li>
+                  <li>Good (about $45k): Locally sourced materials</li>
                   <li>Better ($50k-$75k): Custom cabinets and high-end materials</li>
                   <li>Best ($75k+): Luxury custom design, designer-selected materials</li>
                 </ul>
@@ -4754,6 +4756,86 @@ def place_hub_calculator_html() -> str:
         + "\n    </div>\n"
         "  </div>\n"
     )
+
+
+_PHASE2_TOOL_MARK = "<!-- board-tool:"
+_CALC_OPEN = '<div class="feas-calc bg-charcoal border border-white/10 rounded-xl p-4 sm:p-5" id="feasibility-calculator">'
+
+
+def snapshot_phase2_tool_pages() -> dict[Path, str]:
+    """Keep Phase 2 tool mounts. A full generate rewrites those pages without them.
+
+    PR #369 restored published HTML after generate dropped the mounts. Snapshot
+    the published pages first, then put a page back only when generate removed
+    its board-tool block.
+    """
+    found: dict[Path, str] = {}
+    skip = {"node_modules", "intake", "tests", "docs", "state", "data", "vendor", ".git"}
+    for path in SITE_DIR.rglob("*.html"):
+        rel = path.relative_to(SITE_DIR)
+        if any(part in skip for part in rel.parts):
+            continue
+        text = path.read_text(encoding="utf-8")
+        if _PHASE2_TOOL_MARK in text:
+            found[path] = text
+    return found
+
+
+def restore_phase2_tool_pages(snapshot: dict[Path, str]) -> int:
+    restored = 0
+    for path, prior in snapshot.items():
+        current = path.read_text(encoding="utf-8") if path.is_file() else ""
+        if _PHASE2_TOOL_MARK not in current:
+            path.write_text(prior, encoding="utf-8")
+            restored += 1
+            print(f"  restored Phase 2 tool mounts on {path.relative_to(SITE_DIR)}")
+    return restored
+
+
+def replace_feasibility_calculator_block(html: str, new_block: str) -> str:
+    """Swap the generated calculator block, including nested detail panels."""
+    start = html.find(_CALC_OPEN)
+    if start < 0:
+        return html
+    i = start
+    depth = 0
+    while i < len(html):
+        next_open = html.find("<div", i)
+        next_close = html.find("</div>", i)
+        if next_close < 0:
+            return html
+        if next_open != -1 and next_open < next_close:
+            depth += 1
+            i = next_open + 4
+        else:
+            depth -= 1
+            i = next_close + len("</div>")
+            if depth == 0:
+                return html[:start] + new_block.strip() + html[i:]
+    return html
+
+
+def stamp_feasibility_calculator_pages() -> int:
+    """Write the generator calculator onto every published page that already has one.
+
+    Polished posts keep their HTML across generate, so the stamp is what updates
+    those copies. Homepage keeps the mobile collapse wrapper around the block.
+    """
+    block = feasibility_calculator_html()
+    stamped = 0
+    skip = {"node_modules", "intake", "tests", "docs", "state", "data", "vendor", ".git"}
+    for path in SITE_DIR.rglob("*.html"):
+        rel = path.relative_to(SITE_DIR)
+        if any(part in skip for part in rel.parts):
+            continue
+        text = path.read_text(encoding="utf-8")
+        if 'id="feasibility-calculator"' not in text:
+            continue
+        updated = replace_feasibility_calculator_block(text, block)
+        if updated != text:
+            path.write_text(updated, encoding="utf-8")
+            stamped += 1
+    return stamped
 
 
 _HOME_PPG_PHOTOS = {
@@ -18686,6 +18768,7 @@ def main(argv: list[str] | None = None) -> None:
         ping_indexnow()
         return
 
+    phase2_snapshot = snapshot_phase2_tool_pages()
     write_board_icons()
     additions, kitchen, bathrooms, custom_homes, commercial, spec_homes, edmonds_custom, trades_data = load_all_rankings()
 
@@ -18873,6 +18956,10 @@ def main(argv: list[str] | None = None) -> None:
     print(f"  IndexNow key hosted at /{indexnow_key}.txt (preserved via .well-known/indexnow-key.txt)")
     if args.indexnow or os.environ.get("INDEXNOW_PING") == "1":
         ping_indexnow()
+    restored = restore_phase2_tool_pages(phase2_snapshot)
+    stamped = stamp_feasibility_calculator_pages()
+    print(f"  Phase 2 tool pages restored: {restored}")
+    print(f"  estimate calculator pages stamped: {stamped}")
     finalize_published_html()
     write_search_index()
     print("Done.")

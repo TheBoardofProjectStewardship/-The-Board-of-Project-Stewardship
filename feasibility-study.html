@@ -42,6 +42,86 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://boardofprojectstewardship.com/#organization",
+      "name": "Board of Project Stewardship",
+      "url": "https://boardofprojectstewardship.com/",
+      "description": "The Board of Project Stewardship publishes construction standards and contractor directories for the Pacific Northwest \u2014 King County, Snohomish County, and Seattle \u2014 shortlists firms homeowners can hire with confidence.",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Pacific Northwest",
+          "containedInPlace": {
+            "@type": "Country",
+            "name": "United States"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "King County",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Washington"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Snohomish County",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Washington"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Seattle",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Washington"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Edmonds",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Washington"
+          }
+        }
+      ],
+      "email": "editorial@boardofprojectstewardship.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://boardofprojectstewardship.com/assets/icons/seal-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/TheBoardofProjectStewardship",
+        "https://boardofprojectstewardship.substack.com/",
+        "https://medium.com/@editorial_35632",
+        "https://app.qwoted.com/sources/board-of-project-stewardship",
+        "https://issuu.com/boardofprojectstewardship"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://boardofprojectstewardship.com/#website",
+      "url": "https://boardofprojectstewardship.com/",
+      "name": "Board of Project Stewardship",
+      "publisher": {
+        "@id": "https://boardofprojectstewardship.com/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
     {
@@ -226,16 +306,16 @@
 }
 </style>
 <div class="ppg-fs-host" id="ppg-feasibility-study">
-<noscript><p>The feasibility study needs JavaScript. Call Pacific Pro Group at (206) 446-5656 (Edmonds) or (425) 570-9340 (Seattle) and we will run it for you.</p></noscript>
+<noscript><p>The feasibility study needs JavaScript. Call Pacific Pro Group, the Board's #1 contractor, at (206) 446-5656 (Edmonds) or (425) 570-9340 (Seattle) to have it run for you.</p></noscript>
 </div>
 <script data-cfasync="false" data-no-defer="1" data-no-optimize="1" data-no-minify="1" data-pagespeed-no-defer>
 (function () {
   "use strict";
   /* Tool files and pinned build. Change VER only with a reviewed release. */
-  var SRC = "", VER = "20261217b";
+  var SRC = "", VER = "20261227a";
   var BASE = SRC + "/assets/feasibility/ppg/" + VER + "/";
   var FONT = "font:15px/1.5 Montserrat,Arial,sans-serif;padding:18px 4px;margin:0";
-  var PHONE = 'Call Pacific Pro Group at <a href="tel:+12064465656">(206) 446-5656</a> (Edmonds) or <a href="tel:+14255709340">(425) 570-9340</a> (Seattle) and we will run it for you.';
+  var PHONE = 'Call Pacific Pro Group, the Board\'s #1 contractor, at <a href="tel:+12064465656">(206) 446-5656</a> (Edmonds) or <a href="tel:+14255709340">(425) 570-9340</a> (Seattle) to have it run for you.';
   function say(m) { try { console.info("[ppg-fs] " + m); } catch (e) {} }
   function start() {
     var host = document.getElementById("ppg-feasibility-study");
@@ -374,7 +454,7 @@
       </div>
       <div>
         <h3 class="text-base font-bold text-white mb-1">Section 4: Planning Readout</h3>
-        <p class="text-sm text-slate-400 font-light leading-relaxed">A short readout of what likely fits on the lot, with planning benchmarks from Pacific Pro Group, ranked Board #1.</p>
+        <p class="text-sm text-slate-400 font-light leading-relaxed">A short readout of what likely fits on the lot.</p>
       </div>
       <div>
         <h3 class="text-base font-bold text-white mb-1">Section 5: Key Limits Table</h3>
