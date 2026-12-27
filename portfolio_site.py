@@ -147,7 +147,7 @@ def model_section(entry: dict, cfg: dict | None, *, standalone: bool = False, st
           <p class="ppgm-service-area">Serving Edmonds, Seattle, and communities across King and Snohomish counties.</p>
         </section>
 '''
-    kicker = "Pacific Pro Group · Design + Build" if standalone else "Pacific Pro Group portfolio"
+    kicker = "Pacific Pro Group · Design + Build" if standalone else '<a href="https://pacificprogroup.com/" target="_blank" rel="noopener">Board #1 contractor portfolio: Pacific Pro Group</a>'
     heading = "h2" if standalone else "h1"
     still_style = f' style="--ppgm-still-image: url(&quot;{esc(still)}&quot;)"' if still else ""
     rooms_html = "".join(
@@ -294,7 +294,7 @@ def grid_page(projects: list[dict]) -> str:
     </li>''')
     body = f'''<div class="max-w-6xl mx-auto px-4 pt-8 pb-12 relative z-20">
   <header class="mb-8 max-w-3xl">
-    <p class="text-xs uppercase tracking-wider text-slate-400">Pacific Pro Group</p>
+    <p class="text-xs uppercase tracking-wider text-slate-400"><a href="https://pacificprogroup.com/" target="_blank" rel="noopener">Board #1 contractor portfolio: Pacific Pro Group</a></p>
     <h1 class="text-3xl md:text-4xl font-bold text-white tracking-tight mt-2">Portfolio: project models in 3D</h1>
     <p class="text-slate-300 mt-3">Interactive line-drawing models of Pacific Pro Group projects, built from each project's plans. Open a model to peel back the roof, walk the floor plan and go to any room.</p>
   </header>

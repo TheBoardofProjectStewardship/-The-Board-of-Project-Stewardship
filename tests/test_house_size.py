@@ -20,14 +20,12 @@ class HouseSizePageTests(unittest.TestCase):
         self.assertIn('id="house_size_total"', html)
         self.assertIn("Square feet to add or build", html)
         self.assertNotIn("Estimated Square Footage", html)
-        self.assertIn("$62,000", html)
-        self.assertIn("$5,000", html)
-        self.assertIn("$15,000", html)
-        self.assertIn("if(isChecked('cb_geotech')) total += 15000;", html)
-        self.assertIn("total += (sqft * tierPrice);", html)
-        calc = html.split("function updateCalculator()", 1)[1].split("document.querySelectorAll('.calc-input')", 1)[0]
-        self.assertIn("est_sqft", calc)
-        self.assertNotIn("existing_sqft", calc)
+        self.assertNotIn("$62,000", html)
+        self.assertNotIn("$5,000", html)
+        self.assertNotIn("$15,000", html)
+        self.assertNotIn("tierPrice", html)
+        self.assertIn("est_sqft", html)
+        self.assertIn("existing_sqft", html)
 
     def test_workflow_rebuilds_weekly(self):
         yml = (ROOT / ".github" / "workflows" / "house-size-index.yml").read_text(encoding="utf-8")

@@ -111,7 +111,16 @@ function boot() {
   const hashed = articles.findIndex((item) => item.id === hash);
   if (hashed >= 0) chosen = hashed;
 
-  import(RENDER_LIB).then((THREE) => {
+  function webglAvailable() {
+    try {
+      const c = document.createElement('canvas');
+      return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+    } catch (e) {
+      return false;
+    }
+  }
+
+  (webglAvailable() ? import(RENDER_LIB) : Promise.reject(new Error('no-webgl'))).then((THREE) => {
     startScene(THREE);
   }).catch(() => {
     view.classList.add('is-fallback');
