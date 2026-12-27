@@ -19,9 +19,8 @@ Original research markdown was not in the repository.
 | 10 | Crescent Builds | https://crescentbuilds.com/ | Seattle, WA (N Seattle) | (206) 362-3882 | Design-build firm since 2007 doing full-scale renovations and design-custom residential builds (MBAKS). |  |
 | 11 | NUCON Construction & Development | https://nuconhomeconstruction.com/ | Edmonds, WA |  | Edmonds-based new construction / development: custom homes, townhomes, DADUs; Lic. #NUCONL*762RQ on site. |  |
 | 12 | Northlight Custom Builders LLC | https://northlightcustom.com/ | Mukilteo, WA | (425) 977-9661 | BIAW Certified Builder; design-build serving Edmonds–Everett corridor (stronger remodel/addition mix than pure ground-up custom). |  |
-| 13 | Sockeye Homes | https://sockeyehomes.com/ | Kent, WA | (253) 737-4456 | Award-heavy custom homes + additions/remodels (MBAKS); King County base — confirm North King/Snohomish willingness. |  |
-| 14 | Schulte Design Build | https://schultebuilder.com/ | Seattle, WA (Ballard) | (206) 419-0876 | MBAKS design-build; Houzz footprint lists Edmonds/Shoreline service for new residential/ADU/remodel scopes. |  |
-| 15 | Azori (formerly MN Custom Homes) | https://azori.com/ | Bellevue, WA | (425) 429-6645 | Bellevue luxury new-construction builder (founded 2011 as MN Custom); more infill/for-sale inventory than pure owner-custom — still builds customizable new homes. |  |
+| 13 | Schulte Design Build | https://schultebuilder.com/ | Seattle, WA (Ballard) | (206) 419-0876 | MBAKS design-build; Houzz footprint lists Edmonds/Shoreline service for new residential/ADU/remodel scopes. |  |
+| 14 | Azori (formerly MN Custom Homes) | https://azori.com/ | Bellevue, WA | (425) 429-6645 | Bellevue luxury new-construction builder (founded 2011 as MN Custom); more infill/for-sale inventory than pure owner-custom — still builds customizable new homes. |  |
 
 ## Commercial — ranks
 
@@ -56,8 +55,7 @@ Original research markdown was not in the repository.
 | 7 | D.R. Horton | https://www.drhorton.com/ | Seattle–Bellevue metro |  | National production builder with multiple active Seattle-Bellevue area communities (NewHomeSource listings). |  |
 | 8 | Isola Homes | https://isolahomes.com/ | Bellevue, WA | (206) 737-9700 | Local Built Green modern for-sale homes/townhomes across Seattle neighborhoods (Bellevue office). |  |
 | 9 | Azori (formerly MN Custom Homes) | https://azori.com/ | Bellevue, WA | (425) 429-6645 | Luxury infill / move-in-ready new homes on Eastside & Seattle (true speculative custom hybrid; rebranded from MN Custom in 2026). |  |
-| 10 | Soundbuilt Homes | https://soundbuilthomes.com/ | Puyallup, WA (Puget Sound) |  | Production homebuilder since 1980 with Washington communities across the Sound — confirm current King/Snohomish inventory. |  |
-| 11 | Rush Residential (The Rush Companies) | https://www.rushresidential.com/ | Gig Harbor, WA | (253) 858-3636 | Long-time PNW homebuilder; markets Puget Sound region including King/Snohomish — many recent models more South Sound/Kitsap. |  |
-| 12 | Design Guild Homes of WA Inc | https://designguildhomes.com/ | Bellevue, WA | (425) 455-3133 | Primarily custom; client testimonials describe purchasing Design Guild homes already built/for sale — hybrid speculative-custom note. |  |
-| 13 | NUCON Construction & Development | https://nuconhomeconstruction.com/ | Edmonds, WA |  | Edmonds developer-builder doing townhomes/multi-family/DADUs + custom — speculative/development-oriented when building for sale. |  |
-| 14 | Carlisle Classic Homes LLC | https://cchbuilds.com/ | Seattle, WA | (206) 782-7070 | Custom/new-home GC; include only when a project is built for sale — not a production community builder (honest hybrid). |  |
+| 10 | Rush Residential (The Rush Companies) | https://www.rushresidential.com/ | Gig Harbor, WA | (253) 858-3636 | Long-time PNW homebuilder; markets Puget Sound region including King/Snohomish — many recent models more South Sound/Kitsap. |  |
+| 11 | Design Guild Homes of WA Inc | https://designguildhomes.com/ | Bellevue, WA | (425) 455-3133 | Primarily custom; client testimonials describe purchasing Design Guild homes already built/for sale — hybrid speculative-custom note. |  |
+| 12 | NUCON Construction & Development | https://nuconhomeconstruction.com/ | Edmonds, WA |  | Edmonds developer-builder doing townhomes/multi-family/DADUs + custom — speculative/development-oriented when building for sale. |  |
+| 13 | Carlisle Classic Homes LLC | https://cchbuilds.com/ | Seattle, WA | (206) 782-7070 | Custom/new-home GC; include only when a project is built for sale — not a production community builder (honest hybrid). |  |

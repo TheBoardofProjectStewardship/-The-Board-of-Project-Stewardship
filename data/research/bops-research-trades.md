@@ -33,7 +33,6 @@ Original research markdown was not in the repository.
 | 8 | Eco Electric, Plumbing, Heating and Air | https://www.ecoserviceswa.com/ | Lynnwood / S. Snohomish |  | Multi-trade; Lynnwood electrical permits knowledge marketed |  |
 | 9 | CM Heating (electrical) | https://cmheating.com/ | Everett / Snohomish | (425) 285-7694 | Large multi-trade; not specialist electrician shop |  |
 | 10 | BelRed (electrical) | https://www.belred.com/ | Mukilteo / Mill Creek | (855) 345-6161 | Metro-general multi-trade |  |
-| 11 | Home Comfort Alliance (electrical) | https://homecomfortalliance.com/ | Mill Creek service area |  | Regional home-services brand; verify L&I |  |
 | 12 | Independent master electricians (L&I search) |  | Edmonds / Lynnwood |  | Many sole props; use L&I specialty search for fill-ins |  |
 
 ## 3. HVAC
@@ -55,26 +54,24 @@ Original research markdown was not in the repository.
 
 | Rank | Name | Website | City | Phone | 1-line note | Confidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Atlas Custom Framing Inc |  | Edmonds (22015 87th Ave W 98026) | (425) 359-9794 | Edmonds-based framing specialty (SL); L&I listing ACTIVE in public records (confirm current expiry) |  |
+| 1 | Atlas Custom Framing Inc |  | Edmonds (22015 87th Ave W 98026) | (425) 359-9794 | Edmonds-based framing specialty (SL); L&I listing ACTIVE in public records |  |
 | 2 | ALFA Framing / ALFA Structures Inc | https://alfa-framing.com/ | Redmond (7345 164th Ave NE) | (425) 305-8962 | Structural framing for builders; Eastside / Seattle-metro more than Edmonds-local |  |
 | 3 | Johnson And Sons Construction LLC | https://jasconst.com/ | Edmonds framing service page | (425) 299-5616 | Wood + metal framing; residential/commercial pitch |  |
 | 4 | Guzmar Construction LLC | https://www.guzmarconstructionllc.com/ | King & Snohomish wood framing | (425) 387-7750 | Markets Edmonds wood framing; licensed/bonded claims |  |
 | 5 | Osiris Property Services | https://osirispropertyservices.com/ | Lake Stevens / Snohomish County | (425) 280-1880 | GC with framing + remodel; serves Edmonds/Lynnwood |  |
 | 6 | North Seattle Construction Solutions | https://northseattleconstructionsolutions.com/ | N. Seattle / Edmonds / Lynnwood |  | Carpentry/handyman-scale; not heavy new-home framing |  |
-| 7 | Kriskey Carpentry | https://www.kriskeycarpentry.com/wa/edmonds/ | Edmonds page | (802) 332-0679 | Framing/decks/custom wood; verify WA presence vs out-of-area phone |  |
 | 9 | Custom framing sole props (L&I specialty SL) |  | Edmonds / Lynnwood |  | Many small licensed framers; good fill for Top 12 via L&I |  |
 
 ## 5. Tile
 
 | Rank | Name | Website | City | Phone | 1-line note | Confidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Alv Tile Company LP |  | Edmonds (14725 57th Pl W) | (425) 343-7632 | Edmonds-based; RE tile/stone specialty; ACTIVE listing (confirm expiry) |  |
-| 2 | Northwest Tile Company |  | Edmonds (22704 85th Ave W) | (425) 330-3120 | Edmonds-based; floor covering/counter specialty; verify current license dates |  |
+| 1 | Alv Tile Company LP |  | Edmonds (14725 57th Pl W) | (425) 343-7632 | Edmonds-based; RE tile/stone specialty; ACTIVE listing |  |
+| 2 | Northwest Tile Company |  | Edmonds (22704 85th Ave W) | (425) 330-3120 | Edmonds-based; floor covering/counter specialty |  |
 | 3 | TK Tile Services LLC | https://www.tktile.com/ | Greater Seattle; Edmonds page |  | Edmonds climate/waterproofing focus; Schluter-style installs marketed |  |
 | 4 | AJ Tile & Stone | https://www.ajtileandstone.com/ | Edmonds tile installers page |  | Residential/commercial tile & stone; Seattle-area |  |
 | 5 | MAC Tile & Floor | https://mactileandfloor.com/ | Serves Edmonds, Lynnwood, Eastside, Everett | (425) 321-8047 | Owner-operated since 2016; tile + floors for GCs/homeowners |  |
 | 6 | I&E Tile Services LLC | https://www.ietileservices.com/ | Gig Harbor base; S. Snohomish served | (253) 754-5801 | License #IETILTS820OS; more South Sound / metro than Edmonds-local |  |
-| 7 | F&R Tile Company LLC |  | Bothell area (verify) |  | Appears in related L&I listings; verify before publish |  |
 | 10 | Natural stone specialists (L&I RE) |  | King/Snohomish |  | Use L&I specialty search to fill Top 12 |  |
 
 ## 6. Siding

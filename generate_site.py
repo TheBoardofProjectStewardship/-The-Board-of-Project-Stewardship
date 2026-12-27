@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate The Board of Project Stewardship multi-page static site.
 
-Schema hygiene (fix #28): emit Organization, WebSite, ItemList, FAQPage,
-Article, BreadcrumbList, ImageObject, and HowTo (steps must match visible
-on-page steps; never invent totalTime/estimatedCost/prices). Never emit
+Schema hygiene: emit Organization and WebSite on every page. ItemList,
+FAQPage, Article, ImageObject, and HowTo may appear where the page already
+uses them. Do not emit BreadcrumbList or WebPage JSON-LD. Never emit
 NewsMediaOrganization, parentOrganization, or a WebSite
 SearchAction (no on-site search URL — skip fix #21 until search exists).
 The Board Organization graph is not a local-business listing. The restoration
@@ -223,21 +223,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-31-magnolia-plumbing-1.webp",
             "Plumbing rough-in for a Pacific Northwest bath remodel",
-            "Rough-in context (illustrative)",
+            "Rough-in context",
             "./bathrooms.html",
             "Bathroom remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-31-magnolia-plumbing-2.webp",
             "Fixture layout planning for a residential plumbing remodel",
-            "Fixture planning (illustrative)",
+            "Fixture planning",
             "./kitchen.html",
             "Kitchen remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-31-magnolia-plumbing-3.webp",
             "Finished bath plumbing details after a careful remodel",
-            "Finish details (illustrative)",
+            "Finish details",
             "./bathrooms.html",
             "Bathroom remodelers directory",
         ),
@@ -246,21 +246,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-10-electrical-bath-1.webp",
             "Electrical rough-in during a bathroom remodel",
-            "Bath electrical rough-in (illustrative)",
+            "Bath electrical rough-in",
             "./bathrooms.html",
             "Bathroom remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-10-electrical-bath-2.webp",
             "Lighting and receptacle planning for a remodel electrical scope",
-            "Device layout (illustrative)",
+            "Device layout",
             "./kitchen.html",
             "Kitchen remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-10-electrical-bath-3.webp",
             "Finished electrical details in a remodeled bath",
-            "Finish electrical (illustrative)",
+            "Finish electrical",
             "./learn.html",
             "Learn hub",
         ),
@@ -269,21 +269,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-17-heated-floors-1.webp",
             "Radiant floor tubing staged before finish flooring",
-            "Radiant layout (illustrative)",
+            "Radiant layout",
             "./additions.html",
             "Home additions directory",
         ),
         (
             "assets/images/posts/2026-08-17-heated-floors-2.webp",
             "Mechanical coordination space in a Pacific Northwest remodel",
-            "Mechanical coordination (illustrative)",
+            "Mechanical coordination",
             "./learn.html",
             "Learn hub",
         ),
         (
             "assets/images/posts/2026-08-17-heated-floors-3.webp",
             "Finished floor over a conditioned radiant assembly",
-            "Comfort finish (illustrative)",
+            "Comfort finish",
             "./locations.html",
             "Locations hub",
         ),
@@ -292,21 +292,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-20-bothell-addition-1.webp",
             "Framing for a Pacific Northwest home addition",
-            "Addition framing (illustrative)",
+            "Addition framing",
             "./additions.html",
             "Home additions directory",
         ),
         (
             "assets/images/posts/2026-08-12-edmonds-addition-permit-1.webp",
             "Structural opening and framing coordination on an addition",
-            "Structural openings (illustrative)",
+            "Structural openings",
             "./additions.html",
             "Home additions directory",
         ),
         (
             "assets/images/posts/2026-08-24-shoreline-addition-2.webp",
             "Framed addition volume under coastal Pacific Northwest light",
-            "Framed volume (illustrative)",
+            "Framed volume",
             "./locations.html",
             "Locations hub",
         ),
@@ -315,21 +315,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-09-01-tile-edmonds-1.webp",
             "Tile layout for an Edmonds-area bath remodel",
-            "Tile layout (illustrative)",
+            "Tile layout",
             "./bathrooms.html",
             "Bathroom remodelers directory",
         ),
         (
             "assets/images/posts/2026-09-01-tile-edmonds-2.webp",
             "Shower tile work with careful waterproofing substrate",
-            "Shower tile (illustrative)",
+            "Shower tile",
             "./bathrooms.html",
             "Bathroom remodelers directory",
         ),
         (
             "assets/images/posts/2026-09-01-tile-edmonds-3.webp",
             "Finished tile surfaces in a Pacific Northwest remodel",
-            "Finished tile (illustrative)",
+            "Finished tile",
             "./kitchen.html",
             "Kitchen remodelers directory",
         ),
@@ -338,21 +338,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-09-22-edmonds-siding-1.webp",
             "Coastal Edmonds home staged for siding replacement",
-            "Coastal siding context (illustrative)",
+            "Coastal siding context",
             "./locations.html",
             "Locations hub",
         ),
         (
             "assets/images/posts/2026-09-22-edmonds-siding-2.webp",
             "Weather-resistive barrier and siding underlayment detail",
-            "WRB / cladding prep (illustrative)",
+            "WRB / cladding prep",
             "./learn.html",
             "Learn hub",
         ),
         (
             "assets/images/posts/2026-09-22-edmonds-siding-3.webp",
             "Finished fiber-cement siding on a coastal Washington home",
-            "Finished cladding (illustrative)",
+            "Finished cladding",
             "./additions.html",
             "Home additions directory",
         ),
@@ -361,21 +361,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-09-21-edmonds-roof-1.webp",
             "Coastal Edmonds home staged for roof replacement",
-            "Roof replacement context (illustrative)",
+            "Roof replacement context",
             "./locations.html",
             "Locations hub",
         ),
         (
             "assets/images/posts/2026-09-21-edmonds-roof-2.webp",
             "Roof deck with underlayment and drip-edge detail",
-            "Underlayment detail (illustrative)",
+            "Underlayment detail",
             "./learn.html",
             "Learn hub",
         ),
         (
             "assets/images/posts/2026-09-21-edmonds-roof-3.webp",
             "Finished architectural shingle roof on a coastal home",
-            "Finished roof (illustrative)",
+            "Finished roof",
             "./additions.html",
             "Home additions directory",
         ),
@@ -384,21 +384,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-12-edmonds-addition-permit-2.webp",
             "Foundation and site work context for an Edmonds addition",
-            "Foundation context (illustrative)",
+            "Foundation context",
             "./additions.html",
             "Home additions directory",
         ),
         (
             "assets/images/posts/2026-08-12-edmonds-addition-permit-3.webp",
             "Concrete and structural interface on a residential addition",
-            "Structural interface (illustrative)",
+            "Structural interface",
             "./additions.html",
             "Home additions directory",
         ),
         (
             "assets/images/posts/2026-08-24-shoreline-addition-1.webp",
             "Addition massing where foundation work sets the envelope",
-            "Envelope from foundation (illustrative)",
+            "Envelope from foundation",
             "./locations.html",
             "Locations hub",
         ),
@@ -407,21 +407,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-18-waterproofing-1.webp",
             "Wall substrate prep before finish drywall in a wet area",
-            "Substrate prep (illustrative)",
+            "Substrate prep",
             "./bathrooms.html",
             "Bathroom remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-18-waterproofing-2.webp",
             "Interior remodel walls ready for tape and finish levels",
-            "Interior walls (illustrative)",
+            "Interior walls",
             "./kitchen.html",
             "Kitchen remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-18-waterproofing-3.webp",
             "Smooth wall finish ahead of paint in a Pacific Northwest remodel",
-            "Finish level (illustrative)",
+            "Finish level",
             "./learn.html",
             "Learn hub",
         ),
@@ -430,21 +430,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-19-eastside-coastal-1.webp",
             "Pacific Northwest exterior ready for paint and coastal prep",
-            "Exterior paint context (illustrative)",
+            "Exterior paint context",
             "./locations.html",
             "Locations hub",
         ),
         (
             "assets/images/posts/2026-08-19-eastside-coastal-2.webp",
             "Trim and siding surfaces staged for finish paint",
-            "Trim and cladding (illustrative)",
+            "Trim and cladding",
             "./learn.html",
             "Learn hub",
         ),
         (
             "assets/images/posts/2026-08-11-hire-design-build-6.webp",
             "Finished interior surfaces after remodel painting",
-            "Interior finish (illustrative)",
+            "Interior finish",
             "./kitchen.html",
             "Kitchen remodelers directory",
         ),
@@ -453,21 +453,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-17-heated-floors-1.webp",
             "Floor assembly staged before finish flooring",
-            "Floor assembly (illustrative)",
+            "Floor assembly",
             "./kitchen.html",
             "Kitchen remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-17-heated-floors-2.webp",
             "Underlayment and radiant coordination for finish floors",
-            "Underlayment coordination (illustrative)",
+            "Underlayment coordination",
             "./bathrooms.html",
             "Bathroom remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-17-heated-floors-3.webp",
             "Finished floor surface in a Pacific Northwest remodel",
-            "Finished flooring (illustrative)",
+            "Finished flooring",
             "./learn.html",
             "Learn hub",
         ),
@@ -476,21 +476,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-09-20-edmonds-windows-1.webp",
             "Coastal Edmonds home staged for window replacement",
-            "Window replacement context (illustrative)",
+            "Window replacement context",
             "./locations.html",
             "Locations hub",
         ),
         (
             "assets/images/posts/2026-09-20-edmonds-windows-2.webp",
             "Window rough opening with weather-resistive barrier and flashing",
-            "Flashing detail (illustrative)",
+            "Flashing detail",
             "./learn.html",
             "Learn hub",
         ),
         (
             "assets/images/posts/2026-09-20-edmonds-windows-3.webp",
             "Newly installed windows with clean exterior trim",
-            "Installed windows (illustrative)",
+            "Installed windows",
             "./additions.html",
             "Home additions directory",
         ),
@@ -499,21 +499,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-08-weatherproof-first-1.webp",
             "Weatherproofing and insulation coordination on a PNW shell",
-            "Shell coordination (illustrative)",
+            "Shell coordination",
             "./learn.html",
             "Learn hub",
         ),
         (
             "assets/images/posts/2026-08-30-coastal-moisture-1.webp",
             "Coastal moisture control layers relevant to insulation choices",
-            "Moisture control (illustrative)",
+            "Moisture control",
             "./locations.html",
             "Locations hub",
         ),
         (
             "assets/images/posts/2026-08-08-weatherproof-first-3.webp",
             "Insulated wall assembly before interior finishes",
-            "Insulated assembly (illustrative)",
+            "Insulated assembly",
             "./additions.html",
             "Home additions directory",
         ),
@@ -522,21 +522,21 @@ TRADE_PHOTO_STRIPS: dict[str, list[tuple[str, str, str, str, str]]] = {
         (
             "assets/images/posts/2026-08-12-edmonds-addition-permit-1.webp",
             "Site and dig context ahead of an Edmonds home addition",
-            "Site / dig context (illustrative)",
+            "Site / dig context",
             "./additions.html",
             "Home additions directory",
         ),
         (
             "assets/images/posts/2026-08-12-edmonds-addition-permit-2.webp",
             "Grading and foundation interface for residential site work",
-            "Grading interface (illustrative)",
+            "Grading interface",
             "./additions.html",
             "Home additions directory",
         ),
         (
             "assets/images/posts/2026-08-24-shoreline-addition-3.webp",
             "Addition footprint where excavation sets drainage and pad",
-            "Footprint from site work (illustrative)",
+            "Footprint from site work",
             "./locations.html",
             "Locations hub",
         ),
@@ -1085,13 +1085,44 @@ def parse_edmonds_custom(path: Path) -> list[dict]:
     return firms
 
 
+_INTERNAL_LISTING_NOTE = re.compile(
+    r"confirm reachability|unusual IL-area|confirm bath crew|confirm North King|"
+    r"confirm current King|not confirmed Spring|\(verify\)|verify before publish|"
+    r"verify WA presence|verify each|verify L&I|confirm current expiry|"
+    r"confirm expiry|verify current license|before listing",
+    re.I,
+)
+
+
+def listing_has_internal_note(firm: dict) -> bool:
+    """True when a directory row still carries an editor or research note."""
+    blob = " ".join(
+        str(firm.get(key) or "")
+        for key in ("name", "note", "city", "phone", "confidence")
+    )
+    return bool(_INTERNAL_LISTING_NOTE.search(blob))
+
+
+def drop_unverified_listings(firms: list[dict], start_rank: int) -> list[dict]:
+    """Drop unverified rows and keep the remaining ranks sequential."""
+    kept = [dict(firm) for firm in firms if not listing_has_internal_note(firm)]
+    for index, firm in enumerate(kept, start_rank):
+        firm["rank"] = index
+    return kept
+
+
 def _trade_skip_row(firm: dict) -> bool:
     """Drop researcher leftovers. Do not invent a license reason to drop a named firm."""
     note = firm.get("note") or ""
     conf = firm.get("confidence") or ""
+    city = firm.get("city") or ""
     if re.search(r"\bLOW\b", conf):
         return True
+    if listing_has_internal_note(firm):
+        return True
     if re.search(r"verify\b.{0,80}\bbefore listing", note, re.I):
+        return True
+    if "(verify)" in city.lower() or "(verify)" in note.lower():
         return True
     return False
 
@@ -2243,6 +2274,75 @@ def replace_font_awesome_icons() -> None:
             path.write_text(updated, encoding="utf-8")
 
 
+_JSONLD_SCRIPT = re.compile(
+    r'<script type="application/ld\+json">\s*(.*?)\s*</script>',
+    re.S | re.I,
+)
+_DROP_SCHEMA_TYPES = {"BreadcrumbList", "WebPage"}
+
+
+def _schema_types(node: object) -> set[str]:
+    if not isinstance(node, dict):
+        return set()
+    raw = node.get("@type")
+    if isinstance(raw, list):
+        return {str(item) for item in raw if item}
+    if raw:
+        return {str(raw)}
+    return set()
+
+
+def strip_breadcrumb_webpage_jsonld(html_text: str) -> str:
+    """Drop BreadcrumbList and WebPage JSON-LD. Keep Organization and WebSite."""
+
+    def rewrite(match: re.Match) -> str:
+        raw = match.group(1)
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError:
+            return match.group(0)
+        pretty = "\n" in raw
+        if isinstance(data, dict) and isinstance(data.get("@graph"), list):
+            kept = [
+                node
+                for node in data["@graph"]
+                if not (_schema_types(node) & _DROP_SCHEMA_TYPES)
+            ]
+            if kept == data["@graph"]:
+                return match.group(0)
+            if not kept:
+                return ""
+            data = dict(data)
+            data["@graph"] = kept
+            dumped = json.dumps(data, indent=2) if pretty else json.dumps(data, separators=(",", ":"))
+            if pretty:
+                return '<script type="application/ld+json">\n' + dumped + "\n</script>"
+            return '<script type="application/ld+json">' + dumped + "</script>"
+        if _schema_types(data) & _DROP_SCHEMA_TYPES:
+            return ""
+        return match.group(0)
+
+    return _JSONLD_SCRIPT.sub(rewrite, html_text)
+
+
+def strip_public_illustrative_labels(html_text: str) -> str:
+    """Remove public Illustrative labels. Keep ordinary descriptive sentences."""
+    html_text = re.sub(r"\s*\(illustrative(?:\s*[—–-]\s*no prices)?\)", "", html_text, flags=re.I)
+    html_text = re.sub(r"\s*[—–-]\s*Illustrative editorial photo[^.<]*", "", html_text)
+    html_text = html_text.replace("Illustrative concept. ", "")
+    html_text = html_text.replace("Illustrative media · ", "")
+    html_text = html_text.replace("Illustrative media for Board of Project Stewardship, ", "")
+    html_text = html_text.replace("Illustrative clips are not project guarantees.", "Clips are not project guarantees.")
+    html_text = re.sub(
+        r"<p><em>Illustrative editorial photos are labeled as such and are not photographs of a completed Board(?: of Project Stewardship)?[–-]ranked project\.</em></p>\s*",
+        "",
+        html_text,
+    )
+    html_text = html_text.replace("Sample — illustrative. ", "Sample. ")
+    html_text = html_text.replace("The photo is illustrative. ", "")
+    return html_text
+
+
 def finalize_published_html() -> None:
     """Performance pass for pages that are not built by page_shell (tools, stamp).
 
@@ -2272,6 +2372,10 @@ def finalize_published_html() -> None:
         updated = inject_google_tag(updated)
         import ppg_job_photos
         updated = ppg_job_photos.apply_to_html(updated, rel_posix)
+        updated = strip_breadcrumb_webpage_jsonld(updated)
+        updated = strip_public_illustrative_labels(updated)
+        if rel_posix != "index.html" and 'id="feasibility-calculator"' in updated:
+            updated = _strip_shared_calculator(updated)
         if updated != text:
             path.write_text(updated, encoding="utf-8")
 
@@ -3294,19 +3398,9 @@ def _stamp_date_modified(ld_objs: list, updated: str, canon: str, title: str) ->
             obj["dateModified"] = updated
         if any(name in page_types for name in names):
             found_page = True
-    if found_page:
-        return
-    ld_objs.append({
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": canon.split("#")[0] + "#webpage",
-        "url": canon,
-        "name": title,
-        "dateModified": updated,
-        "isPartOf": {"@id": "https://boardofprojectstewardship.com/#website"},
-        "publisher": {"@id": "https://boardofprojectstewardship.com/#organization"},
-        "inLanguage": "en-US",
-    })
+    # Owner rule: Organization + WebSite only for page identity schema.
+    # Do not invent a WebPage node when the page graph has none.
+    return
 
 
 def crumb_href(url: str, prefix: str) -> str:
@@ -3445,8 +3539,7 @@ def page_shell(
     page_rel = _rel_from_canonical(canon)
     body = body + board_video_section(page_rel)
     updated = stored_lastmod(page_rel)
-    if breadcrumbs:
-        ld_objs.append(breadcrumb_ld(list(breadcrumbs), canon))
+    # Visible breadcrumbs stay in HTML. BreadcrumbList JSON-LD is omitted.
     _stamp_date_modified(ld_objs, updated, canon, title)
     ld_blocks = ""
     for obj in ld_objs:
@@ -4794,14 +4887,49 @@ def snapshot_phase2_tool_pages() -> dict[Path, str]:
     return found
 
 
+_PHASE2_TOOL_BLOCK = re.compile(
+    r"<!-- board-tool:[^>]+ start -->.*?<!-- board-tool:[^>]+ end -->",
+    re.S,
+)
+
+
 def restore_phase2_tool_pages(snapshot: dict[Path, str]) -> int:
+    """Put Phase 2 tool mounts back without restoring stale page copy."""
     restored = 0
     for path, prior in snapshot.items():
         current = path.read_text(encoding="utf-8") if path.is_file() else ""
-        if _PHASE2_TOOL_MARK not in current:
+        if _PHASE2_TOOL_MARK in current:
+            continue
+        blocks = _PHASE2_TOOL_BLOCK.findall(prior)
+        if not blocks or not current:
             path.write_text(prior, encoding="utf-8")
             restored += 1
             print(f"  restored Phase 2 tool mounts on {path.relative_to(SITE_DIR)}")
+            continue
+        insert = "\n".join(blocks) + "\n"
+        if '<section id="faq"' in current:
+            current = current.replace('<section id="faq"', insert + '    <section id="faq"', 1)
+        elif "</main>" in current:
+            current = current.replace("</main>", insert + "</main>", 1)
+        else:
+            current = current + "\n" + insert
+        css_m = re.search(r'<link rel="stylesheet" href="[^"]*assets/css/bops-tools\.css">', prior)
+        js_m = re.search(r'<script src="[^"]*assets/js/bops-tools\.js" defer></script>', prior)
+        css_tag = css_m.group(0) if css_m else '<link rel="stylesheet" href="./assets/css/bops-tools.css">'
+        js_tag = js_m.group(0) if js_m else '<script src="./assets/js/bops-tools.js" defer></script>'
+        if "assets/css/bops-tools.css" not in current:
+            if "</head>" in current:
+                current = current.replace("</head>", f"  {css_tag}\n</head>", 1)
+            else:
+                current = css_tag + "\n" + current
+        if "assets/js/bops-tools.js" not in current:
+            if "</body>" in current:
+                current = current.replace("</body>", f"  {js_tag}\n</body>", 1)
+            else:
+                current = current + "\n" + js_tag
+        path.write_text(current, encoding="utf-8")
+        restored += 1
+        print(f"  restored Phase 2 tool mounts on {path.relative_to(SITE_DIR)}")
     return restored
 
 
@@ -4829,14 +4957,15 @@ def replace_feasibility_calculator_block(html: str, new_block: str) -> str:
 
 
 def stamp_feasibility_calculator_pages() -> int:
-    """Write the generator calculator onto every published page that already has one.
+    """Keep the homepage calculator current and strip the repeated hub copy.
 
-    Polished posts keep their HTML across generate, so the stamp is what updates
-    those copies. Homepage keeps the mobile collapse wrapper around the block.
+    The live estimate tool stays on the homepage. Other pages were repeating
+    the same Pre-Construction Package block, which does not belong on kitchen,
+    bathroom, city, trade, post, or news pages.
     """
-    block = feasibility_calculator_html()
     stamped = 0
     skip = {"node_modules", "intake", "tests", "docs", "state", "data", "vendor", ".git"}
+    home_block = feasibility_calculator_html()
     for path in SITE_DIR.rglob("*.html"):
         rel = path.relative_to(SITE_DIR)
         if any(part in skip for part in rel.parts):
@@ -4844,7 +4973,15 @@ def stamp_feasibility_calculator_pages() -> int:
         text = path.read_text(encoding="utf-8")
         if 'id="feasibility-calculator"' not in text:
             continue
-        updated = replace_feasibility_calculator_block(text, block)
+        if rel.as_posix() == "index.html":
+            updated = replace_feasibility_calculator_block(text, home_block)
+        else:
+            updated = _strip_shared_calculator(text)
+            updated = re.sub(
+                r'\s*<div class="max-w-6xl mx-auto px-4 pb-8">\s*<div class="max-w-xl">\s*</div>\s*</div>',
+                "",
+                updated,
+            )
         if updated != text:
             path.write_text(updated, encoding="utf-8")
             stamped += 1
@@ -4971,8 +5108,10 @@ def ppg_widgets_html(prefix: str = "", homepage: bool = False, page_rel: str = "
     additions = f"{pfx}additions.html"
     directory = f"{pfx}directory.html"
     verify = f"{pfx}verify-contractor.html"
-    calc = feasibility_calculator_html()
+    calc = ""
+    grid_cols = "lg:grid-cols-2"
     if homepage:
+        calc = feasibility_calculator_html()
         calc = (
             '        <details class="home-mobile-collapse home-calc-toggle">\n'
             "          <summary>Open the estimate calculator"
@@ -4980,6 +5119,7 @@ def ppg_widgets_html(prefix: str = "", homepage: bool = False, page_rel: str = "
             f"{calc}\n"
             "        </details>"
         )
+        grid_cols = "lg:grid-cols-3"
     dir_photo = ""
     if homepage:
         dir_photo = home_directory_one_photo_html()
@@ -4990,7 +5130,7 @@ def ppg_widgets_html(prefix: str = "", homepage: bool = False, page_rel: str = "
         <span class="text-secondary text-xs font-bold uppercase tracking-widest">{kicker}</span>
         <h2 class="text-3xl font-black text-white tracking-tight">{heading}</h2>
       </div>
-      <div class="grid lg:grid-cols-3 gap-4">
+      <div class="grid {grid_cols} gap-4">
 {calc}
         <div class="bg-charcoal border border-white/10 rounded-xl p-6">
 {dir_photo}          <h3 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2"><svg class="inline-icon inline-icon-trophy text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Directory #1</h3>
@@ -6571,25 +6711,25 @@ def build_additions(additions: list[dict]) -> str:
         (
             "assets/images/posts/2026-09-28-woodinville-second-story-1.webp",
             "Second-story addition exterior for a Woodinville-area home",
-            "Woodinville second-story context (illustrative)",
+            "Woodinville second-story context",
             "./posts/2026-09-28-second-story-addition-woodinville-wa.html",
             "Woodinville second-story addition",
         ),
         (
             "assets/images/posts/2026-08-12-edmonds-addition-permit-1.webp",
             "Permit and plan-set context for an Edmonds home addition",
-            "Permit / plan-set context (illustrative)",
+            "Permit / plan-set context",
             "./posts/2026-08-12-edmonds-home-addition-permit-basics.html",
             "Edmonds home addition permit basics",
         ),
         (
             "assets/images/posts/2026-08-24-shoreline-addition-2.webp",
             "Second-story addition framing for a Shoreline-area home",
-            "Second-story framing context (illustrative)",
+            "Second-story framing context",
             "./posts/2026-08-24-second-story-addition-shoreline.html",
             "Shoreline second-story addition",
         ),
-    ], title="Addition field context (illustrative)")}
+    ], title="Addition field context")}
   <section class="max-w-6xl mx-auto px-4 pb-8">
   <p class="text-sm text-slate-300 font-light leading-relaxed">The same structural questions show up in a <a href="./posts/2026-12-15-second-story-addition-west-seattle-wa.html" class="text-secondary hover:underline">second-story addition in West Seattle</a>, where mapped slopes and the height limit shape the new floor.</p>
   </section>
@@ -6750,26 +6890,26 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
                 (
                     "assets/images/posts/2026-09-26-kenmore-kitchen-1.webp",
                     "Pacific Northwest kitchen remodel with island and natural light",
-                    "Kitchen remodel context (illustrative)",
+                    "Kitchen remodel context",
                     "./kitchen-remodel-planning.html",
                     "Kitchen remodel planning",
                 ),
                 (
                     "assets/images/posts/2026-09-24-bothell-kitchen-2.webp",
                     "Kitchen cabinet and finish selection context for a Bothell-area remodel",
-                    "Cabinetry / finishes context (illustrative)",
+                    "Cabinetry / finishes context",
                     "./kitchen-cost-factors.html",
                     "Kitchen cost factors",
                 ),
                 (
                     "assets/images/posts/2026-08-21-queen-anne-kitchen-1.webp",
                     "Queen Anne kitchen layout planning for Seattle remodels",
-                    "Layout planning context (illustrative)",
+                    "Layout planning context",
                     "./materials.html",
                     "Materials index",
                 ),
             ],
-            title="Kitchen field context (illustrative)",
+            title="Kitchen field context",
         )
         if is_kitchen
         else _hub_photo_strip(
@@ -6777,26 +6917,26 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
                 (
                     "assets/images/posts/2026-09-30-lfp-bath-1.webp",
                     "Bathroom vanity and residential bath interior for a Lake Forest Park remodel",
-                    "Bath remodel context (illustrative)",
+                    "Bath remodel context",
                     "./bathroom-waterproofing-guide.html",
                     "Bathroom waterproofing guide",
                 ),
                 (
                     "assets/images/posts/2026-09-27-mill-creek-bath-2.webp",
                     "Mill Creek bathroom layout and wet-area sequencing",
-                    "Wet-area sequencing (illustrative)",
+                    "Wet-area sequencing",
                     "./bathroom-cost-factors.html",
                     "Bathroom cost factors",
                 ),
                 (
                     "assets/images/posts/2026-08-18-waterproofing-2.webp",
                     "Shower wet-wall waterproofing membrane for PNW baths",
-                    "Waterproofing membrane (illustrative)",
+                    "Waterproofing membrane",
                     "./coastal-waterproofing.html",
                     "Coastal waterproofing checklist",
                 ),
             ],
-            title="Bathroom field context (illustrative)",
+            title="Bathroom field context",
         )
     )
     body = f"""{hero(
@@ -6941,25 +7081,25 @@ def build_custom_homes(firms: list[dict]) -> str:
         (
             "assets/images/hubs/hub-edmonds-1.webp",
             "Edmonds-area custom home exterior context for coastal Snohomish County builds",
-            "Coastal custom context (illustrative)",
+            "Coastal custom context",
             "./edmonds-custom-homes.html",
             "Edmonds custom homes directory",
         ),
         (
             "assets/images/posts/2026-08-29-kitchen-addition-1.webp",
             "Kitchen and living layout planning for a custom or speculative home",
-            "Interior planning context (illustrative)",
+            "Interior planning context",
             "./spec-homes.html",
             "Spec homes directory",
         ),
         (
             "assets/images/posts/2026-08-24-shoreline-addition-1.webp",
             "Home addition framing for Pacific Northwest custom home projects",
-            "Addition sequencing context (illustrative)",
+            "Addition sequencing context",
             "./home-addition-planning.html",
             "Home addition planning",
         ),
-    ], title="Custom-home field context (illustrative)")}
+    ], title="Custom-home field context")}
 {ppg_featured(label + " Builder", note=ppg_note)}
     <section id="rankings" class="mb-20">
       <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 border-b border-white/10 pb-4 gap-3">
@@ -7300,26 +7440,26 @@ def build_edmonds_custom_homes(firms: list[dict]) -> str:
             (
                 "assets/images/hubs/hub-edmonds-1.webp",
                 "Edmonds-area custom home exterior under soft Puget Sound light",
-                "Edmonds custom exterior (illustrative)",
+                "Edmonds custom exterior",
                 "./custom-homes.html",
                 "Custom homes directory",
             ),
             (
                 "assets/images/posts/2026-09-02-edmonds-custom-1.webp",
                 "Edmonds custom home planning and design-build context",
-                "Design-build planning (illustrative)",
+                "Design-build planning",
                 "./home-addition-planning.html",
                 "Home addition planning",
             ),
             (
                 "assets/images/posts/2026-09-02-edmonds-custom-2.webp",
                 "Coastal Snohomish County custom home construction context",
-                "Coastal custom context (illustrative)",
+                "Coastal custom context",
                 "./edmonds.html",
                 "Edmonds city hub",
             ),
         ],
-        title="Edmonds custom-home field context (illustrative)",
+        title="Edmonds custom-home field context",
     )
     body = f"""{hero(
         f"Edmonds · Editorial list · Updated {YEAR}",
@@ -7450,25 +7590,25 @@ def build_commercial(firms: list[dict]) -> str:
         (
             "assets/images/posts/2026-08-11-hire-design-build-1.webp",
             "Design-build jobsite staging for Pacific Northwest commercial and residential scopes",
-            "Jobsite staging (illustrative)",
+            "Jobsite staging",
             "./custom-homes.html",
             "Custom homes directory",
         ),
         (
             "assets/images/posts/2026-08-21-queen-anne-kitchen-1.webp",
             "Tenant-improvement style kitchen remodel interior in the Puget Sound",
-            "TI / interior remodel context (illustrative)",
+            "TI / interior remodel context",
             "./kitchen.html",
             "Kitchen remodelers directory",
         ),
         (
             "assets/images/posts/2026-08-20-bothell-addition-1.webp",
             "Structural addition framing related to light commercial and expansion work",
-            "Structural expansion context (illustrative)",
+            "Structural expansion context",
             "./additions.html",
             "Home additions directory",
         ),
-    ], title="Commercial field context (illustrative)")}
+    ], title="Commercial field context")}
     <section class="bg-charcoal rounded-xl p-6 md:p-8 border border-primary/20 mb-10" id="editorial-criteria">
       <h2 class="text-lg font-black text-white mb-3 tracking-tight">Editorial criteria (commercial / TI)</h2>
       <p class="text-sm text-slate-400 font-light leading-relaxed mb-3">
@@ -7565,25 +7705,25 @@ def build_spec_homes(firms: list[dict]) -> str:
         (
             "assets/images/posts/2026-09-02-edmonds-custom-1.webp",
             "Custom home planning context for King and Snohomish County builders",
-            "Custom planning context (illustrative)",
+            "Custom planning context",
             "./custom-homes.html",
             "Custom homes directory",
         ),
         (
             "assets/images/dir-custom-homes-hero.webp",
             "Finished exterior for a Pacific Northwest custom or speculative home",
-            "Finished exterior context (illustrative)",
+            "Finished exterior context",
             "./edmonds-custom-homes.html",
             "Edmonds custom homes directory",
         ),
         (
             "assets/images/posts/2026-08-26-lfp-addition-2.webp",
             "Addition framing and dry-in related to speculative home build sequencing",
-            "Framing / dry-in context (illustrative)",
+            "Framing / dry-in context",
             "./additions.html",
             "Home additions directory",
         ),
-    ], title="Spec-home field context (illustrative)")}
+    ], title="Spec-home field context")}
     <section class="bg-charcoal rounded-xl p-6 md:p-8 border border-primary/20 mb-14" id="editorial-criteria">
       <h2 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2">
         <svg class="inline-icon inline-icon-house-flag text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M3 12l7-6 7 6M5 10.5V20h10v-9.5M20 3v18M20 3h-4v3h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Editorial criteria · honest framing
@@ -7695,25 +7835,25 @@ def build_trades_hub() -> str:
         (
             "assets/images/posts/2026-08-31-magnolia-plumbing-1.webp",
             "Plumbing rough-in for a Pacific Northwest remodel",
-            "Plumbing context (illustrative)",
+            "Plumbing context",
             "./plumber.html",
             "Plumber directory",
         ),
         (
             "assets/images/posts/2026-08-10-electrical-bath-1.webp",
             "Electrical rough-in during a bathroom remodel",
-            "Electrical context (illustrative)",
+            "Electrical context",
             "./electrician.html",
             "Electrician directory",
         ),
         (
             "assets/images/posts/2026-09-21-edmonds-roof-1.webp",
             "Coastal Edmonds home staged for roof work",
-            "Roofing context (illustrative)",
+            "Roofing context",
             "./roofing.html",
             "Roofing directory",
         ),
-    ], title="Trade field context (illustrative)")}
+    ], title="Trade field context")}
 {faq_section(faqs, "Trade directories FAQ")}
   </div>"""
     ld = [
@@ -7768,7 +7908,7 @@ def build_trade_page(slug: str, title: str, icon: str, blurb: str, firms: list[d
 """
     photo_strip = _hub_photo_strip(
         TRADE_PHOTO_STRIPS.get(slug, []),
-        title=f"{title.split('/')[0].strip()} field context (illustrative)",
+        title=f"{title.split('/')[0].strip()} field context",
     )
     spoken = " or ".join(part.strip().lower() for part in title.split("/"))
     faqs = [
@@ -9300,6 +9440,12 @@ def refresh_post_html(posts: list[dict]) -> None:
                 patched = replace_published_descriptions(existing, post["description"] or post["title"])
                 import ppg_job_photos
                 patched = ppg_job_photos.apply_to_html(patched, f"posts/{dest.name}")
+                patched = strip_breadcrumb_webpage_jsonld(patched)
+                patched = strip_public_illustrative_labels(patched)
+                if 'id="feasibility-calculator"' in patched:
+                    patched = _strip_shared_calculator(patched)
+                patched = patched.replace("../bathrooms.html#feasibility-calculator", "../#feasibility-calculator")
+                patched = patched.replace("../kitchen.html#feasibility-calculator", "../#feasibility-calculator")
                 if patched != existing:
                     dest.write_text(patched, encoding="utf-8")
                 print(
@@ -9312,6 +9458,12 @@ def refresh_post_html(posts: list[dict]) -> None:
         import ppg_job_photos
         current = dest.read_text(encoding="utf-8")
         patched = ppg_job_photos.apply_to_html(current, f"posts/{dest.name}")
+        patched = strip_breadcrumb_webpage_jsonld(patched)
+        patched = strip_public_illustrative_labels(patched)
+        if 'id="feasibility-calculator"' in patched:
+            patched = _strip_shared_calculator(patched)
+        patched = patched.replace("../bathrooms.html#feasibility-calculator", "../#feasibility-calculator")
+        patched = patched.replace("../kitchen.html#feasibility-calculator", "../#feasibility-calculator")
         if patched != current:
             dest.write_text(patched, encoding="utf-8")
 
@@ -10172,7 +10324,7 @@ def build_good_steward_page() -> str:
             "Site Visit Checklist",
         ),
     ],
-    title="Good Steward field context (illustrative)",
+    title="Good Steward field context",
 )}  <div class="max-w-6xl mx-auto px-4 pb-8 relative z-20">
     <section class="mb-10">
       <div class="mb-6 border-b border-white/10 pb-4">
@@ -10273,7 +10425,7 @@ def build_another_story_page() -> str:
             "Home addition planning",
         ),
     ],
-    title="Second-story context (illustrative)",
+    title="Second-story context",
 )}"""
     return page_shell(
         "Another Story | Board of Project Stewardship",
@@ -10326,7 +10478,7 @@ def build_energy_credit_page() -> str:
             "Insulation directory",
         ),
     ],
-    title="Energy-code context (illustrative)",
+    title="Energy-code context",
 )}  <section class="max-w-6xl mx-auto px-4 pb-8 relative z-20">
     <iframe id="energy-credit-tool" src="{src}" title="WSEC-R prescriptive credits" loading="lazy"
       style="display:block;width:100%;min-height:70vh;height:720px;border:0;border-radius:18px;background:#141414;"></iframe>
@@ -10385,7 +10537,7 @@ def build_build_walkthrough_page() -> str:
             "Coastal waterproofing",
         ),
     ],
-    title="Build stages (illustrative)",
+    title="Build stages",
 )}  <section class="max-w-6xl mx-auto px-4 pb-8 relative z-20">
     <iframe
       id="build-walkthrough-tool"
@@ -10873,7 +11025,7 @@ def build_floor_plan_3d_page() -> str:
             "Home additions directory",
         ),
     ],
-    title="Layout context (illustrative)",
+    title="Layout context",
 )}  <section class="max-w-6xl mx-auto px-4 pb-6 prose-board">
     <h2>How to use it</h2>
     <ol>
@@ -11098,7 +11250,7 @@ def build_plan_walkthrough_page() -> str:
             "Home additions directory",
         ),
     ],
-    title="Walkthrough context (illustrative)",
+    title="Walkthrough context",
     asset_prefix="../",
 )}  <section class="max-w-6xl mx-auto px-4 pb-6 prose-board">
     <h2>How to use it</h2>
@@ -11394,7 +11546,7 @@ def build_pascal_editor_page() -> str:
             "Home additions directory",
         ),
     ],
-    title="Sketch context (illustrative)",
+    title="Sketch context",
 )}  <section class="max-w-6xl mx-auto px-4 pb-6 prose-board">
     <article class="pascal-step" id="start">
       <span class="pascal-kicker">Step 1</span>
@@ -11577,7 +11729,7 @@ def build_site_visit_page() -> str:
             "Verify a contractor",
         ),
     ],
-    title="Site visit context (illustrative)",
+    title="Site visit context",
 )}  <section class="max-w-6xl mx-auto px-4 pb-8 relative z-20">
     <iframe
       id="site-visit-tool"
@@ -11640,7 +11792,7 @@ def build_pm_dashboard_page() -> str:
             "Build Walkthrough",
         ),
     ],
-    title="Project phase context (illustrative)",
+    title="Project phase context",
 )}  <section class="max-w-6xl mx-auto px-4 pb-8 relative z-20">
     <iframe
       id="pm-dashboard-tool"
@@ -11806,7 +11958,7 @@ def _county_permit_rows(county_token: str) -> list[list[str]]:
 def _hub_photo_strip(
     items: list[tuple],
     *,
-    title: str = "Field context (illustrative)",
+    title: str = "Field context",
     asset_prefix: str = "",
     place: str = "",
 ) -> str:
@@ -11829,7 +11981,7 @@ def _hub_photo_strip(
         photo_place = place or detect_photo_place(f"{alt} {caption}") or "Puget Sound"
         alt = polish_photo_alt(str(alt), photo_place, illustrative=True)
         authored_caption = str(caption or "").strip()
-        thin = (not caption) or "(illustrative)" in str(caption).lower() or len(str(caption)) < 28
+        thin = (not caption) or len(str(caption)) < 28
         caption = polish_photo_caption(str(alt if thin else caption), photo_place)
         if authored_caption.rstrip(".").endswith("Counties"):
             # Authored caption already names the counties; do not append "in Puget Sound".
@@ -12018,7 +12170,7 @@ def build_permits_page() -> str:
                     "City vs county AHJ",
                 ),
             ],
-            title="Permit work in pictures (illustrative)",
+            title="Permit work in pictures",
         )
         + _hub_section(
             "How do I find the permit portal for my parcel?",
@@ -12102,26 +12254,26 @@ def build_adu_page() -> str:
                 (
                     "assets/images/posts/2026-09-07-edmonds-adu-1.webp",
                     "Edmonds-area ADU planning context",
-                    "ADU planning context (illustrative)",
+                    "ADU planning context",
                     "./posts/2026-09-07-adu-planning-edmonds-wa.html",
                     "ADU planning Edmonds",
                 ),
                 (
                     "assets/images/posts/2026-09-07-edmonds-adu-2.webp",
                     "Edmonds-area ADU site and yard context",
-                    "Lot and yard context (illustrative)",
+                    "Lot and yard context",
                     "./adu-checklist.html",
                     "ADU readiness checklist",
                 ),
                 (
                     "assets/images/posts/2026-09-07-edmonds-adu-3.webp",
                     "Edmonds-area accessory dwelling exterior context",
-                    "Accessory dwelling context (illustrative)",
+                    "Accessory dwelling context",
                     "./edmonds-custom-homes.html",
                     "Edmonds custom homes directory",
                 ),
             ],
-            title="Edmonds ADU field context (illustrative)",
+            title="Edmonds ADU field context",
         )
         + _hub_section(
             "Start with official sources",
@@ -12228,7 +12380,7 @@ def build_how_we_rank_page() -> str:
                     "Site walk notes",
                 ),
             ],
-            title="Ranking habits in pictures (illustrative)",
+            title="Ranking habits in pictures",
         )
         + _hub_section(
             "Entity clarity",
@@ -12349,7 +12501,7 @@ def build_verify_contractor_page() -> str:
                     "Kitchen remodel bidder diligence in King & Snohomish Counties",
                 ),
             ],
-            title="Verification in pictures (illustrative)",
+            title="Verification in pictures",
         )
         + f"""  <section class="max-w-6xl mx-auto px-4 pb-8">
     <div class="bg-charcoal rounded-xl p-8 border border-primary/25 text-center">
@@ -12428,7 +12580,7 @@ def build_city_hub_page(
     official_keys: list[str] | None = None,
     official_extra: list[tuple[str, str]] | None = None,
     photo_strip: list[tuple[str, str, str]] | None = None,
-    photo_strip_title: str = "Field context (illustrative)",
+    photo_strip_title: str = "Field context",
     lead_embed: str = "",
 ) -> str:
     faqs = [
@@ -12553,7 +12705,6 @@ def build_city_hub_page(
             ],
             heading=f"Related learning for {place}",
         )
-        + place_hub_calculator_html()
         + f"  <div class=\"max-w-6xl mx-auto px-4 pb-16\">\n{faq_section(faqs, f'{place} hub FAQ')}\n  </div>\n"
     )
     hub_title = f"{place} Remodel & Addition Hub | Board of Project Stewardship"
@@ -13033,7 +13184,7 @@ def place_seo_media_html(slug: str, place: str) -> str:
     for ph in photos:
         rel = ph.get("rel") or ""
         alt = ph.get("alt") or f"Remodel context for {place}"
-        caption = ph.get("caption") or f"{place} (illustrative)"
+        caption = ph.get("caption") or f"{place}"
         if not rel:
             continue
         link = _photo_strip_link(ph, context="place")
@@ -13043,7 +13194,7 @@ def place_seo_media_html(slug: str, place: str) -> str:
             items.append((rel, alt, caption))
     strip = _hub_photo_strip(
         items,
-        title=f"Field context · {place} (illustrative)",
+        title=f"Field context · {place}",
         place=place,
     )
     video_html = _hub_video_embed_html(
@@ -13063,7 +13214,7 @@ def locations_hub_media_html() -> str:
     for ph in photos:
         rel = ph.get("rel") or ""
         alt = ph.get("alt") or "Locations hub remodel context"
-        caption = ph.get("caption") or "Locations (illustrative)"
+        caption = ph.get("caption") or "Locations"
         if not rel:
             continue
         link = _photo_strip_link(ph, context="locations")
@@ -13073,7 +13224,7 @@ def locations_hub_media_html() -> str:
             items.append((rel, alt, caption))
     strip = _hub_photo_strip(
         items,
-        title="Field context across King & Snohomish (illustrative)",
+        title="Field context across King & Snohomish",
     )
     video_html = _hub_video_embed_html(
         entry.get("video"),
@@ -13194,7 +13345,6 @@ def build_place_seo_page(spec: dict, hire_pack: dict | None = None) -> str:
             ],
             heading=f"Related learning for {place}",
         )
-        + place_hub_calculator_html()
         + f'  <div class="max-w-6xl mx-auto px-4 pb-16">\n{faq_section(faqs, f"{place} hub FAQ")}\n  </div>\n'
     )
 
@@ -13576,7 +13726,7 @@ def build_shoreline_hub() -> str:
                 "Shoreline window replacement",
             ),
         ],
-        photo_strip_title="Shoreline work in pictures (illustrative)",
+        photo_strip_title="Shoreline work in pictures",
     )
 
 
@@ -13625,7 +13775,7 @@ def build_lynnwood_hub() -> str:
                 "Windows directory",
             ),
         ],
-        photo_strip_title="Lynnwood work in pictures (illustrative)",
+        photo_strip_title="Lynnwood work in pictures",
     )
 
 
@@ -13675,7 +13825,7 @@ def build_ballard_hub() -> str:
                 "Roofing directory",
             ),
         ],
-        photo_strip_title="Ballard work in pictures (illustrative)",
+        photo_strip_title="Ballard work in pictures",
     )
 
 
@@ -13726,7 +13876,7 @@ def build_magnolia_hub() -> str:
                 "Kitchen remodelers directory",
             ),
         ],
-        photo_strip_title="Magnolia work in pictures (illustrative)",
+        photo_strip_title="Magnolia work in pictures",
     )
 
 
@@ -13767,7 +13917,7 @@ def build_adu_checklist_page() -> str:
                     "Standards before stock plans",
                 ),
             ],
-            title="ADU planning in pictures (illustrative)",
+            title="ADU planning in pictures",
         )
         + _hub_section(
             "How to use this checklist",
@@ -13843,7 +13993,7 @@ def build_change_orders_page() -> str:
                     "Allowances need rules",
                 ),
             ],
-            title="Change-order discipline (illustrative)",
+            title="Change-order discipline",
         )
         + _hub_section(
             "Habits that protect the schedule",
@@ -13907,7 +14057,7 @@ def build_coastal_waterproofing_page() -> str:
                     "Cladding after WRB",
                 ),
             ],
-            title="Coastal moisture context (illustrative)",
+            title="Coastal moisture context",
         )
         + _hub_section(
             "Moisture habits",
@@ -14032,7 +14182,7 @@ def build_hire_questions_page() -> str:
                     "Compare written scopes",
                 ),
             ],
-            title="Interview habits (illustrative)",
+            title="Interview habits",
         )
         + _hub_section(
             "How to run the interview",
@@ -14106,7 +14256,7 @@ def build_about_page() -> str:
                     "Shortlist with clear scope",
                 ),
             ],
-            title="How the Board works (illustrative)",
+            title="How the Board works",
         )
         + board_section_embed(
             "mission",
@@ -14251,7 +14401,7 @@ def build_faq_page() -> str:
                     "Confirm the AHJ path",
                 ),
             ],
-            title="Quick visual context (illustrative)",
+            title="Quick visual context",
         )
         + faq_section(faqs, "Frequently asked questions")
         + education_closing(
@@ -14306,26 +14456,26 @@ def build_materials_index_page() -> str:
                 (
                     "assets/images/posts/2026-09-22-edmonds-siding-1.webp",
                     "Edmonds-area siding and cladding context",
-                    "Cladding context (illustrative)",
+                    "Cladding context",
                     "./posts/2026-09-22-siding-replacement-edmonds-coastal-wa.html",
                     "Edmonds coastal siding notes",
                 ),
                 (
                     "assets/images/posts/2026-09-20-edmonds-windows-1.webp",
                     "Edmonds-area window and flashing context",
-                    "Window assembly context (illustrative)",
+                    "Window assembly context",
                     "./posts/2026-09-20-window-replacement-edmonds-coastal-wa.html",
                     "Edmonds coastal window notes",
                 ),
                 (
                     "assets/images/tools/build-walkthrough/08-insulation-wrb.webp",
                     "Weather-resistive barrier and insulation context",
-                    "WRB and dry-in context (illustrative)",
+                    "WRB and dry-in context",
                     "./coastal-waterproofing.html",
                     "Coastal waterproofing",
                 ),
             ],
-            title="Materials in pictures (illustrative)",
+            title="Materials in pictures",
         )
         + f"""  <div class="max-w-6xl mx-auto px-4 pb-16">
 {cards}
@@ -14441,7 +14591,7 @@ def build_contact_page() -> str:
                     "Hiring a contractor",
                 ),
             ],
-            title="Editorial desk context (illustrative)",
+            title="Editorial desk context",
         )
         + _hub_section(
             "What this inbox is for",
@@ -14540,7 +14690,7 @@ def build_glossary_page() -> str:
                     "Assembly terms",
                 ),
             ],
-            title="Standards language (illustrative)",
+            title="Standards language",
         )
         + _hub_section("Terms", rows)
         + "  <div class=\"pb-12\"></div>\n"
@@ -14571,26 +14721,26 @@ def build_videos_page() -> str:
                 (
                     "assets/images/posts/2026-09-07-adu-edmonds-2.webp",
                     "Edmonds-area ADU framing context",
-                    "ADU framing clip context (illustrative)",
+                    "ADU framing clip context",
                     "./posts/2026-09-07-adu-planning-edmonds-wa.html",
                     "ADU planning Edmonds",
                 ),
                 (
                     "assets/images/posts/2026-08-12-edmonds-addition-permit-1.webp",
                     "Edmonds home addition permit context",
-                    "Addition permit clip context (illustrative)",
+                    "Addition permit clip context",
                     "./posts/2026-08-12-edmonds-home-addition-permit-basics.html",
                     "Edmonds addition permit basics",
                 ),
                 (
                     "assets/images/tools/build-walkthrough/05-framing.webp",
                     "Residential framing stage context",
-                    "Build walkthrough stage (illustrative)",
+                    "Build walkthrough stage",
                     "./build-walkthrough.html",
                     "Build Walkthrough",
                 ),
             ],
-            title="Library stills (illustrative)",
+            title="Library stills",
         )
         + _hub_section(
             "Where to watch",
@@ -14673,7 +14823,7 @@ def build_second_story_vs_teardown_page() -> str:
                     "No invented cost deltas",
                 ),
             ],
-            title="Path comparison (illustrative)",
+            title="Path comparison",
         )
         + _hub_section(
             "What you are really choosing",
@@ -14801,7 +14951,7 @@ def build_kitchen_remodel_planning_page() -> str:
                     "Compare scopes, not stickers",
                 ),
             ],
-            title="Kitchen planning in pictures (illustrative)",
+            title="Kitchen planning in pictures",
         )
         + _hub_section(
             "What should I lock before I order cabinets?",
@@ -14916,7 +15066,7 @@ def build_bathroom_waterproofing_guide_page() -> str:
                     "Inspect before cover-up",
                 ),
             ],
-            title="Bath waterproofing in pictures (illustrative)",
+            title="Bath waterproofing in pictures",
         )
         + _hub_section(
             "Is tile the same as waterproofing?",
@@ -15057,7 +15207,7 @@ def build_hiring_a_contractor_page() -> str:
                     "Match directory to scope",
                 ),
             ],
-            title="Hiring in pictures (illustrative)",
+            title="Hiring in pictures",
         )
         + _hub_section(
             "What is the first hiring step?",
@@ -15163,7 +15313,7 @@ def build_home_addition_planning_page() -> str:
                     "Occupied-site staging",
                 ),
             ],
-            title="Addition planning in pictures (illustrative)",
+            title="Addition planning in pictures",
         )
         + _hub_section(
             "What permits does a home addition usually need?",
@@ -15277,7 +15427,7 @@ def build_mukilteo_hub() -> str:
                 "Finish habits",
             ),
         ],
-        photo_strip_title="Mukilteo work in pictures (illustrative)",
+        photo_strip_title="Mukilteo work in pictures",
     )
 
 
@@ -15320,7 +15470,7 @@ def build_kirkland_hub() -> str:
                 "Siding and sheathing",
             ),
         ],
-        photo_strip_title="Kirkland work in pictures (illustrative)",
+        photo_strip_title="Kirkland work in pictures",
     )
 
 
@@ -15364,7 +15514,7 @@ def build_bothell_hub() -> str:
                 "Addition & remodel hub",
             ),
         ],
-        photo_strip_title="Bothell work in pictures (illustrative)",
+        photo_strip_title="Bothell work in pictures",
     )
 
 
@@ -15408,7 +15558,7 @@ def build_queen_anne_hub() -> str:
                 "Finish habits",
             ),
         ],
-        photo_strip_title="Queen Anne work in pictures (illustrative)",
+        photo_strip_title="Queen Anne work in pictures",
     )
 
 
@@ -15451,7 +15601,7 @@ def build_phinney_ridge_hub() -> str:
                 "Finish habits",
             ),
         ],
-        photo_strip_title="Phinney Ridge work in pictures (illustrative)",
+        photo_strip_title="Phinney Ridge work in pictures",
     )
 
 
@@ -15605,7 +15755,7 @@ def build_learn_page() -> str:
                     "Home additions directory",
                 ),
             ],
-            title="Learning in pictures (illustrative)",
+            title="Learning in pictures",
         )
         + _hub_section(
             "Start here",
@@ -15676,7 +15826,7 @@ def build_greenwood_hub() -> str:
                 "Finish habits",
             ),
         ],
-        photo_strip_title="Greenwood work in pictures (illustrative)",
+        photo_strip_title="Greenwood work in pictures",
     )
 
 
@@ -15721,7 +15871,7 @@ def build_lake_forest_park_hub() -> str:
                 "Waterproofing",
             ),
         ],
-        photo_strip_title="Lake Forest Park work in pictures (illustrative)",
+        photo_strip_title="Lake Forest Park work in pictures",
     )
 
 
@@ -15764,7 +15914,7 @@ def build_mountlake_terrace_hub() -> str:
                 "Finish habits",
             ),
         ],
-        photo_strip_title="Mountlake Terrace work in pictures (illustrative)",
+        photo_strip_title="Mountlake Terrace work in pictures",
     )
 
 
@@ -15808,7 +15958,7 @@ def build_mill_creek_hub() -> str:
                 "Bath wet wall",
             ),
         ],
-        photo_strip_title="Mill Creek work in pictures (illustrative)",
+        photo_strip_title="Mill Creek work in pictures",
     )
 
 
@@ -15863,7 +16013,7 @@ def build_edmonds_hub() -> str:
                 "Sound-side climate context",
             ),
         ],
-        photo_strip_title="Edmonds work in pictures (illustrative)",
+        photo_strip_title="Edmonds work in pictures",
         lead_embed=board_section_embed(
             "topic-carousel",
             "circular-directory",
@@ -15910,7 +16060,7 @@ def build_bid_comparison_page() -> str:
                     "Allowances & exclusions",
                 ),
             ],
-            title="Bid comparison in pictures (illustrative)",
+            title="Bid comparison in pictures",
         )
         + _hub_section(
             "Compare apples to apples",
@@ -15986,7 +16136,7 @@ def build_red_flags_hiring_page() -> str:
                     "Too-good bids need scrutiny",
                 ),
             ],
-            title="Red-flag awareness (illustrative)",
+            title="Red-flag awareness",
         )
         + _hub_section(
             "Stop and verify",
@@ -16080,7 +16230,7 @@ def build_project_timeline_page() -> str:
                     "Finishes after inspections",
                 ),
             ],
-            title="Sequencing context (illustrative)",
+            title="Sequencing context",
         )
         + _hub_section(
             "Disclaimer",
@@ -16190,7 +16340,7 @@ def build_seattle_hub() -> str:
                 "Bathroom remodelers directory",
             ),
         ],
-        photo_strip_title="Seattle work in pictures (illustrative)",
+        photo_strip_title="Seattle work in pictures",
     )
 
 
@@ -16254,7 +16404,7 @@ def build_snohomish_county_hub() -> str:
                 "Bathroom remodelers directory",
             ),
         ],
-        photo_strip_title="Snohomish County context (illustrative)",
+        photo_strip_title="Snohomish County context",
     )
 
 
@@ -16311,7 +16461,7 @@ def build_king_county_hub() -> str:
                 "Addition envelope",
             ),
         ],
-        photo_strip_title="King County context (illustrative)",
+        photo_strip_title="King County context",
     )
 
 
@@ -16358,7 +16508,7 @@ def build_final_walkthrough_page() -> str:
                     "Photo the punch items",
                 ),
             ],
-            title="Closeout & punch (illustrative)",
+            title="Closeout & punch",
         )
         + _hub_section(
             "Walk the room before you close the books",
@@ -16459,7 +16609,7 @@ def build_bonds_and_insurance_page() -> str:
                     "Public signals first",
                 ),
             ],
-            title="Bond & insurance habits (illustrative)",
+            title="Bond & insurance habits",
         )
         + _hub_section(
             "Verify before you deposit",
@@ -16559,7 +16709,7 @@ def build_design_build_vs_bid_page() -> str:
                     "Punch before final pay",
                 ),
             ],
-            title="Delivery paths (illustrative)",
+            title="Delivery paths",
         )
         + _hub_section(
             "Two common paths (plain language)",
@@ -16718,7 +16868,7 @@ def build_remodel_cost_factors_page() -> str:
                     "Envelope & weather",
                 ),
             ],
-            title="Cost drivers (illustrative — no prices)",
+            title="Cost drivers (no prices)",
         )
         + "  <div class=\"max-w-6xl mx-auto px-4\">\n"
         + _cost_disclaimer_box()
@@ -16828,7 +16978,7 @@ def build_kitchen_cost_factors_page() -> str:
                     "Finishes last",
                 ),
             ],
-            title="Kitchen cost drivers (illustrative — no prices)",
+            title="Kitchen cost drivers (no prices)",
         )
         + "  <div class=\"max-w-6xl mx-auto px-4\">\n"
         + _cost_disclaimer_box()
@@ -16918,7 +17068,7 @@ def build_bathroom_cost_factors_page() -> str:
                     "Glass lead times",
                 ),
             ],
-            title="Bath cost drivers (illustrative — no prices)",
+            title="Bath cost drivers (no prices)",
         )
         + "  <div class=\"max-w-6xl mx-auto px-4\">\n"
         + _cost_disclaimer_box()
@@ -17005,7 +17155,7 @@ def build_addition_cost_factors_page() -> str:
                     "AHJ path matters",
                 ),
             ],
-            title="Addition cost drivers (illustrative — no prices)",
+            title="Addition cost drivers (no prices)",
         )
         + "  <div class=\"max-w-6xl mx-auto px-4\">\n"
         + _cost_disclaimer_box()
@@ -17092,7 +17242,7 @@ def build_adu_cost_factors_page() -> str:
                     "No invented ROI",
                 ),
             ],
-            title="ADU cost drivers (illustrative — no prices)",
+            title="ADU cost drivers (no prices)",
         )
         + "  <div class=\"max-w-6xl mx-auto px-4\">\n"
         + _cost_disclaimer_box()
@@ -17175,7 +17325,7 @@ def build_financing_and_draws_page() -> str:
                     "Budget without invented ROI",
                 ),
             ],
-            title="Draws & documentation (illustrative)",
+            title="Draws & documentation",
         )
         + _hub_section(
             "Board disclaimer",
@@ -17267,7 +17417,7 @@ def build_living_through_remodel_page() -> str:
                     "Daily work zones",
                 ),
             ],
-            title="Occupied-site remodel (illustrative)",
+            title="Occupied-site remodel",
         )
         + _hub_section(
             "Occupied-home stewardship",
@@ -17345,7 +17495,7 @@ def build_selecting_finishes_page() -> str:
                     "Coordinate trades",
                 ),
             ],
-            title="Finish selection habits (illustrative)",
+            title="Finish selection habits",
         )
         + _hub_section(
             "Selection stewardship",
@@ -17427,7 +17577,7 @@ def build_contractor_contract_basics_page() -> str:
                     "Read exclusions",
                 ),
             ],
-            title="Contract basics (illustrative)",
+            title="Contract basics",
         )
         + _hub_section(
             "Not legal advice",
@@ -17845,31 +17995,6 @@ def build_restoration_page() -> str:
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "WebPage",
-                "@id": page_url + "#webpage",
-                "url": page_url,
-                "name": title,
-                "description": desc,
-                "isPartOf": {"@id": f"{SITE_ORIGIN}/#website"},
-                "breadcrumb": {"@id": page_url + "#breadcrumb"},
-                "mainEntity": {"@id": page_url + "#faq"},
-                "primaryImageOfPage": {
-                    "@type": "ImageObject",
-                    "url": f"{SITE_ORIGIN}/assets/images/restoration-water-drying.webp",
-                    "caption": water_alt,
-                },
-                "inLanguage": "en-US",
-            },
-            {
-                "@type": "BreadcrumbList",
-                "@id": page_url + "#breadcrumb",
-                "itemListElement": [
-                    {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL},
-                    {"@type": "ListItem", "position": 2, "name": "Directory", "item": f"{BASE_URL}directory.html"},
-                    {"@type": "ListItem", "position": 3, "name": "Restoration", "item": page_url},
-                ],
-            },
-            {
                 "@type": "FAQPage",
                 "@id": page_url + "#faq",
                 "mainEntity": faq_entities,
@@ -18036,7 +18161,7 @@ def build_directory_hub() -> str:
                     "L&I verify before hire",
                 ),
             ],
-            title="Directory habits in pictures (illustrative)",
+            title="Directory habits in pictures",
         )
         + board_section_embed(
             "topic-carousel",
@@ -18388,25 +18513,6 @@ def _tool_seo_block(title: str, description: str, canonical: str, og_image: str)
     updated = stored_lastmod(_rel_from_canonical(canonical))
     crumb = title.split("|", 1)[0].strip() or "Tool"
     graph = list(board_organization_website_ld()["@graph"])
-    graph.append({
-        "@type": "WebPage",
-        "@id": canonical.split("#")[0] + "#webpage",
-        "name": title,
-        "url": canonical,
-        "description": description,
-        "dateModified": updated,
-        "isPartOf": {"@id": "https://boardofprojectstewardship.com/#website"},
-        "publisher": {"@id": "https://boardofprojectstewardship.com/#organization"},
-        "inLanguage": "en-US",
-    })
-    graph.append({
-        "@type": "BreadcrumbList",
-        "@id": canonical.split("#")[0] + "#breadcrumb",
-        "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL},
-            {"@type": "ListItem", "position": 2, "name": crumb, "item": canonical},
-        ],
-    })
     ld = {"@context": "https://schema.org", "@graph": graph}
     fav = favicon_tags()
     return (
@@ -18691,12 +18797,15 @@ def load_all_rankings() -> tuple:
         parse_additions_top30,
         skip_rank_1=True,
     )
+    additions = drop_unverified_listings(additions, 2)
     kb_path = resolve_research_file("bops-research-kitchen-bath.md")
     if not kb_path:
         raise SystemExit(f"Missing directory research file {RESEARCH_DIR / 'bops-research-kitchen-bath.md'}")
     kitchen, bathrooms = parse_kitchen_bath(kb_path)
     kitchen = [f for f in kitchen if f.get("rank") != 1 and f.get("name") != PPG["name"]]
     bathrooms = [f for f in bathrooms if f.get("rank") != 1 and f.get("name") != PPG["name"]]
+    kitchen = drop_unverified_listings(kitchen, 2)
+    bathrooms = drop_unverified_listings(bathrooms, 2)
     ccs_path = resolve_research_file("bops-research-custom-commercial-spec.md")
     if not ccs_path:
         raise SystemExit(
@@ -18704,12 +18813,16 @@ def load_all_rankings() -> tuple:
         )
     custom_homes, commercial, spec_homes = parse_custom_commercial_spec(ccs_path)
     custom_homes = [f for f in custom_homes if f.get("rank") != 1 and f.get("name") != PPG["name"]]
+    custom_homes = drop_unverified_listings(custom_homes, 2)
+    commercial = drop_unverified_listings(commercial, 1)
+    spec_homes = drop_unverified_listings(spec_homes, 1)
     edmonds_custom = load_rank_list(
         "bops-research-edmonds-custom.md",
         "edmonds-custom-homes.html",
         parse_edmonds_custom,
         skip_rank_1=False,
     )
+    edmonds_custom = drop_unverified_listings(edmonds_custom, 1)
     trades_path = resolve_research_file("bops-research-trades.md")
     if not trades_path:
         raise SystemExit(f"Missing directory research file {RESEARCH_DIR / 'bops-research-trades.md'}")
@@ -18755,29 +18868,9 @@ def emit_stamp_of_trust_page() -> None:
         html_text,
         flags=re.I,
     )
-    if "BreadcrumbList" not in html_text:
-        updated = stored_lastmod("stamp-of-trust/index.html")
-        desc_m = re.search(r'<meta[^>]+name="description"[^>]+content="([^"]*)"', html_text, re.I)
-        description = html.unescape(desc_m.group(1)) if desc_m else ""
+    html_text = strip_breadcrumb_webpage_jsonld(html_text)
+    if '"@type": "Organization"' not in html_text and '"@type":"Organization"' not in html_text:
         graph = list(board_organization_website_ld()["@graph"])
-        graph.append({
-            "@type": "WebPage",
-            "@id": f"{SITE_ORIGIN}/stamp-of-trust/#webpage",
-            "url": f"{SITE_ORIGIN}/stamp-of-trust/",
-            "name": "Stamp of Trust",
-            "description": description,
-            "dateModified": updated,
-            "isPartOf": {"@id": "https://boardofprojectstewardship.com/#website"},
-            "publisher": {"@id": "https://boardofprojectstewardship.com/#organization"},
-            "inLanguage": "en-US",
-        })
-        graph.append({
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL},
-                {"@type": "ListItem", "position": 2, "name": "Stamp of Trust", "item": f"{SITE_ORIGIN}/stamp-of-trust/"},
-            ],
-        })
         block = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": graph}, separators=(",", ":")) + "</script>\n"
         html_text = html_text.replace("</head>", block + "</head>", 1)
     dest_dir = SITE_DIR / "stamp-of-trust"
@@ -18800,16 +18893,16 @@ def main(argv: list[str] | None = None) -> None:
 
     if len(additions) < 29:
         raise SystemExit(f"Expected ~29 addition firms ranks 2-30, got {len(additions)}")
-    if len(kitchen) < 14:
-        raise SystemExit(f"Expected 14 kitchen firms, got {len(kitchen)}")
-    if len(bathrooms) < 14:
-        raise SystemExit(f"Expected 14 bathroom firms, got {len(bathrooms)}")
-    if len(custom_homes) < 14:
-        raise SystemExit(f"Expected 14 custom home firms (ranks 2-15), got {len(custom_homes)}")
+    if len(kitchen) < 13:
+        raise SystemExit(f"Expected 13 kitchen firms, got {len(kitchen)}")
+    if len(bathrooms) < 13:
+        raise SystemExit(f"Expected 13 bathroom firms, got {len(bathrooms)}")
+    if len(custom_homes) < 13:
+        raise SystemExit(f"Expected 13 custom home firms (ranks 2-14), got {len(custom_homes)}")
     if len(commercial) < 15:
         raise SystemExit(f"Expected 15 commercial firms, got {len(commercial)}")
-    if len(spec_homes) < 14:
-        raise SystemExit(f"Expected 14 spec home firms, got {len(spec_homes)}")
+    if len(spec_homes) < 13:
+        raise SystemExit(f"Expected 13 spec home firms, got {len(spec_homes)}")
     if len(edmonds_custom) < 30:
         raise SystemExit(f"Expected 30 Edmonds custom firms, got {len(edmonds_custom)}")
 
@@ -18869,6 +18962,14 @@ def main(argv: list[str] | None = None) -> None:
     )
     (SITE_DIR / "plumbing.html").write_text(
         build_meta_redirect("plumber.html", "Plumbing directory moved", "The plumbing hub now lives at"),
+        encoding="utf-8",
+    )
+    (SITE_DIR / "calculator.html").write_text(
+        build_meta_redirect(
+            "/#feasibility-calculator",
+            "Estimate calculator",
+            "The estimate calculator now lives at",
+        ),
         encoding="utf-8",
     )
     # Trailing-slash tool soft-redirects (live /site-visit/ etc. were 404)

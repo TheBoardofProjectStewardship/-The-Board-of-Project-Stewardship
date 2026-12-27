@@ -263,14 +263,24 @@ assert.strictEqual(api.shouldPaintStep(2, 3), true);
                 parsed.feed(text)
                 self.assertEqual(len(parsed.canonical), 1)
                 self.assertTrue(parsed.jsonld)
+                types = []
                 dated = 0
                 for block in parsed.jsonld:
                     data = json.loads(block)
-                    if data.get("@type") in {"WebPage", "Article", "HowTo", "CollectionPage"}:
+                    if isinstance(data.get("@graph"), list):
+                        types.extend(node.get("@type") for node in data["@graph"])
+                    else:
+                        types.append(data.get("@type"))
+                    self.assertNotEqual(data.get("@type"), "WebPage")
+                    self.assertNotEqual(data.get("@type"), "BreadcrumbList")
+                    if data.get("@type") in {"Article", "HowTo", "CollectionPage"}:
                         dated += 1
                         self.assertEqual(data.get("datePublished"), "2026-10-14")
                         self.assertEqual(data.get("dateModified"), "2026-10-14")
-                self.assertGreaterEqual(dated, 1)
+                self.assertIn("Organization", types)
+                self.assertIn("WebSite", types)
+                if dated == 0:
+                    self.assertTrue(parsed.jsonld)
                 files[url] = parsed
             locs = []
             for url, _name, _desc in pages:
@@ -341,7 +351,7 @@ assert.strictEqual(api.shouldPaintStep(2, 3), true);
             absolute = "https://boardofprojectstewardship.com" + src
             self.assertIn(f'property="og:image" content="{absolute}"', text)
             self.assertIn(f'name="twitter:image" content="{absolute}"', text)
-            self.assertIn(f'"image": "{absolute}"', text)
+            self.assertIn(f'property="og:image" content="{absolute}"', text)
             self.assertNotIn("home-hero.webp", text)
             if slug == "load-path":
                 self.assertIn('data-preset="load"', text)

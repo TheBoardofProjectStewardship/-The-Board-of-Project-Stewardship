@@ -39,21 +39,81 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://boardofprojectstewardship.com/learn/sequence/#webpage",
-  "url": "https://boardofprojectstewardship.com/learn/sequence/",
-  "name": "Hold points on this house | Board of Project Stewardship",
-  "description": "Nineteen hold points for this slab house, from the survey to the final walk. Teaching sketch, not a structural design.",
-  "datePublished": "2026-10-14",
-  "dateModified": "2026-10-14",
-  "isPartOf": {
-    "@id": "https://boardofprojectstewardship.com/#website"
-  },
-  "publisher": {
-    "@id": "https://boardofprojectstewardship.com/#organization"
-  },
-  "inLanguage": "en-US",
-  "image": "https://boardofprojectstewardship.com/assets/images/learn/learn-sequence-poster.webp"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://boardofprojectstewardship.com/#organization",
+      "name": "Board of Project Stewardship",
+      "url": "https://boardofprojectstewardship.com/",
+      "description": "The Board of Project Stewardship publishes construction standards and contractor directories for the Pacific Northwest \u2014 King County, Snohomish County, and Seattle \u2014 shortlists firms homeowners can hire with confidence.",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Pacific Northwest",
+          "containedInPlace": {
+            "@type": "Country",
+            "name": "United States"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "King County",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Washington"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Snohomish County",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Washington"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Seattle",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Washington"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Edmonds",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Washington"
+          }
+        }
+      ],
+      "email": "editorial@boardofprojectstewardship.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://boardofprojectstewardship.com/assets/icons/seal-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/TheBoardofProjectStewardship",
+        "https://boardofprojectstewardship.substack.com/",
+        "https://medium.com/@editorial_35632",
+        "https://app.qwoted.com/sources/board-of-project-stewardship",
+        "https://issuu.com/boardofprojectstewardship"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://boardofprojectstewardship.com/#website",
+      "url": "https://boardofprojectstewardship.com/",
+      "name": "Board of Project Stewardship",
+      "publisher": {
+        "@id": "https://boardofprojectstewardship.com/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
 }
 </script>
   <script type="application/ld+json">
@@ -199,31 +259,6 @@
       "name": "Gutters and the final walk",
       "text": "The ground is finished so water leaves the house: slope, gutters, downspouts that discharge away from the wall, and planting that does not hold water at the siding. Walks and the patio are set to those elevations. The final walk checks that the house matches the approved work. The model returns to the whole house.",
       "url": "https://boardofprojectstewardship.com/learn/sequence/#grade"
-    }
-  ]
-}
-</script><script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://boardofprojectstewardship.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "How a house is built",
-      "item": "https://boardofprojectstewardship.com/learn/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Build order",
-      "item": "https://boardofprojectstewardship.com/learn/sequence/"
     }
   ]
 }

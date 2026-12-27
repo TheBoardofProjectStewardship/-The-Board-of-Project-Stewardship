@@ -807,14 +807,8 @@ def json_ld(obj: dict) -> str:
 
 
 def crumb_ld(items: list[tuple[str, str]]) -> str:
-    elements = []
-    for i, (name, url) in enumerate(items, 1):
-        elements.append({"@type": "ListItem", "position": i, "name": name, "item": url})
-    return json_ld({
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": elements,
-    })
+    """Visible breadcrumbs stay in HTML. BreadcrumbList JSON-LD is omitted."""
+    return ""
 
 
 def poster_slug_ok() -> None:
@@ -862,21 +856,8 @@ def poster_figure(slug: str, loading: str = "eager") -> str:
 
 
 def webpage_ld(name: str, url: str, desc: str, image: str = "") -> str:
-    payload = {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": url + "#webpage",
-        "url": url,
-        "name": name,
-        "description": desc,
-        "datePublished": DATE,
-        "dateModified": DATE,
-        "isPartOf": {"@id": ORIGIN + "/#website"},
-        "publisher": {"@id": ORIGIN + "/#organization"},
-        "inLanguage": "en-US",
-    }
-    if image:
-        payload["image"] = image
+    """Learn pages emit Organization + WebSite only."""
+    payload = _site_generator.board_organization_website_ld()
     return json_ld(payload)
 
 

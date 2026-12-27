@@ -17,11 +17,10 @@ Original research markdown was not in the repository.
 | 8 | Nip Tuck Remodeling | https://niptuckremodel.com/ | Woodinville / Bellevue, WA | (425) 681-7668 | Award-winning woman-owned Eastside design-build with strong kitchen portfolio (MBAKS). |  |
 | 9 | Tenhulzen Remodeling (Tenhulzen Residential LLC) | https://tenhulzen.com/ | Woodinville, WA | (425) 885-9871 | Eastside design-build; kitchen remodel is a core published service line (MBAKS). |  |
 | 10 | McAdams Remodeling & Design | https://www.mcadamsremodeling.com/ | Kirkland, WA | (425) 822-6555 | Eastside design-build; site lists kitchen remodel among core services; Edmonds project history claimed (MBAKS). |  |
-| 11 | JL Remodeling Inc | https://jlremodeling.com/ | Lynnwood, WA | (425) 493-4742 | Lynnwood design-build since 2001 specializing in complex kitchen/bath/whole-home (Fall 2024 MBAKS; not confirmed Spring 2026). |  |
+| 11 | JL Remodeling Inc | https://jlremodeling.com/ | Lynnwood, WA | (425) 493-4742 | Lynnwood design-build since 2001 specializing in complex kitchen/bath/whole-home. |  |
 | 12 | Gaspar’s Construction (Gaspar’s Design Build Remodel) | https://www.gaspars.com/ | Seattle, WA | (206) 324-8199 | 50+ year woman-owned Seattle design-build; kitchen case studies prominently marketed (MBAKS). |  |
 | 13 | Houseworks Construction Co | https://houseworkscc.com/ | Snohomish, WA | (425) 483-3422 | Quality remodeler since 1991; service area includes Edmonds/Shoreline/Seattle (MBAKS). |  |
 | 14 | Eastside Kitchen & Bath | https://eastsidekb.com/ | Kirkland, WA | (425) 686-4043 | Dedicated kitchen/bath remodeler with Kirkland design studio; markets Edmonds service area (~20 yrs claimed). |  |
-| 15 | Plumb Perfect Builders | https://plumbperfectbuilders.com/ | Edmonds, WA | (708) 439-4997 | Edmonds MBAKS member marketing kitchens as a top specialty; unusual IL-area phone — confirm reachability. |  |
 
 ## Bathroom remodel
 
@@ -37,7 +36,6 @@ Original research markdown was not in the repository.
 | 9 | Tenhulzen Remodeling (Tenhulzen Residential LLC) | https://tenhulzen.com/ | Woodinville, WA | (425) 885-9871 | Bathroom renovation is a core published service alongside kitchen/outdoor (MBAKS). |  |
 | 10 | Vital Needs Remodeling | https://vitalneedsremodeling.com/ | Mountlake Terrace, WA | (206) 335-2532 | Local kitchen/bath specialist serving Shoreline–Edmonds–Lynnwood; Lic. #VITALNR771NJ on site. |  |
 | 11 | Eastside Kitchen & Bath | https://eastsidekb.com/ | Kirkland, WA | (425) 686-4043 | Bathroom-focused design-build with showroom; markets Edmonds neighborhoods. |  |
-| 12 | Haider Construction | https://haiderconstruction.com/ | Mountlake Terrace, WA | (425) 771-3515 | MBAKS Spring 2026 member; markets bath remodeling (also roofing-primary — confirm bath crew depth). |  |
-| 13 | JL Remodeling Inc | https://jlremodeling.com/ | Lynnwood, WA | (425) 493-4742 | Design-build bathroom + kitchen specialist based in Lynnwood (Edmonds-adjacent). |  |
-| 14 | McAdams Remodeling & Design | https://www.mcadamsremodeling.com/ | Kirkland, WA | (425) 822-6555 | Eastside firm listing bathroom renovation as a core service; 10-year limited warranty marketing (MBAKS). |  |
-| 15 | Gaspar’s Construction (Gaspar’s Design Build Remodel) | https://www.gaspars.com/ | Seattle, WA | (206) 324-8199 | Long-standing Seattle design-build with bathroom remodel case studies and testimonials (MBAKS). |  |
+| 12 | JL Remodeling Inc | https://jlremodeling.com/ | Lynnwood, WA | (425) 493-4742 | Design-build bathroom + kitchen specialist based in Lynnwood (Edmonds-adjacent). |  |
+| 13 | McAdams Remodeling & Design | https://www.mcadamsremodeling.com/ | Kirkland, WA | (425) 822-6555 | Eastside firm listing bathroom renovation as a core service; 10-year limited warranty marketing (MBAKS). |  |
+| 14 | Gaspar’s Construction (Gaspar’s Design Build Remodel) | https://www.gaspars.com/ | Seattle, WA | (206) 324-8199 | Long-standing Seattle design-build with bathroom remodel case studies and testimonials (MBAKS). |  |
