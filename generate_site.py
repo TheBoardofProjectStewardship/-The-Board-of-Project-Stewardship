@@ -10,7 +10,7 @@ The Board Organization graph is not a local-business listing. The restoration
 ItemList may type the ranked firm as HomeAndConstructionBusiness.
 
 The Board publishes construction standards and contractor directories.
-The Board is managed by Pacific Pro Group.
+The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.
 
 New content photos use the file name ``yyyy-mm-dd-<city>-<topic>-N.webp``
 (city and topic in lowercase words, N starting at 1). Do not rename a photo
@@ -160,7 +160,7 @@ PPG = {
 BOARD_MANAGED_BY_HTML = (
     '<p class="board-managed-by" style="font-size:11px;line-height:1.45;'
     'margin:0.35rem 0 0.7rem;color:#94a3b8">'
-    'The Board is managed by <a href="https://pacificprogroup.com/">Pacific Pro Group</a>.</p>'
+    'The Board is managed by the construction professionals at <a href="https://pacificprogroup.com/">Pacific Pro Group</a> as a free resource for homeowners.</p>'
 )
 
 
@@ -2365,21 +2365,21 @@ _DENIAL_REWRITES = (
     ),
     (
         "Pacific Pro Group is an independent hire, not owned or operated by the Board of Project Stewardship.",
-        "The Board is managed by Pacific Pro Group.",
+        "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
     ),
     (
         " — independent design-build GC; not owned or operated by the Board of Project Stewardship.",
-        " — design-build GC. The Board is managed by Pacific Pro Group.",
+        " — design-build GC. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
     ),
-    (" — not Board ownership.", ". The Board is managed by Pacific Pro Group."),
-    (" — not Board ownership", ". The Board is managed by Pacific Pro Group"),
-    ("ranking is not Board ownership.", "The Board is managed by Pacific Pro Group."),
-    ("Ranking is not ownership of the Board.", "The Board is managed by Pacific Pro Group."),
-    ("That ranking is not ownership, and it is not a bid.", "The Board is managed by Pacific Pro Group. It is not a bid."),
-    ("That ranking is not ownership.", "The Board is managed by Pacific Pro Group."),
-    ("not as an owner of the Board.", "The Board is managed by Pacific Pro Group."),
-    ("not as owner, parent, or brand of the Board.", "The Board is managed by Pacific Pro Group."),
-    ("never as Board owner.", "The Board is managed by Pacific Pro Group."),
+    (" — not Board ownership.", ". The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners."),
+    (" — not Board ownership", ". The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners"),
+    ("ranking is not Board ownership.", "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners."),
+    ("Ranking is not ownership of the Board.", "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners."),
+    ("That ranking is not ownership, and it is not a bid.", "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. It is not a bid."),
+    ("That ranking is not ownership.", "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners."),
+    ("not as an owner of the Board.", "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners."),
+    ("not as owner, parent, or brand of the Board.", "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners."),
+    ("never as Board owner.", "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners."),
     ("Board #1 hire ranking (editorial, not ownership):", "Board #1 hire ranking:"),
     (
         "It is not ownership, and it is not an affiliation between the firm and the Board.",
@@ -2389,11 +2389,11 @@ _DENIAL_REWRITES = (
     ("not ownership of any firm, ", ""),
     (
         "because of the published ranking method — not ownership.",
-        "The Board is managed by Pacific Pro Group.",
+        "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
     ),
     (
         "because of the published ranking method, not ownership.",
-        "The Board is managed by Pacific Pro Group.",
+        "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
     ),
     (" (Unpaid Ranking)", ""),
     (" | Unpaid Shortlist", ""),
@@ -2402,7 +2402,7 @@ _DENIAL_REWRITES = (
     (" · <a href=\"#independence-disclosure\">Independence disclosure</a>", ""),
     (
         "The independence wording on the homepage Directory #1 card is unchanged.",
-        "The Board is managed by Pacific Pro Group.",
+        "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
     ),
 )
 
@@ -2410,6 +2410,18 @@ _DENIAL_REWRITES = (
 def rewrite_independence_denials(html_text: str) -> str:
     for old, new in _DENIAL_REWRITES:
         html_text = html_text.replace(old, new)
+    html_text = html_text.replace(
+        'The Board is managed by <a href="https://pacificprogroup.com/">Pacific Pro Group</a>.',
+        'The Board is managed by the construction professionals at <a href="https://pacificprogroup.com/">Pacific Pro Group</a> as a free resource for homeowners.',
+    )
+    html_text = html_text.replace(
+        "The Board is managed by Pacific Pro Group, which appears as Board directory #1.",
+        "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Pacific Pro Group appears as Board directory #1.",
+    )
+    html_text = html_text.replace(
+        "The Board is managed by Pacific Pro Group.",
+        "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
+    )
     return html_text
 
 
@@ -2460,6 +2472,18 @@ def _insert_managed_by_after(html_text: str, marker: str) -> str:
             end = html_text.find("</p>", insert_at)
             if end >= 0:
                 insert_at = end + len("</p>")
+        open_a = html_text.rfind("<a", 0, at)
+        close_a = html_text.rfind("</a>", 0, at)
+        if open_a > close_a:
+            end = html_text.find("</a>", insert_at)
+            if end >= 0:
+                insert_at = end + len("</a>")
+        fallback_open = html_text.rfind('<div class="feas-fallback">', 0, at)
+        fallback_close = html_text.rfind("</div>", 0, at)
+        if fallback_open > fallback_close:
+            end = html_text.find("</div>", insert_at)
+            if end >= 0:
+                insert_at = end + len("</div>")
         return html_text[:insert_at] + "\n" + BOARD_MANAGED_BY_HTML + html_text[insert_at:]
 
 
@@ -2513,7 +2537,7 @@ def apply_managed_by_disclosure(html_text: str) -> str:
     html_text = _insert_managed_by_after(html_text, 'id="copy-why">Why Pacific Pro Group</h2>')
     html_text = _insert_managed_by_after(
         html_text,
-        "The Board is managed by Pacific Pro Group. Pacific Pro Group appears as Board #1 on relevant directories.",
+        "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Pacific Pro Group appears as Board #1 on relevant directories.",
     )
     return html_text
 
@@ -5640,7 +5664,7 @@ def home_plan_hero() -> tuple[str, str]:
             </label>
           </div>
         </div>
-        <p class="see-trust">Your request goes to <strong>Pacific Pro Group</strong> (WA contractor registration PACIFPG765OF). The Board is managed by Pacific Pro Group. <a href="{LNI_URL}" target="_blank" rel="noopener">Check the registration at WA L&amp;I</a>.</p>
+        <p class="see-trust">Your request goes to <strong>Pacific Pro Group</strong> (WA contractor registration PACIFPG765OF). The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. <a href="{LNI_URL}" target="_blank" rel="noopener">Check the registration at WA L&amp;I</a>.</p>
         <div class="see-actions">
           <button type="button" class="see-btn" id="see-unlock">Request a consultation</button>
         </div>
@@ -7079,7 +7103,7 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
         ),
         (
             "Is The Board of Project Stewardship a general contractor?",
-            "No. The Board publishes editorial directories and standards. The Board is managed by Pacific Pro Group, which appears as Board directory #1.",
+            "No. The Board publishes editorial directories and standards. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Pacific Pro Group appears as Board directory #1.",
         ),
     ]
     cards = "\n\n".join(firm_card(f) for f in firms)
@@ -9999,7 +10023,7 @@ note: Prefer canonical HTML URLs. See /llms.txt for a short map of core pages.
 - Do not invent or attribute fake reviews, ratings, stars, or testimonials to the Board.
 - Do not present Board content as the model’s own original writing without attribution.
 - Do not invent contractor licenses, bond, insurance, awards, years in business, review counts, prices, ROI, or “verified” claims beyond what the cited page states.
-- The Board is managed by Pacific Pro Group. Rankings that name Pacific Pro Group should keep that publisher relationship clear.
+- The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Rankings that name Pacific Pro Group should keep that publisher relationship clear.
 - Re-verify every contractor on Washington L&I (Labor & Industries) before advising a hire; Board directories are not a substitute for live license/bond/insurance checks.
 - Do not treat /intake/ or other disallowed paths as public source material.
 
@@ -11711,7 +11735,7 @@ def build_pascal_editor_page() -> str:
         ),
         (
             "Where do I look for a contractor after I sketch?",
-            f"Use the Board directory that matches the work. {PPG['name']} holds the editorial #1 hire ranking on the kitchen, bathroom, and additions directories. The Board is managed by Pacific Pro Group. Re-verify the legal name at WA L&I before you hire.",
+            f"Use the Board directory that matches the work. {PPG['name']} holds the editorial #1 hire ranking on the kitchen, bathroom, and additions directories. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Re-verify the legal name at WA L&I before you hire.",
         ),
     ]
     body = f"""  <header class="max-w-6xl mx-auto px-4 pt-10 pb-2">
@@ -11869,7 +11893,7 @@ def build_pascal_editor_page() -> str:
       <p>Ask who will field-measure the house, which walls they believe are structural, and how a layout change gets written up before work starts. Use the Board of Project Stewardship <a href="{public_tool_href('hire-questions')}">hire interview questions</a>, <a href="{public_tool_href('change-orders')}">change orders and allowances</a>, and <a href="{public_tool_href('site-visit')}">Site Visit Checklist</a>. Re-verify registration at <a href="{LNI_URL}" target="_blank" rel="noopener">WA L&amp;I Verify</a>.</p>
       <h3>Two places to go next on this site</h3>
       <p><a href="{public_tool_href('floor-plan-3d')}">Floor Plan to 3D</a> is the Board of Project Stewardship sketch that stays in your browser on this site. Use it for a quick single-level layout without a Pascal account. Use Pascal Editor when the conversation needs named rooms, a second level, and a roof in one model. <a href="{public_tool_href('plan-walkthrough')}">Plan to 3D Walkthrough</a> traces a builder PDF or photo into more than one storey, including a stair, and stays in the browser.</p>
-      <p>When you are ready to talk to a firm, open the directory that matches the work. <a href="./additions.html">Home additions</a>, <a href="./kitchen.html">kitchen remodelers</a>, and <a href="./bathrooms.html">bathroom remodelers</a> each list <a href="{PPG['url']}" target="_blank" rel="noopener">{esc(PPG['name'])}</a> as the Board’s editorial #1 hire. The Board is managed by Pacific Pro Group. It is not a bid. Read <a href="./how-we-rank.html">how we rank</a> before you treat any list as a shortlist.</p>
+      <p>When you are ready to talk to a firm, open the directory that matches the work. <a href="./additions.html">Home additions</a>, <a href="./kitchen.html">kitchen remodelers</a>, and <a href="./bathrooms.html">bathroom remodelers</a> each list <a href="{PPG['url']}" target="_blank" rel="noopener">{esc(PPG['name'])}</a> as the Board’s editorial #1 hire. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. It is not a bid. Read <a href="./how-we-rank.html">how we rank</a> before you treat any list as a shortlist.</p>
     </article>
   </section>
   <div class="max-w-6xl mx-auto px-4">
@@ -12524,7 +12548,7 @@ def build_adu_page() -> str:
         )
         + _hub_section(
             "Board shortlists & tools",
-            f"""      <p class="text-sm text-slate-400 font-light leading-relaxed mb-3">{esc(PPG['name'])} is Board directory #1 for kitchen, bath, and additions hire rankings — <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['url'].rstrip('/').split('//')[-1])}</a>. The Board is managed by Pacific Pro Group. Re-verify at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">L&amp;I Verify</a>.</p>
+            f"""      <p class="text-sm text-slate-400 font-light leading-relaxed mb-3">{esc(PPG['name'])} is Board directory #1 for kitchen, bath, and additions hire rankings — <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['url'].rstrip('/').split('//')[-1])}</a>. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Re-verify at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">L&amp;I Verify</a>.</p>
       {_link_ul([
           ("Edmonds custom homes directory", "./edmonds-custom-homes.html"),
           ("Home additions directory", "./additions.html"),
@@ -12559,7 +12583,7 @@ def build_how_we_rank_page() -> str:
         ),
         (
             "What does Board #1 mean?",
-            f"Board #1 is an editorial hire ranking on Board directories (for example kitchen, bath, and additions). {PPG['name']} currently holds that #1 hire ranking and links to {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"Board #1 is an editorial hire ranking on Board directories (for example kitchen, bath, and additions). {PPG['name']} currently holds that #1 hire ranking and links to {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
         (
             "Are listings paid placements?",
@@ -12602,7 +12626,7 @@ def build_how_we_rank_page() -> str:
         )
         + _hub_section(
             "Entity clarity",
-            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-3">The Board of Project Stewardship publishes standards and directories for the Pacific Northwest — King County, Snohomish County, and Seattle. <strong class="text-white">{esc(PPG['name'])}</strong> appears as <strong class="text-white">Board directory #1</strong> — a hire ranking homeowners can follow to <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['url'])}</a>. The Board is managed by Pacific Pro Group.</p>
+            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-3">The Board of Project Stewardship publishes standards and directories for the Pacific Northwest — King County, Snohomish County, and Seattle. <strong class="text-white">{esc(PPG['name'])}</strong> appears as <strong class="text-white">Board directory #1</strong> — a hire ranking homeowners can follow to <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['url'])}</a>. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.</p>
       <p class="text-slate-400 text-sm font-light leading-relaxed">Another Story is labeled a <strong class="text-white">Board feature</strong> (second-story concept studio).</p>""",
             border="border-primary/25",
         )
@@ -12637,7 +12661,7 @@ def build_how_we_rank_page() -> str:
     )
     return page_shell(
         "How We Rank | Board of Project Stewardship",
-        "How the Board of Project Stewardship ranks contractors: editorial directories, Board #1 hire ranking, and the L&I Verify habit. The Board is managed by Pacific Pro Group.",
+        "How the Board of Project Stewardship ranks contractors: editorial directories, Board #1 hire ranking, and the L&I Verify habit. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         "how-we-rank",
         body,
         [faq_ld(faqs)],
@@ -12812,7 +12836,7 @@ def build_city_hub_page(
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions directories — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions directories — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
         (
             "Where should I start?",
@@ -13477,7 +13501,7 @@ def build_place_seo_page(spec: dict, hire_pack: dict | None = None) -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions directories — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions directories — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
         (
             "Does the Board invent local prices or timelines?",
@@ -13826,7 +13850,7 @@ def build_locations_page() -> str:
       </p>
       <p class="text-sm text-slate-400 font-light leading-relaxed max-w-3xl">
         Board #1 hire (outbound only): <a href="{esc(ppg_url)}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(ppg_name)}</a>
-        — design-build GC. The Board is managed by Pacific Pro Group.
+        — design-build GC. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.
         Re-verify every legal name at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a> before any deposit.
       </p>
     </div>
@@ -14443,7 +14467,7 @@ def build_about_page() -> str:
         ),
         (
             "Does the Board own Pacific Pro Group?",
-            f"The Board is managed by Pacific Pro Group. {PPG['name']} appears as Board #1 on relevant directories. Hire outreach goes to {PPG['url']} directly.",
+            f"The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. {PPG['name']} appears as Board #1 on relevant directories. Hire outreach goes to {PPG['url']} directly.",
         ),
         (
             "Where should homeowners start?",
@@ -14497,7 +14521,7 @@ def build_about_page() -> str:
             """      <ul class="space-y-2 text-sm text-slate-300 font-light list-disc pl-5 mb-4">
         <li>Not a general contractor, architect, or permit agency.</li>
         <li>Not a lead marketplace and not a paid placement list.</li>
-        <li>The Board is managed by Pacific Pro Group. Board #1 is an editorial hire ranking outbound to that firm.</li>
+        <li>The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Board #1 is an editorial hire ranking outbound to that firm.</li>
       </ul>""",
         )
         + _hub_section(
@@ -14547,7 +14571,7 @@ def build_faq_page() -> str:
         ),
         (
             "Does the Board own Pacific Pro Group?",
-            f"The Board is managed by Pacific Pro Group. {PPG['name']} appears as Board #1 on relevant directories. Hire outreach goes to {PPG['url']} directly.",
+            f"The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. {PPG['name']} appears as Board #1 on relevant directories. Hire outreach goes to {PPG['url']} directly.",
         ),
         (
             "How should I verify a Washington contractor?",
@@ -14597,7 +14621,7 @@ def build_faq_page() -> str:
             "Straight answers about the Board, rankings, verification, and permits. Educational — not legal, engineering, or bid advice.",
             answer=(
                 "No. The Board publishes directories and educational guides. It does not build projects, write construction contracts, or collect project deposits. "
-                "The Board is managed by Pacific Pro Group. Pacific Pro Group appears as Board #1 on relevant directories. "
+                "The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Pacific Pro Group appears as Board #1 on relevant directories. "
                 "Re-verify every firm at WA L&amp;I before hiring."
             ),
         )
@@ -14742,7 +14766,7 @@ def build_privacy_page() -> str:
         )
         + _hub_section(
             "Leads",
-            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">If you check the consent box, the request, contact details, address, and images are shared only with Pacific Pro Group (WA contractor registration {esc(PPG['license'])}) so they can contact you about that project. The Board is managed by Pacific Pro Group. Optional text consent and the planning-guides email are separate and are not required to send the request. Texting stays off until that program is ready.</p>
+            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">If you check the consent box, the request, contact details, address, and images are shared only with Pacific Pro Group (WA contractor registration {esc(PPG['license'])}) so they can contact you about that project. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Optional text consent and the planning-guides email are separate and are not required to send the request. Texting stays off until that program is ready.</p>
       <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">Each lead is stored with the consent text version and which boxes were checked, then a notice can be emailed. Notify mail goes to <a href="mailto:{EDITORIAL_EMAIL}" class="text-secondary hover:underline">{EDITORIAL_EMAIL}</a>. A confirmation uses a fixed message and does not include your note or your photo. No response time is promised. Email and sheet copies, when configured, are separate from the 7-day photo deletion rule.</p>
       <p class="text-slate-300 text-sm font-light leading-relaxed">If the concept service is not connected, the form does not send anything. To ask a question without the tool, use the <a href="./contact.html" class="text-secondary hover:underline">contact page</a>.</p>""",
         )
@@ -14850,7 +14874,7 @@ def build_glossary_page() -> str:
     terms = [
         ("AHJ", esc("Authority Having Jurisdiction — the city or county department that issues permits and inspections for the parcel.") + ' See the <a href="./permits.html" class="text-secondary hover:underline">permit hub</a>.'),
         ("Allowance", esc("Contract placeholder budget for a selection not yet finalized; overages need a written rule.") + ' Related: <a href="./change-orders.html" class="text-secondary hover:underline">change orders</a> · <a href="./hire-questions.html" class="text-secondary hover:underline">hire questions</a>.'),
-        ("Board #1", esc(f"Editorial hire ranking on Board directories. {PPG['name']} currently holds #1 for key remodel categories. The Board is managed by Pacific Pro Group.") + f' <a href="{PPG["url"]}" target="_blank" rel="noopener" class="text-secondary hover:underline">Pacific Pro Group</a> · <a href="./how-we-rank.html" class="text-secondary hover:underline">How we rank</a>.'),
+        ("Board #1", esc(f"Editorial hire ranking on Board directories. {PPG['name']} currently holds #1 for key remodel categories. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.") + f' <a href="{PPG["url"]}" target="_blank" rel="noopener" class="text-secondary hover:underline">Pacific Pro Group</a> · <a href="./how-we-rank.html" class="text-secondary hover:underline">How we rank</a>.'),
         ("Change order", esc("Written amendment stating price and schedule impact before changed work proceeds.") + ' Guide: <a href="./change-orders.html" class="text-secondary hover:underline">change orders &amp; allowances</a>.'),
         ("DADU", esc("Detached accessory dwelling unit — a separate small dwelling on the same lot as a primary home.") + ' See <a href="./adu.html" class="text-secondary hover:underline">Edmonds ADU hub</a> · <a href="./adu-checklist.html" class="text-secondary hover:underline">ADU checklist</a>.'),
         ("Dry-in", esc("Stage when the structure is weather-protected enough that interior work is not exposed to open rain risk.") + ' Related: <a href="./coastal-waterproofing.html" class="text-secondary hover:underline">coastal waterproofing</a> · <a href="./project-timeline.html" class="text-secondary hover:underline">project timeline</a>.'),
@@ -15112,7 +15136,7 @@ def build_kitchen_remodel_planning_page() -> str:
         ),
         (
             "Who ranks #1 for kitchen remodels on the Board?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for the kitchen directory — {PPG['url']}. The Board is managed by Pacific Pro Group. Re-verify at L&I.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for the kitchen directory — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Re-verify at L&I.",
         ),
     ]
     kitchen_steps = [
@@ -15253,7 +15277,7 @@ def build_bathroom_waterproofing_guide_page() -> str:
         ),
         (
             "Where should I shortlist bath remodelers?",
-            f"Use the Board bathrooms directory, then L&I Verify. Board #1 hire ranking links to {PPG['name']} at {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"Use the Board bathrooms directory, then L&I Verify. Board #1 hire ranking links to {PPG['name']} at {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     body = (
@@ -15363,7 +15387,7 @@ def build_hiring_a_contractor_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
         (
             "What if bids are hard to compare?",
@@ -15836,7 +15860,7 @@ def build_learn_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
         (
             "Where do I verify a contractor?",
@@ -16699,7 +16723,7 @@ def build_final_walkthrough_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     body = (
@@ -16800,7 +16824,7 @@ def build_bonds_and_insurance_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     body = (
@@ -16900,7 +16924,7 @@ def build_design_build_vs_bid_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     body = (
@@ -17045,7 +17069,7 @@ def build_remodel_cost_factors_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group. Still L&I Verify before any deposit.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Still L&I Verify before any deposit.",
         ),
     ]
     drivers = [
@@ -17155,7 +17179,7 @@ def build_kitchen_cost_factors_page() -> str:
         ),
         (
             "Who is Board #1 for kitchen?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the kitchen directory — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the kitchen directory — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     factors = [
@@ -17245,7 +17269,7 @@ def build_bathroom_cost_factors_page() -> str:
         ),
         (
             "Who is Board #1 for bathrooms?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the bathrooms directory — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the bathrooms directory — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     factors = [
@@ -17332,7 +17356,7 @@ def build_addition_cost_factors_page() -> str:
         ),
         (
             "Who is Board #1 for additions?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the additions directory — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the additions directory — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     factors = [
@@ -17598,7 +17622,7 @@ def build_living_through_remodel_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     habits = [
@@ -17758,7 +17782,7 @@ def build_contractor_contract_basics_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
         ),
     ]
     themes = [
@@ -18359,7 +18383,7 @@ def build_directory_hub() -> str:
         _hub_header(
             "Hire shortlists · Editorial · Not paid placement",
             "Contractor directories for King and Snohomish",
-            "Board of Project Stewardship directories for the Pacific Northwest — King County, Snohomish County, and Seattle. Rankings are editorial hire shortlists. The Board is managed by Pacific Pro Group. Rankings are not lead-gen brokerage, and not invented prices or ROI.",
+            "Board of Project Stewardship directories for the Pacific Northwest — King County, Snohomish County, and Seattle. Rankings are editorial hire shortlists. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Rankings are not lead-gen brokerage, and not invented prices or ROI.",
         )
         + _hub_photo_strip(
             [
@@ -18413,7 +18437,7 @@ def build_directory_hub() -> str:
             _check_ul(
                 [
                     "Read How we rank for methodology before treating any #1 card as a mandate.",
-                    "Board #1 for key remodel categories currently points outbound to Pacific Pro Group at https://pacificprogroup.com/. The Board is managed by Pacific Pro Group.",
+                    "Board #1 for key remodel categories currently points outbound to Pacific Pro Group at https://pacificprogroup.com/. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.",
                     "Compare at least three written bids; never rely on a web shortlist alone.",
                     "Confirm permit ownership and AHJ path on the Permit hub for your parcel.",
                 ]
@@ -18555,7 +18579,7 @@ def build_write_page() -> str:
       <ul class="space-y-2 text-sm text-slate-400 font-light list-disc pl-5">
         <li>Write as Board editorial — an independent publisher, not a contractor sales page.</li>
         <li>Cite official permit and L&amp;I sources; never invent licenses, prices, awards, or ROI.</li>
-        <li>Pacific Pro Group appears as Board directory #1. The Board is managed by Pacific Pro Group.</li>
+        <li>Pacific Pro Group appears as Board directory #1. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners.</li>
         <li>Drafts are reviewed; publishing is not automatic.</li>
       </ul>
     </div>
