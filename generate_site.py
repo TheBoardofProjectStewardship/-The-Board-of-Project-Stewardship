@@ -9452,6 +9452,8 @@ def refresh_post_html(posts: list[dict]) -> None:
                     f"  keep post HTML {dest.name}: regenerate would replace "
                     "repo asset paths or polished markup"
                 )
+                from scripts.apply_conversion_seo import apply_post_links
+                apply_post_links(dest, f"posts/{dest.name}")
                 continue
         dest.write_text(regenerated, encoding="utf-8")
         apply_page_enhancements(dest)
@@ -9466,6 +9468,8 @@ def refresh_post_html(posts: list[dict]) -> None:
         patched = patched.replace("../kitchen.html#feasibility-calculator", "../#feasibility-calculator")
         if patched != current:
             dest.write_text(patched, encoding="utf-8")
+        from scripts.apply_conversion_seo import apply_post_links
+        apply_post_links(dest, f"posts/{dest.name}")
 
 
 def write_readme(posts: list[dict]) -> None:
@@ -19089,6 +19093,8 @@ def main(argv: list[str] | None = None) -> None:
     print(f"  estimate calculator pages stamped: {stamped}")
     finalize_published_html()
     write_search_index()
+    from scripts.apply_conversion_seo import apply as apply_conversion_seo
+    apply_conversion_seo()
     print("Done.")
 
 

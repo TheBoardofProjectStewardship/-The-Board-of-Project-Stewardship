@@ -16,6 +16,8 @@ exclude:
   - places
   - tests
   - wordpress
+  - worker
+  - scripts
   - data
   - pages
   - assets/CDN-MAP.json
