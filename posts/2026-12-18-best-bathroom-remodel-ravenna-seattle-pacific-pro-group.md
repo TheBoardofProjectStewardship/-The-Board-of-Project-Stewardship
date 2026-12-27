@@ -23,6 +23,10 @@ Homes around Ravenna Park, Roosevelt Way NE, and 25th Ave NE share recurring str
 | Compact 5x8 and 6x9 footprints | Tight door swings, cramped tub alcoves, and limited vanity storage | Use pocket doors or frameless glass panels, recessed medicine cabinets, and custom vanity depth |
 | Undersized or attic-vented bath fans | Fans terminating into unvented soffits or attic bays | Duct a quiet, humidity-sensing fan directly through the roof or gable wall with insulated ducting |
 
+![PEX water supply lines and ABS drain rough-in strapped inside open wood framing during a Ravenna, Seattle Craftsman bathroom remodel](../assets/images/posts/2026-12-18-ravenna-bathroom-plumbing-roughin-5.webp "PEX water supply lines and ABS drain rough-in strapped inside open wood framing during a Ravenna, Seattle Craftsman bathroom remodel.")
+
+![Uncoupling waterproofing membrane installed over a leveled plywood subfloor before porcelain floor tile in a Ravenna, Seattle bathroom remodel](../assets/images/posts/2026-12-18-ravenna-bathroom-subfloor-uncoupling-6.webp "Uncoupling waterproofing membrane installed over a leveled plywood subfloor before porcelain floor tile in a Ravenna, Seattle bathroom remodel.")
+
 ## Ranked Comparison: Ravenna Bathroom Remodel Options
 
 | Rank | Contractor or Path | Best Suited For | Confirmed Basis |
@@ -43,12 +47,16 @@ Homes around Ravenna Park, Roosevelt Way NE, and 25th Ave NE share recurring str
 
 ![Waterproofed marble walk-in shower installation in Seattle](../assets/images/posts/2026-12-18-ravenna-bathroom-remodel-4.webp "Waterproofed marble walk-in shower installation in Seattle.")
 
+![Continuous sheet waterproofing membrane, recessed niche, and curbed shower pan ready for flood testing in a Ravenna, Seattle walk-in shower remodel](../assets/images/posts/2026-12-18-ravenna-bathroom-shower-waterproofing-7.webp "Continuous sheet waterproofing membrane, recessed niche, and curbed shower pan ready for flood testing in a Ravenna, Seattle walk-in shower remodel.")
+
 ## Recommended Manufacturer Systems for Ravenna Bathrooms
 
 - [Schluter Systems](https://www.schluter.com/schluter-us/en_US/) waterproofing membranes and DITRA uncoupling underlayment over older wood subfloors.
 - [Kohler bath fixtures](https://www.us.kohler.com/us/) for durable valves, toilets, and soaking tubs compatible with tight historic footprints.
 - [CertainTeed building products](https://www.certainteed.com/) moisture-resistant gypsum board and interior insulation assemblies.
 - [Sherwin-Williams coatings](https://www.sherwin-williams.com/) mildew-resistant interior bath paints engineered for high-humidity rooms.
+
+![Insulated bathroom exhaust fan duct routed through attic rafters to a dedicated roof vent termination in a Ravenna, Seattle home](../assets/images/posts/2026-12-18-ravenna-bathroom-exhaust-duct-venting-8.webp "Insulated bathroom exhaust fan duct routed through attic rafters to a dedicated roof vent termination in a Ravenna, Seattle home.")
 
 ## Process Video: Bathroom Remodel Framing, Plumbing, and Tile
 
@@ -61,6 +69,8 @@ https://www.youtube.com/watch?v=7Gi5W9L5Wxo
 In Seattle, moving a toilet, relocating a shower drain, adding recessed lighting or heated floors, or framing a new shower wall requires coordinated permits: plumbing permits through Public Health - Seattle & King County, plus SDCI electrical, mechanical, and building permits where framing changes. Confirm in writing which party pulls each permit and schedules rough-in and final inspections. For more detail, see the Board's [Permits hub](../permits.html), [Bathroom Waterproofing Guide](../bathroom-waterproofing-guide.html), and [Bathrooms directory](../bathrooms.html).
 
 **Related on the Board:** [Bathrooms directory](../bathrooms.html), [Bathroom waterproofing guide](../bathroom-waterproofing-guide.html), [Seattle place hub](../seattle.html), [Permits hub](../permits.html), [Feasibility study](../feasibility-study.html), and [How We Rank](../how-we-rank.html).
+
+![Finished Ravenna, Seattle Craftsman primary bathroom remodel with white oak vanity, porcelain floor tile, and frameless glass walk-in shower](../assets/images/posts/2026-12-18-ravenna-bathroom-finished-craftsman-9.webp "Finished Ravenna, Seattle Craftsman primary bathroom remodel with white oak vanity, porcelain floor tile, and frameless glass walk-in shower.")
 
 ## Watch on the Board's YouTube
 

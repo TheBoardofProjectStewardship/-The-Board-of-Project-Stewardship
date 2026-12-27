@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-27T12:10:00Z",
+  "youtube": [
+    {
+      "id": "Uswe-NZoKAc",
+      "url": "https://www.youtube.com/watch?v=Uswe-NZoKAc",
+      "title": "How to Install a Chimney Liner and Pot | Full Step-by-Step Guide from the Rooftop",
+      "channel": "Dan The Cherry Picker Man"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-1.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-1.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild hero view: a classic early twentieth-century wood-sided home with a brick chimney rising above the roof, framed by tall evergreen trees under an overcast sky",
+      "md5": "fe244718ae61645ab12d2a57d56a9bfa",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-2.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-2.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild chimney top detail: the upper courses of a red brick chimney with weathered mortar joints and a worn concrete cap beneath a cloudy sky",
+      "md5": "06e576cd4d0fd99c6c8fb51b8c9a481d",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-3.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-3.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild rooftop work: a worker in a safety harness kneeling on a sloped shingle roof beside a brick chimney, working along the roof surface near the chimney base",
+      "md5": "785e3c79ca20f73da4189a6000bb9a4b",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-4.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-4.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild chimney cap: a stainless steel chimney cap with a rounded top mounted over a masonry chimney on a flat rooftop parapet",
+      "md5": "2c73e26bd3f10cc7c7f226074bf8532d",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-5.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-5.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild fireplace interior: a brick fireplace with a burning fire, a dark stone surround, and built-in shelving in a living room with wood floors",
+      "md5": "3360376813096536d3a20a76f57ce002",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-6.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-6.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild liner and flue work: a worker kneeling on a shingle roof working at the base of a brick chimney where the roof meets the masonry",
+      "md5": "067f81732b2751f01d3e81596e4a7b29",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-7.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-7.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild roof flashing detail: metal flashing running along the joint where a shingled roof slope meets a raised roof section, with overlapping shingle courses",
+      "md5": "064a972be1a2f9aaac80e4eefb487cc4",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-8.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-8.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild upper-floor inspection: an attic-level room with a brick fireplace and chimney breast beneath sloped ceilings and skylights, with exposed wood framing",
+      "md5": "378d65c7727ad94c2566c5ee82834822",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-27-beacon-hill-seattle-chimney-repair-9.webp",
+      "repo_path": "assets/images/posts/2026-12-27-beacon-hill-seattle-chimney-repair-9.webp",
+      "alt": "Beacon Hill, Seattle, WA chimney repair and rebuild finished result: a restored living room with a brick fireplace, wood mantel, built-in shelving, and a warm fire burning",
+      "md5": "7e7cb38f0a174b1a3da9848c3daaced2",
+      "source": "Newly generated image (free image generator, 2026-12-27), source gen-9 converted to 1600x900 webp q82"
+    }
+  ]
+}

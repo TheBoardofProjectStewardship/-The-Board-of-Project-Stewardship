@@ -13,6 +13,15 @@
   const EYE = 5.15;
   const RADIUS = 0.36;
 
+  function webglAvailable() {
+    try {
+      const c = document.createElement("canvas");
+      return !!(window.WebGLRenderingContext && (c.getContext("webgl2") || c.getContext("webgl")));
+    } catch (e) {
+      return false;
+    }
+  }
+
   const $ = (id) => document.getElementById(id);
   const planCanvas = $("pw-plan");
   const glCanvas = $("pw-gl");
@@ -1371,6 +1380,7 @@
     if (!builtOnce) $("pw-3d-loading").hidden = false;
     syncChrome();
     try {
+      if (!webglAvailable()) throw new Error("no-webgl");
       if (!THREE) THREE = await import(THREE_URL);
       if (!renderer) init3D();
       if (mode === "walk") {
