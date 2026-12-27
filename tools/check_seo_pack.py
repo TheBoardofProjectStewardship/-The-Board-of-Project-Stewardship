@@ -207,19 +207,26 @@ def main() -> None:
         ptxt = post.read_text(encoding="utf-8")
         if "BlogPosting" not in ptxt:
             fail(f"{post.name} missing BlogPosting")
-        if "BreadcrumbList" not in ptxt:
-            fail(f"{post.name} missing BreadcrumbList")
+        if "BreadcrumbList" in ptxt or '"@type": "WebPage"' in ptxt:
+            fail(f"{post.name} still emits BreadcrumbList or WebPage")
 
     if not (ROOT / "404.html").is_file():
         fail("404.html missing")
     if not (ROOT / "blog" / "rss.xml").is_file():
         fail("blog/rss.xml missing")
 
-    crumbs = sum(
-        1 for path in html_files if '"@type": "BreadcrumbList"' in path.read_text(encoding="utf-8")
-    )
-    if crumbs < 10:
-        fail(f"expected BreadcrumbList on directories + posts, found {crumbs}")
+    for path in html_files:
+        text = path.read_text(encoding="utf-8")
+        if '"@type": "BreadcrumbList"' in text or '"@type":"BreadcrumbList"' in text:
+            fail(f"{path.relative_to(ROOT)} still emits BreadcrumbList")
+        if '"@type": "WebPage"' in text or '"@type":"WebPage"' in text:
+            fail(f"{path.relative_to(ROOT)} still emits WebPage")
+        if "(illustrative)" in text.lower():
+            fail(f"{path.relative_to(ROOT)} still has an (illustrative) label")
+        if "confirm reachability" in text or "unusual IL-area phone" in text:
+            fail(f"{path.relative_to(ROOT)} still publishes an internal listing note")
+        if path.name != "index.html" and "Septic Design Engineer" in text:
+            fail(f"{path.relative_to(ROOT)} still repeats the Pre-Construction Package block")
 
     if not (ROOT / "assets" / "icons" / "favicon.svg").is_file():
         fail("favicon.svg missing")
@@ -316,7 +323,7 @@ def main() -> None:
         if url in spec_blob or url in html_blob:
             fail(f"dead official permit URL still published: {url}")
 
-    print(f"OK: checked {len(html_files)} HTML files; BreadcrumbList on {crumbs}")
+    print(f"OK: checked {len(html_files)} HTML files; BreadcrumbList and WebPage omitted")
 
 
 def check_public_regressions() -> None:
@@ -403,6 +410,29 @@ def check_public_regressions() -> None:
             fail("plan walkthrough page missing its script")
         if "three.module.js" in plan_html or "pdf.min.mjs" in plan_html:
             fail("plan walkthrough page should load 3D and PDF libraries from the page script, not the HTML")
+
+    calc = ROOT / "calculator.html"
+    if not calc.is_file():
+        fail("calculator.html missing")
+    calc_txt = calc.read_text(encoding="utf-8")
+    if 'content="noindex, follow"' not in calc_txt:
+        fail("calculator.html must be noindex, follow")
+    if "https://boardofprojectstewardship.com/#feasibility-calculator" not in calc_txt:
+        fail("calculator.html must canonicalize to the homepage calculator")
+
+    for path in html_files:
+        text = path.read_text(encoding="utf-8")
+        rel = path.relative_to(ROOT).as_posix()
+        if '"@type": "BreadcrumbList"' in text or '"@type":"BreadcrumbList"' in text:
+            fail(f"{rel} still emits BreadcrumbList")
+        if '"@type": "WebPage"' in text or '"@type":"WebPage"' in text:
+            fail(f"{rel} still emits WebPage")
+        if "(illustrative)" in text.lower():
+            fail(f"{rel} still has an (illustrative) label")
+        if "confirm reachability" in text or "unusual IL-area phone" in text:
+            fail(f"{rel} still publishes an internal listing note")
+        if path.name != "index.html" and "Septic Design Engineer" in text:
+            fail(f"{rel} still repeats the Pre-Construction Package block")
 
     print(f"OK: public regressions checked on {len(html_files)} HTML files")
 

@@ -56,22 +56,20 @@ class EstimateCalculatorTests(unittest.TestCase):
         import generate_site
 
         block = generate_site.feasibility_calculator_html().strip()
-        missing = []
-        stale = []
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn(block, home)
+        leaked = []
         for path in list(ROOT.glob("*.html")) + list((ROOT / "posts").glob("*.html")) + list((ROOT / "news").glob("*.html")):
-            text = path.read_text(encoding="utf-8")
-            if 'id="feasibility-calculator"' not in text:
+            if path.name == "index.html":
                 continue
-            if block not in text:
-                stale.append(path.relative_to(ROOT).as_posix())
-            if (
-                "approved by PPG" in text
-                or "approved by Pacific Pro Group" in text
-                or "Pricing from the estimating template" in text
-            ):
-                missing.append(path.relative_to(ROOT).as_posix())
-        self.assertEqual(stale, [])
-        self.assertEqual(missing, [])
+            text = path.read_text(encoding="utf-8")
+            if 'id="feasibility-calculator"' in text or "Septic Design Engineer" in text:
+                leaked.append(path.relative_to(ROOT).as_posix())
+        self.assertEqual(leaked, [])
+        calc = (ROOT / "calculator.html").read_text(encoding="utf-8")
+        self.assertIn('content="noindex, follow"', calc)
+        self.assertIn("https://boardofprojectstewardship.com/#feasibility-calculator", calc)
+        self.assertIn("location.replace", calc)
 
 
 if __name__ == "__main__":
