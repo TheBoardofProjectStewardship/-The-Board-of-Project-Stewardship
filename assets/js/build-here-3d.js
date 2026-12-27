@@ -21,7 +21,7 @@ const KIND = { house: { c: 0xe8dcc8, w: 40, d: 30 }, addition: { c: 0x93c5fd, w:
 const FLOOR = 10;
 
 $('b3-info').textContent = demo
-  ? 'No lot loaded yet. Run an address on What can I build here?, then open the massing sketch from that study. Showing a sample ' + fmt(seed.lot) + ' sf lot.'
+  ? 'Sample lot, not your parcel. This is a labeled ' + fmt(seed.lot) + ' sf sample so you can try the massing tools. Run an address on What can I build here? to load a real lot from that study.'
   : 'Loaded: ' + seed.address + (seed.zone ? ' · zone ' + seed.zone : '') + (seed.lot ? ' · lot ' + fmt(seed.lot) + ' sf' : '') + '.';
 
 // Center the lot
@@ -31,16 +31,29 @@ const P = (x, y) => new THREE.Vector3(x - cx, 0, -(y - cy));
 let span = 0; pts.forEach((p) => { span = Math.max(span, Math.hypot(p[0] - cx, p[1] - cy)); });
 
 const host = $('b3-canvas');
-// Without WebGL the constructor throws and the page used to sit blank with no word of why.
+function webglAvailable() {
+  try {
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  } catch (e) {
+    return false;
+  }
+}
+// Probe WebGL before constructing THREE so a missing context does not log renderer errors.
 let renderer;
-try {
+if (!webglAvailable()) {
+  $('b3-info').textContent = 'The 3D view needs WebGL, and this browser or device did not provide it. The sample lot notes and the study itself do not need this page.';
+  if ($('b3-mass')) $('b3-mass').hidden = true;
+  window.__b3ready = true;
+} else try {
   renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 } catch (e) {
   $('b3-info').textContent = 'The 3D view needs WebGL, and this browser or device did not provide it. The study itself does not need this page.';
   if ($('b3-mass')) $('b3-mass').hidden = true;
   window.__b3ready = true;
-  throw e;
 }
+if (renderer) {
+
 renderer.setPixelRatio(Math.min(2, window.devicePixelRatio));
 renderer.shadowMap.enabled = true;
 host.appendChild(renderer.domElement);
@@ -193,3 +206,4 @@ function dl(name, href) { const a = document.createElement('a'); a.href = href; 
 $('b3-json').onclick = () => dl('lot-massing-sketch.json', URL.createObjectURL(new Blob([JSON.stringify({ seed, boxes: boxes.map((b) => Object.assign({ x: b.position.x + cx, y: -b.position.z + cy }, b.userData)) }, null, 2)], { type: 'application/json' })));
 $('b3-png').onclick = () => { renderer.render(scene, camera); dl('lot-massing-sketch.png', renderer.domElement.toDataURL('image/png')); };
 window.__b3ready = true;
+}
