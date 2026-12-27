@@ -966,7 +966,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn('id="another-story-sea"', senews27)
         for figure in ("Dec. 14", "Dec. 18", "Dec. 28", "Re File CR-102", "WAC 51-50", "WAC 51-51", "WAC 51-52", "WAC 51-54A", "WAC 51-56", "WAC 51-11R", "Building Industry Association of Washington", "Bob Ferguson", "Oct. 30", "2028", "10 a.m.", "Room 1213", "1500 Jefferson St. SE", "WSR 26-23-089", "May 3, 2027", "0.27", "RCW 34.05.335", "one hundred eighty days", "RCW 19.27.074", "Dec. 1", "RCW 19.27.060", "May 6, 2026", "June 10-12", "Oct. 16", "Nov. 18", "March 15, 2024", "Nov. 4", "Nov. 30", "May 2027", "June 1, 2026", "May 1, 2027", "March 2", "2021 International Residential Code", "History and background"):
             self.assertIn(figure, se27_body)
-        self.assertEqual(len(re.findall(r"<figure\b", senews27)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", senews27)), 6)
         se27_story = next(item for item in stories if item["slug"] == "seattle-2024-codes-wait-state-refiles-building-codes-energy-vote-dec-28")
         for source in se27_story["sources"]:
             self.assertIn(html.escape(source, quote=True), senews27)
@@ -1023,7 +1023,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn('id="another-story-sea"', lwnews26)
         for figure in ("Dec. 14, 2026", "Dec. 7", "Karl Almgren", "Melissa Sellers", "19100 44th Ave. W.", "Everett Herald", "LMC 1.40.020", "LMC 1.40.125", "Chapters 10.08", "$250", "$500", "$1,000", "90 days", "Ordinance 3274", "Sept. 11, 2017", "Ordinance 3481", "June 23, 2025", "Ordinance 3507", "March 23, 2026", "RCW 35A.11.020", "$5,000", "Unified Development Code", "joint and several", "425-670-5420", "History and background"):
             self.assertIn(figure, lw26_body)
-        self.assertEqual(len(re.findall(r"<figure\b", lwnews26)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", lwnews26)), 6)
         lw26_story = next(item for item in stories if item["slug"] == "lynnwood-code-enforcement-udc-fines-lmc-1-40")
         for source in lw26_story["sources"]:
             self.assertIn(html.escape(source, quote=True), lwnews26)
@@ -1079,7 +1079,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn('id="another-story-sea"', mlnews25)
         for figure in ("Dec. 10, 2026", "Chris Collier", "Housing Authority of Snohomish County", "$124,000", "$171,800", "10% down payment", "33% of gross income", "60% to 80%", "25,000", "18,000", "6,600", "8,000", "Brooke Eiden", "3,600", "Erin Murray", "Sam Doyle", "Bryan Wahl", "Mayor Pro Tem", "William Paige Jr.", "Kim Toskey", "Homes and Hope Community Land Trust", "99-year", "Action 1.5", "Action 2.2", "Action 2.5", "Action 2.7", "Action 3.7", "Action 4.1", "Action 1.2", "Action 2.10", "Ordinance No. 2884", "June 26, 2025", "19.30.050", "RCW 36.70A.635", "RCW 36.70A.681", "RCW 84.36.400", "Senate Bill 5529", "13,424", "7,683", "27 policies", "43-action", "History and background"):
             self.assertIn(figure, ml25_body)
-        self.assertEqual(len(re.findall(r"<figure\b", mlnews25)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", mlnews25)), 6)
         ml25_story = next(item for item in stories if item["slug"] == "mountlake-terrace-housing-code-fixes-adu-incentives")
         for source in ml25_story["sources"]:
             self.assertIn(html.escape(source, quote=True), mlnews25)
@@ -1122,7 +1122,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(seorder_pos[1], se24_body.index("Permitting timelines and site requirements"))
         self.assertGreater(seorder_pos[1], se24_body.index("New designs and licensing caps"))
         self.assertGreater(seorder_pos[2], se24_body.index("What it means for homeowners"))
-        self.assertEqual(se24_body.count('loading="lazy"'), 3)
+        self.assertEqual(se24_body.count('loading="lazy"'), 4)
         self.assertEqual(se24_body.count("atercolor artwork, not"), 3)
         for name in seorder:
             for width in (480, 800, 1200):
@@ -1138,7 +1138,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertNotIn("Pacific Pro", alt)
         self.assertEqual(se24_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(se24_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(se24_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(se24_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", se24_body)
         self.assertIn("editorial@boardofprojectstewardship.com", se24_body)
         for href in ("seattle.html", "king-county.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "seattle-nr-cleanup-setback-options.html", "seattle-nr-eca-lot-area-density.html", "seattle-inclusionary-housing-neighborhood-residential.html", "seattle-house-duplex-permits-five-year-high.html", "seattle-2027-permit-fee-increase.html", "seattle-environmentally-critical-areas-update.html", "edmonds-pre-approved-dadu-catalog-still-empty.html", "snohomish-county-pre-approved-adu-plan-catalog.html", "permits.html", "feasibility-study.html", "custom-homes.html", "additions.html", "hiring-a-contractor.html", "how-we-rank.html", "directories.html"):
@@ -1153,7 +1153,7 @@ class NewsContractTests(unittest.TestCase):
         # accuracy lock: Dec. 15, 2026 awards at Walk Your Plans studio in SoDo; January 2027 licensing; 15 winners + 5 honorable mentions from 110 submissions May 12-July 15, 2026; MAKERS; fee caps updated May 29, 2026; 2020 $1,000 cap; 93 days; drainage thresholds; Ordinances 127211/127219 June 30, 2025; 127376; RCW 36.70A.635; 2024 SRC no sooner than May 2027
         for figure in ("Dec. 15, 2026", "Walk Your Plans studio in SoDo", "January 2027", "Mayor Katie Wilson", "110 submissions", "May 12 and July 15, 2026", "MAKERS architecture and urban design", "Ahouse Studio", "Allied8", "Archinaut", "atelierjones", "CAST architecture", "Cone Architecture", "Dubroca Studio", "Fivedot Architects", "Karen DeLucas Architecture", "Neiman Taber Architects", "Nest Northwest/Chrystine Kim", "PBW Architects", "Schemata Workshop", "Studio Temperate", "Workshop 315", "Casey Goodwin, RA", "Studio Bank", "Wilson Studio", "Tip 310", "May 29, 2026", "$1,500 per unit", "$9,000", "$2,500 per unit", "$15,000", "$1,000 per plan", "2 to 6 weeks", "4 to 8 weeks", "SDCI Director Sam Steele", "93 days", "750 square feet", "1,500 square feet", "Sept. 15, 2020", "Jenny A. Durkan", "Nick Welch", "RCW 36.70A.635", "Ordinances 127211 and 127219", "June 30, 2025", "23.42.022", "adopted Ordinance 127376 updating", "though allowed density is reduced on lots with Environmentally Critical Areas", "Rico Quirindongo", "August 2026", "May 2027", "History and background"):
             self.assertIn(figure, se24_body)
-        self.assertEqual(len(re.findall(r"<figure\b", senews24)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", senews24)), 6)
         se24_story = next(item for item in stories if item["slug"] == "seattle-aduniverse-2-pre-approved-middle-housing-sixplexes")
         for source in se24_story["sources"]:
             self.assertIn(html.escape(source, quote=True), senews24)
@@ -1195,7 +1195,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(border_pos[1], bo23_body.index("History and background"))
         self.assertGreater(border_pos[1], bo23_body.index("Shift to bedroom-tiered school impact fees"))
         self.assertGreater(border_pos[2], bo23_body.index("What it means for homeowners"))
-        self.assertEqual(bo23_body.count('loading="lazy"'), 3)
+        self.assertEqual(bo23_body.count('loading="lazy"'), 4)
         self.assertEqual(bo23_body.count("atercolor artwork, not"), 3)
         for name in border:
             for width in (480, 800, 1200):
@@ -1211,7 +1211,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertNotIn("Pacific Pro", alt)
         self.assertEqual(bo23_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(bo23_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(bo23_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(bo23_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", bo23_body)
         self.assertIn("editorial@boardofprojectstewardship.com", bo23_body)
         for href in ("bothell.html", "king-county.html", "snohomish-county.html", "kenmore.html", "kenmore-park-impact-fees-square-footage-jan-1-2027.html", "king-county-school-impact-fees-by-bedroom.html", "snohomish-county-school-impact-fees-by-bedroom.html", "edmonds-park-impact-fees-bedrooms-jan-1-2027.html", "king-county-2027-permit-fee-overhaul.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "permits.html", "feasibility-study.html", "custom-homes.html", "additions.html", "addition-cost-factors.html", "hiring-a-contractor.html", "how-we-rank.html", "directories.html"):
@@ -1226,7 +1226,7 @@ class NewsContractTests(unittest.TestCase):
         # accuracy lock: Reso. 1813 passed Nov. 17, 2026, filed Nov. 12, 2026, supersedes Reso. 1680; effective Jan. 1, 2027; valuation tiers; NSD CFP adopted June 22, 2026; six bedroom tiers; BMC 21.12.071/020/110; BMC 20.02.155; RCW 82.02.060; SB 5258
         for figure in ("Resolution No. 1813", "Nov. 17, 2026", "Nov. 12, 2026", "Resolution No. 1680", "Mayor Mason Thompson", "City Clerk Laura Hathaway", "Jan. 1, 2027", "$598", "$621", "$982", "$1,020", "$1,514", "$1,572", "$4,921", "$5,108", "65%", "5% technology surcharge", "$179", "$186", "$476", "$495", "$230", "$239", "$459", "$477", "$82", "$86", "$1,011", "$1,050", "$2,641", "$2,742", "$5,208", "$5,406", "$2,265", "$2,352", "$16,550", "$5,945", "$8,400", "$11,395", "$3,577", "$255", "49.2%", "31.1%", "39.8%", "95.7%", "$70", "Northshore School District 2026 Capital Facilities Plan", "June 22, 2026", "60 square miles", "Shelton View Elementary School", "50% discount", "RCW 82.02.060", "Senate Bill 5258", "Bothell Municipal Code 21.12.020", "Bothell Municipal Code 21.12.110", "Bothell Municipal Code 20.02.155", "$355", "$369", "History and background"):
             self.assertIn(figure, bo23_body)
-        self.assertEqual(len(re.findall(r"<figure\b", bonews23)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", bonews23)), 6)
         bo23_story = next(item for item in stories if item["slug"] == "bothell-2027-permit-fees-bedroom-school-impact-fees")
         for source in bo23_story["sources"]:
             self.assertIn(html.escape(source, quote=True), bonews23)
@@ -1269,7 +1269,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(korder_pos[1], km22_body.index("<h2>History and background</h2>"))
         self.assertGreater(korder_pos[1], km22_body.index("<h2>2027 square-footage fee schedule and formula</h2>"))
         self.assertGreater(korder_pos[2], km22_body.index("<h2>What it means for homeowners</h2>"))
-        self.assertEqual(km22_body.count('loading="lazy"'), 3)
+        self.assertEqual(km22_body.count('loading="lazy"'), 4)
         self.assertEqual(km22_body.count("atercolor artwork, not a"), 3)
         for name in korder:
             for width in (480, 800, 1200):
@@ -1285,7 +1285,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertNotIn("Pacific Pro", alt)
         self.assertEqual(km22_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(km22_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(km22_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(km22_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", km22_body)
         self.assertIn("editorial@boardofprojectstewardship.com", km22_body)
         for href in ("kenmore.html", "king-county.html", "bothell.html", "lake-forest-park.html", "shoreline.html", "edmonds-park-impact-fees-bedrooms-jan-1-2027.html", "edmonds-park-impact-fees-smaller-homes.html", "king-county-school-impact-fees-by-bedroom.html", "king-county-2027-permit-fee-overhaul.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "permits.html", "feasibility-study.html", "custom-homes.html", "additions.html", "addition-cost-factors.html", "hiring-a-contractor.html", "how-we-rank.html", "directories.html"):
@@ -1301,7 +1301,7 @@ class NewsContractTests(unittest.TestCase):
         for figure in ("Ordinance No. 26-0643", "Nov. 9, 2026", "Jan. 1, 2027", "Sept. 30, 2026", "nine-tier", "$2,662.09", "$3,159.67", "$4,702.20", "$5,622.74", "$6,593.03", "$7,090.62", "$7,190.14", "$7,662.84", "$6,916.46", "$4,652.34", "$3,568.59", "$2,325.57", "52.4%", "64.7%", "41.7%", "80%", "$3,109.92", "3.08", "2.78", "1.07", "$2,334,000", "12.21 acres", "$59,946,337", "$35,011,197", "$19,198,097", "$40,748,240", "Ordinance No. 19-0483", "July 22, 2019", "Engrossed Second Substitute Senate Bill 5258", "Chapter 337, Laws of 2023", "49-0", "98-0", "RCW 82.02.060", "RCW 36.70A.681", "50%", "KMC 20.47.040(A)(1)", "KMC 20.47.040(A)(7)", "KMC 20.47.030", "Resolution No. 23-400", "KMC 18.20.098", "Beckwith Consulting Group", "History and background"):
             self.assertIn(figure, km22_body)
         self.assertIn("against $19,198,097 in existing revenues, leaving a $40,748,240 funding gap", km22_body)
-        self.assertEqual(len(re.findall(r"<figure\b", kmnews22)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", kmnews22)), 6)
         km22_story = next(item for item in stories if item["slug"] == "kenmore-park-impact-fees-square-footage-jan-1-2027")
         for source in km22_story["sources"]:
             self.assertIn(html.escape(source, quote=True), kmnews22)
@@ -1345,7 +1345,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(eorder_pos[1], ed21_body.index("<h2>History and background</h2>"))
         self.assertGreater(eorder_pos[1], ed21_body.index("<h2>Ground-floor rules along major pedestrian corridors</h2>"))
         self.assertGreater(eorder_pos[2], ed21_body.index("<h2>What it means for homeowners</h2>"))
-        self.assertEqual(ed21_body.count('loading="lazy"'), 3)
+        self.assertEqual(ed21_body.count('loading="lazy"'), 4)
         self.assertEqual(ed21_body.count("atercolor artwork, not a real"), 3)
         for name in eorder:
             for width in (480, 800, 1200):
@@ -1359,7 +1359,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertNotIn("Pacific Pro", alt)
         self.assertEqual(ed21_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(ed21_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(ed21_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(ed21_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", ed21_body)
         self.assertIn("editorial@boardofprojectstewardship.com", ed21_body)
         for href in ("edmonds.html", "snohomish-county.html", "shoreline.html", "lynnwood.html", "mountlake-terrace.html", "edmonds-housing-inside-existing-buildings-hb-1757.html", "brier-woodway-housing-accountability-act-deadlines.html", "edmonds-pre-approved-dadu-catalog-no-applications-2024-codes.html", "edmonds-lot-split-rules-introduced.html", "edmonds-permit-review-fees-rise-jan-1-2027-schedule.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "permits.html", "feasibility-study.html", "additions.html", "home-addition-planning.html", "remodel-cost-factors.html", "hiring-a-contractor.html", "how-we-rank.html", "directories.html"):
@@ -1374,7 +1374,7 @@ class NewsContractTests(unittest.TestCase):
         # accuracy lock: Ord. 4456 passed Dec. 1, signed Dec. 3, published Dec. 4, effective Dec. 9, 2026; Chapter 17.135; Map 17.135-1; Ord. 4440 June 23, 2026; EHB 1757 votes and effective date; ESHB 1042; June 30, 2026 deadline; RCW 35A.21.440
         for figure in ("Ordinance No. 4456", "Dec. 1, 2026", "Dec. 3", "Dec. 4", "Dec. 9, 2026", "Chapter 17.135", "Map 17.135-1", "Ordinance No. 4440", "June 23, 2026", "Engrossed House Bill 1757", "Chapter 203, Laws of 2025", "95-2", "48-1", "94-1", "July 27, 2025", "Engrossed Substitute House Bill 1042", "Chapter 285, Laws of 2023", "June 30, 2026", "RCW 35A.21.440", "My Edmonds News reported Dec. 2", "Mayor Mike Rosen", "History and background", "2,500 square feet", "RCW 36.70A.810 and RCW 36.70A.812", "RCW 19.27A.210", "except for emergency housing and transitional housing uses", "cross-references the ECDC 17.135.020 definition", "designated major pedestrian corridors", "conditioned floor area", "Washington state Legislature", "planning and development director"):
             self.assertIn(figure, ed21_body)
-        self.assertEqual(len(re.findall(r"<figure\b", ednews21)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", ednews21)), 6)
         for gone in ("structural, egress", "off-street parking", "Older structures", "downtown pedestrian streets", "Standard&#x27;s", "(ECDC), titled"):
             self.assertNotIn(gone, ed21_body)
         ed21_story = next(item for item in stories if item["slug"] == "edmonds-dwelling-units-existing-buildings-ord-4456")
@@ -1417,7 +1417,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(border_pos[1], bw_body.index("<h2>History and background</h2>"))
         self.assertGreater(border_pos[1], border_pos[0])
         self.assertGreater(border_pos[2], bw_body.index("<h2>What it means for homeowners</h2>"))
-        self.assertEqual(bw_body.count('loading="lazy"'), 3)
+        self.assertEqual(bw_body.count('loading="lazy"'), 4)
         self.assertEqual(bw_body.count("atercolor artwork, not a real"), 3)
         for name in border:
             for width in (480, 800, 1200):
@@ -1426,7 +1426,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{bimg}{name}.webp").is_file())
         self.assertEqual(bw_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(bw_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(bw_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(bw_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", bw_body)
         self.assertIn("editorial@boardofprojectstewardship.com", bw_body)
         for href in ("brier.html", "woodway.html", "edmonds.html", "mountlake-terrace.html", "lynnwood.html", "shoreline.html", "snohomish-county.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "permits.html", "additions.html", "custom-homes.html", "snohomish-county-pre-approved-adu-plan-catalog.html", "snohomish-county-administrative-lot-splits.html", "snohomish-county-one-parking-space-new-homes-ordinance.html"):
@@ -1438,7 +1438,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("parent company", bw_body.lower())
         for figure in ("Jan. 19, 2027", "Feb. 25, 2027", "Jan. 13, 2026", "June 4, 2026", "Oct. 27, 2026", "540 new housing units", "Senate Bill 5148", "Jessica Bateman", "78-19", "48-1", "Chapter 269, Laws of 2025", "July 27, 2025", "RCW 36.70A.835", "Eric Faison", "Dale Kaemingk", "Lee Michaelis", "Laura Hodgson", "at least 25 years", "At least 20% of units", "Oct. 2, 2026", "third Wednesday", "23920 113th Place W", "Housing Accountability Act"):
             self.assertIn(figure, bw_body)
-        self.assertEqual(len(re.findall(r"<figure\b", bwnews)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", bwnews)), 6)
         bw_story = next(item for item in stories if item["slug"] == "brier-woodway-housing-accountability-act-deadlines")
         for source in bw_story["sources"]:
             self.assertIn(html.escape(source, quote=True), bwnews)
@@ -1480,7 +1480,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(morder_pos[2], mil_body.index("<h2>Who reviews plans and inspects work</h2>"))
         self.assertGreater(morder_pos[2], morder_pos[1])
         self.assertGreater(morder_pos[3], mil_body.index("<h2>What it means for homeowners</h2>"))
-        self.assertEqual(mil_body.count('loading="lazy"'), 4)
+        self.assertEqual(mil_body.count('loading="lazy"'), 5)
         self.assertEqual(mil_body.count("atercolor artwork, not a real Mill Creek"), 4)
         for name in morder:
             for width in (480, 800, 1200):
@@ -1489,7 +1489,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{mimg}{name}.webp").is_file())
         self.assertEqual(mil_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(mil_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(mil_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(mil_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", mil_body)
         self.assertIn("editorial@boardofprojectstewardship.com", mil_body)
         for href in ("mill-creek.html", "snohomish-county.html", "everett.html", "lynnwood.html", "mukilteo.html", "bothell.html", "permits.html", "roofing.html", "remodel-cost-factors.html", "addition-cost-factors.html", "additions.html", "home-addition-planning.html", "custom-homes.html", "edmonds-permit-review-fees-rise-jan-1-2027-schedule.html", "shoreline-permit-fees-rise-11-8-percent-first-of-four-increases.html", "seattle-2027-permit-fee-increase.html", "king-county-permit-fees-held-through-2027.html", "mountlake-terrace-shed-permit-exemption-flat-fees.html", "mill-creek-south-annexation.html"):
@@ -1506,7 +1506,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(figure, mil_body)
         for banned in ("will keep paying SAFEbuilt", "while it recruits its own", "now recruiting", "in each tier rises by $7.70", "hires its own inspector", "Resolution No. 2026", "2026-XXXX"):
             self.assertNotIn(banned, mil_body)
-        self.assertEqual(len(re.findall(r"<figure\b", milnews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", milnews)), 7)
         mil_story = next(item for item in stories if item["slug"] == "mill-creek-2027-permit-fees-cpi-in-house-inspector")
         for source in mil_story["sources"]:
             self.assertIn(html.escape(source, quote=True), milnews)
@@ -1546,7 +1546,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(sorder_pos[1], sea_body.index("<h2>History and background</h2>"))
         self.assertLess(sorder_pos[2], sea_body.index("<h2>What happens next</h2>"))
         self.assertGreater(sorder_pos[3], sea_body.index("<h2>What it means for homeowners</h2>"))
-        self.assertEqual(sea_body.count('loading="lazy"'), 4)
+        self.assertEqual(sea_body.count('loading="lazy"'), 5)
         self.assertEqual(sea_body.count("atercolor artwork, not a real Seattle"), 4)
         for name in sorder:
             for width in (480, 800, 1200):
@@ -1555,7 +1555,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{simg}{name}.webp").is_file())
         self.assertEqual(sea_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(sea_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(sea_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(sea_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", sea_body)
         self.assertIn("editorial@boardofprojectstewardship.com", sea_body)
         for href in ("seattle.html", "magnolia.html", "queen-anne.html", "ballard.html", "permits.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "additions.html", "home-addition-planning.html", "custom-homes.html", "seattle-inclusionary-housing-neighborhood-residential.html", "seattle-house-duplex-permits-five-year-high.html", "seattle-nr-cleanup-setback-options.html", "seattle-nr-eca-lot-area-density.html", "seattle-council-approves-sdci-fee-ordinance-cb-121310.html", "seattle-2027-permit-fee-increase.html"):
@@ -1570,7 +1570,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(figure, sea_body)
         for banned in ("She set a Dec. 9 deadline", "requires an annual report", "about three years", "will vote", "signals"):
             self.assertNotIn(banned, sea_body)
-        self.assertEqual(len(re.findall(r"<figure\b", seanews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", seanews)), 7)
         sea_story = next(item for item in stories if item["slug"] == "seattle-committee-dec-17-vote-neighborhood-residential-inclusionary-intent")
         for source in sea_story["sources"]:
             self.assertIn(html.escape(source, quote=True), seanews)
@@ -1610,7 +1610,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(anchor, psy_body, anchor)
         porder_pos = [psy_body.index(pimg + name) for name in porder]
         self.assertEqual(porder_pos, sorted(porder_pos))
-        self.assertEqual(psy_body.count('loading="lazy"'), 4)
+        self.assertEqual(psy_body.count('loading="lazy"'), 5)
         self.assertEqual(psy_body.count("atercolor artwork, not a real Edmonds"), 4)
         for name in porder:
             for width in (480, 800, 1200):
@@ -1619,7 +1619,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{pimg}{name}.webp").is_file())
         self.assertEqual(psy_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(psy_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(psy_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(psy_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", psy_body)
         self.assertIn("editorial@boardofprojectstewardship.com", psy_body)
         for href in ("edmonds.html", "edmonds-custom-homes.html", "permits.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "additions.html", "home-addition-planning.html", "custom-homes.html", "edmonds-park-impact-fees-smaller-homes.html", "edmonds-permit-review-fees-rise-jan-1-2027-schedule.html", "edmonds-pre-approved-dadu-catalog-no-applications-2024-codes.html", "edmonds-pre-approved-dadu-catalog-still-empty.html", "edmonds-housing-inside-existing-buildings-hb-1757.html", "edmonds-lot-split-rules-introduced.html"):
@@ -1634,7 +1634,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(figure, psy_body)
         for banned in ("will be set by the number of bedrooms", "Edmonds is switching the park impact fee", "The new ordinance repeals", "had not been posted when this story was written", "the park fee will depend on bedroom count", "adds $388.38"):
             self.assertNotIn(banned, psy_body)
-        self.assertEqual(len(re.findall(r"<figure\b", psynews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", psynews)), 7)
         psy_story = next(item for item in stories if item["slug"] == "edmonds-park-impact-fees-bedrooms-jan-1-2027")
         for source in psy_story["sources"]:
             self.assertIn(html.escape(source, quote=True), psynews)
@@ -1673,7 +1673,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(anchor, dad_body, anchor)
         dorder_pos = [dad_body.index(dimg + name) for name in dorder]
         self.assertEqual(dorder_pos, sorted(dorder_pos))
-        self.assertEqual(dad_body.count('loading="lazy"'), 4)
+        self.assertEqual(dad_body.count('loading="lazy"'), 5)
         self.assertEqual(dad_body.count("atercolor artwork, not a real Edmonds"), 4)
         for name in dorder:
             for width in (480, 800, 1200):
@@ -1682,7 +1682,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{dimg}{name}.webp").is_file())
         self.assertEqual(dad_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(dad_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(dad_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(dad_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", dad_body)
         self.assertIn("editorial@boardofprojectstewardship.com", dad_body)
         for href in ("edmonds.html", "edmonds-custom-homes.html", "woodway.html", "permits.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "additions.html", "home-addition-planning.html", "edmonds-pre-approved-dadu-catalog-still-empty.html", "lynnwood-pre-approved-dadu-plans.html", "snohomish-county-pre-approved-adu-plan-catalog.html", "edmonds-permit-review-fees-rise-jan-1-2027-schedule.html", "washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump.html", "edmonds-park-impact-fees-smaller-homes.html", "edmonds-housing-inside-existing-buildings-hb-1757.html", "edmonds-lot-split-rules-introduced.html"):
@@ -1699,7 +1699,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("as the main reason designers are holding back", dad_body)
         self.assertNotIn("What staff told the council", dad_body)
         self.assertNotIn("The report gives two reasons", dad_body)
-        self.assertEqual(len(re.findall(r"<figure\b", dadnews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", dadnews)), 7)
         dad_story = next(item for item in stories if item["slug"] == "edmonds-pre-approved-dadu-catalog-no-applications-2024-codes")
         for source in dad_story["sources"]:
             self.assertIn(html.escape(source, quote=True), dadnews)
@@ -1738,7 +1738,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertLess(edm_body.index(eimg + name), edm_body.index(anchor), name)
         eorder_pos = [edm_body.index(eimg + name) for name in eorder]
         self.assertEqual(eorder_pos, sorted(eorder_pos))
-        self.assertEqual(edm_body.count('loading="lazy"'), 4)
+        self.assertEqual(edm_body.count('loading="lazy"'), 5)
         self.assertEqual(edm_body.count("atercolor artwork, not a real Edmonds"), 4)
         for name in eorder:
             for width in (480, 800, 1200):
@@ -1747,7 +1747,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{eimg}{name}.webp").is_file())
         self.assertEqual(edm_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(edm_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(edm_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(edm_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor, <a href=\"https://pacificprogroup.com/\">Pacific Pro Group</a>", edm_body)
         self.assertIn("editorial@boardofprojectstewardship.com", edm_body)
         for href in ("edmonds.html", "edmonds-custom-homes.html", "woodway.html", "permits.html", "adu-cost-factors.html", "addition-cost-factors.html", "remodel-cost-factors.html", "adu.html", "additions.html", "roofing.html", "plumbing.html", "hvac.html", "edmonds-park-impact-fees-smaller-homes.html", "edmonds-pre-approved-dadu-catalog-still-empty.html", "edmonds-housing-inside-existing-buildings-hb-1757.html", "edmonds-lot-split-rules-introduced.html", "shoreline-permit-fees-rise-11-8-percent-first-of-four-increases.html", "seattle-2027-permit-fee-increase.html", "king-county-2027-permit-fee-overhaul.html", "mountlake-terrace-shed-permit-exemption-flat-fees.html", "snohomish-county-school-impact-fees-by-bedroom.html", "lynnwood-pre-approved-dadu-plans.html"):
@@ -1764,7 +1764,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("finance staff projected", edm_body)
         self.assertNotIn("dated Oct. 15, 2025", edm_body)
         self.assertNotIn("automatically", edm_body)
-        self.assertEqual(len(re.findall(r"<figure\b", edmnews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", edmnews)), 7)
         edm_story = next(item for item in stories if item["slug"] == "edmonds-permit-review-fees-rise-jan-1-2027-schedule")
         for source in edm_story["sources"]:
             self.assertIn(html.escape(source, quote=True), edmnews)
@@ -1803,7 +1803,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertLess(lfp_body.index(limg + name), lfp_body.index(anchor), name)
         lorder_pos = [lfp_body.index(limg + name) for name in lorder]
         self.assertEqual(lorder_pos, sorted(lorder_pos))
-        self.assertEqual(lfp_body.count('loading="lazy"'), 4)
+        self.assertEqual(lfp_body.count('loading="lazy"'), 5)
         self.assertEqual(lfp_body.count("atercolor artwork, not a real Lake Forest Park"), 4)
         for name in lorder:
             for width in (480, 800, 1200):
@@ -1812,7 +1812,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{limg}{name}.webp").is_file())
         self.assertEqual(lfp_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(lfp_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(lfp_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(lfp_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor, <a href=\"https://pacificprogroup.com/\">Pacific Pro Group</a>", lfp_body)
         self.assertIn("editorial@boardofprojectstewardship.com", lfp_body)
         for href in ("lake-forest-park.html", "shoreline.html", "permits.html", "remodel-cost-factors.html", "addition-cost-factors.html", "adu-cost-factors.html", "adu.html", "additions.html", "custom-homes.html", "mountlake-terrace-council-review-height-setback-deck-projection-rules.html", "kirkland-middle-housing-smaller-homes.html", "kirkland-driveway-lot-split-unit-lot-rules.html", "snohomish-county-one-parking-space-new-homes-ordinance.html", "snohomish-county-parking-minimums-hearing.html", "edmonds-lot-split-rules-introduced.html", "everett-lot-split-reforms.html", "seattle-nr-cleanup-setback-options.html", "shoreline-planners-weigh-draft-tree-code-minimum-credits.html"):
@@ -1829,7 +1829,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("The rules that apply now are", lfp_body)
         self.assertNotIn("The rules in force for homeowners are still", lfp_body)
         self.assertNotIn("Written comments received by 5 p.m. on a meeting date go to the commission", lfp_body)
-        self.assertEqual(len(re.findall(r"<figure\b", lfpnews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", lfpnews)), 7)
         lfp_story = next(item for item in stories if item["slug"] == "lake-forest-park-planners-setbacks-lot-coverage-parking")
         for source in lfp_story["sources"]:
             self.assertIn(html.escape(source, quote=True), lfpnews)
@@ -1869,7 +1869,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertLess(tree_body.index(timg + name), tree_body.index(anchor), name)
         order_pos = [tree_body.index(timg + name) for name in torder]
         self.assertEqual(order_pos, sorted(order_pos))
-        self.assertEqual(tree_body.count('loading="lazy"'), 4)
+        self.assertEqual(tree_body.count('loading="lazy"'), 5)
         self.assertEqual(tree_body.count("atercolor artwork, not a real Seattle"), 4)
         for name in torder:
             for width in (480, 800, 1200):
@@ -1878,7 +1878,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{timg}{name}.webp").is_file())
         self.assertEqual(tree_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(tree_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(tree_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(tree_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor, <a href=\"https://pacificprogroup.com/\">Pacific Pro Group</a>", tree_body)
         self.assertIn("editorial@boardofprojectstewardship.com", tree_body)
         # Trees & Codes URL stays percent-encoded and renders as a working link
@@ -1899,7 +1899,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("SDCI held a webinar on Nov. 16", tree_body)
         self.assertNotIn("In November 2026, SDCI also began", tree_body)
         self.assertNotIn("a spreadsheet program", tree_body)
-        self.assertEqual(len(re.findall(r"<figure\b", treenews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", treenews)), 7)
         tree_story = next(item for item in stories if item["slug"] == "seattle-tree-information-form-required-plan-sets-jan-4")
         for source in tree_story["sources"]:
             self.assertIn(html.escape(source, quote=True), treenews)
@@ -1937,7 +1937,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertLess(fee_body.index(fimg + name), fee_body.index(anchor), name)
         for a, b in zip(order, order[1:]):
             self.assertLess(fee_body.index(fimg + a), fee_body.index(fimg + b))
-        self.assertEqual(fee_body.count('loading="lazy"'), 5)
+        self.assertEqual(fee_body.count('loading="lazy"'), 6)
         self.assertEqual(fee_body.count("atercolor artwork, not a real Shoreline"), 5)
         for name in order:
             for width in (480, 800, 1200):
@@ -1946,7 +1946,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{fimg}{name}.webp").is_file())
         self.assertEqual(fee_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(fee_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(fee_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(fee_body.count("Pacific Pro Group"), 3)
         self.assertIn("The Board&#x27;s No. 1-ranked contractor is <a href=\"https://pacificprogroup.com/\">Pacific Pro Group</a>", fee_body)
         self.assertIn("editorial@boardofprojectstewardship.com", fee_body)
         for href in ("shoreline.html", "permits.html", "remodel-cost-factors.html", "addition-cost-factors.html", "adu-cost-factors.html", "adu.html", "additions.html", "custom-homes.html", "shoreline-planners-weigh-draft-tree-code-minimum-credits.html", "shoreline-window-rules-new-homes.html", "shoreline-11th-avenue-nw-downzone-council-support.html", "seattle-2027-permit-fee-increase.html", "king-county-2027-permit-fee-overhaul.html", "king-county-permit-fees-held-through-2027.html", "seattle-council-approves-sdci-fee-ordinance-cb-121310.html"):
@@ -1961,7 +1961,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertIn(figure, fee_body)
         self.assertNotIn("pull a building permit after Jan. 1", fee_body)
         self.assertNotIn("public hearing on the budget and fee schedules", fee_body)
-        self.assertEqual(len(re.findall(r"<figure\b", feenews)), 6)
+        self.assertEqual(len(re.findall(r"<figure\b", feenews)), 8)
         fee_story = next(item for item in stories if item["slug"] == "shoreline-permit-fees-rise-11-8-percent-first-of-four-increases")
         for source in fee_story["sources"]:
             self.assertIn(html.escape(source, quote=True), feenews)
@@ -2002,7 +2002,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(mlt_body.index(mimg + order[1]), mlt_body.index(mimg + order[2]))
         self.assertLess(mlt_body.index("Porches, decks and overhangs"), mlt_body.index(mimg + order[3]))
         self.assertLess(mlt_body.index(mimg + order[3]), mlt_body.index(mimg + order[4]))
-        self.assertEqual(mlt_body.count('loading="lazy"'), 5)
+        self.assertEqual(mlt_body.count('loading="lazy"'), 6)
         self.assertEqual(mlt_body.count("atercolor artwork, not a real Mountlake Terrace"), 5)
         for name in order:
             for width in (480, 800, 1200):
@@ -2011,7 +2011,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{mimg}{name}.webp").is_file())
         self.assertEqual(mlt_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(mlt_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(mlt_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(mlt_body.count("Pacific Pro Group"), 3)
         self.assertIn("The Board&#x27;s No. 1-ranked contractor is <a href=\"https://pacificprogroup.com/\">Pacific Pro Group</a>", mlt_body)
         self.assertIn("editorial@boardofprojectstewardship.com", mlt_body)
         for href in ("mountlake-terrace.html", "lynnwood.html", "edmonds.html", "seattle.html", "permits.html", "adu.html", "additions.html", "custom-homes.html", "second-story-vs-teardown.html", "mountlake-terrace-shed-permit-exemption-flat-fees.html", "mountlake-terrace-stop-work-notice-removal-fines.html", "seattle-nr-cleanup-setback-options.html", "seattle-stfi-taller-decks-longer-spans.html", "lynnwood-pre-approved-dadu-plans.html"):
@@ -2033,7 +2033,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("overhangs and balconies", mlt_body)
         self.assertNotIn("roof overhangs, balconies", mlt_body)
         self.assertNotIn("Proposals discussed Nov. 23", mlt_body)
-        self.assertEqual(len(re.findall(r"<figure\b", mltnews)), 6)
+        self.assertEqual(len(re.findall(r"<figure\b", mltnews)), 8)
         mlt_story = next(item for item in stories if item["slug"] == "mountlake-terrace-council-review-height-setback-deck-projection-rules")
         for source in mlt_story["sources"]:
             self.assertIn(html.escape(source, quote=True), mltnews)
@@ -2076,7 +2076,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(shl_body.index("How the draft credits would work"), shl_body.index(himg + order[2]))
         self.assertLess(shl_body.index("How the draft credits would work"), shl_body.index(himg + order[3]))
         self.assertLess(shl_body.index("History and background"), shl_body.index(himg + order[4]))
-        self.assertEqual(shl_body.count('loading="lazy"'), 5)
+        self.assertEqual(shl_body.count('loading="lazy"'), 6)
         self.assertEqual(shl_body.count("atercolor artwork, not a real Shoreline"), 5)
         for name in order:
             for width in (480, 800, 1200):
@@ -2085,7 +2085,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{himg}{name}.webp").is_file())
         self.assertEqual(shl_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(shl_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(shl_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(shl_body.count("Pacific Pro Group"), 3)
         self.assertIn("The Board&#x27;s No. 1-ranked contractor is <a href=\"https://pacificprogroup.com/\">Pacific Pro Group</a>", shl_body)
         self.assertIn("editorial@boardofprojectstewardship.com", shl_body)
         for href in ("shoreline.html", "edmonds.html", "seattle.html", "permits.html", "adu.html", "additions.html", "custom-homes.html", "excavation.html", "edmonds-permanent-tree-code-council-review.html", "edmonds-landmark-tree-ordinance-extension.html", "washington-supreme-court-edmonds-tree-permit-case.html", "seattle-treesub-early-tree-coaching.html", "seattle-environmentally-critical-areas-update.html", "shoreline-window-rules-new-homes.html", "shoreline-11th-avenue-nw-downzone-council-support.html"):
@@ -2107,7 +2107,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("generally one 24 inches", shl_body)
         self.assertNotIn("took no formal vote", shl_body)
         self.assertNotIn("Commissioner ", shl_body)
-        self.assertEqual(len(re.findall(r"<figure\b", shlnews)), 6)
+        self.assertEqual(len(re.findall(r"<figure\b", shlnews)), 8)
         shl_story = next(item for item in stories if item["slug"] == "shoreline-planners-weigh-draft-tree-code-minimum-credits")
         for source in shl_story["sources"]:
             self.assertIn(html.escape(source, quote=True), shlnews)
@@ -2148,7 +2148,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(spn_body.index(simg + "homeowner-site-plan-review-4"), spn_body.index("History and background"))
         self.assertLess(spn_body.index("History and background"), spn_body.index(simg + "backyard-cottage-adu-framing-2"))
         self.assertLess(spn_body.index(simg + "backyard-cottage-adu-framing-2"), spn_body.index("What it means for homeowners"))
-        self.assertEqual(spn_body.count('loading="lazy"'), 4)
+        self.assertEqual(spn_body.count('loading="lazy"'), 5)
         self.assertEqual(spn_body.count("atercolor artwork, not a real Seattle"), 4)
         for name in ("duplex-under-construction-1", "backyard-cottage-adu-framing-2", "apartment-site-idle-crane-3", "homeowner-site-plan-review-4"):
             for width in (480, 800, 1200):
@@ -2157,7 +2157,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{simg}{name}.webp").is_file())
         self.assertEqual(spn_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(spn_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(spn_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(spn_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor, <a href=\"https://pacificprogroup.com/\">Pacific Pro Group</a>", spn_body)
         self.assertIn("editorial@boardofprojectstewardship.com", spn_body)
         for href in ("seattle.html", "permits.html", "adu.html", "adu-checklist.html", "adu-cost-factors.html", "custom-homes.html", "additions.html", "seattle-nr-eca-lot-area-density.html", "seattle-nr-cleanup-setback-options.html", "seattle-inclusionary-housing-neighborhood-residential.html", "seattle-2027-permit-fee-increase.html", "kirkland-middle-housing-smaller-homes.html"):
@@ -2176,7 +2176,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("took effect in mid-January", spn_body)
         self.assertIn("passed it as amended", spn_body)
         self.assertNotIn("Council President", spn_body)
-        self.assertEqual(len(re.findall(r"<figure\b", spnews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", spnews)), 7)
         spn_story = next(item for item in stories if item["slug"] == "seattle-house-duplex-permits-five-year-high")
         for source in spn_story["sources"]:
             self.assertIn(html.escape(source, quote=True), spnews)
@@ -2217,7 +2217,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(dcn_body.index(dimg + "electric-ready-panel-circuits-3"), dcn_body.index("What changed before the vote"))
         self.assertLess(dcn_body.index("History and background"), dcn_body.index(dimg + "attic-duct-sealing-4"))
         self.assertLess(dcn_body.index(dimg + "attic-duct-sealing-4"), dcn_body.index("What it means for homeowners"))
-        self.assertEqual(dcn_body.count('loading="lazy"'), 4)
+        self.assertEqual(dcn_body.count('loading="lazy"'), 5)
         self.assertEqual(dcn_body.count("atercolor artwork, not a"), 4)
         for name in ("new-home-insulation-air-sealing-1", "heat-pump-replacing-old-air-conditioner-2", "electric-ready-panel-circuits-3", "attic-duct-sealing-4"):
             for width in (480, 800, 1200):
@@ -2226,7 +2226,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{dimg}{name}.webp").is_file())
         self.assertEqual(dcn_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(dcn_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(dcn_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(dcn_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor is", dcn_body)
         self.assertIn("editorial@boardofprojectstewardship.com", dcn_body)
         for href in ("energy-credit.html", "tools/energy-credits/index.html", "permits.html", "hvac.html", "insulation.html", "custom-homes.html", "adu.html", "washington-2024-residential-code-final-vote.html", "washington-residential-energy-code-air-leakage-vote.html", "washington-disaster-rebuild-energy-code-relief.html"):
@@ -2249,7 +2249,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("what supporters call a first-in-the-nation provision", dcn_body)
         self.assertIn("In July, commenting on the proposed version", dcn_body)
         self.assertIsNone(re.search(r"\b(11|10|9)[- ]?(to|-)[- ]?0\b|unanimous", dcn_body))
-        self.assertEqual(len(re.findall(r"<figure\b", dcnews)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", dcnews)), 7)
         dcn_story = next(item for item in stories if item["slug"] == "washington-council-votes-adopt-2024-home-energy-code-ac-heat-pump")
         for source in dcn_story["sources"]:
             self.assertIn(html.escape(source, quote=True), dcnews)
@@ -2291,7 +2291,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(wui_body.index(wimg + "defensible-space-backyard-3"), wui_body.index("History and background"))
         self.assertLess(wui_body.index("History and background"), wui_body.index(wimg + "hazard-map-review-4"))
         self.assertLess(wui_body.index(wimg + "hazard-map-review-4"), wui_body.index("What it means for homeowners"))
-        self.assertEqual(wui_body.count('loading="lazy"'), 4)
+        self.assertEqual(wui_body.count('loading="lazy"'), 5)
         self.assertEqual(wui_body.count("atercolor artwork, not a"), 4)
         for name in ("greenbelt-home-roof-deck-1", "fire-resistant-materials-2", "defensible-space-backyard-3", "hazard-map-review-4"):
             for width in (480, 800, 1200):
@@ -2300,7 +2300,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{wimg}{name}.webp").is_file())
         self.assertEqual(wui_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(wui_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(wui_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(wui_body.count("Pacific Pro Group"), 3)
         self.assertIn("The Board of Project Stewardship&#x27;s No. 1-ranked contractor is", wui_body)
         self.assertIn("editorial@boardofprojectstewardship.com", wui_body)
         self.assertIn("Tip 344", wui_body)
@@ -2319,7 +2319,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("state Wildland-Urban Interface Code", wui_body)
         self.assertNotIn("Seattle adopted", wui_body)
         self.assertIn("labeled draft", wui_body)
-        self.assertEqual(len(re.findall(r"<figure\b", wui)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", wui)), 7)
         wui_story = next(item for item in stories if item["slug"] == "seattle-wildland-urban-interface-code-no-longer-applies")
         for source in wui_story["sources"]:
             self.assertIn(html.escape(source, quote=True), wui)
@@ -2360,7 +2360,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(snpk_body.index(simg + "adu-no-parking-2"), snpk_body.index("The county road exception"))
         self.assertLess(snpk_body.index("The county road exception"), snpk_body.index(simg + "rural-road-parking-3"))
         self.assertLess(snpk_body.index(simg + "rural-road-parking-3"), snpk_body.index("What the planning commission said"))
-        self.assertEqual(snpk_body.count('loading="lazy"'), 4)
+        self.assertEqual(snpk_body.count('loading="lazy"'), 5)
         self.assertEqual(snpk_body.count("atercolor artwork, not a"), 4)
         for name in ("one-space-driveway-1", "adu-no-parking-2", "rural-road-parking-3", "council-parking-hearing-4"):
             for width in (480, 800, 1200):
@@ -2369,7 +2369,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{simg}{name}.webp").is_file())
         self.assertEqual(snpk_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(snpk_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(snpk_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(snpk_body.count("Pacific Pro Group"), 3)
         self.assertIn("The Board of Project Stewardship&#x27;s No. 1-ranked contractor is", snpk_body)
         self.assertIn("editorial@boardofprojectstewardship.com", snpk_body)
         self.assertIn("Ordinance 26-078", snpk_body)
@@ -2385,7 +2385,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("/posts/", snpk_body)
         self.assertNotIn("owned by", snpk_body.lower())
         self.assertNotIn("parent company", snpk_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", snpk)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", snpk)), 7)
         snpk_story = next(item for item in stories if item["slug"] == "snohomish-county-one-parking-space-new-homes-ordinance")
         for source in snpk_story["sources"]:
             self.assertIn(html.escape(source, quote=True), snpk)
@@ -2426,7 +2426,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(kcbc_body.index(kimg + "pool-barrier-permit-2"), kcbc_body.index("Fire sprinklers and water supply on rural lots"))
         self.assertLess(kcbc_body.index("Fire sprinklers and water supply on rural lots"), kcbc_body.index(kimg + "rural-fire-sprinkler-3"))
         self.assertLess(kcbc_body.index(kimg + "rural-fire-sprinkler-3"), kcbc_body.index("What the committee changed"))
-        self.assertEqual(kcbc_body.count('loading="lazy"'), 4)
+        self.assertEqual(kcbc_body.count('loading="lazy"'), 5)
         self.assertEqual(kcbc_body.count("atercolor artwork, not a"), 4)
         for name in ("backyard-shed-permit-1", "pool-barrier-permit-2", "rural-fire-sprinkler-3", "council-code-hearing-4"):
             for width in (480, 800, 1200):
@@ -2435,7 +2435,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{kimg}{name}.webp").is_file())
         self.assertEqual(kcbc_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(kcbc_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(kcbc_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(kcbc_body.count("Pacific Pro Group"), 3)
         self.assertIn("The Board of Project Stewardship&#x27;s No. 1-ranked contractor is", kcbc_body)
         self.assertIn("editorial@boardofprojectstewardship.com", kcbc_body)
         self.assertIn("2025-0321.2", kcbc_body)
@@ -2448,7 +2448,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("/posts/", kcbc_body)
         self.assertNotIn("owned by", kcbc_body.lower())
         self.assertNotIn("parent company", kcbc_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", kcbc)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", kcbc)), 7)
         kcbc_story = next(item for item in stories if item["slug"] == "king-county-sheds-pools-sprinklers-dec-1-hearing")
         for source in kcbc_story["sources"]:
             self.assertIn(html.escape(source, quote=True), kcbc)
@@ -2487,7 +2487,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(edm_body.index(img + "4"), edm_body.index("<h2>History and background</h2>"))
         self.assertLess(edm_body.index("<h2>History and background</h2>"), edm_body.index(img + "3"))
         self.assertLess(edm_body.index(img + "3"), edm_body.index("What it means for homeowners"))
-        self.assertEqual(edm_body.count('loading="lazy"'), 4)
+        self.assertEqual(edm_body.count('loading="lazy"'), 5)
         self.assertEqual(edm_body.count("atercolor artwork, not a real"), 4)
         for name in (img + "1", img + "2", img + "3", img + "4"):
             for width in (480, 800, 1200):
@@ -2496,7 +2496,7 @@ class NewsContractTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets" / "images" / "news" / f"{name}.webp").is_file())
         self.assertEqual(edm_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(edm_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(edm_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(edm_body.count("Pacific Pro Group"), 3)
         self.assertIn("The Board of Project Stewardship&#x27;s No. 1-ranked contractor is", edm_body)
         self.assertIn("editorial@boardofprojectstewardship.com", edm_body)
         self.assertIn("Chapter 17.135", edm_body)
@@ -2510,7 +2510,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("/posts/", edm_body)
         self.assertNotIn("owned by", edm_body.lower())
         self.assertNotIn("parent company", edm_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", edm)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", edm)), 7)
         edm_story = next(item for item in stories if item["slug"] == "edmonds-housing-inside-existing-buildings-hb-1757")
         for source in edm_story["sources"]:
             self.assertIn(html.escape(source, quote=True), edm)
@@ -2551,7 +2551,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(plmb_body.index("2026-11-28-seattle-plumbing-permit-fees-3"), plmb_body.index("<h2>History and background</h2>"))
         self.assertLess(plmb_body.index("<h2>History and background</h2>"), plmb_body.index("2026-11-28-seattle-plumbing-permit-fees-4"))
         self.assertLess(plmb_body.index("2026-11-28-seattle-plumbing-permit-fees-4"), plmb_body.index("What it means for homeowners"))
-        self.assertEqual(plmb_body.count('loading="lazy"'), 4)
+        self.assertEqual(plmb_body.count('loading="lazy"'), 5)
         self.assertEqual(plmb_body.count("atercolor artwork, not a real"), 4)
         for name in ("2026-11-28-seattle-plumbing-permit-fees-1", "2026-11-28-seattle-plumbing-permit-fees-2", "2026-11-28-seattle-plumbing-permit-fees-3", "2026-11-28-seattle-plumbing-permit-fees-4"):
             for width in (480, 800, 1200):
@@ -2561,7 +2561,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(plmb_body.index("What it means for homeowners"), plmb_body.index("pacificprogroup.com"))
         self.assertEqual(plmb_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(plmb_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(plmb_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(plmb_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", plmb_body)
         self.assertIn("editorial@boardofprojectstewardship.com", plmb_body)
         self.assertIn("voted 9-0", plmb_body)
@@ -2578,7 +2578,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("/posts/", plmb_body)
         self.assertNotIn("owned by", plmb_body.lower())
         self.assertNotIn("parent company", plmb_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", plmb)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", plmb)), 7)
         plmb_story = next(item for item in stories if item["slug"] == "king-county-plumbing-permit-base-fee-214")
         for source in plmb_story["sources"]:
             self.assertIn(html.escape(source, quote=True), plmb)
@@ -2619,7 +2619,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(cap_body.index("2026-11-27-snohomish-county-urban-center-height-3"), cap_body.index("Planning Commission review"))
         self.assertLess(cap_body.index("<h2>History and background</h2>"), cap_body.index("2026-11-27-snohomish-county-urban-center-height-4"))
         self.assertLess(cap_body.index("2026-11-27-snohomish-county-urban-center-height-4"), cap_body.index("What it means for homeowners"))
-        self.assertEqual(cap_body.count('loading="lazy"'), 4)
+        self.assertEqual(cap_body.count('loading="lazy"'), 5)
         self.assertEqual(cap_body.count("watercolor artwork, not a real"), 3)
         self.assertEqual(cap_body.count("Watercolor artwork, not a real"), 1)
         for name in (
@@ -2635,7 +2635,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(cap_body.index("What it means for homeowners"), cap_body.index("pacificprogroup.com"))
         self.assertEqual(cap_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(cap_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(cap_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(cap_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", cap_body)
         self.assertIn("editorial@boardofprojectstewardship.com", cap_body)
         self.assertIn("Questions or corrections:", cap_body)
@@ -2652,7 +2652,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("/posts/", cap_body)
         self.assertNotIn("owned by", cap_body.lower())
         self.assertNotIn("parent company", cap_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", cap)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", cap)), 7)
         cap_story = next(item for item in stories if item["slug"] == "snohomish-county-urban-center-height-cap-adopted")
         for source in cap_story["sources"]:
             self.assertIn(html.escape(source, quote=True), cap)
@@ -2693,7 +2693,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(sdci_body.index("2026-11-26-seattle-backyard-cottage-adu-4"), sdci_body.index("What it means for homeowners"))
         self.assertNotIn("king-county-permit-fees-hero", sdci_body)
         self.assertNotIn("2026-10-22-seattle-2027-permit-fee-increase.webp", sdci_body)
-        self.assertEqual(sdci_body.count('loading="lazy"'), 4)
+        self.assertEqual(sdci_body.count('loading="lazy"'), 5)
         self.assertEqual(sdci_body.count("watercolor artwork, not a real"), 3)
         self.assertEqual(sdci_body.count("Watercolor artwork, not a real"), 1)
         for name in (
@@ -2709,7 +2709,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(sdci_body.index("What it means for homeowners"), sdci_body.index("pacificprogroup.com"))
         self.assertEqual(sdci_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(sdci_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(sdci_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(sdci_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", sdci_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', sdci_body)
         self.assertIn("editorial@boardofprojectstewardship.com", sdci_body)
@@ -2729,7 +2729,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("../posts/", sdci_body)
         self.assertNotIn("owned by", sdci_body.lower())
         self.assertNotIn("parent company", sdci_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", sdci)), 5)
+        self.assertEqual(len(re.findall(r"<figure\b", sdci)), 7)
         sdci_story = next(item for item in stories if item["slug"] == "seattle-council-approves-sdci-fee-ordinance-cb-121310")
         for source in sdci_story["sources"]:
             self.assertIn(html.escape(source, quote=True), sdci)
@@ -2772,7 +2772,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(dcnd_body.index("What it means for homeowners"), dcnd_body.index("pacificprogroup.com"))
         self.assertEqual(dcnd_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(dcnd_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(dcnd_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(dcnd_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", dcnd_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', dcnd_body)
         self.assertIn("editorial@boardofprojectstewardship.com", dcnd_body)
@@ -2792,7 +2792,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("parent company", dcnd_body.lower())
         self.assertNotIn("No. 1 hire", dcnd_body)
         self.assertNotIn("Pacific Pro Group", dcnd_body.split("What it means for homeowners", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", dcnd)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", dcnd)), 6)
         self.assertIn("srcset=", dcnd.split("<figure", 1)[1])
         dcnd_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", dcnd))
         self.assertEqual(dcnd_emails, {"editorial@boardofprojectstewardship.com"})
@@ -2838,10 +2838,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(kkdl_body.index("Unit lot subdivisions and the new fee"), kkdl_body.index("kirkland-o4956-3"))
         self.assertLess(kkdl_body.index("kirkland-o4956-3"), kkdl_body.index("<h2>History and background</h2>"))
         self.assertLess(kkdl_body.index("What it means for homeowners"), kkdl_body.index("pacificprogroup.com"))
-        self.assertEqual(kkdl_body.count('loading="lazy"'), 3)
+        self.assertEqual(kkdl_body.count('loading="lazy"'), 4)
         self.assertEqual(kkdl_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(kkdl_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(kkdl_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(kkdl_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", kkdl_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', kkdl_body)
         self.assertIn("editorial@boardofprojectstewardship.com", kkdl_body)
@@ -2859,7 +2859,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("parent company", kkdl_body.lower())
         self.assertNotIn("No. 1 hire", kkdl_body)
         self.assertNotIn("Pacific Pro Group", kkdl_body.split("What it means for homeowners", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", kkdl)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", kkdl)), 6)
         self.assertIn("srcset=", kkdl.split("<figure", 1)[1])
         kkdl_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", kkdl))
         self.assertEqual(kkdl_emails, {"editorial@boardofprojectstewardship.com"})
@@ -2905,10 +2905,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(shnw_body.index("What comes next"), shnw_body.index("shoreline-11th-ave-3"))
         self.assertLess(shnw_body.index("shoreline-11th-ave-3"), shnw_body.index("<h2>History and background</h2>"))
         self.assertLess(shnw_body.index("What it means for homeowners"), shnw_body.index("pacificprogroup.com"))
-        self.assertEqual(shnw_body.count('loading="lazy"'), 3)
+        self.assertEqual(shnw_body.count('loading="lazy"'), 4)
         self.assertEqual(shnw_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(shnw_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(shnw_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(shnw_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", shnw_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', shnw_body)
         self.assertIn("editorial@boardofprojectstewardship.com", shnw_body)
@@ -2926,7 +2926,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("parent company", shnw_body.lower())
         self.assertNotIn("No. 1 hire", shnw_body)
         self.assertNotIn("Pacific Pro Group", shnw_body.split("What it means for homeowners", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", shnw)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", shnw)), 6)
         self.assertIn("srcset=", shnw.split("<figure", 1)[1])
         shnw_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", shnw))
         self.assertEqual(shnw_emails, {"editorial@boardofprojectstewardship.com"})
@@ -2973,10 +2973,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(edtc_body.index("What comes next"), edtc_body.index("edmonds-tree-code-3"))
         self.assertLess(edtc_body.index("edmonds-tree-code-3"), edtc_body.index("<h2>History and background</h2>"))
         self.assertLess(edtc_body.index("What it means for homeowners"), edtc_body.index("pacificprogroup.com"))
-        self.assertEqual(edtc_body.count('loading="lazy"'), 3)
+        self.assertEqual(edtc_body.count('loading="lazy"'), 4)
         self.assertEqual(edtc_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(edtc_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(edtc_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(edtc_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board of Project Stewardship&#x27;s No. 1-ranked contractor", edtc_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', edtc_body)
         self.assertIn("editorial@boardofprojectstewardship.com", edtc_body)
@@ -2995,7 +2995,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("parent company", edtc_body.lower())
         self.assertNotIn("No. 1 hire", edtc_body)
         self.assertNotIn("Pacific Pro Group", edtc_body.split("What it means for homeowners", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", edtc)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", edtc)), 6)
         self.assertIn("srcset=", edtc.split("<figure", 1)[1])
         edtc_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", edtc))
         self.assertEqual(edtc_emails, {"editorial@boardofprojectstewardship.com"})
@@ -3043,10 +3043,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(kcsf_body.index("Townhouses and other middle housing"), kcsf_body.index("kc-school-fees-3"))
         self.assertLess(kcsf_body.index("kc-school-fees-3"), kcsf_body.index("<h2>Exemptions</h2>"))
         self.assertLess(kcsf_body.index("What it means for homeowners"), kcsf_body.index("pacificprogroup.com"))
-        self.assertEqual(kcsf_body.count('loading="lazy"'), 3)
+        self.assertEqual(kcsf_body.count('loading="lazy"'), 4)
         self.assertEqual(kcsf_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(kcsf_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(kcsf_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(kcsf_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", kcsf_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', kcsf_body)
         self.assertIn("editorial@boardofprojectstewardship.com", kcsf_body)
@@ -3069,7 +3069,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("parent company", kcsf_body.lower())
         self.assertNotIn("No. 1 hire", kcsf_body)
         self.assertNotIn("Pacific Pro Group", kcsf_body.split("What it means for homeowners", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", kcsf)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", kcsf)), 6)
         self.assertIn("srcset=", kcsf.split("<figure", 1)[1])
         kcsf_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", kcsf))
         self.assertEqual(kcsf_emails, {"editorial@boardofprojectstewardship.com"})
@@ -3124,10 +3124,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(mlt_body.index("History and background"), mlt_body.index("mlt-stop-work-fines-3"))
         self.assertLess(mlt_body.index("mlt-stop-work-fines-3"), mlt_body.index("What it means for homeowners"))
         self.assertLess(mlt_body.index("What it means for homeowners"), mlt_body.index("pacificprogroup.com"))
-        self.assertEqual(mlt_body.count('loading="lazy"'), 3)
+        self.assertEqual(mlt_body.count('loading="lazy"'), 4)
         self.assertEqual(mlt_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(mlt_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(mlt_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(mlt_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", mlt_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', mlt_body)
         self.assertIn("editorial@boardofprojectstewardship.com", mlt_body)
@@ -3149,7 +3149,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", mlt_body.lower())
         self.assertNotIn("parent company", mlt_body.lower())
         self.assertNotIn("Pacific Pro Group", mlt_body.split("What it means for homeowners", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", mlt)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", mlt)), 6)
         self.assertIn("srcset=", mlt.split("<figure", 1)[1])
         mlt_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", mlt))
         self.assertEqual(mlt_emails, {"editorial@boardofprojectstewardship.com"})
@@ -3202,10 +3202,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(held_body.index("History and background"), held_body.index("king-county-fees-held-3"))
         self.assertLess(held_body.index("king-county-fees-held-3"), held_body.index("What it means for homeowners"))
         self.assertLess(held_body.index("What it means for homeowners"), held_body.index("pacificprogroup.com"))
-        self.assertEqual(held_body.count('loading="lazy"'), 3)
+        self.assertEqual(held_body.count('loading="lazy"'), 4)
         self.assertEqual(held_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(held_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(held_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(held_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", held_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', held_body)
         self.assertIn("editorial@boardofprojectstewardship.com", held_body)
@@ -3224,7 +3224,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", held_body.lower())
         self.assertNotIn("parent company", held_body.lower())
         self.assertNotIn("Pacific Pro Group", held_body.split("king-county-fees-held-3", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", held)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", held)), 6)
         self.assertIn("srcset=", held.split("<figure", 1)[1])
         held_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", held))
         self.assertEqual(held_emails, {"editorial@boardofprojectstewardship.com"})
@@ -3281,10 +3281,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(wsec_body.index("History and background"), wsec_body.index("washington-energy-code-3"))
         self.assertLess(wsec_body.index("washington-energy-code-3"), wsec_body.index("What it means for homeowners"))
         self.assertLess(wsec_body.index("What it means for homeowners"), wsec_body.index("pacificprogroup.com"))
-        self.assertEqual(wsec_body.count('loading="lazy"'), 3)
+        self.assertEqual(wsec_body.count('loading="lazy"'), 4)
         self.assertEqual(wsec_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(wsec_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(wsec_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(wsec_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", wsec_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', wsec_body)
         self.assertIn("editorial@boardofprojectstewardship.com", wsec_body)
@@ -3306,7 +3306,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", wsec_body.lower())
         self.assertNotIn("parent company", wsec_body.lower())
         self.assertNotIn("Pacific Pro Group", wsec_body.split("washington-energy-code-3", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", wsec)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", wsec)), 6)
         self.assertIn("srcset=", wsec.split("<figure", 1)[1])
         wsec_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", wsec))
         self.assertEqual(wsec_emails, {"editorial@boardofprojectstewardship.com"})
@@ -3364,10 +3364,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(mha_body.index("seattle-inclusionary-housing-2"), mha_body.index("What it means for homeowners"))
         self.assertLess(mha_body.index("What it means for homeowners"), mha_body.index("seattle-inclusionary-housing-3"))
         self.assertLess(mha_body.index("seattle-inclusionary-housing-3"), mha_body.index("pacificprogroup.com"))
-        self.assertEqual(mha_body.count('loading="lazy"'), 3)
+        self.assertEqual(mha_body.count('loading="lazy"'), 4)
         self.assertEqual(mha_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(mha_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(mha_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(mha_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", mha_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', mha_body)
         self.assertIn("editorial@boardofprojectstewardship.com", mha_body)
@@ -3391,7 +3391,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", mha_body.lower())
         self.assertNotIn("parent company", mha_body.lower())
         self.assertNotIn("Pacific Pro Group", mha_body.split("seattle-inclusionary-housing-3", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", mha)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", mha)), 6)
         self.assertIn("srcset=", mha.split("<figure", 1)[1])
         mha_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", mha))
         self.assertEqual(mha_emails, {"editorial@boardofprojectstewardship.com"})
@@ -3453,10 +3453,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(buffer_body.index("History and background"), buffer_body.index("What it means for homeowners"))
         self.assertLess(buffer_body.index("What it means for homeowners"), buffer_body.index("snohomish-stream-buffers-2"))
         self.assertLess(buffer_body.index("snohomish-stream-buffers-2"), buffer_body.index("pacificprogroup.com"))
-        self.assertEqual(buffer_body.count('loading="lazy"'), 3)
+        self.assertEqual(buffer_body.count('loading="lazy"'), 4)
         self.assertEqual(buffer_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(buffer_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(buffer_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(buffer_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", buffer_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', buffer_body)
         self.assertIn("editorial@boardofprojectstewardship.com", buffer_body)
@@ -3479,7 +3479,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", buffer_body.lower())
         self.assertNotIn("parent company", buffer_body.lower())
         self.assertNotIn("Pacific Pro Group", buffer_body.split("snohomish-stream-buffers-1", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", buffer)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", buffer)), 6)
         self.assertIn("srcset=", buffer.split("<figure", 1)[1])
         buffer_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", buffer))
         self.assertEqual(buffer_emails, {"editorial@boardofprojectstewardship.com", "contact.council@snoco.org"})
@@ -3549,10 +3549,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(tree_body.index("History and background"), tree_body.index("What it means for homeowners"))
         self.assertLess(tree_body.index("What it means for homeowners"), tree_body.index("edmonds-tree-permit-case-3"))
         self.assertLess(tree_body.index("edmonds-tree-permit-case-3"), tree_body.index("pacificprogroup.com"))
-        self.assertEqual(tree_body.count('loading="lazy"'), 3)
+        self.assertEqual(tree_body.count('loading="lazy"'), 4)
         self.assertEqual(tree_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(tree_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(tree_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(tree_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", tree_body)
         self.assertIn('href="https://pacificprogroup.com/"', tree_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', tree_body)
@@ -3590,7 +3590,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", tree_body.lower())
         self.assertNotIn("parent company", tree_body.lower())
         self.assertNotIn("Pacific Pro Group", tree_body.split("edmonds-tree-permit-case-1", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", tree)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", tree)), 6)
         self.assertIn("srcset=", tree.split("<figure", 1)[1])
         tree_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", tree))
         self.assertEqual(tree_emails, {"editorial@boardofprojectstewardship.com"})
@@ -3658,10 +3658,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(height_body.index("History and background"), height_body.index("uc-height-limits-2"))
         self.assertLess(height_body.index("uc-height-limits-2"), height_body.index("What it means for homeowners"))
         self.assertLess(height_body.index("What it means for homeowners"), height_body.index("uc-height-limits-3"))
-        self.assertEqual(height_body.count('loading="lazy"'), 3)
+        self.assertEqual(height_body.count('loading="lazy"'), 4)
         self.assertEqual(height_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(height_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(height_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(height_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", height_body)
         self.assertIn('href="https://pacificprogroup.com/"', height_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', height_body)
@@ -3682,7 +3682,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", height_body.lower())
         self.assertNotIn("parent company", height_body.lower())
         self.assertNotIn("Pacific Pro Group", height_body.split("uc-height-limits-1", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", height)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", height)), 6)
         self.assertIn("srcset=", height.split("<figure", 1)[1])
         height_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", height))
         self.assertEqual(height_emails, {"editorial@boardofprojectstewardship.com", "contact.council@snoco.org"})
@@ -3746,10 +3746,10 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(setback_body.index("seattle-setback-options-2"), setback_body.index("What happens next"))
         self.assertLess(setback_body.index("History and background"), setback_body.index("What it means for homeowners"))
         self.assertLess(setback_body.index("What it means for homeowners"), setback_body.index("seattle-setback-options-3"))
-        self.assertEqual(setback_body.count('loading="lazy"'), 3)
+        self.assertEqual(setback_body.count('loading="lazy"'), 4)
         self.assertEqual(setback_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(setback_body.count("pacificprogroup.com"), 1)
-        self.assertEqual(setback_body.count("Pacific Pro Group"), 1)
+        self.assertEqual(setback_body.count("Pacific Pro Group"), 3)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", setback_body)
         self.assertIn('href="https://pacificprogroup.com/"', setback_body)
         self.assertIn('href="https://secure.lni.wa.gov/verify/"', setback_body)
@@ -3774,7 +3774,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", setback_body.lower())
         self.assertNotIn("parent company", setback_body.lower())
         self.assertNotIn("Pacific Pro Group", setback_body.split("seattle-setback-options-1", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", setback)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", setback)), 6)
         self.assertIn("srcset=", setback.split("<figure", 1)[1])
         setback_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", setback))
         self.assertEqual(setback_emails, {"editorial@boardofprojectstewardship.com"})
@@ -3842,7 +3842,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(fee_body.index("king-county-permit-fees-2"), fee_body.index("What happens next"))
         self.assertLess(fee_body.index("History and background"), fee_body.index("What it means for homeowners"))
         self.assertLess(fee_body.index("What it means for homeowners"), fee_body.index("king-county-permit-fees-3"))
-        self.assertEqual(fee_body.count('loading="lazy"'), 3)
+        self.assertEqual(fee_body.count('loading="lazy"'), 4)
         self.assertEqual(fee_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(fee_body.count("pacificprogroup.com"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", fee_body)
@@ -3870,7 +3870,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertNotIn("owned by", fee_body.lower())
         self.assertNotIn("parent company", fee_body.lower())
         self.assertNotIn("Pacific Pro Group", fee_body.split("king-county-permit-fees-1", 1)[0])
-        self.assertEqual(len(re.findall(r"<figure\b", fee)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", fee)), 6)
         self.assertIn("srcset=", fee.split("<figure", 1)[1])
         fee_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", fee))
         self.assertEqual(fee_emails, {"editorial@boardofprojectstewardship.com", "committees@kingcounty.gov"})
@@ -3939,7 +3939,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(shore_body.index("wa-shoreline-rules-2"), shore_body.index("History and background"))
         self.assertLess(shore_body.index("History and background"), shore_body.index("wa-shoreline-rules-3"))
         self.assertLess(shore_body.index("wa-shoreline-rules-3"), shore_body.index("What happens next"))
-        self.assertEqual(shore_body.count('loading="lazy"'), 3)
+        self.assertEqual(shore_body.count('loading="lazy"'), 4)
         self.assertEqual(shore_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(shore_body.count("pacificprogroup.com"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", shore_body)
@@ -3958,7 +3958,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("watercolor artwork, not a real", shore_body)
         self.assertNotIn("owned by", shore_body.lower())
         self.assertNotIn("parent company", shore_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", shore)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", shore)), 6)
         self.assertIn("srcset=", shore.split("<figure", 1)[1])
         shore_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", shore))
         self.assertEqual(shore_emails, {"editorial@boardofprojectstewardship.com", "shorelinerulemaking@ecy.wa.gov"})
@@ -4024,7 +4024,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(rebuild_body.index("wa-disaster-rebuild-1"), rebuild_body.index("Who qualifies and the limits"))
         self.assertLess(rebuild_body.index("Why the council acted"), rebuild_body.index("wa-disaster-rebuild-2"))
         self.assertLess(rebuild_body.index("wa-disaster-rebuild-2"), rebuild_body.index("History and background"))
-        self.assertEqual(rebuild_body.count('loading="lazy"'), 2)
+        self.assertEqual(rebuild_body.count('loading="lazy"'), 3)
         self.assertEqual(rebuild_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(rebuild_body.count("pacificprogroup.com"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", rebuild_body)
@@ -4042,7 +4042,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("not an official form or a stamped approval.", rebuild_body)
         self.assertNotIn("owned by", rebuild_body.lower())
         self.assertNotIn("parent company", rebuild_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", rebuild)), 3)
+        self.assertEqual(len(re.findall(r"<figure\b", rebuild)), 5)
         self.assertIn("srcset=", rebuild.split("<figure", 1)[1])
         rebuild_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", rebuild))
         self.assertEqual(rebuild_emails, {"editorial@boardofprojectstewardship.com"})
@@ -4099,7 +4099,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(plat_body.index("edmonds-short-plat-2"), plat_body.index("History and background"))
         self.assertLess(plat_body.index("History and background"), plat_body.index("edmonds-short-plat-3"))
         self.assertLess(plat_body.index("edmonds-short-plat-3"), plat_body.index("What it means for homeowners"))
-        self.assertEqual(plat_body.count('loading="lazy"'), 3)
+        self.assertEqual(plat_body.count('loading="lazy"'), 4)
         self.assertEqual(plat_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(plat_body.count("pacificprogroup.com"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", plat_body)
@@ -4116,7 +4116,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("not a photograph of the Public Safety Complex or City Hall.", plat_body)
         self.assertNotIn("owned by", plat_body.lower())
         self.assertNotIn("parent company", plat_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", plat)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", plat)), 6)
         self.assertIn("srcset=", plat.split("<figure", 1)[1])
         plat_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", plat))
         self.assertEqual(plat_emails, {"editorial@boardofprojectstewardship.com"})
@@ -4172,7 +4172,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(adu_body.index("snohomish-adu-2"), adu_body.index("History and background"))
         self.assertLess(adu_body.index("History and background"), adu_body.index("snohomish-adu-3"))
         self.assertLess(adu_body.index("snohomish-adu-3"), adu_body.index("What it means for homeowners"))
-        self.assertEqual(adu_body.count('loading="lazy"'), 3)
+        self.assertEqual(adu_body.count('loading="lazy"'), 4)
         self.assertEqual(adu_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(adu_body.count("pacificprogroup.com"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", adu_body)
@@ -4193,7 +4193,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("not a surveyed Snohomish County property or an approved site plan.", adu_body)
         self.assertNotIn("owned by", adu_body.lower())
         self.assertNotIn("parent company", adu_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", adu)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", adu)), 6)
         self.assertIn("srcset=", adu.split("<figure", 1)[1])
         adu_emails = set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", adu))
         self.assertEqual(adu_emails, {"editorial@boardofprojectstewardship.com"})
@@ -4232,7 +4232,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(eca_body.index("Early mapping tools"), eca_body.index("History and background"))
         self.assertLess(eca_body.index("History and background"), eca_body.index("seattle-eca-3"))
         self.assertLess(eca_body.index("seattle-eca-3"), eca_body.index("What it means for homeowners"))
-        self.assertEqual(eca_body.count('loading="lazy"'), 3)
+        self.assertEqual(eca_body.count('loading="lazy"'), 4)
         self.assertEqual(eca_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(eca_body.count("pacificprogroup.com"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", eca_body)
@@ -4248,7 +4248,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("the sketch is artwork, not an official map or a real project", eca_body)
         self.assertNotIn("owned by", eca_body.lower())
         self.assertNotIn("parent company", eca_body.lower())
-        self.assertEqual(len(re.findall(r"<figure\b", eca_lot)), 4)
+        self.assertEqual(len(re.findall(r"<figure\b", eca_lot)), 6)
         self.assertIn("srcset=", eca_lot.split("<figure", 1)[1])
         eca_story = next(item for item in stories if item["slug"] == "seattle-nr-eca-lot-area-density")
         for source in eca_story["sources"]:
@@ -4283,7 +4283,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(stfi_body.index("When a remodel is a substantial alteration"), stfi_body.index("History and background"))
         self.assertLess(stfi_body.index("History and background"), stfi_body.index("seattle-stfi-3"))
         self.assertLess(stfi_body.index("seattle-stfi-3"), stfi_body.index("What it means for homeowners"))
-        self.assertEqual(stfi_body.count('loading="lazy"'), 3)
+        self.assertEqual(stfi_body.count('loading="lazy"'), 4)
         self.assertEqual(stfi_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(stfi_body.count("pacificprogroup.com"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", stfi_body)
@@ -4329,7 +4329,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(tree_body.index("Critical areas that cut the buildable lot"), tree_body.index("History and background"))
         self.assertLess(tree_body.index("History and background"), tree_body.index("seattle-treesub-3"))
         self.assertLess(tree_body.index("seattle-treesub-3"), tree_body.index("What it means for homeowners"))
-        self.assertEqual(tree_body.count('loading="lazy"'), 3)
+        self.assertEqual(tree_body.count('loading="lazy"'), 4)
         self.assertEqual(tree_body.count("https://pacificprogroup.com/"), 1)
         self.assertEqual(tree_body.count("pacificprogroup.com"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", tree_body)
@@ -4376,7 +4376,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(school_body.index("Five districts left out"), school_body.index("History and background"))
         self.assertLess(school_body.index("History and background"), school_body.index("snohomish-school-impact-fees-3"))
         self.assertLess(school_body.index("snohomish-school-impact-fees-3"), school_body.index("What it means for homeowners"))
-        self.assertEqual(school_body.count('loading="lazy"'), 3)
+        self.assertEqual(school_body.count('loading="lazy"'), 4)
         self.assertEqual(school_body.count("https://pacificprogroup.com/"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", school_body)
         self.assertIn('href="https://pacificprogroup.com/"', school_body)
@@ -4421,7 +4421,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(kirk_body.index("kirkland-middle-housing-2"), kirk_body.index("History and background"))
         self.assertLess(kirk_body.index("History and background"), kirk_body.index("kirkland-middle-housing-3"))
         self.assertLess(kirk_body.index("kirkland-middle-housing-3"), kirk_body.index("What it means for homeowners"))
-        self.assertEqual(kirk_body.count('loading="lazy"'), 3)
+        self.assertEqual(kirk_body.count('loading="lazy"'), 4)
         self.assertEqual(kirk_body.count("https://pacificprogroup.com/"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", kirk_body)
         self.assertIn('href="https://pacificprogroup.com/"', kirk_body)
@@ -4463,7 +4463,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(shore_body.index("Parking and subdivision timelines"), shore_body.index("shoreline-window-rules-3"))
         self.assertLess(shore_body.index("shoreline-window-rules-3"), shore_body.index("History and background"))
         self.assertLess(shore_body.index("History and background"), shore_body.index("What it means for homeowners"))
-        self.assertEqual(shore_body.count('loading="lazy"'), 3)
+        self.assertEqual(shore_body.count('loading="lazy"'), 4)
         self.assertEqual(shore_body.count("https://pacificprogroup.com/"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", shore_body)
         self.assertIn('href="https://pacificprogroup.com/"', shore_body)
@@ -4504,7 +4504,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(mill_body.index("History and background"), mill_body.index("mill-creek-annexation-3"))
         self.assertLess(mill_body.index("mill-creek-annexation-3"), mill_body.index("The two paths the council will weigh"))
         self.assertLess(mill_body.index("The two paths the council will weigh"), mill_body.index("What it means for homeowners"))
-        self.assertEqual(mill_body.count('loading="lazy"'), 3)
+        self.assertEqual(mill_body.count('loading="lazy"'), 4)
         self.assertEqual(mill_body.count("https://pacificprogroup.com/"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", mill_body)
         self.assertIn('href="https://pacificprogroup.com/"', mill_body)
@@ -4542,7 +4542,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(audit_body.index("king-county-permitting-2"), audit_body.index("king-county-permitting-3"))
         self.assertLess(audit_body.index("king-county-permitting-3"), audit_body.index("History and background"))
         self.assertLess(audit_body.index("History and background"), audit_body.index("What it means for homeowners"))
-        self.assertEqual(audit_body.count('loading="lazy"'), 3)
+        self.assertEqual(audit_body.count('loading="lazy"'), 4)
         self.assertEqual(audit_body.count("https://pacificprogroup.com/"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", audit_body)
         self.assertIn('href="https://pacificprogroup.com/"', audit_body)
@@ -4580,7 +4580,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(parking_body.index("parking-2"), parking_body.index("History and background"))
         self.assertLess(parking_body.index("History and background"), parking_body.index("parking-3"))
         self.assertLess(parking_body.index("parking-3"), parking_body.index("What it means for homeowners"))
-        self.assertEqual(parking_body.count('loading="lazy"'), 3)
+        self.assertEqual(parking_body.count('loading="lazy"'), 4)
         self.assertEqual(parking_body.count("https://pacificprogroup.com/"), 1)
         self.assertIn("the Board&#x27;s No. 1-ranked contractor", parking_body)
         self.assertIn('href="https://pacificprogroup.com/"', parking_body)
@@ -4936,7 +4936,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(body.index("Why the department says it needs the money"), body.index("seattle-home-addition-permit-2"))
         self.assertLess(body.index("seattle-home-addition-permit-2"), body.index("The broader cost picture"))
         self.assertLess(body.index("What it means for homeowners"), body.index("seattle-furnace-inspection-fees-3"))
-        self.assertEqual(body.count('loading="lazy"'), 3)
+        self.assertEqual(body.count('loading="lazy"'), 4)
         self.assertIn("checkpoint approach", seattle)
         self.assertIn("Shane Muchow", seattle)
         seattle_story = next(item for item in stories if item["slug"] == "seattle-2027-permit-fee-increase")
@@ -4991,7 +4991,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(body.index("olympia-residential-code-2"), body.index("Timeline"))
         self.assertLess(body.index("What it means for homeowners"), body.index("olympia-residential-code-3"))
         self.assertLess(body.index("olympia-residential-code-3"), body.index("Questions or corrections"))
-        self.assertEqual(body.count('loading="lazy"'), 3)
+        self.assertEqual(body.count('loading="lazy"'), 4)
         self.assertIn("editorial@boardofprojectstewardship.com", code)
         self.assertIn("https://secure.lni.wa.gov/verify/", code)
         self.assertIn("May 3, 2027", code)
@@ -5072,7 +5072,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(body.index("park-fees-adu-2"), body.index("How to weigh in"))
         self.assertLess(body.index("What it means for homeowners"), body.index("park-fees-hearing-3"))
         self.assertLess(body.index("park-fees-hearing-3"), body.index("Questions or corrections"))
-        self.assertEqual(body.count('loading="lazy"'), 3)
+        self.assertEqual(body.count('loading="lazy"'), 4)
         self.assertIn("$2,734.05", fees)
         self.assertIn("$1,367.03", fees)
         self.assertIn("$2,340.16", fees)
@@ -5151,7 +5151,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(body.index("dadu-catalog-plans-2"), body.index("How neighboring cities compare"))
         self.assertLess(body.index("What it means for homeowners"), body.index("dadu-catalog-homeowner-3"))
         self.assertLess(body.index("dadu-catalog-homeowner-3"), body.index("Questions or corrections"))
-        self.assertEqual(body.count('loading="lazy"'), 3)
+        self.assertEqual(body.count('loading="lazy"'), 4)
         self.assertIn("editorial@boardofprojectstewardship.com", catalog)
         catalog_story = next(item for item in stories if item["slug"] == "edmonds-pre-approved-dadu-catalog-still-empty")
         for source in catalog_story["sources"]:
@@ -5222,7 +5222,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(body.index("lot-split-homes-2"), body.index("What happens next"))
         self.assertLess(body.index("What it means for homeowners"), body.index("lot-split-homeowner-3"))
         self.assertLess(body.index("lot-split-homeowner-3"), body.index("Questions or corrections"))
-        self.assertEqual(body.count('loading="lazy"'), 3)
+        self.assertEqual(body.count('loading="lazy"'), 4)
         self.assertIn("according to a summary of the meeting", split)
         self.assertIn("according to the summary", split)
         self.assertIn("editorial@boardofprojectstewardship.com", split)
@@ -5293,7 +5293,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(body.index("deer-creek-stormwater-2"), body.index("What councilmembers asked"))
         self.assertLess(body.index("What it means for homeowners"), body.index("deer-creek-homeowner-3"))
         self.assertLess(body.index("deer-creek-homeowner-3"), body.index("Questions or corrections"))
-        self.assertEqual(body.count('loading="lazy"'), 3)
+        self.assertEqual(body.count('loading="lazy"'), 4)
         self.assertIn("according to a summary of the meeting", deer)
         self.assertIn("according to the meeting summary", deer)
         self.assertIn("editorial@boardofprojectstewardship.com", deer)
@@ -5364,7 +5364,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(body.index("everett-lot-utilities-3"), body.index("How lot splits work in Everett"))
         self.assertLess(body.index("How lot splits work in Everett"), body.index("narrow-lot-cottage-2"))
         self.assertLess(body.index("narrow-lot-cottage-2"), body.index("What officials said"))
-        self.assertEqual(body.count('loading="lazy"'), 3)
+        self.assertEqual(body.count('loading="lazy"'), 4)
         self.assertIn("Ordinance No. 4207-26", everett)
         self.assertIn("editorial@boardofprojectstewardship.com", everett)
         everett_story = next(item for item in stories if item["slug"] == "everett-lot-split-reforms")
@@ -5437,7 +5437,7 @@ class NewsContractTests(unittest.TestCase):
         self.assertLess(body.index("pool-barrier-permit-2"), body.index("Fire sprinklers, hydrants and rural lots"))
         self.assertLess(body.index("Fire sprinklers, hydrants and rural lots"), body.index("rural-fire-sprinkler-3"))
         self.assertLess(body.index("rural-fire-sprinkler-3"), body.index("What was dropped or scaled back"))
-        self.assertEqual(body.count('loading="lazy"'), 3)
+        self.assertEqual(body.count('loading="lazy"'), 4)
         self.assertIn("History and background", king)
         self.assertIn("online lookup", king)
         self.assertIn("editorial@boardofprojectstewardship.com", king)

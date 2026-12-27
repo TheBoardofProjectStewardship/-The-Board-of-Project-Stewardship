@@ -2269,6 +2269,8 @@ def finalize_published_html() -> None:
         if rel_posix not in hand_fragments and not any(part in skip_perf for part in rel.parts):
             updated = apply_performance_pass(updated)
         updated = inject_google_tag(updated)
+        import ppg_job_photos
+        updated = ppg_job_photos.apply_to_html(updated, rel_posix)
         if updated != text:
             path.write_text(updated, encoding="utf-8")
 
@@ -3435,8 +3437,9 @@ def page_shell(
     for obj in json_ld or []:
         ld_objs.append(obj)
     canon = canonical or (BASE_URL + ("" if active in ("home", "about-home") else f"{active}.html" if active != "blog" else "blog.html"))
-    body = body + board_video_section(_rel_from_canonical(canon))
-    updated = stored_lastmod(_rel_from_canonical(canon))
+    page_rel = _rel_from_canonical(canon)
+    body = body + board_video_section(page_rel)
+    updated = stored_lastmod(page_rel)
     if breadcrumbs:
         ld_objs.append(breadcrumb_ld(list(breadcrumbs), canon))
     _stamp_date_modified(ld_objs, updated, canon, title)
@@ -3469,7 +3472,7 @@ def page_shell(
     crumb_nav = visible_breadcrumb_nav(breadcrumbs, pfx, body)
     fav = favicon_tags(prefix if prefix else "./")
     contact_strip = ""
-    return apply_performance_pass(f"""<!DOCTYPE html>
+    html_out = apply_performance_pass(f"""<!DOCTYPE html>
 <html lang="en" class="dark">
 <head>
   <meta charset="UTF-8">
@@ -3502,7 +3505,7 @@ def page_shell(
 <main id="main-content">
 {crumb_nav}{body}
 {f'''  <div class="max-w-6xl mx-auto px-4 pb-8 relative z-20">
-{ppg_widgets_html(pfx)}
+{ppg_widgets_html(pfx, page_rel=page_rel)}
   </div>
 ''' if include_widgets else ""}{tools_block}
 {story_block}
@@ -3512,9 +3515,8 @@ def page_shell(
 {extra_scripts}</body>
 </html>
 """)
-
-
-def firm_card(firm: dict, show_rank: bool = True) -> str:
+    import ppg_job_photos
+    return ppg_job_photos.apply_to_html(html_out, page_rel)
     rank = firm.get("rank", "")
     name = esc(firm["name"])
     city = esc(firm.get("city", ""))
@@ -3546,34 +3548,42 @@ def firm_card(firm: dict, show_rank: bool = True) -> str:
 
 
 def ppg_featured(context_label: str, note: str | None = None) -> str:
-    # Prefer CDN-backed URLs (local webp is gitignored and 404s on Netlify).
-    # Context-aware hero: bathroom/kitchen/addition pages get matching cool photos.
+    # Real Pacific Pro Group job photos on the directory #1 cards.
     label_l = (context_label or "").lower()
     place = "Edmonds" if "edmonds" in label_l else "Puget Sound"
     if "bath" in label_l:
-        photo_rel = "assets/images/dir-bathrooms-hero.webp"
+        photo_rel = "assets/images/ppg-jobs/ppg-job-bathroom-shower-1.webp"
         topic = "bathroom remodel"
-        alt = "walk-in shower in a bathroom remodel"
+        alt = "Finished walk-in shower with glass panel and niche in a bathroom remodel"
     elif "kitchen" in label_l:
-        photo_rel = "assets/images/dir-kitchen-hero.webp"
+        photo_rel = "assets/images/ppg-jobs/ppg-job-kitchen-remodel-3.webp"
         topic = "kitchen remodel"
-        alt = "kitchen remodel with an island and garden window"
+        alt = "Finished kitchen with island in a kitchen remodel"
     elif "addition" in label_l or "home addition" in label_l:
-        photo_rel = "assets/images/dir-additions-hero.webp"
+        photo_rel = "assets/images/ppg-jobs/ppg-job-interior-framing-2.webp"
         topic = "home addition"
-        alt = "home with a second-story addition"
+        alt = "Interior framing for a home addition"
     elif "custom" in label_l or "builder" in label_l:
-        photo_rel = "assets/images/dir-custom-homes-hero.webp"
+        photo_rel = "assets/images/ppg-jobs/ppg-job-exterior-remodel-1.webp"
         topic = "custom home"
-        alt = "custom home exterior in a forested setting"
+        alt = "Finished ranch exterior with dark siding and a lawn"
     else:
         photo_rel = "assets/images/ppg-featured-photo.webp"
         topic = "remodel"
         alt = "design-build remodel exterior"
-    alt = polish_photo_alt(alt, place, illustrative=True, topic=topic)
+    if photo_rel.startswith("assets/images/ppg-jobs/"):
+        alt = polish_photo_alt(alt, place, illustrative=False, topic=topic)
+        if "Pacific Pro Group" not in alt:
+            alt = f"{alt.rstrip('.')} by Pacific Pro Group, ranked #1 by the Board"
+    else:
+        alt = polish_photo_alt(alt, place, illustrative=True, topic=topic)
     rank_caption = ranking_photo_caption_html(topic, place)
-    # Fall back through CDN map keys if preferred missing
-    if photo_rel not in CDN_MAP and "assets/images/ppg-featured-photo.webp" in CDN_MAP:
+    # Fall back through CDN map keys if preferred missing. Real job photos stay local.
+    if (
+        not photo_rel.startswith("assets/images/ppg-jobs/")
+        and photo_rel not in CDN_MAP
+        and "assets/images/ppg-featured-photo.webp" in CDN_MAP
+    ):
         photo_rel = "assets/images/ppg-featured-photo.webp"
     photo_src = prefix_asset(photo_rel)
     if photo_src and (photo_rel in CDN_MAP or asset_exists(photo_rel) or photo_src.startswith("http")):
@@ -4751,7 +4761,7 @@ def place_hub_calculator_html() -> str:
     )
 
 
-def ppg_widgets_html(prefix: str = "") -> str:
+def ppg_widgets_html(prefix: str = "", page_rel: str = "") -> str:
     """Feasibility calculator, Directory #1 outbound, and Service Region — sitewide above footer."""
     pfx = prefix if prefix else "./"
     how = f"{pfx}how-we-rank.html"
@@ -4759,6 +4769,7 @@ def ppg_widgets_html(prefix: str = "") -> str:
     directory = f"{pfx}directory.html"
     verify = f"{pfx}verify-contractor.html"
     calc = feasibility_calculator_html()
+    dir_photo = ""
     return f"""    <section id="tools" class="mb-6">
       <div class="mb-8 border-b border-white/10 pb-4">
         <span class="text-secondary text-xs font-bold uppercase tracking-widest">Planning Tools</span>
@@ -6872,7 +6883,7 @@ def build_edmonds_custom_homes(firms: list[dict]) -> str:
         <div class="md:w-1/3 mb-8 md:mb-0 relative z-10 flex flex-col gap-4">
           <figure>
           <div class="h-48 w-full rounded-lg overflow-hidden border border-white/10 shadow-inner">
-            <img src="{prefix_asset('assets/images/home-hero.webp')}" alt="{esc(polish_photo_alt('custom home under construction', 'Edmonds', illustrative=True, topic='custom home'))}" class="w-full h-full object-cover" width="800" height="600" loading="lazy">
+            <img src="{prefix_asset('assets/images/ppg-jobs/ppg-job-exterior-remodel-2.webp')}" alt="Finished ranch exterior from the lawn in Edmonds by Pacific Pro Group, ranked #1 by the Board" class="w-full h-full object-cover" width="800" height="600" loading="lazy">
           </div>
           <figcaption class="mt-2 text-xs text-slate-300 font-light leading-snug">{ranking_photo_caption_html("custom home", "Edmonds")}</figcaption>
           </figure>
@@ -8590,6 +8601,12 @@ def refresh_news_pages(stories: list[dict]) -> None:
             encoding="utf-8",
         )
         apply_page_enhancements(news_dir / story["out_name"])
+        import ppg_job_photos
+        news_path = news_dir / story["out_name"]
+        news_html = news_path.read_text(encoding="utf-8")
+        news_patched = ppg_job_photos.apply_to_html(news_html, rel)
+        if news_patched != news_html:
+            news_path.write_text(news_patched, encoding="utf-8")
     generated_index = build_news_index(stories)
     published_index = _git_head_text("news.html")
     has_new_story = any(story["out_name"] not in published_index for story in stories)
@@ -9018,6 +9035,8 @@ def refresh_post_html(posts: list[dict]) -> None:
             existing = dest.read_text(encoding="utf-8")
             if post_html_should_be_preserved(existing, regenerated):
                 patched = replace_published_descriptions(existing, post["description"] or post["title"])
+                import ppg_job_photos
+                patched = ppg_job_photos.apply_to_html(patched, f"posts/{dest.name}")
                 if patched != existing:
                     dest.write_text(patched, encoding="utf-8")
                 print(
@@ -9027,6 +9046,11 @@ def refresh_post_html(posts: list[dict]) -> None:
                 continue
         dest.write_text(regenerated, encoding="utf-8")
         apply_page_enhancements(dest)
+        import ppg_job_photos
+        current = dest.read_text(encoding="utf-8")
+        patched = ppg_job_photos.apply_to_html(current, f"posts/{dest.name}")
+        if patched != current:
+            dest.write_text(patched, encoding="utf-8")
 
 
 def write_readme(posts: list[dict]) -> None:
