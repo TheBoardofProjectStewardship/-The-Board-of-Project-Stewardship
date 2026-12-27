@@ -62,6 +62,26 @@ class ConversionSeoTests(unittest.TestCase):
         self.assertIn('type="tel"', news)
         self.assertIn("seattle-steep-slope-eca-rules.html", news)
 
+    def test_remaining_hubs_and_stories_have_form(self):
+        for rel in (
+            "lynnwood.html",
+            "kenmore.html",
+            "how-we-rank.html",
+            "build-here.html",
+            "plumber.html",
+        ):
+            text = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn('id="address-feasibility"', text, rel)
+            self.assertIn("tel:+12064465656", text, rel)
+            self.assertIn("data-feasibility-form", text, rel)
+            self.assertIn("bops-feasibility-intake.cold-water-4695.workers.dev", text, rel)
+        news = next((ROOT / "news").glob("*.html"))
+        news_text = news.read_text(encoding="utf-8")
+        self.assertIn('id="address-feasibility"', news_text, news.name)
+        post = next((ROOT / "posts").glob("*.html"))
+        post_text = post.read_text(encoding="utf-8")
+        self.assertIn('id="address-feasibility"', post_text, post.name)
+
 
 if __name__ == "__main__":
     unittest.main()
