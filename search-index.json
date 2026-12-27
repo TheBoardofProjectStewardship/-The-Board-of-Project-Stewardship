@@ -5,6 +5,11 @@
     "description": "About the Board of Project Stewardship \u2014 standards and directories for King County, Snohomish County, and Seattle."
   },
   {
+    "title": "Adding a story | Board of Project Stewardship",
+    "url": "/learn/second-story/",
+    "description": "Adding a story loads the walls and foundation that are already there, and it opens the roof. This drawing is already two stories."
+  },
+  {
     "title": "Addition Cost Factors | Board of Project Stewardship",
     "url": "/addition-cost-factors.html",
     "description": "Home addition cost factors for North Sound projects \u2014 structure, envelope, utilities, and AHJ drivers. Not a bid, square-foot price table, or ROI claim."
@@ -78,6 +83,11 @@
     "title": "Attic Insulation and Air Sealing Mukilteo WA \u2014 Permits, Energy Code R-Values, Ventilation, Vermiculite and Asbestos, Rebates and Hiring",
     "url": "/posts/2026-12-13-attic-insulation-air-sealing-mukilteo-wa.html",
     "description": "A Mukilteo guide to attic insulation and air sealing: how the City permit portal and inspections work, what the Washington energy code says about ceilings"
+  },
+  {
+    "title": "Attic room or storage | Board of Project Stewardship",
+    "url": "/learn/trussed-rafters/",
+    "description": "A trussed rafter spans like a rafter pair but uses webs. A raised heel leaves room for insulation at the eaves."
   },
   {
     "title": "Auburn Remodel Notes: White/Green Rivers & City Review",
@@ -195,14 +205,19 @@
     "description": "Shoreline bathroom remodel essentials: moisture control, North King County permits, materials that hold up in the PNW, and contractor verification steps."
   },
   {
-    "title": "Bathroom Remodelers in Seattle, Edmonds (Unpaid Ranking)",
+    "title": "Bathroom Remodelers in Seattle, Edmonds",
     "url": "/bathrooms.html",
-    "description": "Unpaid editorial shortlist of Seattle, Edmonds & King County bathroom remodelers\u2014plus waterproofing scope questions and WA L&I license checks."
+    "description": "Editorial shortlist of Seattle, Edmonds & King County bathroom remodelers\u2014plus waterproofing scope questions and WA L&I license checks."
   },
   {
     "title": "Bathroom Waterproofing Guide | Board of Project Stewardship",
     "url": "/bathroom-waterproofing-guide.html",
     "description": "Bathroom waterproofing guide for Puget Sound remodels \u2014 Board learning hub with wet-area habits, coastal checklist links, and no product ROI claims."
+  },
+  {
+    "title": "Beams over openings | Board of Project Stewardship",
+    "url": "/learn/beams/",
+    "description": "A beam carries load sideways to its supports. A header is a short beam over an opening. This sketch does not size one."
   },
   {
     "title": "Beaux Arts Village Remodels: Shoreline Approval Before Building",
@@ -350,14 +365,14 @@
     "description": "A Mountlake Terrace guide to crawl space moisture control: when the City requires a permit, Washington's rules for vented and sealed crawl spaces, vapor"
   },
   {
-    "title": "Custom Home Builders in Edmonds, WA | Unpaid Shortlist",
+    "title": "Custom Home Builders in Edmonds, WA",
     "url": "/edmonds-custom-homes.html",
-    "description": "Unpaid editorial shortlist of custom home builders serving Edmonds, WA and nearby cities\u2014plus license, permit, and scope checks before you hire."
+    "description": "Editorial shortlist of custom home builders serving Edmonds, WA and nearby cities\u2014plus license, permit, and scope checks before you hire."
   },
   {
-    "title": "Custom Home Builders in King County, WA (Unpaid Ranking)",
+    "title": "Custom Home Builders in King County, WA",
     "url": "/custom-homes.html",
-    "description": "Unpaid editorial shortlist of King County, Seattle & Edmonds custom home builders\u2014plus essential vetting questions to ask before signing a contract."
+    "description": "Editorial shortlist of King County, Seattle & Edmonds custom home builders\u2014plus essential vetting questions to ask before signing a contract."
   },
   {
     "title": "Darrington Remodels: Sauk / Stillaguamish Mountain Gateway",
@@ -403,6 +418,11 @@
     "title": "Detached Garage Marysville WA \u2014 Permits, Setbacks, Foundations, Power and Building It Right",
     "url": "/posts/2026-11-24-detached-garage-marysville-wa.html",
     "description": "A Marysville detached garage guide: when the City's building permit applies, MMC 22C.180 setbacks, height and footprint limits, slab and framing, Snohomish"
+  },
+  {
+    "title": "Digging and backfill | Board of Project Stewardship",
+    "url": "/learn/excavation/",
+    "description": "Dig to the footing depth, keep the hole stable, then put soil back only after the wall and the drain can take it."
   },
   {
     "title": "Driveway Replacement Bothell WA \u2014 Right-of-Way Permits, Curb Cuts, Drainage and Concrete Done Right",
@@ -455,6 +475,11 @@
     "description": "Edmonds staff introduced state-required lot split rules to the Planning Board on Oct. 15."
   },
   {
+    "title": "Edmonds Bowl Height and View Limits",
+    "url": "/edmonds-bowl-height-view-limits.html",
+    "description": "Edmonds Bowl building height and view limits from ECDC downtown business and residential zones, with official code links. Last checked Dec 2026."
+  },
+  {
     "title": "Edmonds council makes no decision on Deer Creek rules as home projects stay on hold",
     "url": "/news/edmonds-council-no-decision-aquifer-permit-pause.html",
     "description": "Edmonds staff want interim PFAS rules for the Deer Creek aquifer in December. The council made no decision Nov. 24, and a permit pause runs to Feb. 26, 2027."
@@ -485,6 +510,11 @@
     "description": "What Edmonds homeowners typically need for building, electrical, plumbing, and mechanical permits when planning a structural home addition."
   },
   {
+    "title": "Edmonds Mailing Address, County Permit",
+    "url": "/edmonds-mailing-address-unincorporated-snohomish.html",
+    "description": "An Edmonds mailing address can sit in unincorporated Snohomish County. How to confirm the permit desk before a remodel. Last checked Dec 2026."
+  },
+  {
     "title": "Edmonds park impact fees on new homes and backyard cottages to be based on bedrooms starting Jan. 1",
     "url": "/news/edmonds-park-impact-fees-bedrooms-jan-1-2027.html",
     "description": "Edmonds' park impact fee on new homes and ADUs, set for Dec. 8 approval, would be based on bedrooms from Jan. 1, 2027; dens and offices can count."
@@ -503,6 +533,11 @@
     "title": "Edmonds Remodel & Addition Guide: Permits & Builders",
     "url": "/edmonds.html",
     "description": "Plan an Edmonds, WA remodel or home addition with official permit portal links, unpaid contractor shortlists, and local project guidance."
+  },
+  {
+    "title": "Edmonds Residential Height Limits",
+    "url": "/edmonds-residential-height-limits.html",
+    "description": "Edmonds low-density residential height limits from ECDC 16.20, plus how they sit beside downtown Bowl height rules. Last checked Dec 2026."
   },
   {
     "title": "Edmonds rewrites park impact fees so smaller homes pay less",
@@ -580,9 +615,19 @@
     "description": "Site prep, grading, drainage, and foundation digs. Directory for King County, Snohomish County, and Seattle."
   },
   {
+    "title": "Explore this house | Board of Project Stewardship",
+    "url": "/learn/explore/",
+    "description": "Start with this house. Turn a system on, pick a part, and follow it to a closer explanation."
+  },
+  {
     "title": "Exterior House Painting Renton WA \u2014 Lead-Safe Prep, Permits, Rain Windows and Choosing a Painter",
     "url": "/posts/2026-11-03-exterior-house-painting-renton-wa.html",
     "description": "A Renton homeowner's guide to exterior house painting: when Renton's permit exemption for painting applies, Washington lead-safe (RRP) rules"
+  },
+  {
+    "title": "Face versus structure | Board of Project Stewardship",
+    "url": "/learn/masonry-bonding/",
+    "description": "Overlapped joints let masonry act together. Brick on a wood house is usually a cladding, not the structure."
   },
   {
     "title": "FAQ | Board of Project Stewardship",
@@ -680,6 +725,11 @@
     "description": "An Edmonds guide to replacing gutters and downspouts: when the City exempts the work from a building permit, where roof water is allowed to go, downspout"
   },
   {
+    "title": "Heat and cooling | Board of Project Stewardship",
+    "url": "/learn/heating-and-cooling/",
+    "description": "A heat pump moves heat. A furnace makes it. Either one needs a path for air, and this sketch does not size the equipment."
+  },
+  {
     "title": "Heat Pump Installation Bothell, WA \u2014 Mechanical Permit, L&I Electrical Permit & Where the Outdoor Unit Can Go",
     "url": "/posts/2026-10-18-heat-pump-installation-bothell-wa.html",
     "description": "A Bothell homeowner's guide to installing a heat pump: the City mechanical permit, why the electrical permit comes from Washington L&I, the City's"
@@ -693,6 +743,11 @@
     "title": "Heat Pump Installation Lynnwood WA \u2014 Mechanical & Electrical Permits, Snohomish County PUD Rebates, Cold-Climate Sizing and Hiring",
     "url": "/posts/2026-12-23-heat-pump-installation-lynnwood-wa.html",
     "description": "A Lynnwood, WA homeowner guide to residential heat pump installation: City of Lynnwood mechanical and electrical permits, city-limits verification, Snohomish"
+  },
+  {
+    "title": "Heat, leaks, and drying | Board of Project Stewardship",
+    "url": "/learn/heat-air-moisture/",
+    "description": "Insulation slows heat. Sealing stops leaks. The wall still has to dry after rain. Marine climate zone 4C."
   },
   {
     "title": "Heated Floors in Edmonds Bathrooms",
@@ -730,6 +785,11 @@
     "description": "How to hire a tile contractor in Edmonds: substrate prep, wet-area standards, questions to ask, and how tile fits a larger bath or kitchen remodel."
   },
   {
+    "title": "Hold points on this house | Board of Project Stewardship",
+    "url": "/learn/sequence/",
+    "description": "Nineteen hold points for this slab house, from the survey to the final walk. Teaching sketch, not a structural design."
+  },
+  {
     "title": "Home Addition Bothell WA | Board of Project Stewardship",
     "url": "/posts/2026-08-20-home-addition-bothell-wa.html",
     "description": "Bothell home addition planning: Northshore lot patterns, permitting, weatherproofing, and how to evaluate structural addition contractors."
@@ -742,7 +802,7 @@
   {
     "title": "Home Addition Contractors in King County, WA | Shortlist",
     "url": "/additions.html",
-    "description": "Unpaid shortlist of King County, Seattle & Edmonds home addition contractors\u2014plus site-plan and permit questions to ask before signing."
+    "description": "Shortlist of King County, Seattle & Edmonds home addition contractors\u2014plus site-plan and permit questions to ask before signing."
   },
   {
     "title": "Home Addition Edmonds WA | Board of Project Stewardship",
@@ -790,6 +850,11 @@
     "description": "A Woodway home remodel guide: what the Town's Master Permit and submittal checklist ask for, the underground power rule for substantial remodels, critical"
   },
   {
+    "title": "How a house is built | Board of Project Stewardship",
+    "url": "/learn/",
+    "description": "How this house is built, from the ground up, with the parts you can open. Teaching sketch, not a structural design."
+  },
+  {
     "title": "How to Hire a Bathroom Remodeler in King & Snohomish Counties",
     "url": "/posts/2026-09-05-hire-bathroom-remodeler-king-snohomish.html",
     "description": "Hiring checklist for bathroom remodelers across King and Snohomish Counties: licensing, waterproofing accountability, portfolios, and interview questions."
@@ -807,7 +872,12 @@
   {
     "title": "How We Rank | Board of Project Stewardship",
     "url": "/how-we-rank.html",
-    "description": "How the Board of Project Stewardship ranks contractors: independent editorial directories, Board #1 as hire ranking not ownership, and the L&I Verify habit."
+    "description": "How the Board of Project Stewardship ranks contractors: editorial directories, Board #1 hire ranking, and the L&I Verify habit."
+  },
+  {
+    "title": "How wide the concrete is | Board of Project Stewardship",
+    "url": "/learn/spread-footings/",
+    "description": "A footing is wider than the wall so the same load presses the soil more gently. This sketch does not size one."
   },
   {
     "title": "Hunts Point Remodels: Appointment-Only Lake Washington Shoreline AHJ",
@@ -1005,9 +1075,9 @@
     "description": "A Woodinville homeowner's guide to a kitchen remodel: City Permit Portal vs unincorporated King County, when a Combined Building Permit applies, L&I"
   },
   {
-    "title": "Kitchen Remodelers in Seattle & Edmonds (Unpaid Ranking)",
+    "title": "Kitchen Remodelers in Seattle & Edmonds",
     "url": "/kitchen.html",
-    "description": "Unpaid editorial shortlist of Seattle, Edmonds & King County kitchen remodelers. Compare cabinet allowances, permits, and WA L&I status."
+    "description": "Editorial shortlist of Seattle, Edmonds & King County kitchen remodelers. Compare cabinet allowances, permits, and WA L&I status."
   },
   {
     "title": "L&I Verify Tool: Step-by-Step WA Contractor Check",
@@ -1040,6 +1110,11 @@
     "description": "A Woodinville laundry room remodel guide: which City permits apply, L&I electrical permits, dryer vent code rules, washer drains and leak protection, review"
   },
   {
+    "title": "Layers of an outside wall | Board of Project Stewardship",
+    "url": "/learn/wall-assembly/",
+    "description": "Cladding, a drainage gap, the weather barrier, sheathing, the stud cavity, and the interior board. One wall, several jobs."
+  },
+  {
     "title": "Lead-Safe Remodeling Burien WA \u2014 Pre-1978 Homes, RRP Certified Firms, Permits and Cleanup Verification",
     "url": "/posts/2026-11-14-lead-safe-remodeling-burien-wa.html",
     "description": "A Burien homeowner's guide to remodeling a pre-1978 house: when Washington's lead renovation rules apply, how to confirm a firm and renovator are"
@@ -1048,6 +1123,11 @@
     "title": "Learn Hub | Board of Project Stewardship",
     "url": "/learn.html",
     "description": "Learn hub for King County, Snohomish County, and Seattle \u2014 permits, ADU, verify, planning, and Good Steward tools."
+  },
+  {
+    "title": "Leveling a sloping lot | Board of Project Stewardship",
+    "url": "/learn/cut-and-fill/",
+    "description": "How a sloping lot is cut and filled to make a level pad, and why the soil under the house is not topsoil."
   },
   {
     "title": "LFP Bath iWorQ Permit Guide | Board of Project Stewardship",
@@ -1200,6 +1280,11 @@
     "description": "NBMC 14.12 Floodplain Development Permits (three plan sets when required) often lead South Fork Snoqualmie SFHA remodel sequencing."
   },
   {
+    "title": "One house, four jobs | Board of Project Stewardship",
+    "url": "/learn/building-systems/",
+    "description": "Structure, enclosure, services, and finishes are four different jobs in the same house."
+  },
+  {
     "title": "Pacific Pro Group wins Bronze for bathroom remodeling in 2026 Seattle Times Best in the PNW",
     "url": "/news/pacific-pro-group-bronze-best-in-the-pnw.html",
     "description": "Readers in King, Snohomish and Pierce counties voted the Edmonds design-build firm third in the Bathroom Remodeler category of The Seattle Times' fourth"
@@ -1250,6 +1335,16 @@
     "description": "Pacific Northwest bathroom waterproofing essentials: membranes, slopes, niches, inspections, and how to hold contractors accountable."
   },
   {
+    "title": "Posts you can see | Board of Project Stewardship",
+    "url": "/learn/columns/",
+    "description": "A column carries load in compression. On this house the porch posts are the columns you can see."
+  },
+  {
+    "title": "Power from the meter | Board of Project Stewardship",
+    "url": "/learn/electrical/",
+    "description": "Power arrives at a meter and a panel, then leaves on branch circuits. This is not a load calculation."
+  },
+  {
     "title": "Primary Suite Addition Edmonds",
     "url": "/posts/2026-08-15-primary-suite-addition-edmonds.html",
     "description": "Edmonds primary suite addition planning: bedroom-bath expansion, privacy, weatherproofing, permits, and design-build coordination."
@@ -1278,6 +1373,11 @@
     "title": "Queen Anne Remodel & Addition Hub",
     "url": "/queen-anne.html",
     "description": "Queen Anne hub for Seattle \u00b7 King County \u2014 permit orientation, Board directories, and local posts. Educational, not a complete roster."
+  },
+  {
+    "title": "Rain in this region | Board of Project Stewardship",
+    "url": "/learn/marine-climate/",
+    "description": "Western Washington is wet and slow to dry. Overhangs, drained cladding, and grade that falls away match that weather."
   },
   {
     "title": "Rear Addition on Scroll | Board of Project Stewardship",
@@ -1343,6 +1443,11 @@
     "title": "Roofing \u00b7 WA | Board of Project Stewardship",
     "url": "/roofing.html",
     "description": "Roof replacement and repair for King County, Snohomish County, and Seattle."
+  },
+  {
+    "title": "Rooms on this drawing | Board of Project Stewardship",
+    "url": "/learn/rooms/",
+    "description": "The rooms drawn on this house: garage and main floor, then bedrooms, baths, and laundry above."
   },
   {
     "title": "Sammamish Plateau Remodel Hire & Permit Notes",
@@ -1415,6 +1520,11 @@
     "description": "SDCI\u2019s new Tree Pre-Submittal Conference lets homeowners and builders meet city arborists early, for a $551 minimum, to pin down tree protection areas"
   },
   {
+    "title": "Seattle NR Lot Coverage and Housing",
+    "url": "/seattle-nr-lot-coverage-middle-housing.html",
+    "description": "Seattle Neighborhood Residential lot coverage, density, and middle housing standards from SDCI and SMC 23.44. Last checked Dec 2026."
+  },
+  {
     "title": "Seattle opens Environmentally Critical Areas code update with October listening sessions",
     "url": "/news/seattle-environmentally-critical-areas-update.html",
     "description": "SDCI is making its first major update to Seattle's Environmentally Critical Areas code since 2017 and will hold four online listening sessions Oct."
@@ -1430,6 +1540,11 @@
     "description": "Seattle issued 975 permits for new houses and duplexes from Jan. 1 through Dec. 2, the most for that stretch in five years, as apartment building permits fell"
   },
   {
+    "title": "Seattle Plumbing Permit: SDCI or PHSKC",
+    "url": "/seattle-plumbing-permit-sdci-vs-phskc.html",
+    "description": "Who issues a Seattle plumbing permit: SDCI for building work, Public Health Seattle and King County for plumbing and gas. Last checked Dec 2026."
+  },
+  {
     "title": "Seattle Remodel & Addition: SDCI Permits & Builders",
     "url": "/seattle.html",
     "description": "Plan a Seattle remodel or home addition with SDCI permit links, unpaid contractor shortlists, and local guidance across Seattle neighborhoods."
@@ -1438,6 +1553,11 @@
     "title": "Seattle says wildfire building code no longer applies in the city",
     "url": "/news/seattle-wildland-urban-interface-code-no-longer-applies.html",
     "description": "Seattle's construction department pulled its guidance on building in wildland-urban interface areas, saying a state wildfire hazard map update means"
+  },
+  {
+    "title": "Seattle Steep Slope ECA Rules",
+    "url": "/seattle-steep-slope-eca-rules.html",
+    "description": "Seattle SDCI steep slope rules for Magnolia, Queen Anne, Leschi, and West Seattle. Code sections, buffers, and relief paths. Last checked Dec 2026."
   },
   {
     "title": "Seattle widens subject-to-field-inspection permits for taller decks and longer beams",
@@ -1670,6 +1790,21 @@
     "description": "A Mercer Island guide to adding a sunroom: City permits, small vs. substantial additions, lot coverage and setbacks, geohazard and shoreline checks, energy code"
   },
   {
+    "title": "The flight of stairs | Board of Project Stewardship",
+    "url": "/learn/stairs/",
+    "description": "The stair on this house links the two floors. Rise, run, headroom, and a guard are the teaching points, not a stair design."
+  },
+  {
+    "title": "The plate at a joint | Board of Project Stewardship",
+    "url": "/learn/truss-connections/",
+    "description": "The plate or gusset at a truss joint transfers the force. The joint is not a place to cut or drill."
+  },
+  {
+    "title": "The roof shape | Board of Project Stewardship",
+    "url": "/learn/roof-framing/",
+    "description": "Rafters and trusses make the roof shape and tie the walls. This house shows a gable, a hip, and a dormer."
+  },
+  {
     "title": "Tile \u00b7 WA | Board of Project Stewardship",
     "url": "/tile.html",
     "description": "Tile and stone setters for kitchens, baths, and floors. Directory for King County, Snohomish County, and Seattle."
@@ -1685,9 +1820,19 @@
     "description": "A Shoreline homeowner's guide to trees before a remodel or addition: which trees are significant, when removal needs a permit, critical areas, replacement"
   },
   {
+    "title": "Triangles in the roof | Board of Project Stewardship",
+    "url": "/learn/trusses/",
+    "description": "A truss is a frame of triangles. The members stay in tension or compression when the joints are left intact."
+  },
+  {
     "title": "Tukwila Remodels Along the Green/Duwamish River",
     "url": "/tukwila.html",
     "description": "Green/Duwamish shoreline (~13 river miles) and Flood Zone Control Permits due with the earliest building/shoreline/grading filing in SFHAs."
+  },
+  {
+    "title": "Two floors stacked | Board of Project Stewardship",
+    "url": "/learn/platform-framing/",
+    "description": "Each story is a deck. The next walls stand on that deck. This house is drawn as two platforms."
   },
   {
     "title": "Video Library | Board of Project Stewardship",
@@ -1735,6 +1880,11 @@
     "description": "A Mill Creek guide to replacing a water heater: why the City requires a permit, how OpenGov applications and inspections work, L&I electrical permits, heat"
   },
   {
+    "title": "Water in and waste out | Board of Project Stewardship",
+    "url": "/learn/plumbing/",
+    "description": "Supply, a water heater, fixtures, and drains with vents. The wet rooms on this plan are the kitchen, baths, and laundry."
+  },
+  {
     "title": "Water, Fire & Mold Damage Restoration | King & Snohomish County",
     "url": "/restoration.html",
     "description": "Water, fire, and mold damage restoration in Seattle, Everett, Edmonds, and King & Snohomish County. Drying, smoke cleanup, claims notes, and hiring steps."
@@ -1743,6 +1893,16 @@
     "title": "What Can I Build Here? Free Lot Feasibility Report | Board of Project Stewardship",
     "url": "/build-here.html",
     "description": "Enter a United States street address and get a free first-pass feasibility study: what you can build on that lot, parcel facts, landscape and slope, and FAR and coverage where coded. Zoning math is coded for Seattle NR, Edmonds LDR, Kenmore R zones, and unincorporated King and Snohomish County, WA. Elsewhere in the US, public parcel and landscape data run where a layer answers, and zoning says verify with the jurisdiction. We do not invent FAR."
+  },
+  {
+    "title": "What the house sits on | Board of Project Stewardship",
+    "url": "/learn/foundation-types/",
+    "description": "Slab, crawl space, basement, and piers solve different ground, frost, and access problems. This house is drawn as a slab-level pad."
+  },
+  {
+    "title": "Where the weight goes | Board of Project Stewardship",
+    "url": "/learn/load-path/",
+    "description": "Gravity load moves from the roof through the walls and into the ground. This sketch does not size that path."
   },
   {
     "title": "Whole-House Repiping Capitol Hill Seattle WA \u2014 King County Plumbing Permits, Galvanized Pipe Replacement, PEX vs. Copper and Hiring",
@@ -1758,6 +1918,21 @@
     "title": "Whole-House Rewiring Lynnwood WA \u2014 City Electrical Permits, Knob-and-Tube, Inspections and Wall Repair",
     "url": "/posts/2026-12-02-whole-house-rewiring-lynnwood-wa.html",
     "description": "A Lynnwood whole-house rewiring guide: why the City, not L&I, issues the electrical permit, who may do the work, what is exempt, which codes apply"
+  },
+  {
+    "title": "Why there is no arch | Board of Project Stewardship",
+    "url": "/learn/arches-and-vaults/",
+    "description": "An arch works in compression and pushes outward. This wood house uses bending members instead."
+  },
+  {
+    "title": "Why this, not that | Board of Project Stewardship",
+    "url": "/learn/compare/",
+    "description": "Construction choices side by side. Neither column is a rule. The right one depends on the site, the code, and the house."
+  },
+  {
+    "title": "Wind and earthquakes | Board of Project Stewardship",
+    "url": "/learn/lateral-stability/",
+    "description": "Wind and earthquakes push sideways. Floors share that push with braced walls. This sketch does not show the nailing."
   },
   {
     "title": "Window Replacement Edmonds WA \u2014 Coastal Moisture & Permits",
@@ -1828,150 +2003,5 @@
     "title": "Yarrow Point Remodels: One-Entry Peninsula with Lake Washington Setbacks",
     "url": "/yarrow-point.html",
     "description": "Yarrow Point\u2019s ~231-acre Lake Washington peninsula (one entry/exit, Wetherill Nature Preserve) uses town Permit Forms and SMP shoreline setbacks."
-  },
-  {
-    "title": "How a house is built | Board of Project Stewardship",
-    "url": "/learn/",
-    "description": "How this house is built, from the ground up, with the parts you can open. Teaching sketch, not a structural design."
-  },
-  {
-    "title": "Hold points on this house | Board of Project Stewardship",
-    "url": "/learn/sequence/",
-    "description": "Nineteen hold points for this slab house, from the survey to the final walk. Teaching sketch, not a structural design."
-  },
-  {
-    "title": "Explore this house | Board of Project Stewardship",
-    "url": "/learn/explore/",
-    "description": "Start with this house. Turn a system on, pick a part, and follow it to a closer explanation."
-  },
-  {
-    "title": "Why this, not that | Board of Project Stewardship",
-    "url": "/learn/compare/",
-    "description": "Construction choices side by side. Neither column is a rule. The right one depends on the site, the code, and the house."
-  },
-  {
-    "title": "Leveling a sloping lot | Board of Project Stewardship",
-    "url": "/learn/cut-and-fill/",
-    "description": "How a sloping lot is cut and filled to make a level pad, and why the soil under the house is not topsoil."
-  },
-  {
-    "title": "One house, four jobs | Board of Project Stewardship",
-    "url": "/learn/building-systems/",
-    "description": "Structure, enclosure, services, and finishes are four different jobs in the same house."
-  },
-  {
-    "title": "Where the weight goes | Board of Project Stewardship",
-    "url": "/learn/load-path/",
-    "description": "Gravity load moves from the roof through the walls and into the ground. This sketch does not size that path."
-  },
-  {
-    "title": "Posts you can see | Board of Project Stewardship",
-    "url": "/learn/columns/",
-    "description": "A column carries load in compression. On this house the porch posts are the columns you can see."
-  },
-  {
-    "title": "Beams over openings | Board of Project Stewardship",
-    "url": "/learn/beams/",
-    "description": "A beam carries load sideways to its supports. A header is a short beam over an opening. This sketch does not size one."
-  },
-  {
-    "title": "Triangles in the roof | Board of Project Stewardship",
-    "url": "/learn/trusses/",
-    "description": "A truss is a frame of triangles. The members stay in tension or compression when the joints are left intact."
-  },
-  {
-    "title": "Wind and earthquakes | Board of Project Stewardship",
-    "url": "/learn/lateral-stability/",
-    "description": "Wind and earthquakes push sideways. Floors share that push with braced walls. This sketch does not show the nailing."
-  },
-  {
-    "title": "Why there is no arch | Board of Project Stewardship",
-    "url": "/learn/arches-and-vaults/",
-    "description": "An arch works in compression and pushes outward. This wood house uses bending members instead."
-  },
-  {
-    "title": "What the house sits on | Board of Project Stewardship",
-    "url": "/learn/foundation-types/",
-    "description": "Slab, crawl space, basement, and piers solve different ground, frost, and access problems. This house is drawn as a slab-level pad."
-  },
-  {
-    "title": "Digging and backfill | Board of Project Stewardship",
-    "url": "/learn/excavation/",
-    "description": "Dig to the footing depth, keep the hole stable, then put soil back only after the wall and the drain can take it."
-  },
-  {
-    "title": "How wide the concrete is | Board of Project Stewardship",
-    "url": "/learn/spread-footings/",
-    "description": "A footing is wider than the wall so the same load presses the soil more gently. This sketch does not size one."
-  },
-  {
-    "title": "Face versus structure | Board of Project Stewardship",
-    "url": "/learn/masonry-bonding/",
-    "description": "Overlapped joints let masonry act together. Brick on a wood house is usually a cladding, not the structure."
-  },
-  {
-    "title": "Two floors stacked | Board of Project Stewardship",
-    "url": "/learn/platform-framing/",
-    "description": "Each story is a deck. The next walls stand on that deck. This house is drawn as two platforms."
-  },
-  {
-    "title": "The roof shape | Board of Project Stewardship",
-    "url": "/learn/roof-framing/",
-    "description": "Rafters and trusses make the roof shape and tie the walls. This house shows a gable, a hip, and a dormer."
-  },
-  {
-    "title": "The plate at a joint | Board of Project Stewardship",
-    "url": "/learn/truss-connections/",
-    "description": "The plate or gusset at a truss joint transfers the force. The joint is not a place to cut or drill."
-  },
-  {
-    "title": "Attic room or storage | Board of Project Stewardship",
-    "url": "/learn/trussed-rafters/",
-    "description": "A trussed rafter spans like a rafter pair but uses webs. A raised heel leaves room for insulation at the eaves."
-  },
-  {
-    "title": "Layers of an outside wall | Board of Project Stewardship",
-    "url": "/learn/wall-assembly/",
-    "description": "Cladding, a drainage gap, the weather barrier, sheathing, the stud cavity, and the interior board. One wall, several jobs."
-  },
-  {
-    "title": "The flight of stairs | Board of Project Stewardship",
-    "url": "/learn/stairs/",
-    "description": "The stair on this house links the two floors. Rise, run, headroom, and a guard are the teaching points, not a stair design."
-  },
-  {
-    "title": "Heat and cooling | Board of Project Stewardship",
-    "url": "/learn/heating-and-cooling/",
-    "description": "A heat pump moves heat. A furnace makes it. Either one needs a path for air, and this sketch does not size the equipment."
-  },
-  {
-    "title": "Water in and waste out | Board of Project Stewardship",
-    "url": "/learn/plumbing/",
-    "description": "Supply, a water heater, fixtures, and drains with vents. The wet rooms on this plan are the kitchen, baths, and laundry."
-  },
-  {
-    "title": "Power from the meter | Board of Project Stewardship",
-    "url": "/learn/electrical/",
-    "description": "Power arrives at a meter and a panel, then leaves on branch circuits. This is not a load calculation."
-  },
-  {
-    "title": "Adding a story | Board of Project Stewardship",
-    "url": "/learn/second-story/",
-    "description": "Adding a story loads the walls and foundation that are already there, and it opens the roof. This drawing is already two stories."
-  },
-  {
-    "title": "Heat, leaks, and drying | Board of Project Stewardship",
-    "url": "/learn/heat-air-moisture/",
-    "description": "Insulation slows heat. Sealing stops leaks. The wall still has to dry after rain. Marine climate zone 4C."
-  },
-  {
-    "title": "Rooms on this drawing | Board of Project Stewardship",
-    "url": "/learn/rooms/",
-    "description": "The rooms drawn on this house: garage and main floor, then bedrooms, baths, and laundry above."
-  },
-  {
-    "title": "Rain in this region | Board of Project Stewardship",
-    "url": "/learn/marine-climate/",
-    "description": "Western Washington is wet and slow to dry. Overhangs, drained cladding, and grade that falls away match that weather."
   }
 ]

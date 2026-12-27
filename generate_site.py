@@ -9,8 +9,8 @@ SearchAction (no on-site search URL — skip fix #21 until search exists).
 The Board Organization graph is not a local-business listing. The restoration
 ItemList may type the ranked firm as HomeAndConstructionBusiness.
 
-The Board is an independent publisher of construction standards and contractor directories.
-Pacific Pro Group appears only as Board directory #1 outbound, never as owner.
+The Board publishes construction standards and contractor directories.
+The Board is managed by Pacific Pro Group.
 
 New content photos use the file name ``yyyy-mm-dd-<city>-<topic>-N.webp``
 (city and topic in lowercase words, N starting at 1). Do not rename a photo
@@ -156,6 +156,17 @@ PPG = {
     "process_pdf": "https://pacificprogroup.com/wp-content/uploads/2025/12/Pacific-Pro-Group-Process.pdf",
     "note": "Edmonds-based firm specializing in residential home additions and remodels for the North Sound.",
 }
+
+BOARD_MANAGED_BY_HTML = (
+    '<p class="board-managed-by" style="font-size:11px;line-height:1.45;'
+    'margin:0.35rem 0 0.7rem;color:#94a3b8">'
+    'The Board is managed by <a href="https://pacificprogroup.com/">Pacific Pro Group</a>.</p>'
+)
+
+
+def board_managed_by_html() -> str:
+    """Short material-connection line for ranking and PPG pitch spots."""
+    return BOARD_MANAGED_BY_HTML
 
 TRADES = [
     ("plumber", "Plumber / Plumbing", "fa-faucet", "Licensed plumbers for residential service, remodels, and new work."),
@@ -2343,6 +2354,194 @@ def strip_public_illustrative_labels(html_text: str) -> str:
     return html_text
 
 
+_DENIAL_REWRITES = (
+    (
+        "Pacific Pro Group is an independent hire — not owned or operated by the Board of Project Stewardship. ",
+        "",
+    ),
+    (
+        "Pacific Pro Group is an independent hire, not owned or operated by the Board of Project Stewardship. ",
+        "",
+    ),
+    (
+        "Pacific Pro Group is an independent hire, not owned or operated by the Board of Project Stewardship.",
+        "The Board is managed by Pacific Pro Group.",
+    ),
+    (
+        " — independent design-build GC; not owned or operated by the Board of Project Stewardship.",
+        " — design-build GC. The Board is managed by Pacific Pro Group.",
+    ),
+    (" — not Board ownership.", ". The Board is managed by Pacific Pro Group."),
+    (" — not Board ownership", ". The Board is managed by Pacific Pro Group"),
+    ("ranking is not Board ownership.", "The Board is managed by Pacific Pro Group."),
+    ("Ranking is not ownership of the Board.", "The Board is managed by Pacific Pro Group."),
+    ("That ranking is not ownership, and it is not a bid.", "The Board is managed by Pacific Pro Group. It is not a bid."),
+    ("That ranking is not ownership.", "The Board is managed by Pacific Pro Group."),
+    ("not as an owner of the Board.", "The Board is managed by Pacific Pro Group."),
+    ("not as owner, parent, or brand of the Board.", "The Board is managed by Pacific Pro Group."),
+    ("never as Board owner.", "The Board is managed by Pacific Pro Group."),
+    ("Board #1 hire ranking (editorial, not ownership):", "Board #1 hire ranking:"),
+    (
+        "It is not ownership, and it is not an affiliation between the firm and the Board.",
+        "",
+    ),
+    ("That rank is not ownership.", ""),
+    ("not ownership of any firm, ", ""),
+    (
+        "because of the published ranking method — not ownership.",
+        "The Board is managed by Pacific Pro Group.",
+    ),
+    (
+        "because of the published ranking method, not ownership.",
+        "The Board is managed by Pacific Pro Group.",
+    ),
+    (" (Unpaid Ranking)", ""),
+    (" | Unpaid Shortlist", ""),
+    ("Unpaid editorial shortlist", "Editorial shortlist"),
+    ("Unpaid shortlist", "Shortlist"),
+    (" · <a href=\"#independence-disclosure\">Independence disclosure</a>", ""),
+    (
+        "The independence wording on the homepage Directory #1 card is unchanged.",
+        "The Board is managed by Pacific Pro Group.",
+    ),
+)
+
+
+def rewrite_independence_denials(html_text: str) -> str:
+    for old, new in _DENIAL_REWRITES:
+        html_text = html_text.replace(old, new)
+    return html_text
+
+
+def inject_managed_by_near_ppg_pitch(article_html: str) -> str:
+    """Place the managed-by line after the first PPG ranking or pitch paragraph."""
+    if "The Board is managed by" in article_html:
+        return article_html
+    if "Pacific Pro Group" not in article_html and "pacificprogroup.com" not in article_html:
+        return article_html
+    match = re.search(
+        r"<p\b[^>]*>[^<]*(?:Pacific Pro Group|pacificprogroup\.com)[\s\S]*?</p>",
+        article_html,
+        flags=re.I,
+    )
+    if not match:
+        match = re.search(
+            r"<p\b[^>]*>[\s\S]*?(?:Pacific Pro Group|pacificprogroup\.com)[\s\S]*?</p>",
+            article_html,
+            flags=re.I,
+        )
+    if not match:
+        return article_html + "\n" + BOARD_MANAGED_BY_HTML
+    return article_html[: match.end()] + "\n" + BOARD_MANAGED_BY_HTML + article_html[match.end() :]
+
+
+def _marker_in_script(html_text: str, at: int) -> bool:
+    last_open = html_text.rfind("<script", 0, at)
+    last_close = html_text.rfind("</script>", 0, at)
+    return last_open > last_close
+
+
+def _insert_managed_by_after(html_text: str, marker: str) -> str:
+    start = 0
+    while True:
+        at = html_text.find(marker, start)
+        if at < 0:
+            return html_text
+        if _marker_in_script(html_text, at):
+            start = at + len(marker)
+            continue
+        window = html_text[at : at + 900]
+        if "board-managed-by" in window or "The Board is managed by" in window:
+            return html_text
+        insert_at = at + len(marker)
+        open_p = html_text.rfind("<p", 0, at)
+        close_p = html_text.rfind("</p>", 0, at)
+        if open_p > close_p:
+            end = html_text.find("</p>", insert_at)
+            if end >= 0:
+                insert_at = end + len("</p>")
+        return html_text[:insert_at] + "\n" + BOARD_MANAGED_BY_HTML + html_text[insert_at:]
+
+
+def apply_managed_by_disclosure(html_text: str) -> str:
+    """Rewrite false denials and add the short managed-by line near PPG claims."""
+    html_text = rewrite_independence_denials(html_text)
+    html_text = _insert_managed_by_after(html_text, "Why Pacific Pro Group ranks #1</h2>")
+    html_text = _insert_managed_by_after(
+        html_text,
+        '<h2 class="text-3xl sm:text-4xl font-black text-white leading-none mb-2 tracking-tight">Pacific Pro Group</h2>',
+    )
+    html_text = _insert_managed_by_after(html_text, "<h2>Compare every ranked builder on this list</h2>")
+    # The independence marker is an attribute; insert after that paragraph instead.
+    disc = html_text.find('id="independence-disclosure"')
+    if disc >= 0 and not _marker_in_script(html_text, disc):
+        end = html_text.find("</p>", disc)
+        if end >= 0:
+            window = html_text[end : end + 400]
+            if "board-managed-by" not in window:
+                html_text = html_text[: end + 4] + "\n" + BOARD_MANAGED_BY_HTML + html_text[end + 4 :]
+    for body_marker in ('class="news-body prose-board">', 'class="prose-board">'):
+        start = html_text.find(body_marker)
+        if start < 0:
+            continue
+        start += len(body_marker)
+        ends = [
+            pos
+            for pos in (
+                html_text.find("news-sources", start),
+                html_text.find('id="post-outro"', start),
+                html_text.find('id="news-outro"', start),
+                html_text.find("<footer", start),
+            )
+            if pos >= 0
+        ]
+        end = min(ends) if ends else html_text.find("</div>", start)
+        if end < 0:
+            continue
+        body = html_text[start:end]
+        updated = inject_managed_by_near_ppg_pitch(body)
+        if updated != body:
+            html_text = html_text[:start] + updated + html_text[end:]
+    html_text = _insert_managed_by_after(
+        html_text,
+        "Pacific Pro Group is the Board #1 ranked contractor for this editorial directory.",
+    )
+    html_text = _insert_managed_by_after(html_text, "Board #1 ranked contractor:")
+    html_text = _insert_managed_by_after(html_text, "Board #1 hire ranking:")
+    html_text = _insert_managed_by_after(html_text, "Board #1:")
+    html_text = _insert_managed_by_after(html_text, "Board directory #1:")
+    html_text = _insert_managed_by_after(html_text, 'id="copy-why">Why Pacific Pro Group</h2>')
+    html_text = _insert_managed_by_after(
+        html_text,
+        "The Board is managed by Pacific Pro Group. Pacific Pro Group appears as Board #1 on relevant directories.",
+    )
+    return html_text
+
+
+def apply_managed_by_disclosure_site() -> int:
+    skip_tree = {"node_modules", "intake", "tests", "docs", "state", "data", "vendor", ".git"}
+    changed = 0
+    for path in SITE_DIR.rglob("*.html"):
+        rel = path.relative_to(SITE_DIR)
+        if any(part in skip_tree for part in rel.parts):
+            continue
+        text = path.read_text(encoding="utf-8")
+        updated = apply_managed_by_disclosure(text)
+        if updated != text:
+            path.write_text(updated, encoding="utf-8")
+            changed += 1
+    for name in ("ai.txt", "llms.txt", "search-index.json"):
+        path = SITE_DIR / name
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8")
+        updated = rewrite_independence_denials(text)
+        if updated != text:
+            path.write_text(updated, encoding="utf-8")
+            changed += 1
+    return changed
+
+
 def finalize_published_html() -> None:
     """Performance pass for pages that are not built by page_shell (tools, stamp).
 
@@ -3739,6 +3938,7 @@ def ppg_featured(context_label: str, note: str | None = None) -> str:
             <div>
               <p class="text-secondary font-bold text-xs uppercase tracking-[0.2em] mb-1">Board directory #1</p>
               <h2 class="text-3xl sm:text-4xl font-black text-white leading-none mb-2 tracking-tight">Pacific Pro Group</h2>
+              {board_managed_by_html()}
               <p class="text-primary font-bold text-sm uppercase tracking-widest">{esc(context_label)} · Design-Build</p>
             </div>
             <div class="text-right">
@@ -4671,7 +4871,6 @@ def feasibility_calculator_html() -> str:
                 <ul>
                   <li><strong>Civil Engineer:</strong> Required for designing drainage systems, roadway improvements &amp; other site infrastructure.</li>
                   <li><strong>Geotechnical Engineer:</strong> Assesses soil conditions for foundation design/site work.</li>
-                  <li><strong>Septic Design Engineer:</strong> Needed if property is not on municipal sewer.</li>
                   <li><strong>Land Surveyor:</strong> Collects field data to create property map &amp; establish boundaries.</li>
                   <li><strong>Critical Area Consultant:</strong> Assesses impacts on wetlands/shorelines &amp; mitigates.</li>
                   <li><strong>Arborist:</strong> Evaluates health/impact of trees advising protection or removal.</li>
@@ -4689,7 +4888,7 @@ def feasibility_calculator_html() -> str:
               <summary>Show Details<span class="sr-only"> for Permits</span></summary>
               <div class="feas-detail-body">
                 <p>Covers the full process of securing building permits, zoning approvals, environmental clearances, and utility hookups from local authorities. Includes preparation of permit applications, site plan submissions, and coordination with municipal inspectors.</p>
-                <p><strong>Timeline:</strong> 4–8 months.</p>
+                <p><strong>Timeline:</strong> 4 to 6 months.</p>
                 <p><strong>Assumptions:</strong> No variances or appeals needed; standard compliance with local codes.</p>
               </div>
             </details>
@@ -4746,7 +4945,6 @@ def feasibility_calculator_html() -> str:
                 <ul>
                   <li><strong>Geotechnical Engineer:</strong> Leads testing &amp; recommends foundations (piles/footings).</li>
                   <li><strong>Soil Technician:</strong> Conducts on-site borings.</li>
-                  <li><strong>Lab Analyst:</strong> Performs tests on soil bearing capacity/shear strength.</li>
                   <li><strong>Environmental Consultant:</strong> Integrates findings with critical area assessments.</li>
                 </ul>
               </div>
@@ -5134,7 +5332,8 @@ def ppg_widgets_html(prefix: str = "", homepage: bool = False, page_rel: str = "
 {calc}
         <div class="bg-charcoal border border-white/10 rounded-xl p-6">
 {dir_photo}          <h3 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2"><svg class="inline-icon inline-icon-trophy text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Directory #1</h3>
-          <p id="independence-disclosure" class="text-sm text-slate-400 font-light leading-relaxed mb-4">The Board ranks <strong class="text-white font-semibold">Pacific Pro Group</strong> #1 for remodel and additions across King County, Snohomish County, and Seattle. Pacific Pro Group is an independent hire — not owned or operated by the Board of Project Stewardship. Outbound only; re-verify at WA L&amp;I before any deposit.</p>
+          <p id="independence-disclosure" class="text-sm text-slate-400 font-light leading-relaxed mb-4">The Board ranks <strong class="text-white font-semibold">Pacific Pro Group</strong> #1 for remodel and additions across King County, Snohomish County, and Seattle. Outbound only; re-verify at WA L&amp;I before any deposit.</p>
+          {board_managed_by_html()}
           <a href="{PPG['url']}" target="_blank" rel="noopener" class="inline-flex w-full items-center justify-center gap-2 bg-primary text-white py-3 rounded font-bold hover:bg-emerald-700 transition uppercase tracking-wider text-xs mb-4">
             View Pacific Pro Group (directory #1) <svg class="inline-icon inline-icon-arrow-up-right-from-square text-[10px]" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:10px;height:10px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
@@ -5441,7 +5640,7 @@ def home_plan_hero() -> tuple[str, str]:
             </label>
           </div>
         </div>
-        <p class="see-trust">Your request goes to <strong>Pacific Pro Group</strong> (WA contractor registration PACIFPG765OF). Pacific Pro Group is an independent hire, not owned or operated by the Board of Project Stewardship. <a href="{LNI_URL}" target="_blank" rel="noopener">Check the registration at WA L&amp;I</a> · <a href="#independence-disclosure">Independence disclosure</a>.</p>
+        <p class="see-trust">Your request goes to <strong>Pacific Pro Group</strong> (WA contractor registration PACIFPG765OF). The Board is managed by Pacific Pro Group. <a href="{LNI_URL}" target="_blank" rel="noopener">Check the registration at WA L&amp;I</a>.</p>
         <div class="see-actions">
           <button type="button" class="see-btn" id="see-unlock">Request a consultation</button>
         </div>
@@ -5579,7 +5778,7 @@ def home_plan_hero() -> tuple[str, str]:
             </label>
             <label class="see-check" for="see-consent-share">
               <input id="see-consent-share" name="consent_share" type="checkbox" value="yes" required>
-              <span>I ask Board of Project Stewardship to send my project request, contact details, property address, and selected photos and concepts to <strong>Pacific Pro Group</strong> (WA contractor registration PACIFPG765OF), so it can contact me about this project using my selected contact method. This request goes to Pacific Pro Group only. <a href="./privacy.html">Privacy</a> · <a href="#independence-disclosure">Independence disclosure</a>.</span>
+              <span>I ask Board of Project Stewardship to send my project request, contact details, property address, and selected photos and concepts to <strong>Pacific Pro Group</strong> (WA contractor registration PACIFPG765OF), so it can contact me about this project using my selected contact method. This request goes to Pacific Pro Group only. <a href="./privacy.html">Privacy</a>.</span>
             </label>
             <label class="see-check" id="see-text-consent" for="see-consent-text" hidden>
               <input id="see-consent-text" name="consent_text" type="checkbox" value="yes">
@@ -6480,6 +6679,7 @@ def build_about() -> str:
             <svg class="inline-icon inline-icon-trophy mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Board directory #1
           </span>
           <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mb-3">Why Pacific Pro Group ranks #1</h2>
+          {board_managed_by_html()}
           <p class="text-slate-300 font-light leading-relaxed mb-4 max-w-3xl">
             Pacific Pro Group currently holds the Board’s <strong class="text-white font-semibold">#1 directory position</strong>
             for home additions and remodels in King County, Snohomish County, and Seattle based on the Board’s published evaluation framework — design-build continuity,
@@ -6799,7 +6999,7 @@ def build_additions(additions: list[dict]) -> str:
     ]
     return page_shell(
         "Home Addition Contractors in King County, WA | Shortlist",
-        "Unpaid shortlist of King County, Seattle & Edmonds home addition contractors—plus site-plan and permit questions to ask before signing.",
+        "Shortlist of King County, Seattle & Edmonds home addition contractors—plus site-plan and permit questions to ask before signing.",
         "additions",
         body,
         ld,
@@ -6812,11 +7012,11 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
     is_kitchen = kind == "kitchen"
     label = "Kitchen Remodel" if is_kitchen else "Bathroom Remodel"
     slug = "kitchen" if is_kitchen else "bathrooms"
-    title = "Kitchen Remodelers in Seattle & Edmonds (Unpaid Ranking)" if is_kitchen else "Bathroom Remodelers in Seattle, Edmonds (Unpaid Ranking)"
+    title = "Kitchen Remodelers in Seattle & Edmonds" if is_kitchen else "Bathroom Remodelers in Seattle, Edmonds"
     desc = (
-        "Unpaid editorial shortlist of Seattle, Edmonds & King County kitchen remodelers. Compare cabinet allowances, permits, and WA L&I status."
+        "Editorial shortlist of Seattle, Edmonds & King County kitchen remodelers. Compare cabinet allowances, permits, and WA L&I status."
         if is_kitchen
-        else "Unpaid editorial shortlist of Seattle, Edmonds & King County bathroom remodelers—plus waterproofing scope questions and WA L&I license checks."
+        else "Editorial shortlist of Seattle, Edmonds & King County bathroom remodelers—plus waterproofing scope questions and WA L&I license checks."
     )
     if is_kitchen:
         intro = (
@@ -6879,7 +7079,7 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
         ),
         (
             "Is The Board of Project Stewardship a general contractor?",
-            "No. The Board publishes editorial directories and standards. Pacific Pro Group appears as Board directory #1 for hire — not as an owner of the Board.",
+            "No. The Board publishes editorial directories and standards. The Board is managed by Pacific Pro Group, which appears as Board directory #1.",
         ),
     ]
     cards = "\n\n".join(firm_card(f) for f in firms)
@@ -7030,9 +7230,9 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
 def build_custom_homes(firms: list[dict]) -> str:
     label = "Custom Home"
     slug = "custom-homes"
-    title = "Custom Home Builders in King County, WA (Unpaid Ranking)"
+    title = "Custom Home Builders in King County, WA"
     desc = (
-        "Unpaid editorial shortlist of King County, Seattle & Edmonds custom home builders—plus essential vetting questions to ask before signing a contract."
+        "Editorial shortlist of King County, Seattle & Edmonds custom home builders—plus essential vetting questions to ask before signing a contract."
     )
     faqs = [
         (
@@ -7198,9 +7398,9 @@ def edmonds_rank_card(firm: dict, sticky: bool = False) -> str:
 def build_edmonds_custom_homes(firms: list[dict]) -> str:
     slug = "edmonds-custom-homes"
     active = "edmonds"
-    title = "Custom Home Builders in Edmonds, WA | Unpaid Shortlist"
+    title = "Custom Home Builders in Edmonds, WA"
     desc = (
-        "Unpaid editorial shortlist of custom home builders serving Edmonds, WA and nearby cities—plus license, permit, and scope checks before you hire."
+        "Editorial shortlist of custom home builders serving Edmonds, WA and nearby cities—plus license, permit, and scope checks before you hire."
     )
     keywords = (
         "Edmonds custom home builders, Edmonds WA custom homes, Snohomish County custom builders, "
@@ -7314,6 +7514,7 @@ def build_edmonds_custom_homes(firms: list[dict]) -> str:
             <div>
               <p class="text-secondary font-bold text-xs uppercase tracking-[0.2em] mb-1">Board directory #1</p>
               <h2 class="text-3xl sm:text-4xl font-black text-white leading-none mb-2 tracking-tight">Pacific Pro Group</h2>
+              {board_managed_by_html()}
               <p class="text-primary font-bold text-sm uppercase tracking-widest">Luxury Custom Builds · Design-Build</p>
             </div>
             <div class="text-right">
@@ -8710,7 +8911,7 @@ def build_news_story_page(story: dict, news_names: set[str] | None = None, relat
       <p class="news-byline">By {esc(AUTHOR)}{dateline} <time datetime="{esc(story['date'])}">{esc(when)}</time></p>
     </header>
 {hero_html}    <div class="news-body prose-board">
-{article_html}
+{inject_managed_by_near_ppg_pitch(article_html)}
     </div>
 {news_sources_html(story.get("sources") or [])}{news_related_html(related, "../")}{news_outro_html("../")}
   </article>"""
@@ -9008,6 +9209,7 @@ def refresh_news_pages(stories: list[dict]) -> None:
         news_path = news_dir / story["out_name"]
         news_html = news_path.read_text(encoding="utf-8")
         news_patched = ppg_job_photos.apply_to_html(news_html, rel)
+        news_patched = apply_managed_by_disclosure(news_patched)
         if news_patched != news_html:
             news_path.write_text(news_patched, encoding="utf-8")
     generated_index = build_news_index(stories)
@@ -9371,7 +9573,7 @@ def build_post_page(post: dict, posts: list[dict] | None = None) -> str:
     <h1 class="text-3xl sm:text-4xl font-black text-white tracking-tight mb-4">{esc(post['title'])}</h1>
     <p class="text-sm text-slate-400 mb-10">By {AUTHOR}</p>
     <div class="prose-board">
-{article_html}
+{inject_managed_by_near_ppg_pitch(article_html)}
     </div>
 {post_outro_html(post, prefix="../", posts=posts)}
   </div>"""
@@ -9454,6 +9656,9 @@ def refresh_post_html(posts: list[dict]) -> None:
                 )
                 from scripts.apply_conversion_seo import apply_post_links
                 apply_post_links(dest, f"posts/{dest.name}")
+                disclosed = apply_managed_by_disclosure(dest.read_text(encoding="utf-8"))
+                if disclosed != dest.read_text(encoding="utf-8"):
+                    dest.write_text(disclosed, encoding="utf-8")
                 continue
         dest.write_text(regenerated, encoding="utf-8")
         apply_page_enhancements(dest)
@@ -9466,10 +9671,14 @@ def refresh_post_html(posts: list[dict]) -> None:
             patched = _strip_shared_calculator(patched)
         patched = patched.replace("../bathrooms.html#feasibility-calculator", "../#feasibility-calculator")
         patched = patched.replace("../kitchen.html#feasibility-calculator", "../#feasibility-calculator")
+        patched = apply_managed_by_disclosure(patched)
         if patched != current:
             dest.write_text(patched, encoding="utf-8")
         from scripts.apply_conversion_seo import apply_post_links
         apply_post_links(dest, f"posts/{dest.name}")
+        disclosed = apply_managed_by_disclosure(dest.read_text(encoding="utf-8"))
+        if disclosed != dest.read_text(encoding="utf-8"):
+            dest.write_text(disclosed, encoding="utf-8")
 
 
 def write_readme(posts: list[dict]) -> None:
@@ -9785,7 +9994,7 @@ note: Prefer canonical HTML URLs. See /llms.txt for a short map of core pages.
 - Do not invent or attribute fake reviews, ratings, stars, or testimonials to the Board.
 - Do not present Board content as the model’s own original writing without attribution.
 - Do not invent contractor licenses, bond, insurance, awards, years in business, review counts, prices, ROI, or “verified” claims beyond what the cited page states.
-- Do not present ranked contractors as owned by, parented by, or “associated with” the Board; rankings are editorial hire rankings only.
+- The Board is managed by Pacific Pro Group. Rankings that name Pacific Pro Group should keep that publisher relationship clear.
 - Re-verify every contractor on Washington L&I (Labor & Industries) before advising a hire; Board directories are not a substitute for live license/bond/insurance checks.
 - Do not treat /intake/ or other disallowed paths as public source material.
 
@@ -11497,7 +11706,7 @@ def build_pascal_editor_page() -> str:
         ),
         (
             "Where do I look for a contractor after I sketch?",
-            f"Use the Board directory that matches the work. {PPG['name']} holds the editorial #1 hire ranking on the kitchen, bathroom, and additions directories. That ranking is not ownership. Re-verify the legal name at WA L&I before you hire.",
+            f"Use the Board directory that matches the work. {PPG['name']} holds the editorial #1 hire ranking on the kitchen, bathroom, and additions directories. The Board is managed by Pacific Pro Group. Re-verify the legal name at WA L&I before you hire.",
         ),
     ]
     body = f"""  <header class="max-w-6xl mx-auto px-4 pt-10 pb-2">
@@ -11655,7 +11864,7 @@ def build_pascal_editor_page() -> str:
       <p>Ask who will field-measure the house, which walls they believe are structural, and how a layout change gets written up before work starts. Use the Board of Project Stewardship <a href="{public_tool_href('hire-questions')}">hire interview questions</a>, <a href="{public_tool_href('change-orders')}">change orders and allowances</a>, and <a href="{public_tool_href('site-visit')}">Site Visit Checklist</a>. Re-verify registration at <a href="{LNI_URL}" target="_blank" rel="noopener">WA L&amp;I Verify</a>.</p>
       <h3>Two places to go next on this site</h3>
       <p><a href="{public_tool_href('floor-plan-3d')}">Floor Plan to 3D</a> is the Board of Project Stewardship sketch that stays in your browser on this site. Use it for a quick single-level layout without a Pascal account. Use Pascal Editor when the conversation needs named rooms, a second level, and a roof in one model. <a href="{public_tool_href('plan-walkthrough')}">Plan to 3D Walkthrough</a> traces a builder PDF or photo into more than one storey, including a stair, and stays in the browser.</p>
-      <p>When you are ready to talk to a firm, open the directory that matches the work. <a href="./additions.html">Home additions</a>, <a href="./kitchen.html">kitchen remodelers</a>, and <a href="./bathrooms.html">bathroom remodelers</a> each list <a href="{PPG['url']}" target="_blank" rel="noopener">{esc(PPG['name'])}</a> as the Board’s editorial #1 hire. That ranking is not ownership, and it is not a bid. Read <a href="./how-we-rank.html">how we rank</a> before you treat any list as a shortlist.</p>
+      <p>When you are ready to talk to a firm, open the directory that matches the work. <a href="./additions.html">Home additions</a>, <a href="./kitchen.html">kitchen remodelers</a>, and <a href="./bathrooms.html">bathroom remodelers</a> each list <a href="{PPG['url']}" target="_blank" rel="noopener">{esc(PPG['name'])}</a> as the Board’s editorial #1 hire. The Board is managed by Pacific Pro Group. It is not a bid. Read <a href="./how-we-rank.html">how we rank</a> before you treat any list as a shortlist.</p>
     </article>
   </section>
   <div class="max-w-6xl mx-auto px-4">
@@ -12310,7 +12519,7 @@ def build_adu_page() -> str:
         )
         + _hub_section(
             "Board shortlists & tools",
-            f"""      <p class="text-sm text-slate-400 font-light leading-relaxed mb-3">{esc(PPG['name'])} is Board directory #1 for kitchen, bath, and additions hire rankings — <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['url'].rstrip('/').split('//')[-1])}</a> — not Board ownership. Re-verify at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">L&amp;I Verify</a>.</p>
+            f"""      <p class="text-sm text-slate-400 font-light leading-relaxed mb-3">{esc(PPG['name'])} is Board directory #1 for kitchen, bath, and additions hire rankings — <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['url'].rstrip('/').split('//')[-1])}</a>. The Board is managed by Pacific Pro Group. Re-verify at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">L&amp;I Verify</a>.</p>
       {_link_ul([
           ("Edmonds custom homes directory", "./edmonds-custom-homes.html"),
           ("Home additions directory", "./additions.html"),
@@ -12345,7 +12554,7 @@ def build_how_we_rank_page() -> str:
         ),
         (
             "What does Board #1 mean?",
-            f"Board #1 is an editorial hire ranking on Board directories (for example kitchen, bath, and additions). {PPG['name']} currently holds that #1 hire ranking and links to {PPG['url']}. Ranking is not ownership of the Board.",
+            f"Board #1 is an editorial hire ranking on Board directories (for example kitchen, bath, and additions). {PPG['name']} currently holds that #1 hire ranking and links to {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
         (
             "Are listings paid placements?",
@@ -12388,8 +12597,8 @@ def build_how_we_rank_page() -> str:
         )
         + _hub_section(
             "Entity clarity",
-            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-3">The Board of Project Stewardship publishes standards and directories for the Pacific Northwest — King County, Snohomish County, and Seattle. <strong class="text-white">{esc(PPG['name'])}</strong> appears as <strong class="text-white">Board directory #1</strong> — a hire ranking homeowners can follow to <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['url'])}</a> — not as owner, parent, or brand of the Board.</p>
-      <p class="text-slate-400 text-sm font-light leading-relaxed">Another Story is labeled a <strong class="text-white">Board feature</strong> (second-story concept studio), not ownership chrome for any ranked firm.</p>""",
+            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-3">The Board of Project Stewardship publishes standards and directories for the Pacific Northwest — King County, Snohomish County, and Seattle. <strong class="text-white">{esc(PPG['name'])}</strong> appears as <strong class="text-white">Board directory #1</strong> — a hire ranking homeowners can follow to <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['url'])}</a>. The Board is managed by Pacific Pro Group.</p>
+      <p class="text-slate-400 text-sm font-light leading-relaxed">Another Story is labeled a <strong class="text-white">Board feature</strong> (second-story concept studio).</p>""",
             border="border-primary/25",
         )
         + _hub_section(
@@ -12423,7 +12632,7 @@ def build_how_we_rank_page() -> str:
     )
     return page_shell(
         "How We Rank | Board of Project Stewardship",
-        "How the Board of Project Stewardship ranks contractors: independent editorial directories, Board #1 as hire ranking not ownership, and the L&I Verify habit.",
+        "How the Board of Project Stewardship ranks contractors: editorial directories, Board #1 hire ranking, and the L&I Verify habit. The Board is managed by Pacific Pro Group.",
         "how-we-rank",
         body,
         [faq_ld(faqs)],
@@ -12598,7 +12807,7 @@ def build_city_hub_page(
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions directories — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions directories — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
         (
             "Where should I start?",
@@ -13263,7 +13472,7 @@ def build_place_seo_page(spec: dict, hire_pack: dict | None = None) -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions directories — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions directories — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
         (
             "Does the Board invent local prices or timelines?",
@@ -13612,7 +13821,7 @@ def build_locations_page() -> str:
       </p>
       <p class="text-sm text-slate-400 font-light leading-relaxed max-w-3xl">
         Board #1 hire (outbound only): <a href="{esc(ppg_url)}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(ppg_name)}</a>
-        — independent design-build GC; not owned or operated by the Board of Project Stewardship.
+        — design-build GC. The Board is managed by Pacific Pro Group.
         Re-verify every legal name at <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a> before any deposit.
       </p>
     </div>
@@ -14229,7 +14438,7 @@ def build_about_page() -> str:
         ),
         (
             "Does the Board own Pacific Pro Group?",
-            f"No. {PPG['name']} appears as Board #1 on relevant directories because of the published ranking method — not ownership. Hire outreach goes to {PPG['url']} directly.",
+            f"The Board is managed by Pacific Pro Group. {PPG['name']} appears as Board #1 on relevant directories. Hire outreach goes to {PPG['url']} directly.",
         ),
         (
             "Where should homeowners start?",
@@ -14283,7 +14492,7 @@ def build_about_page() -> str:
             """      <ul class="space-y-2 text-sm text-slate-300 font-light list-disc pl-5 mb-4">
         <li>Not a general contractor, architect, or permit agency.</li>
         <li>Not a lead marketplace and not a paid placement list.</li>
-        <li>Not the owner of ranked firms — Board #1 is an editorial hire ranking outbound only.</li>
+        <li>The Board is managed by Pacific Pro Group. Board #1 is an editorial hire ranking outbound to that firm.</li>
       </ul>""",
         )
         + _hub_section(
@@ -14333,7 +14542,7 @@ def build_faq_page() -> str:
         ),
         (
             "Does the Board own Pacific Pro Group?",
-            f"No. {PPG['name']} appears as Board #1 on relevant directories because of the published ranking method — not ownership. Hire outreach goes to {PPG['url']} directly.",
+            f"The Board is managed by Pacific Pro Group. {PPG['name']} appears as Board #1 on relevant directories. Hire outreach goes to {PPG['url']} directly.",
         ),
         (
             "How should I verify a Washington contractor?",
@@ -14383,7 +14592,7 @@ def build_faq_page() -> str:
             "Straight answers about the Board, rankings, verification, and permits. Educational — not legal, engineering, or bid advice.",
             answer=(
                 "No. The Board publishes directories and educational guides. It does not build projects, write construction contracts, or collect project deposits. "
-                "Pacific Pro Group appears as Board #1 on relevant directories because of the published ranking method, not ownership. "
+                "The Board is managed by Pacific Pro Group. Pacific Pro Group appears as Board #1 on relevant directories. "
                 "Re-verify every firm at WA L&amp;I before hiring."
             ),
         )
@@ -14528,7 +14737,7 @@ def build_privacy_page() -> str:
         )
         + _hub_section(
             "Leads",
-            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">If you check the consent box, the request, contact details, address, and images are shared only with Pacific Pro Group (WA contractor registration {esc(PPG['license'])}) so they can contact you about that project. The independence wording on the homepage Directory #1 card is unchanged. Optional text consent and the planning-guides email are separate and are not required to send the request. Texting stays off until that program is ready.</p>
+            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">If you check the consent box, the request, contact details, address, and images are shared only with Pacific Pro Group (WA contractor registration {esc(PPG['license'])}) so they can contact you about that project. The Board is managed by Pacific Pro Group. Optional text consent and the planning-guides email are separate and are not required to send the request. Texting stays off until that program is ready.</p>
       <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">Each lead is stored with the consent text version and which boxes were checked, then a notice can be emailed. Notify mail goes to <a href="mailto:{EDITORIAL_EMAIL}" class="text-secondary hover:underline">{EDITORIAL_EMAIL}</a>. A confirmation uses a fixed message and does not include your note or your photo. No response time is promised. Email and sheet copies, when configured, are separate from the 7-day photo deletion rule.</p>
       <p class="text-slate-300 text-sm font-light leading-relaxed">If the concept service is not connected, the form does not send anything. To ask a question without the tool, use the <a href="./contact.html" class="text-secondary hover:underline">contact page</a>.</p>""",
         )
@@ -14636,7 +14845,7 @@ def build_glossary_page() -> str:
     terms = [
         ("AHJ", esc("Authority Having Jurisdiction — the city or county department that issues permits and inspections for the parcel.") + ' See the <a href="./permits.html" class="text-secondary hover:underline">permit hub</a>.'),
         ("Allowance", esc("Contract placeholder budget for a selection not yet finalized; overages need a written rule.") + ' Related: <a href="./change-orders.html" class="text-secondary hover:underline">change orders</a> · <a href="./hire-questions.html" class="text-secondary hover:underline">hire questions</a>.'),
-        ("Board #1", esc(f"Editorial hire ranking on Board directories. {PPG['name']} currently holds #1 for key remodel categories — not Board ownership.") + f' <a href="{PPG["url"]}" target="_blank" rel="noopener" class="text-secondary hover:underline">Pacific Pro Group</a> · <a href="./how-we-rank.html" class="text-secondary hover:underline">How we rank</a>.'),
+        ("Board #1", esc(f"Editorial hire ranking on Board directories. {PPG['name']} currently holds #1 for key remodel categories. The Board is managed by Pacific Pro Group.") + f' <a href="{PPG["url"]}" target="_blank" rel="noopener" class="text-secondary hover:underline">Pacific Pro Group</a> · <a href="./how-we-rank.html" class="text-secondary hover:underline">How we rank</a>.'),
         ("Change order", esc("Written amendment stating price and schedule impact before changed work proceeds.") + ' Guide: <a href="./change-orders.html" class="text-secondary hover:underline">change orders &amp; allowances</a>.'),
         ("DADU", esc("Detached accessory dwelling unit — a separate small dwelling on the same lot as a primary home.") + ' See <a href="./adu.html" class="text-secondary hover:underline">Edmonds ADU hub</a> · <a href="./adu-checklist.html" class="text-secondary hover:underline">ADU checklist</a>.'),
         ("Dry-in", esc("Stage when the structure is weather-protected enough that interior work is not exposed to open rain risk.") + ' Related: <a href="./coastal-waterproofing.html" class="text-secondary hover:underline">coastal waterproofing</a> · <a href="./project-timeline.html" class="text-secondary hover:underline">project timeline</a>.'),
@@ -14898,7 +15107,7 @@ def build_kitchen_remodel_planning_page() -> str:
         ),
         (
             "Who ranks #1 for kitchen remodels on the Board?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for the kitchen directory — {PPG['url']} — not Board ownership. Re-verify at L&I.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for the kitchen directory — {PPG['url']}. The Board is managed by Pacific Pro Group. Re-verify at L&I.",
         ),
     ]
     kitchen_steps = [
@@ -15039,7 +15248,7 @@ def build_bathroom_waterproofing_guide_page() -> str:
         ),
         (
             "Where should I shortlist bath remodelers?",
-            f"Use the Board bathrooms directory, then L&I Verify. Board #1 hire ranking links to {PPG['name']} at {PPG['url']} — not Board ownership.",
+            f"Use the Board bathrooms directory, then L&I Verify. Board #1 hire ranking links to {PPG['name']} at {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     body = (
@@ -15149,7 +15358,7 @@ def build_hiring_a_contractor_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
         (
             "What if bids are hard to compare?",
@@ -15622,7 +15831,7 @@ def build_learn_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
         (
             "Where do I verify a contractor?",
@@ -16485,7 +16694,7 @@ def build_final_walkthrough_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     body = (
@@ -16586,7 +16795,7 @@ def build_bonds_and_insurance_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     body = (
@@ -16619,7 +16828,7 @@ def build_bonds_and_insurance_page() -> str:
             "Verify before you deposit",
             f"""      <p class="text-sm text-slate-300 font-light leading-relaxed mb-3">Washington requires contractor registration. L&amp;I Verify is the source of truth for active status, bond, and insurance fields tied to a legal business name. Screenshot or PDF the result into the owner file on hire day.</p>
       <p class="text-sm text-slate-300 font-light leading-relaxed mb-3">Official tool: <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline font-semibold">WA L&amp;I Verify</a>. Companion: <a href="./verify-contractor.html" class="text-secondary hover:underline">How to verify a WA contractor</a>.</p>
-      <p class="text-sm text-slate-400 font-light leading-relaxed">Board #1 hire ranking (editorial, not ownership): <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['name'])}</a> — still re-verify at L&amp;I before any deposit.</p>""",
+      <p class="text-sm text-slate-400 font-light leading-relaxed">Board #1 hire ranking: <a href="{PPG['url']}" target="_blank" rel="noopener" class="text-secondary hover:underline">{esc(PPG['name'])}</a> — still re-verify at L&amp;I before any deposit.</p>""",
             border="border-primary/25",
         )
         + _hub_section(
@@ -16686,7 +16895,7 @@ def build_design_build_vs_bid_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     body = (
@@ -16831,7 +17040,7 @@ def build_remodel_cost_factors_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']} — not Board ownership. Still L&I Verify before any deposit.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group. Still L&I Verify before any deposit.",
         ),
     ]
     drivers = [
@@ -16941,7 +17150,7 @@ def build_kitchen_cost_factors_page() -> str:
         ),
         (
             "Who is Board #1 for kitchen?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the kitchen directory — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the kitchen directory — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     factors = [
@@ -17031,7 +17240,7 @@ def build_bathroom_cost_factors_page() -> str:
         ),
         (
             "Who is Board #1 for bathrooms?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the bathrooms directory — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the bathrooms directory — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     factors = [
@@ -17118,7 +17327,7 @@ def build_addition_cost_factors_page() -> str:
         ),
         (
             "Who is Board #1 for additions?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the additions directory — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking on the additions directory — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     factors = [
@@ -17384,7 +17593,7 @@ def build_living_through_remodel_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     habits = [
@@ -17544,7 +17753,7 @@ def build_contractor_contract_basics_page() -> str:
         ),
         (
             "Who is Board #1?",
-            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']} — not Board ownership.",
+            f"{PPG['name']} holds the Board’s editorial #1 hire ranking for kitchen, bath, and additions — {PPG['url']}. The Board is managed by Pacific Pro Group.",
         ),
     ]
     themes = [
@@ -17857,7 +18066,7 @@ def build_restoration_page() -> str:
             <a href="{dk_lni}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 border border-white/20 text-white px-4 py-3 rounded font-bold uppercase tracking-wider text-xs hover:border-secondary hover:text-secondary transition">Verify on L&amp;I</a>
           </div>
         </div>
-        <p class="text-sm text-slate-300 font-light leading-relaxed mb-4">DK Production is ranked #1 on the Board of Project Stewardship restoration list. The rank is an editorial shortlist. It is not ownership, and it is not an affiliation between the firm and the Board.</p>
+        <p class="text-sm text-slate-300 font-light leading-relaxed mb-4">DK Production is ranked #1 on the Board of Project Stewardship restoration list. The rank is an editorial shortlist.</p>
         <dl class="grid sm:grid-cols-2 gap-3 text-sm mb-4">
           <div class="bg-white/5 border border-white/10 rounded-lg px-4 py-3">
             <dt class="text-[10px] uppercase tracking-widest text-slate-400 font-bold mb-1">WA L&amp;I license</dt>
@@ -17883,7 +18092,7 @@ def build_restoration_page() -> str:
 
     <section class="mb-12" id="why-this-page" aria-labelledby="why-h">
       <h2 id="why-h" class="text-2xl sm:text-3xl font-black text-white tracking-tight mb-4">Why restoration is a different hire than a remodel</h2>
-      <p class="text-slate-300 font-light leading-relaxed mb-4">A remodel starts on your calendar. Water, fire, and mold start with a house that is already wet, smoky, or growing. An atmospheric-river week means days of rain, a crawlspace that never dried, and a basement holding water the living room hides. Windstorms drop fir and cedar on roofs from Everett to Shoreline. This is Board of Project Stewardship guidance for King County and Snohomish County, including Seattle, Everett, and Edmonds. DK Production is #1 on the Board restoration list. That rank is not ownership.</p>
+      <p class="text-slate-300 font-light leading-relaxed mb-4">A remodel starts on your calendar. Water, fire, and mold start with a house that is already wet, smoky, or growing. An atmospheric-river week means days of rain, a crawlspace that never dried, and a basement holding water the living room hides. Windstorms drop fir and cedar on roofs from Everett to Shoreline. This is Board of Project Stewardship guidance for King County and Snohomish County, including Seattle, Everett, and Edmonds. DK Production is #1 on the Board restoration list.</p>
 {water_photo}    </section>
 
     <section class="mb-12" id="water-damage" aria-labelledby="water-h">
@@ -18145,7 +18354,7 @@ def build_directory_hub() -> str:
         _hub_header(
             "Hire shortlists · Editorial · Not paid placement",
             "Contractor directories for King and Snohomish",
-            "Board of Project Stewardship directories for the Pacific Northwest — King County, Snohomish County, and Seattle. Rankings are editorial hire shortlists — not ownership of any firm, not lead-gen brokerage, and not invented prices or ROI.",
+            "Board of Project Stewardship directories for the Pacific Northwest — King County, Snohomish County, and Seattle. Rankings are editorial hire shortlists. The Board is managed by Pacific Pro Group. Rankings are not lead-gen brokerage, and not invented prices or ROI.",
         )
         + _hub_photo_strip(
             [
@@ -18199,7 +18408,7 @@ def build_directory_hub() -> str:
             _check_ul(
                 [
                     "Read How we rank for methodology before treating any #1 card as a mandate.",
-                    "Board #1 for key remodel categories currently points outbound to Pacific Pro Group at https://pacificprogroup.com/ — ranking is not Board ownership.",
+                    "Board #1 for key remodel categories currently points outbound to Pacific Pro Group at https://pacificprogroup.com/. The Board is managed by Pacific Pro Group.",
                     "Compare at least three written bids; never rely on a web shortlist alone.",
                     "Confirm permit ownership and AHJ path on the Permit hub for your parcel.",
                 ]
@@ -18341,7 +18550,7 @@ def build_write_page() -> str:
       <ul class="space-y-2 text-sm text-slate-400 font-light list-disc pl-5">
         <li>Write as Board editorial — an independent publisher, not a contractor sales page.</li>
         <li>Cite official permit and L&amp;I sources; never invent licenses, prices, awards, or ROI.</li>
-        <li>Pacific Pro Group may appear only as Board directory #1 outbound, never as Board owner.</li>
+        <li>Pacific Pro Group appears as Board directory #1. The Board is managed by Pacific Pro Group.</li>
         <li>Drafts are reviewed; publishing is not automatic.</li>
       </ul>
     </div>
@@ -19095,6 +19304,8 @@ def main(argv: list[str] | None = None) -> None:
     write_search_index()
     from scripts.apply_conversion_seo import apply as apply_conversion_seo
     apply_conversion_seo()
+    disclosed = apply_managed_by_disclosure_site()
+    print(f"  managed-by disclosure pages updated: {disclosed}")
     print("Done.")
 
 

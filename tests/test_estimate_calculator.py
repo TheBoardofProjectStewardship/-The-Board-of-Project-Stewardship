@@ -31,7 +31,7 @@ class EstimateCalculatorTests(unittest.TestCase):
             "10 – 14 months",
             "4 – 6 months",
             "6 – 8 months",
-            "4–8 months",
+            "4 to 6 months",
             "Planning estimate, not a bid.",
             "Enter square footage",
             'for="est_sqft"',
