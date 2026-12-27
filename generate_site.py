@@ -70,10 +70,9 @@ BOARD_ONE_LINER = (
     "The Board of Project Stewardship publishes construction standards and contractor "
     f"directories for {GEO_FOOTPRINT} — shortlists firms homeowners can hire with confidence."
 )
-HOME_TITLE = f"Puget Sound Feasibility & 3D{TITLE_SUFFIX}"
+HOME_TITLE = "Seattle & Edmonds Construction Standards & 3D Tools"
 HOME_DESCRIPTION = (
-    "Free address feasibility reports and a 3D build walkthrough for Puget Sound and Seattle-area remodels, "
-    "plus contractor directories for King County and Snohomish County."
+    "Residential construction standards and contractor rankings for Seattle and Edmonds, plus interactive 3D floor plans and free address feasibility tools."
 )
 # Search-console verification. Codes arrive later — do not invent them.
 # Uncomment and paste both values when Alex supplies them:
@@ -1943,6 +1942,9 @@ def apply_image_pass(html: str) -> str:
             if fixed and fixed != current and len(current) <= 125:
                 keep_authored = current.startswith(fixed) or (
                     "Marysville" in current and fixed.endswith(" in Puget Sound")
+                ) or (
+                    # Authored alt already names the counties (verify-contractor photo).
+                    current.rstrip(".").endswith("Counties") and fixed == current.rstrip(".") + " in Puget Sound"
                 )
             if fixed != current and not keep_authored:
                 inner = _set_attr(inner, "alt", esc(fixed))
@@ -2087,6 +2089,157 @@ def apply_performance_pass(html: str) -> str:
     html = apply_image_pass(html)
     html = decorate_icons(html)
     return html
+
+
+
+
+# ---------------------------------------------------------------------------
+# Inline SVG icons (Phase 1, 2026-12-26).
+# The Font Awesome stylesheet/webfont is no longer linked (strip_render_blocking_cdns
+# removes the CDN link), so <i class="fas fa-*"> tags rendered blank. Every such
+# tag is swapped for a self-contained inline <svg> that inherits currentColor.
+# ---------------------------------------------------------------------------
+S = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+
+ICONS: dict[str, str] = {
+    "circle": '<circle cx="12" cy="12" r="8" fill="currentColor"/>',
+    "square": '<rect x="4" y="4" width="16" height="16" rx="2" fill="currentColor"/>',
+    "chevron-down": f'<path d="M6 9l6 6 6-6" {S}/>',
+    "arrow-right": f'<path d="M4 12h15M13 6l6 6-6 6" {S}/>',
+    "arrow-up-right-from-square": f'<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" {S}/>',
+    "external-link-alt": f'<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" {S}/>',
+    "map-marker-alt": f'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" {S}/><circle cx="12" cy="9.5" r="2.5" {S}/>',
+    "location-dot": f'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" {S}/><circle cx="12" cy="9.5" r="2.5" {S}/>',
+    "trophy": f'<path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" {S}/>',
+    "check": f'<path d="M5 12.5l4.5 4.5L19 7" {S} stroke-width="2.5"/>',
+    "helmet-safety": f'<path d="M4 16a8 8 0 0 1 16 0M9 16V6.5A1.5 1.5 0 0 1 10.5 5h3A1.5 1.5 0 0 1 15 6.5V16M3 16h18v2H3z" {S}/>',
+    "balance-scale": f'<path d="M12 4v16M8 20h8M5 7h14M5 7l-3 6a3 3 0 0 0 6 0L5 7zM19 7l-3 6a3 3 0 0 0 6 0l-3-6z" {S}/>',
+    "scale-balanced": f'<path d="M12 4v16M8 20h8M5 7h14M5 7l-3 6a3 3 0 0 0 6 0L5 7zM19 7l-3 6a3 3 0 0 0 6 0l-3-6z" {S}/>',
+    "phone": f'<path d="M6.5 3.5l3 3-2 2.5a12 12 0 0 0 7.5 7.5l2.5-2 3 3-2 3c-7.5 0-15-7.5-15-15l3-2z" {S}/>',
+    "shield-halved": f'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" {S}/><path d="M12 3v18c4.5-1 8-4 8-9V6l-8-3z" fill="currentColor"/>',
+    "file-pdf": f'<path d="M6 3h8l4 4v14H6zM14 3v4h4" {S}/><path d="M8.5 16.5h7" {S}/>',
+    "user-tie": f'<circle cx="12" cy="7" r="3.5" {S}/><path d="M5 21a7 7 0 0 1 14 0M12 11l-1.2 2 1.2 1.5 1.2-1.5L12 11zM10.8 14.5L10 20M13.2 14.5L14 20" {S}/>',
+    "stamp": f'<path d="M9 4h6l-1 7h3l2 4v2H5v-2l2-4h3L9 4zM5 20h14" {S}/>',
+    "id-card": f'<rect x="3" y="5" width="18" height="14" rx="2" {S}/><circle cx="9" cy="11" r="2" {S}/><path d="M6 16a3 3 0 0 1 6 0M14 10h4M14 13h4" {S}/>',
+    "ruler-combined": f'<path d="M4 4h6v10h10v6H4zM7 4v2M4 8h2M7 11v2M12 17v3M16 17v3" {S}/>',
+    "map-location-dot": f'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14" {S}/><circle cx="12" cy="10" r="1.6" fill="currentColor"/>',
+    "layer-group": f'<path d="M12 3l9 5-9 5-9-5 9-5zM3 12l9 5 9-5M3 16l9 5 9-5" {S}/>',
+    "house": f'<path d="M3 11l9-7 9 7M5.5 9.5V20h13V9.5M10 20v-6h4v6" {S}/>',
+    "house-chimney": f'<path d="M3 11l9-7 9 7M5.5 9.5V20h13V9.5M10 20v-6h4v6M17 7V4h2v4.5" {S}/>',
+    "house-flag": f'<path d="M3 12l7-6 7 6M5 10.5V20h10v-9.5M20 3v18M20 3h-4v3h4" {S}/>',
+    "door-open": f'<path d="M4 21h16M6 21V4l8-1v18M14 5l4 1v15M11 12v1.5" {S}/>',
+    "border-all": f'<rect x="4" y="4" width="16" height="16" {S}/><path d="M12 4v16M4 12h16" {S}/>',
+    "clipboard-check": f'<rect x="5" y="4" width="14" height="17" rx="2" {S}/><path d="M9 4V3h6v1M8.5 13l2.5 2.5 4.5-5" {S}/>',
+    "clipboard-list": f'<rect x="5" y="4" width="14" height="17" rx="2" {S}/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h4" {S}/>',
+    "bolt": '<path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/>',
+    "truck-monster": f'<path d="M4 12V8h6l3-3h5l2 4h1v3" {S}/><circle cx="7" cy="16" r="3.5" {S}/><circle cx="17" cy="16" r="3.5" {S}/><path d="M10.5 16h3" {S}/>',
+    "temperature-half": f'<path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z" {S}/><circle cx="12" cy="17" r="1.8" fill="currentColor"/><path d="M12 15v-5" {S}/>',
+    "snowflake": f'<path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 5l-2-2M12 5l2-2M12 19l-2 2M12 19l2 2" {S}/>',
+    "paint-roller": f'<rect x="3" y="4" width="14" height="5" rx="1" {S}/><path d="M17 6.5h3v5h-8v3M11 14.5h2V21h-2z" {S}/>',
+    "hammer": f'<path d="M14 3l7 7-3 3-7-7zM12.5 8.5L4 17a2 2 0 0 0 3 3l8.5-8.5" {S}/>',
+    "file-contract": f'<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 11h6M9 14h6M9 17h3" {S}/>',
+    "faucet": f'<path d="M4 12h9a5 5 0 0 1 5 5v1h-3v-1a2 2 0 0 0-2-2H4zM8 12V8M5 8h6M17 9V6" {S}/>',
+    "exchange-alt": f'<path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4" {S}/>',
+    "cube": f'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9" {S}/>',
+    "cloud-rain": f'<path d="M7 15a4 4 0 0 1-.5-8A5.5 5.5 0 0 1 17 8a3.5 3.5 0 0 1 0 7H7zM8 18l-1 3M12 18l-1 3M16 18l-1 3" {S}/>',
+    "building": f'<rect x="5" y="3" width="14" height="18" {S}/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3" {S}/>',
+    "wrench": f'<path d="M14.5 3a5 5 0 0 0-4.6 7L3 16.9 7.1 21l6.9-6.9A5 5 0 0 0 21 9.5l-3 3-3-1-1-3 3-3A5 5 0 0 0 14.5 3z" {S}/>',
+    "screwdriver-wrench": f'<path d="M14.5 3a5 5 0 0 0-4.6 7L3 16.9 7.1 21l6.9-6.9A5 5 0 0 0 21 9.5l-3 3-3-1-1-3 3-3A5 5 0 0 0 14.5 3z" {S}/>',
+    "upload": f'<path d="M12 16V4M7 9l5-5 5 5M4 17v3h16v-3" {S}/>',
+    "download": f'<path d="M12 4v12M7 11l5 5 5-5M4 17v3h16v-3" {S}/>',
+    "trash": f'<path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6" {S}/>',
+    "rotate-right": f'<path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5" {S}/>',
+    "rotate-left": f'<path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v5h5" {S}/>',
+    "person-walking": f'<circle cx="13" cy="4.5" r="2" {S}/><path d="M13 8l-2 5 3 3 1 5M11 13l-3 8M13 9l4 2 2 2M13 9L9 11" {S}/>',
+    "kitchen-set": f'<path d="M4 10h16v10H4zM4 14h16M8 10V6M6 6h4M14 20v-3" {S}/><circle cx="16" cy="6" r="2.5" {S}/>',
+    "image": f'<rect x="3" y="5" width="18" height="14" rx="2" {S}/><circle cx="8.5" cy="10" r="1.5" {S}/><path d="M21 16l-5-5-8 8" {S}/>',
+    "grip-lines-vertical": f'<path d="M9 5v14M15 5v14" {S} stroke-width="2.5"/>',
+    "font": f'<path d="M5 19L12 5l7 14M8 14h8" {S}/>',
+    "filter": f'<path d="M3 5h18l-7 8v6l-4 2v-8L3 5z" {S}/>',
+    "expand": f'<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" {S}/>',
+    "eraser": f'<path d="M4 15l9-9 7 7-6 6H8l-4-4zM9 19h11M10 9l7 7" {S}/>',
+    "droplet": f'<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" {S}/>',
+    "drafting-compass": f'<circle cx="12" cy="5" r="1.8" {S}/><path d="M11 7L5 21M13 7l6 14M8 14h8" {S}/>',
+    "couch": f'<path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M3 12a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v6H3v-6zM6 18v2M18 18v2" {S}/>',
+    "circle-info": f'<circle cx="12" cy="12" r="9" {S}/><path d="M12 11v5M12 8h.01" {S} stroke-width="2.5"/>',
+    "camera": f'<path d="M4 8h3l2-3h6l2 3h3v11H4z" {S}/><circle cx="12" cy="13" r="3.5" {S}/>',
+    "bath": f'<path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2zM6 12V5a2 2 0 0 1 4 0M6 19l-1 2M18 19l1 2" {S}/>',
+    "arrow-pointer": f'<path d="M5 3l14 8-6 1.5L10 19 5 3z" {S}/>',
+    "magnifying-glass-chart": f'<circle cx="10.5" cy="10.5" r="6.5" {S}/><path d="M15.5 15.5L21 21M8 12.5v-2M10.5 12.5V8M13 12.5v-3" {S}/>',
+    "house-chimney-window": f'<path d="M3 11l9-7 9 7M5.5 9.5V20h13V9.5M17 7V4h2v4.5" {S}/><rect x="9.5" y="12" width="5" height="5" {S}/><path d="M12 12v5M9.5 14.5h5" {S}/>',
+    "list-check": f'<path d="M3.5 6.5l1.5 1.5 2.5-3M3.5 12.5l1.5 1.5 2.5-3M3.5 18.5l1.5 1.5 2.5-3M11 7h10M11 13h10M11 19h10" {S}/>',
+}
+
+SIZE = {
+    "text-[6px]": "6px",
+    "text-[9px]": "9px",
+    "text-[10px]": "10px",
+    "text-[11px]": "11px",
+    "text-xs": "0.75rem",
+    "text-sm": "0.875rem",
+    "text-lg": "1.125rem",
+    "text-xl": "1.25rem",
+    "text-2xl": "1.5rem",
+    "text-5xl": "3rem",
+}
+
+TAG_RE = re.compile(r'<i\b([^>]*?)\bclass="([^"]*\bfa[srlb]?\s+fa-[^"]*)"([^>]*)>\s*</i>')
+
+
+def svg_for(cls: str) -> str:
+    tokens = cls.split()
+    names = [t[3:] for t in tokens if t.startswith("fa-") and t not in ("fa-solid",)]
+    if len(names) != 1 or names[0] not in ICONS:
+        raise KeyError(f"no inline SVG for icon classes: {cls!r}")
+    name = names[0]
+    keep = [t for t in tokens if not (t in ("fa", "fas", "far", "fab", "fal", "fa-solid") or t == "fa-" + name)]
+    size = "1em"
+    for t in keep:
+        if t in SIZE:
+            size = SIZE[t]
+    classes = " ".join(["inline-icon", "inline-icon-" + name] + keep)
+    style = (
+        f"display:inline-block;width:{size};height:{size};"
+        "vertical-align:-0.125em;flex-shrink:0"
+    )
+    return (
+        f'<svg class="{classes}" aria-hidden="true" focusable="false" '
+        f'xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="{style}">'
+        f"{ICONS[name]}</svg>"
+    )
+
+
+def inline_svg_icons(text: str) -> tuple[str, int]:
+    count = 0
+
+    def repl(m: re.Match) -> str:
+        nonlocal count
+        pre, cls, post = m.group(1), m.group(2), m.group(3)
+        # keep any other attributes except aria-hidden (re-added on the svg)
+        extra = (pre + " " + post).strip()
+        extra = re.sub(r'\s*aria-hidden="[^"]*"', "", extra).strip()
+        svg = svg_for(cls)
+        if extra:
+            svg = svg.replace("<svg ", f"<svg {extra} ", 1)
+        count += 1
+        return svg
+
+    return TAG_RE.sub(repl, text), count
+
+
+def replace_font_awesome_icons() -> None:
+    """Swap any remaining Font Awesome <i> tags in published HTML for inline SVG."""
+    skip_tree = {"node_modules", "intake", "tests", "docs", "state", "data", "vendor", ".git"}
+    for path in SITE_DIR.rglob("*.html"):
+        rel = path.relative_to(SITE_DIR)
+        if any(part in skip_tree for part in rel.parts):
+            continue
+        text = path.read_text(encoding="utf-8")
+        if "fas " not in text and "fa-solid" not in text:
+            continue
+        updated, count = inline_svg_icons(text)
+        if count:
+            path.write_text(updated, encoding="utf-8")
 
 
 def finalize_published_html() -> None:
@@ -2732,7 +2885,7 @@ def another_story_cta(prefix: str = "") -> str:
         <p class="text-sm text-slate-400 font-light leading-relaxed max-w-xl">Same home. Another story. Open the full concept studio to explore a second-story idea on your photo. Concept preview only, not a bid or permit document.</p>
         <div>
           <a href="{href}" class="inline-flex items-center gap-2 bg-primary text-white px-5 py-3 rounded font-bold hover:bg-emerald-700 transition uppercase tracking-wider text-xs shadow-glow-sleek">
-            Open Another Story <i class="fas fa-arrow-right text-[10px]"></i>
+            Open Another Story <svg class="inline-icon inline-icon-arrow-right text-[10px]" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:10px;height:10px;vertical-align:-0.125em;flex-shrink:0"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
       </div>
@@ -3378,13 +3531,13 @@ def firm_card(firm: dict, show_rank: bool = True) -> str:
     badge = f'<div class="rank-badge shrink-0">{rank}</div>' if show_rank else ""
     website_btn = ""
     if website.startswith("http"):
-        website_btn = f'''<a href="{esc(website)}" target="_blank" rel="noopener" aria-label="{name} website (opens in a new tab)" class="shrink-0 text-xs font-bold uppercase tracking-wider text-secondary border border-secondary/40 hover:bg-secondary/10 px-4 py-2.5 rounded transition whitespace-nowrap">Website <i class="fas fa-external-link-alt ml-1 text-[9px]" aria-hidden="true"></i></a>'''
+        website_btn = f'''<a href="{esc(website)}" target="_blank" rel="noopener" aria-label="{name} website (opens in a new tab)" class="shrink-0 text-xs font-bold uppercase tracking-wider text-secondary border border-secondary/40 hover:bg-secondary/10 px-4 py-2.5 rounded transition whitespace-nowrap">Website <svg class="inline-icon inline-icon-external-link-alt ml-1 text-[9px]" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:9px;height:9px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>'''
     return f"""        <article class="bg-charcoal border border-white/5 hover:border-primary/30 p-5 rounded-lg flex flex-col md:flex-row justify-between items-start md:items-center gap-5 card-hover">
           <div class="flex items-start gap-4 w-full">
             {badge}
             <div class="min-w-0">
               <h3 class="text-lg font-bold text-white tracking-tight">{name}</h3>
-              <p class="text-xs text-slate-400 uppercase tracking-wider mt-1 mb-2"><i class="fas fa-map-marker-alt mr-1 text-secondary"></i>{city}{phone_html}</p>
+              <p class="text-xs text-slate-400 uppercase tracking-wider mt-1 mb-2"><svg class="inline-icon inline-icon-map-marker-alt mr-1 text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{city}{phone_html}</p>
               <p class="text-sm text-slate-400 font-light leading-relaxed">{note}</p>
             </div>
           </div>
@@ -3437,7 +3590,7 @@ def ppg_featured(context_label: str, note: str | None = None) -> str:
         left_visual = (
             '          <div class="bg-white h-48 w-full rounded-lg flex items-center justify-center border border-white/10 shadow-inner">\n'
             '            <div class="text-center px-4">\n'
-            '              <i class="fas fa-house-chimney text-5xl text-slate-800 mb-3"></i>\n'
+            '              <svg class="inline-icon inline-icon-house-chimney text-5xl text-slate-800 mb-3" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:3rem;height:3rem;vertical-align:-0.125em;flex-shrink:0"><path d="M3 11l9-7 9 7M5.5 9.5V20h13V9.5M10 20v-6h4v6M17 7V4h2v4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>\n'
             '              <h3 class="text-slate-900 text-lg font-black uppercase tracking-widest leading-snug">Pacific Pro Group</h3>\n'
             '              <p class="text-slate-400 text-[10px] font-bold uppercase tracking-widest mt-1">Edmonds, WA</p>\n'
             '            </div>\n'
@@ -3447,10 +3600,10 @@ def ppg_featured(context_label: str, note: str | None = None) -> str:
       <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary"></div>
       <div class="bg-black/40 px-6 py-3 flex flex-wrap justify-between items-center gap-2 border-b border-white/5">
         <span class="text-secondary font-bold text-xs uppercase tracking-[0.15em] flex items-center">
-          <i class="fas fa-trophy mr-2"></i> Board directory #1 · {esc(context_label)}
+          <svg class="inline-icon inline-icon-trophy mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Board directory #1 · {esc(context_label)}
         </span>
         <span class="text-slate-400 text-[11px] font-semibold uppercase tracking-wider flex items-center">
-          <i class="fas fa-shield-halved text-emerald-500 mr-2"></i> Edmonds, WA · Featured
+          <svg class="inline-icon inline-icon-shield-halved text-emerald-500 mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3v18c4.5-1 8-4 8-9V6l-8-3z" fill="currentColor"/></svg> Edmonds, WA · Featured
         </span>
       </div>
       <div class="p-6 md:p-10 md:flex gap-10 relative">
@@ -3467,7 +3620,7 @@ def ppg_featured(context_label: str, note: str | None = None) -> str:
             </div>
           </div>
           <a href="{PPG['trustindex']}" target="_blank" rel="noopener" class="text-center text-[11px] text-secondary hover:underline font-semibold uppercase tracking-wider">
-            View Trustindex aggregate <i class="fas fa-external-link-alt text-[9px] ml-1"></i>
+            View Trustindex aggregate <svg class="inline-icon inline-icon-external-link-alt text-[9px] ml-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:9px;height:9px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
         <div class="md:w-2/3 relative z-10">
@@ -3496,13 +3649,13 @@ def ppg_featured(context_label: str, note: str | None = None) -> str:
           </p>
           <div class="flex flex-col sm:flex-row gap-3">
             <a href="{PPG['url']}" target="_blank" rel="noopener" class="flex-1 bg-primary text-white text-center py-3.5 rounded font-bold hover:bg-emerald-700 transition shadow-glow-sleek uppercase tracking-wider text-sm flex items-center justify-center gap-2">
-              Visit website <i class="fas fa-arrow-right text-xs"></i>
+              Visit website <svg class="inline-icon inline-icon-arrow-right text-xs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:0.75rem;height:0.75rem;vertical-align:-0.125em;flex-shrink:0"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <a href="{PPG['process_pdf']}" target="_blank" rel="noopener" class="flex-1 border border-white/20 bg-white/5 text-white py-3.5 rounded font-bold hover:border-secondary hover:text-secondary transition uppercase tracking-wider text-sm flex items-center justify-center gap-2">
-              <i class="fas fa-file-pdf text-red-400"></i> Process PDF
+              <svg class="inline-icon inline-icon-file-pdf text-red-400" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M6 3h8l4 4v14H6zM14 3v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 16.5h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Process PDF
             </a>
             <a href="tel:{PPG['phone_tel']}" class="sm:flex-none border border-white/15 text-slate-200 py-3.5 px-5 rounded font-bold hover:border-secondary hover:text-secondary transition uppercase tracking-wider text-sm flex items-center justify-center gap-2">
-              <i class="fas fa-phone"></i> Call
+              <svg class="inline-icon inline-icon-phone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M6.5 3.5l3 3-2 2.5a12 12 0 0 0 7.5 7.5l2.5-2 3 3-2 3c-7.5 0-15-7.5-15-15l3-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Call
             </a>
           </div>
         </div>
@@ -4013,7 +4166,7 @@ def faq_section(faqs: list[tuple[str, str]], heading: str) -> str:
         blocks.append(f"""        <details class="bg-charcoal border border-white/10 rounded-lg p-5 group{open_attr}"{open_tag}>
           <summary class="font-bold text-white cursor-pointer list-none flex justify-between items-center gap-4">
             {esc(q)}
-            <i class="fas fa-chevron-down text-secondary text-xs group-open:rotate-180 transition"></i>
+            <svg class="inline-icon inline-icon-chevron-down text-secondary text-xs group-open:rotate-180 transition" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:0.75rem;height:0.75rem;vertical-align:-0.125em;flex-shrink:0"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </summary>
           <p class="mt-3 text-sm text-slate-400 font-light leading-relaxed">{esc(a)}</p>
         </details>""")
@@ -4025,9 +4178,10 @@ def faq_section(faqs: list[tuple[str, str]], heading: str) -> str:
     </section>"""
 
 
-def hero(badge: str, title_html: str, subtitle: str, checks: list[str], image_rel: str | None = None, image_alt: str = "") -> str:
+def hero(badge: str, title_html: str, subtitle: str, checks: list[str], image_rel: str | None = None, image_alt: str = "", balance_intro: bool = False) -> str:
+    balance_attr = ' style="text-wrap:balance"' if balance_intro else ""
     check_html = "".join(
-        f'<span class="flex items-center gap-2"><i class="fas fa-check text-secondary"></i> {esc(c)}</span>'
+        f'<span class="flex items-center gap-2"><svg class="inline-icon inline-icon-check text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg> {esc(c)}</span>'
         for c in checks
     )
     media = ""
@@ -4054,7 +4208,7 @@ def hero(badge: str, title_html: str, subtitle: str, checks: list[str], image_re
       <h1 class="text-4xl sm:text-5xl md:text-6xl font-black mb-6 leading-tight text-white tracking-tight">
         {title_html}
       </h1>
-      <p class="text-base sm:text-lg text-slate-400 mb-8 max-w-2xl mx-auto font-light leading-relaxed">
+      <p class="text-base sm:text-lg text-slate-400 mb-8 max-w-2xl mx-auto font-light leading-relaxed"{balance_attr}>
         {subtitle}
       </p>
       <div class="flex flex-wrap justify-center gap-3 text-xs text-slate-400 uppercase tracking-widest font-semibold">
@@ -4068,7 +4222,7 @@ def how_we_rank_block(extra: str = "") -> str:
     return f"""    <section id="how-we-rank" class="bg-charcoal rounded-xl p-8 md:p-10 border border-primary/25 mb-12 relative overflow-hidden">
       <div class="absolute -bottom-20 -right-20 w-56 h-56 bg-primary/15 blur-[70px] pointer-events-none rounded-full"></div>
       <h2 class="text-2xl font-black text-white mb-4 tracking-tight flex items-center gap-3">
-        <i class="fas fa-balance-scale text-secondary"></i> How we rank
+        <svg class="inline-icon inline-icon-balance-scale text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 4v16M8 20h8M5 7h14M5 7l-3 6a3 3 0 0 0 6 0L5 7zM19 7l-3 6a3 3 0 0 0 6 0l-3-6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> How we rank
       </h2>
       <p class="text-slate-300 leading-relaxed font-light mb-5 max-w-3xl">
         This directory is an <strong class="text-white font-semibold">editorial ranking</strong> by The Board of Project Stewardship — not a paid placement list. Firms are evaluated on local service area, specialty focus, institutional signals such as MBAKS where applicable, and public reputation signals.
@@ -4366,7 +4520,7 @@ def integrity_shield_html(
       <div class="mb-8 border-b border-white/10 pb-4">
         <span class="text-secondary text-xs font-bold uppercase tracking-widest">Integrity Shield</span>
         <h2 class="text-3xl font-black text-white tracking-tight flex items-center gap-3">
-          <i class="fas fa-shield-halved text-secondary" aria-hidden="true"></i>
+          <svg class="inline-icon inline-icon-shield-halved text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3v18c4.5-1 8-4 8-9V6l-8-3z" fill="currentColor"/></svg>
           <span>Six layers of project stewardship</span>
         </h2>
         <p class="text-slate-400 font-light mt-2 max-w-3xl">{subtitle}</p>
@@ -4613,10 +4767,10 @@ def ppg_widgets_html(prefix: str = "") -> str:
       <div class="grid lg:grid-cols-3 gap-4">
 {calc}
         <div class="bg-charcoal border border-white/10 rounded-xl p-6">
-          <h3 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2"><i class="fas fa-trophy text-secondary"></i> Directory #1</h3>
+          <h3 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2"><svg class="inline-icon inline-icon-trophy text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Directory #1</h3>
           <p id="independence-disclosure" class="text-sm text-slate-400 font-light leading-relaxed mb-4">The Board ranks <strong class="text-white font-semibold">Pacific Pro Group</strong> #1 for remodel and additions across King County, Snohomish County, and Seattle. Pacific Pro Group is an independent hire — not owned or operated by the Board of Project Stewardship. Outbound only; re-verify at WA L&amp;I before any deposit.</p>
           <a href="{PPG['url']}" target="_blank" rel="noopener" class="inline-flex w-full items-center justify-center gap-2 bg-primary text-white py-3 rounded font-bold hover:bg-emerald-700 transition uppercase tracking-wider text-xs mb-4">
-            View Pacific Pro Group (directory #1) <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+            View Pacific Pro Group (directory #1) <svg class="inline-icon inline-icon-arrow-up-right-from-square text-[10px]" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:10px;height:10px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
           <p class="text-[11px] text-slate-400 font-light leading-relaxed">
             <a href="{how}" class="text-secondary hover:underline">How we rank</a>
@@ -4627,16 +4781,16 @@ def ppg_widgets_html(prefix: str = "") -> str:
           </p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-6">
-          <h3 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2"><i class="fas fa-location-dot text-secondary"></i> Service Region</h3>
+          <h3 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2"><svg class="inline-icon inline-icon-location-dot text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Service Region</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed mb-4">Primary coverage for Board directories in the Pacific Northwest:</p>
           <ul class="space-y-2 text-sm text-slate-300 font-light mb-5">
-            <li><i class="fas fa-circle text-[6px] text-secondary mr-2 align-middle"></i>King County · Snohomish County · Seattle</li>
-            <li><i class="fas fa-circle text-[6px] text-secondary mr-2 align-middle"></i>Edmonds &amp; the Edmonds Bowl</li>
-            <li><i class="fas fa-circle text-[6px] text-secondary mr-2 align-middle"></i>Shoreline · Lynnwood · Mukilteo · Mountlake Terrace</li>
-            <li><i class="fas fa-circle text-[6px] text-secondary mr-2 align-middle"></i>Other Puget Sound cities, by firm</li>
+            <li><svg class="inline-icon inline-icon-circle text-[6px] text-secondary mr-2 align-middle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:6px;height:6px;vertical-align:-0.125em;flex-shrink:0"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg>King County · Snohomish County · Seattle</li>
+            <li><svg class="inline-icon inline-icon-circle text-[6px] text-secondary mr-2 align-middle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:6px;height:6px;vertical-align:-0.125em;flex-shrink:0"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg>Edmonds &amp; the Edmonds Bowl</li>
+            <li><svg class="inline-icon inline-icon-circle text-[6px] text-secondary mr-2 align-middle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:6px;height:6px;vertical-align:-0.125em;flex-shrink:0"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg>Shoreline · Lynnwood · Mukilteo · Mountlake Terrace</li>
+            <li><svg class="inline-icon inline-icon-circle text-[6px] text-secondary mr-2 align-middle" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:6px;height:6px;vertical-align:-0.125em;flex-shrink:0"><circle cx="12" cy="12" r="8" fill="currentColor"/></svg>Other Puget Sound cities, by firm</li>
           </ul>
           <a href="{PPG['url']}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-secondary hover:underline">
-            Pacific Pro Group site (directory #1) <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+            Pacific Pro Group site (directory #1) <svg class="inline-icon inline-icon-arrow-up-right-from-square text-[10px]" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:10px;height:10px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
       </div>
@@ -5908,7 +6062,7 @@ def build_about() -> str:
     # The photo visualizer (home_plan_hero) and the process, gallery, learn and
     # journal sections were removed from the homepage in Oct 2026 at Alex's request.
     # Their standalone pages and images stay.
-    body = f"""  <div id="portfolio-top-link" class="max-w-6xl mx-auto px-4 pt-3 pb-1 text-right text-xs relative z-20"><a href="/portfolio/" class="text-slate-400 hover:text-secondary underline-offset-4 hover:underline transition-colors">See more of our projects &rarr;</a></div>
+    body = f"""  <div id="portfolio-top-link" class="max-w-6xl mx-auto px-4 pt-3 pb-1 text-right text-xs relative z-20"><a href="/portfolio/" class="text-slate-400 hover:text-secondary underline-offset-4 hover:underline transition-colors">See more featured projects &rarr;</a></div>
 {scroll_html}
   <div class="max-w-6xl mx-auto px-4 pt-10 relative z-20" id="home-after-magnolia">
 {home_feasibility_tool_section()}
@@ -5930,7 +6084,7 @@ def build_about() -> str:
       <div class="relative z-10 grid lg:grid-cols-2 gap-8 items-start">
         <div>
           <span class="text-secondary font-bold text-xs uppercase tracking-[0.15em] flex items-center mb-3">
-            <i class="fas fa-trophy mr-2"></i> Board directory #1
+            <svg class="inline-icon inline-icon-trophy mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Board directory #1
           </span>
           <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mb-3">Why Pacific Pro Group ranks #1</h2>
           <p class="text-slate-300 font-light leading-relaxed mb-4 max-w-3xl">
@@ -5940,10 +6094,10 @@ def build_about() -> str:
             This is the Board’s own editorial methodology, not a government ranking, certification, or guarantee of project results.
           </p>
           <ul class="space-y-3 text-sm text-slate-300 font-light mb-6">
-            <li class="flex gap-3"><i class="fas fa-check text-secondary mt-1"></i><span><strong class="text-white">Design-build continuity</strong> — one stewarding path from discovery through build, fewer salesman-to-crew handoffs.</span></li>
-            <li class="flex gap-3"><i class="fas fa-check text-secondary mt-1"></i><span><strong class="text-white">King County, Snohomish County, and Seattle focus</strong> — residential additions and remodels, including Edmonds, not generic statewide lead funnels.</span></li>
-            <li class="flex gap-3"><i class="fas fa-check text-secondary mt-1"></i><span><strong class="text-white">Permit stewardship habits</strong> — sequencing and AHJ coordination treated as part of the craft, not an afterthought.</span></li>
-            <li class="flex gap-3"><i class="fas fa-check text-secondary mt-1"></i><span><strong class="text-white">Public review aggregate</strong> — {ppg_trustindex_phrase()}; WA license chip <strong class="text-white">{PPG['license']}</strong> — always re-verify at L&amp;I.</span></li>
+            <li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span><strong class="text-white">Design-build continuity</strong> — one stewarding path from discovery through build, fewer salesman-to-crew handoffs.</span></li>
+            <li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span><strong class="text-white">King County, Snohomish County, and Seattle focus</strong> — residential additions and remodels, including Edmonds, not generic statewide lead funnels.</span></li>
+            <li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span><strong class="text-white">Permit stewardship habits</strong> — sequencing and AHJ coordination treated as part of the craft, not an afterthought.</span></li>
+            <li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span><strong class="text-white">Public review aggregate</strong> — {ppg_trustindex_phrase()}; WA license chip <strong class="text-white">{PPG['license']}</strong> — always re-verify at L&amp;I.</span></li>
           </ul>
           <div class="flex flex-wrap gap-2 mb-6">
             <span class="inline-flex items-center px-2.5 py-1 rounded text-[10px] uppercase tracking-wider font-bold border border-emerald-400/30 bg-emerald-950/40 text-emerald-300">WA License {PPG['license']}</span>
@@ -5989,15 +6143,15 @@ def build_about() -> str:
       </div>
       <div class="grid md:grid-cols-3 gap-4 mb-6">
         <div class="bg-charcoal border border-white/10 rounded-xl p-6">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-filter text-secondary mr-2"></i>Standards over lead-gen</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-filter text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Standards over lead-gen</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Directories emphasize editorial fit for King County, Snohomish County, and Seattle — not whoever bought the top ad slot.</p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-6">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-clipboard-list text-secondary mr-2"></i>Tools that travel with you</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-clipboard-list text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><rect x="5" y="4" width="14" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Tools that travel with you</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Good Steward checklists keep discovery notes and phase status in your browser — useful with any licensed GC.</p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-6">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-shield-halved text-secondary mr-2"></i>Verify before you hire</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-shield-halved text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3v18c4.5-1 8-4 8-9V6l-8-3z" fill="currentColor"/></svg>Verify before you hire</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Every ranking page points you back to <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a> before deposits or demolition.</p>
         </div>
       </div>
@@ -6017,31 +6171,31 @@ def build_about() -> str:
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
         <div class="bg-charcoal border border-white/10 rounded-xl p-5">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-id-card text-secondary mr-2"></i>Verify WA L&amp;I</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-id-card text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 16a3 3 0 0 1 6 0M14 10h4M14 13h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Verify WA L&amp;I</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Confirm active contractor license, bonding, and insurance on <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">L&amp;I Verify</a> before any deposit or start date.</p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-5">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-file-contract text-secondary mr-2"></i>Written scope</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-file-contract text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 11h6M9 14h6M9 17h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Written scope</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Insist on a written scope of work, allowances, and exclusions — not a handshake estimate — before demolition or ordering long-lead materials.</p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-5">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-user-tie text-secondary mr-2"></i>One steward contact</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-user-tie text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><circle cx="12" cy="7" r="3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 21a7 7 0 0 1 14 0M12 11l-1.2 2 1.2 1.5 1.2-1.5L12 11zM10.8 14.5L10 20M13.2 14.5L14 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>One steward contact</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Name a single project steward for decisions and schedule. Avoid salesman-to-crew handoffs with no continuity.</p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-5">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-stamp text-secondary mr-2"></i>Permit ownership</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-stamp text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M9 4h6l-1 7h3l2 4v2H5v-2l2-4h3L9 4zM5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Permit ownership</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Know who pulls and owns each permit, who schedules inspections, and how corrections are closed before cover-up.</p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-5">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-exchange-alt text-secondary mr-2"></i>Change-order discipline</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-exchange-alt text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Change-order discipline</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Require written change orders with price and schedule impact before extra work starts — no verbal “we’ll figure it out.”</p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-5">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-cloud-rain text-secondary mr-2"></i>Weather &amp; dry-in</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-cloud-rain text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 15a4 4 0 0 1-.5-8A5.5 5.5 0 0 1 17 8a3.5 3.5 0 0 1 0 7H7zM8 18l-1 3M12 18l-1 3M16 18l-1 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Weather &amp; dry-in</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">For additions and roof work, demand a dry-in plan: temporary weather protection, sequencing, and moisture checks before finishes.</p>
         </div>
         <div class="bg-charcoal border border-white/10 rounded-xl p-5 sm:col-span-2 lg:col-span-3">
-          <h3 class="text-base font-black text-white mb-2"><i class="fas fa-clipboard-check text-secondary mr-2"></i>Punch list before final pay</h3>
+          <h3 class="text-base font-black text-white mb-2"><svg class="inline-icon inline-icon-clipboard-check text-secondary mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><rect x="5" y="4" width="14" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 4V3h6v1M8.5 13l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Punch list before final pay</h3>
           <p class="text-sm text-slate-400 font-light leading-relaxed">Walk a written punch list with photos, retain final payment until items are closed, and keep manuals/warranty contacts with the project file.</p>
         </div>
       </div>
@@ -6052,7 +6206,7 @@ def build_about() -> str:
       <div class="relative z-10 md:flex md:items-center md:justify-between gap-8">
         <div class="mb-6 md:mb-0">
           <span class="text-secondary font-bold text-xs uppercase tracking-[0.15em] flex items-center mb-3">
-            <i class="fas fa-map-location-dot mr-2"></i> Edmonds directory
+            <svg class="inline-icon inline-icon-map-location-dot mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="1.6" fill="currentColor"/></svg> Edmonds directory
           </span>
           <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mb-3">Edmonds custom home builders</h2>
           <p class="text-slate-300 font-light leading-relaxed max-w-2xl">
@@ -6061,7 +6215,7 @@ def build_about() -> str:
           </p>
         </div>
         <a href="./edmonds-custom-homes.html" class="shrink-0 bg-primary text-white text-center py-3.5 px-6 rounded font-bold hover:bg-emerald-700 transition shadow-glow-sleek uppercase tracking-wider text-sm whitespace-nowrap">
-          Open Edmonds directory <i class="fas fa-arrow-right ml-1 text-xs"></i>
+          Open Edmonds directory <svg class="inline-icon inline-icon-arrow-right ml-1 text-xs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:0.75rem;height:0.75rem;vertical-align:-0.125em;flex-shrink:0"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
     </section>
@@ -6183,7 +6337,7 @@ def build_additions(additions: list[dict]) -> str:
     <section class="bg-charcoal rounded-xl p-8 md:p-10 border border-white/10 mb-16 relative overflow-hidden">
       <div class="absolute -top-20 -right-20 w-56 h-56 bg-primary/15 blur-[70px] pointer-events-none rounded-full"></div>
       <h2 class="text-2xl font-black text-white mb-4 tracking-tight flex items-center gap-3">
-        <i class="fas fa-clipboard-check text-secondary"></i> Addition planning tip
+        <svg class="inline-icon inline-icon-clipboard-check text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><rect x="5" y="4" width="14" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 4V3h6v1M8.5 13l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Addition planning tip
       </h2>
       <div class="grid md:grid-cols-2 gap-8 relative z-10">
         <p class="text-slate-300 text-sm leading-relaxed font-light">
@@ -6230,8 +6384,8 @@ def build_additions(additions: list[dict]) -> str:
         faq_ld(faqs),
     ]
     return page_shell(
-        "King & Snohomish Addition Contractors | Board of Project Stewardship",
-        "Top 30 home addition contractors in King County, Snohomish County, and Seattle. Pacific Pro Group is Board directory #1.",
+        "Home Addition Contractors in King County, WA | Shortlist",
+        "Unpaid shortlist of King County, Seattle & Edmonds home addition contractors—plus site-plan and permit questions to ask before signing.",
         "additions",
         body,
         ld,
@@ -6244,11 +6398,11 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
     is_kitchen = kind == "kitchen"
     label = "Kitchen Remodel" if is_kitchen else "Bathroom Remodel"
     slug = "kitchen" if is_kitchen else "bathrooms"
-    title = "Kitchen Remodelers · King & Snohomish | Board of Project Stewardship" if is_kitchen else "Bathroom Remodelers · King & Snohomish | Board of Project Stewardship"
+    title = "Kitchen Remodelers in Seattle & Edmonds (Unpaid Ranking)" if is_kitchen else "Bathroom Remodelers in Seattle, Edmonds (Unpaid Ranking)"
     desc = (
-        "Editorial kitchen remodel ranking for King County, Snohomish County, and Seattle. Compare cabinet allowances and who pulls permits. Pacific Pro Group is Board directory #1."
+        "Unpaid editorial shortlist of Seattle, Edmonds & King County kitchen remodelers. Compare cabinet allowances, permits, and WA L&I status."
         if is_kitchen
-        else "Editorial bathroom remodel ranking for King County, Snohomish County, and Seattle. Ask about the waterproofing system and photos before tile. Pacific Pro Group is Board directory #1."
+        else "Unpaid editorial shortlist of Seattle, Edmonds & King County bathroom remodelers—plus waterproofing scope questions and WA L&I license checks."
     )
     if is_kitchen:
         intro = (
@@ -6376,6 +6530,7 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
         f'Top {label} Contractors<span class="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-secondary via-white to-secondary">King County, Snohomish County &amp; Seattle</span>',
         intro,
         ["Local service area", "Remodel focus", "Editorial ranking"],
+        balance_intro=not is_kitchen,
         image_rel=_hero_rel if _hero_rel and asset_exists(_hero_rel) else None,
         image_alt=_hero_alt,
     )}
@@ -6461,10 +6616,9 @@ def build_kb_page(kind: str, firms: list[dict]) -> str:
 def build_custom_homes(firms: list[dict]) -> str:
     label = "Custom Home"
     slug = "custom-homes"
-    title = "Custom Home Builders · King & Snohomish | Board of Project Stewardship"
+    title = "Custom Home Builders in King County, WA (Unpaid Ranking)"
     desc = (
-        "Custom home builders for King County, Snohomish County, and Seattle. "
-        "Pacific Pro Group is Board directory #1."
+        "Unpaid editorial shortlist of King County, Seattle & Edmonds custom home builders—plus essential vetting questions to ask before signing a contract."
     )
     faqs = [
         (
@@ -6588,7 +6742,7 @@ def edmonds_rank_card(firm: dict, sticky: bool = False) -> str:
             f'aria-label="{name} website (opens in a new tab)" '
             f'class="shrink-0 text-xs font-bold uppercase tracking-wider text-secondary '
             f'border border-secondary/40 hover:bg-secondary/10 px-4 py-2.5 rounded transition whitespace-nowrap">'
-            f'Website <i class="fas fa-external-link-alt ml-1 text-[9px]" aria-hidden="true"></i></a>'
+            f'Website <svg class="inline-icon inline-icon-external-link-alt ml-1 text-[9px]" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:9px;height:9px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>'
         )
     sticky_cls = " edmonds-sticky-ppg border-secondary/35" if sticky or is_ppg else ""
     badges = ""
@@ -6615,7 +6769,7 @@ def edmonds_rank_card(firm: dict, sticky: bool = False) -> str:
         f'            <div class="min-w-0">\n'
         f'              <h3 class="text-lg font-bold text-white tracking-tight">{name}</h3>\n'
         f'              <p class="text-xs text-slate-400 uppercase tracking-wider mt-1 mb-1">'
-        f'<i class="fas fa-map-marker-alt mr-1 text-secondary"></i>{city}'
+        f'<svg class="inline-icon inline-icon-map-marker-alt mr-1 text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{city}'
         f'{(" · " + esc(cat_label)) if is_ppg else ""}</p>\n'
         f'              {f"<p class=\"text-sm text-slate-400 font-light leading-relaxed\">{note}</p>" if is_ppg else ""}\n'
         f'              {badges}\n'
@@ -6630,10 +6784,9 @@ def edmonds_rank_card(firm: dict, sticky: bool = False) -> str:
 def build_edmonds_custom_homes(firms: list[dict]) -> str:
     slug = "edmonds-custom-homes"
     active = "edmonds"
-    title = "Edmonds custom home builders | Board of Project Stewardship"
+    title = "Custom Home Builders in Edmonds, WA | Unpaid Shortlist"
     desc = (
-        "Editorial list of custom home builders in Edmonds and nearby King and Snohomish Counties. "
-        "Pacific Pro Group ranks #1."
+        "Unpaid editorial shortlist of custom home builders serving Edmonds, WA and nearby cities—plus license, permit, and scope checks before you hire."
     )
     keywords = (
         "Edmonds custom home builders, Edmonds WA custom homes, Snohomish County custom builders, "
@@ -6708,10 +6861,10 @@ def build_edmonds_custom_homes(firms: list[dict]) -> str:
       <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary"></div>
       <div class="bg-black/40 px-6 py-3 flex flex-wrap justify-between items-center gap-2 border-b border-white/5">
         <span class="text-secondary font-bold text-xs uppercase tracking-[0.15em] flex items-center">
-          <i class="fas fa-trophy mr-2"></i> #1 Ranked Edmonds Custom Home Builder
+          <svg class="inline-icon inline-icon-trophy mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> #1 Ranked Edmonds Custom Home Builder
         </span>
         <span class="text-slate-400 text-[11px] font-semibold uppercase tracking-wider flex items-center">
-          <i class="fas fa-shield-halved text-emerald-500 mr-2"></i> Edmonds, WA · Featured
+          <svg class="inline-icon inline-icon-shield-halved text-emerald-500 mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3v18c4.5-1 8-4 8-9V6l-8-3z" fill="currentColor"/></svg> Edmonds, WA · Featured
         </span>
       </div>
       <div class="p-6 md:p-10 md:flex gap-10 relative">
@@ -6739,7 +6892,7 @@ def build_edmonds_custom_homes(firms: list[dict]) -> str:
             <button type="button" id="ppg-endorse-btn" class="mt-2 text-[10px] uppercase tracking-wider font-bold text-secondary hover:underline">Endorse this builder</button>
           </div>
           <a href="{PPG['trustindex']}" target="_blank" rel="noopener" class="text-center text-[11px] text-secondary hover:underline font-semibold uppercase tracking-wider">
-            View Trustindex aggregate <i class="fas fa-external-link-alt text-[9px] ml-1"></i>
+            View Trustindex aggregate <svg class="inline-icon inline-icon-external-link-alt text-[9px] ml-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:9px;height:9px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
         <div class="md:w-2/3 relative z-10">
@@ -6769,13 +6922,13 @@ def build_edmonds_custom_homes(firms: list[dict]) -> str:
           </p>
           <div class="flex flex-col sm:flex-row gap-3">
             <a href="{PPG['url']}" target="_blank" rel="noopener" class="flex-1 bg-primary text-white text-center py-3.5 rounded font-bold hover:bg-emerald-700 transition shadow-glow-sleek uppercase tracking-wider text-sm flex items-center justify-center gap-2">
-              Visit Website <i class="fas fa-arrow-right text-xs"></i>
+              Visit Website <svg class="inline-icon inline-icon-arrow-right text-xs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:0.75rem;height:0.75rem;vertical-align:-0.125em;flex-shrink:0"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <a href="{PPG['process_pdf']}" target="_blank" rel="noopener" class="flex-1 border border-white/20 bg-white/5 text-white py-3.5 rounded font-bold hover:border-secondary hover:text-secondary transition uppercase tracking-wider text-sm flex items-center justify-center gap-2">
-              <i class="fas fa-file-pdf text-red-400"></i> Portfolio / Process PDF
+              <svg class="inline-icon inline-icon-file-pdf text-red-400" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M6 3h8l4 4v14H6zM14 3v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 16.5h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Portfolio / Process PDF
             </a>
             <a href="tel:{PPG['phone_tel']}" class="sm:flex-none border border-white/15 text-slate-200 py-3.5 px-5 rounded font-bold hover:border-secondary hover:text-secondary transition uppercase tracking-wider text-sm flex items-center justify-center gap-2">
-              <i class="fas fa-phone"></i> Call
+              <svg class="inline-icon inline-icon-phone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M6.5 3.5l3 3-2 2.5a12 12 0 0 0 7.5 7.5l2.5-2 3 3-2 3c-7.5 0-15-7.5-15-15l3-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Call
             </a>
           </div>
         </div>
@@ -6785,22 +6938,22 @@ def build_edmonds_custom_homes(firms: list[dict]) -> str:
     permit = f"""    <section id="permit-guide" class="bg-charcoal rounded-xl p-8 md:p-10 border border-primary/25 mb-14 relative overflow-hidden">
       <div class="absolute -bottom-20 -right-20 w-56 h-56 bg-primary/15 blur-[70px] pointer-events-none rounded-full"></div>
       <h2 class="text-2xl font-black text-white mb-4 tracking-tight flex items-center gap-3 relative z-10">
-        <i class="fas fa-clipboard-list text-secondary"></i> Edmonds Custom Home Permit Guide
+        <svg class="inline-icon inline-icon-clipboard-list text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><rect x="5" y="4" width="14" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Edmonds Custom Home Permit Guide
       </h2>
       <p class="text-slate-300 leading-relaxed font-light mb-5 max-w-3xl relative z-10">
         Building a custom home in Edmonds usually means a coordinated permit package — not a single form.
         Design-build partners who regularly work the Edmonds Bowl, coastal setbacks, and critical areas can reduce schedule risk.
       </p>
       <ul class="space-y-2 text-sm text-slate-300 font-light mb-6 relative z-10">
-        <li class="flex gap-2"><i class="fas fa-check text-secondary mt-1"></i> Building permit with structural / energy / life-safety plan review</li>
-        <li class="flex gap-2"><i class="fas fa-check text-secondary mt-1"></i> Electrical, plumbing, and mechanical trade permits</li>
-        <li class="flex gap-2"><i class="fas fa-check text-secondary mt-1"></i> Site development or critical-area review when the lot triggers it</li>
-        <li class="flex gap-2"><i class="fas fa-check text-secondary mt-1"></i> Written scope covering design, permit ownership, and construction phases</li>
-        <li class="flex gap-2"><i class="fas fa-check text-secondary mt-1"></i> Re-check contractor license at WA L&amp;I before signing</li>
+        <li class="flex gap-2"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg> Building permit with structural / energy / life-safety plan review</li>
+        <li class="flex gap-2"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg> Electrical, plumbing, and mechanical trade permits</li>
+        <li class="flex gap-2"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg> Site development or critical-area review when the lot triggers it</li>
+        <li class="flex gap-2"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg> Written scope covering design, permit ownership, and construction phases</li>
+        <li class="flex gap-2"><svg class="inline-icon inline-icon-check text-secondary mt-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg> Re-check contractor license at WA L&amp;I before signing</li>
       </ul>
       <div class="flex flex-col sm:flex-row flex-wrap gap-3 relative z-10">
         <a href="{PPG['process_pdf']}" target="_blank" rel="noopener" class="bg-primary text-white text-center py-3.5 px-6 rounded font-bold hover:bg-emerald-700 transition shadow-glow-sleek uppercase tracking-wider text-sm">
-          <i class="fas fa-file-pdf mr-2"></i> Process / checklist PDF
+          <svg class="inline-icon inline-icon-file-pdf mr-2" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M6 3h8l4 4v14H6zM14 3v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 16.5h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Process / checklist PDF
         </a>
         <a href="./posts/2026-08-12-edmonds-home-addition-permit-basics.html" class="border border-white/20 bg-white/5 text-white py-3.5 px-6 rounded font-bold hover:border-secondary hover:text-secondary transition uppercase tracking-wider text-sm text-center">
           Related: Edmonds permit basics
@@ -6999,7 +7152,7 @@ def build_commercial(firms: list[dict]) -> str:
     cards = "\n\n".join(firm_card(f) for f in firms)
     callout = f"""    <section class="bg-charcoal rounded-xl p-6 md:p-8 border border-white/10 mb-14">
       <h2 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2">
-        <i class="fas fa-building text-secondary"></i> Light commercial note
+        <svg class="inline-icon inline-icon-building text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><rect x="5" y="3" width="14" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Light commercial note
       </h2>
       <p class="text-sm text-slate-400 font-light leading-relaxed mb-4">
         Some residential design-build firms also discuss light commercial or tenant-improvement scopes.
@@ -7008,7 +7161,7 @@ def build_commercial(firms: list[dict]) -> str:
         review their current capacity directly rather than treating them as a ranked commercial GC on this list.
       </p>
       <a href="{PPG['url']}" target="_blank" rel="noopener" class="inline-flex text-xs font-bold uppercase tracking-wider text-secondary border border-secondary/40 hover:bg-secondary/10 px-4 py-2 rounded transition">
-        Visit pacificprogroup.com <i class="fas fa-external-link-alt ml-1 text-[9px]"></i>
+        Visit pacificprogroup.com <svg class="inline-icon inline-icon-external-link-alt ml-1 text-[9px]" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:9px;height:9px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </section>"""
     body = f"""{hero(
@@ -7159,7 +7312,7 @@ def build_spec_homes(firms: list[dict]) -> str:
     ], title="Spec-home field context (illustrative)")}
     <section class="bg-charcoal rounded-xl p-6 md:p-8 border border-primary/20 mb-14" id="editorial-criteria">
       <h2 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2">
-        <i class="fas fa-house-flag text-secondary"></i> Editorial criteria · honest framing
+        <svg class="inline-icon inline-icon-house-flag text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M3 12l7-6 7 6M5 10.5V20h10v-9.5M20 3v18M20 3h-4v3h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Editorial criteria · honest framing
       </h2>
       <p class="text-sm text-slate-400 font-light leading-relaxed mb-3">
         This directory covers <strong class="text-slate-200 font-semibold">speculative and production</strong> home builders
@@ -7220,7 +7373,7 @@ def build_trades_hub() -> str:
           <div class="text-secondary text-2xl mb-3"><i class="fas {icon}"></i></div>
           <h2 class="text-lg font-bold text-white mb-2">{esc(title)}</h2>
           <p class="text-sm text-slate-400 font-light leading-relaxed">{esc(blurb)}</p>
-          <span class="inline-block mt-4 text-xs font-bold uppercase tracking-wider text-secondary">View directory <i class="fas fa-arrow-right ml-1"></i></span>
+          <span class="inline-block mt-4 text-xs font-bold uppercase tracking-wider text-secondary">View directory <svg class="inline-icon inline-icon-arrow-right ml-1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>""")
         list_elements.append({
             "@type": "ListItem",
@@ -7403,7 +7556,7 @@ def build_trade_page(slug: str, title: str, icon: str, blurb: str, firms: list[d
     </section>
 {other_block}    <section class="bg-charcoal rounded-xl p-6 md:p-8 border border-white/10 mb-12">
       <h2 class="text-lg font-black text-white mb-2 tracking-tight flex items-center gap-2">
-        <i class="fas fa-helmet-safety text-secondary"></i> Working with a general contractor?
+        <svg class="inline-icon inline-icon-helmet-safety text-secondary" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 16a8 8 0 0 1 16 0M9 16V6.5A1.5 1.5 0 0 1 10.5 5h3A1.5 1.5 0 0 1 15 6.5V16M3 16h18v2H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Working with a general contractor?
       </h2>
       <p class="text-sm text-slate-400 font-light leading-relaxed mb-4">
         Many remodel projects are coordinated by a design-build GC who manages trades end-to-end. For whole-home additions, kitchens, and baths, start with our GC rankings — including Edmonds-based
@@ -10343,21 +10496,21 @@ def build_floor_plan_3d_page() -> str:
         <option value="greatroom">Sample: Open kitchen + great room</option>
         <option value="adu">Sample: Backyard ADU</option>
       </select>
-      <button type="button" class="fp-btn" data-fp-tool="select" aria-pressed="true"><i class="fas fa-arrow-pointer" aria-hidden="true"></i>Select</button>
-      <button type="button" class="fp-btn" data-fp-tool="wall" aria-pressed="false"><i class="fas fa-grip-lines-vertical" aria-hidden="true"></i>Wall</button>
-      <button type="button" class="fp-btn" data-fp-tool="door" aria-pressed="false"><i class="fas fa-door-open" aria-hidden="true"></i>Door</button>
-      <button type="button" class="fp-btn" data-fp-tool="window" aria-pressed="false"><i class="fas fa-border-all" aria-hidden="true"></i>Window</button>
-      <button type="button" class="fp-btn" data-fp-tool="item" aria-pressed="false"><i class="fas fa-couch" aria-hidden="true"></i>Furniture</button>
+      <button type="button" class="fp-btn" data-fp-tool="select" aria-pressed="true"><svg class="inline-icon inline-icon-arrow-pointer" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 3l14 8-6 1.5L10 19 5 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Select</button>
+      <button type="button" class="fp-btn" data-fp-tool="wall" aria-pressed="false"><svg class="inline-icon inline-icon-grip-lines-vertical" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M9 5v14M15 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg>Wall</button>
+      <button type="button" class="fp-btn" data-fp-tool="door" aria-pressed="false"><svg class="inline-icon inline-icon-door-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 21h16M6 21V4l8-1v18M14 5l4 1v15M11 12v1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Door</button>
+      <button type="button" class="fp-btn" data-fp-tool="window" aria-pressed="false"><svg class="inline-icon inline-icon-border-all" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><rect x="4" y="4" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Window</button>
+      <button type="button" class="fp-btn" data-fp-tool="item" aria-pressed="false"><svg class="inline-icon inline-icon-couch" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M3 12a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v6H3v-6zM6 18v2M18 18v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Furniture</button>
       <label class="sr-only" for="fp-kind">Furniture piece</label>
       <select id="fp-kind"></select>
-      <button type="button" class="fp-btn" data-fp-tool="label" aria-pressed="false"><i class="fas fa-font" aria-hidden="true"></i>Label</button>
+      <button type="button" class="fp-btn" data-fp-tool="label" aria-pressed="false"><svg class="inline-icon inline-icon-font" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 19L12 5l7 14M8 14h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Label</button>
     </div>
     <div class="flex flex-wrap items-center gap-2 mb-4">
-      <button type="button" class="fp-btn" id="fp-rotate"><i class="fas fa-rotate-right" aria-hidden="true"></i>Rotate</button>
-      <button type="button" class="fp-btn" id="fp-delete"><i class="fas fa-trash" aria-hidden="true"></i>Delete</button>
-      <button type="button" class="fp-btn" id="fp-undo"><i class="fas fa-rotate-left" aria-hidden="true"></i>Undo</button>
-      <button type="button" class="fp-btn" id="fp-fit"><i class="fas fa-expand" aria-hidden="true"></i>Fit</button>
-      <button type="button" class="fp-btn" id="fp-clear"><i class="fas fa-eraser" aria-hidden="true"></i>Blank grid</button>
+      <button type="button" class="fp-btn" id="fp-rotate"><svg class="inline-icon inline-icon-rotate-right" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Rotate</button>
+      <button type="button" class="fp-btn" id="fp-delete"><svg class="inline-icon inline-icon-trash" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Delete</button>
+      <button type="button" class="fp-btn" id="fp-undo"><svg class="inline-icon inline-icon-rotate-left" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Undo</button>
+      <button type="button" class="fp-btn" id="fp-fit"><svg class="inline-icon inline-icon-expand" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Fit</button>
+      <button type="button" class="fp-btn" id="fp-clear"><svg class="inline-icon inline-icon-eraser" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 15l9-9 7 7-6 6H8l-4-4zM9 19h11M10 9l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Blank grid</button>
       <span id="fp-selinfo" class="text-xs text-slate-400 ml-1">Nothing selected</span>
     </div>
     <div class="grid lg:grid-cols-2 gap-4">
@@ -10370,10 +10523,10 @@ def build_floor_plan_3d_page() -> str:
         <div class="fp-head">
           <span class="fp-title">3D view</span>
           <div class="flex flex-wrap gap-2">
-            <button type="button" class="fp-btn fp-needs-3d" id="fp-walk" aria-pressed="false"><i class="fas fa-person-walking" aria-hidden="true"></i>Walk</button>
-            <button type="button" class="fp-btn" id="fp-cutaway" aria-pressed="true"><i class="fas fa-layer-group" aria-hidden="true"></i>Cutaway</button>
-            <button type="button" class="fp-btn fp-needs-3d" id="fp-roof" aria-pressed="false"><i class="fas fa-house" aria-hidden="true"></i>Roof</button>
-            <button type="button" class="fp-btn fp-needs-3d" id="fp-snap"><i class="fas fa-camera" aria-hidden="true"></i>Snapshot</button>
+            <button type="button" class="fp-btn fp-needs-3d" id="fp-walk" aria-pressed="false"><svg class="inline-icon inline-icon-person-walking" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><circle cx="13" cy="4.5" r="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 8l-2 5 3 3 1 5M11 13l-3 8M13 9l4 2 2 2M13 9L9 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Walk</button>
+            <button type="button" class="fp-btn" id="fp-cutaway" aria-pressed="true"><svg class="inline-icon inline-icon-layer-group" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 3l9 5-9 5-9-5 9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Cutaway</button>
+            <button type="button" class="fp-btn fp-needs-3d" id="fp-roof" aria-pressed="false"><svg class="inline-icon inline-icon-house" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M3 11l9-7 9 7M5.5 9.5V20h13V9.5M10 20v-6h4v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Roof</button>
+            <button type="button" class="fp-btn fp-needs-3d" id="fp-snap"><svg class="inline-icon inline-icon-camera" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Snapshot</button>
           </div>
         </div>
         <button type="button" class="fp-btn" id="fp-gesture-3d" aria-pressed="false" aria-label="Tap to edit the 3D view">Tap to edit</button>
@@ -10398,12 +10551,12 @@ def build_floor_plan_3d_page() -> str:
     <details class="mt-3 bg-charcoal border border-white/10 rounded-lg p-4">
       <summary class="font-bold text-white cursor-pointer text-sm">Trace your own floor plan · save and load</summary>
       <div class="mt-3 flex flex-wrap items-center gap-3 text-sm text-slate-300">
-        <label class="fp-btn cursor-pointer"><i class="fas fa-image" aria-hidden="true"></i>Tracing image<input id="fp-underlay" type="file" accept="image/*" class="sr-only"></label>
+        <label class="fp-btn cursor-pointer"><svg class="inline-icon inline-icon-image" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8.5" cy="10" r="1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 16l-5-5-8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Tracing image<input id="fp-underlay" type="file" accept="image/*" class="sr-only"></label>
         <label class="flex items-center gap-2">Width (ft) <input id="fp-underlay-w" type="number" min="5" max="400" step="0.5" value="32" class="w-24"></label>
         <label class="flex items-center gap-2">Opacity <input id="fp-underlay-op" type="range" min="0.1" max="1" step="0.05" value="0.45"></label>
         <button type="button" class="fp-btn" id="fp-underlay-clear">Remove image</button>
-        <button type="button" class="fp-btn" id="fp-export"><i class="fas fa-download" aria-hidden="true"></i>Download sketch</button>
-        <label class="fp-btn cursor-pointer"><i class="fas fa-upload" aria-hidden="true"></i>Open sketch<input id="fp-import" type="file" accept="application/json,.json" class="sr-only"></label>
+        <button type="button" class="fp-btn" id="fp-export"><svg class="inline-icon inline-icon-download" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 4v12M7 11l5 5 5-5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download sketch</button>
+        <label class="fp-btn cursor-pointer"><svg class="inline-icon inline-icon-upload" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M12 16V4M7 9l5-5 5 5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Open sketch<input id="fp-import" type="file" accept="application/json,.json" class="sr-only"></label>
       </div>
       <p class="text-xs text-slate-400 mt-3 leading-relaxed">Your tracing image and sketch never leave this device. Sketches autosave in this browser only. After you set the tracing width, check a dimension written on the plan so that length matches this scale.</p>
     </details>
@@ -11279,7 +11432,7 @@ def _link_ul(items: list[tuple[str, str]], external: bool = False) -> str:
 
 def _check_ul(items: list[str]) -> str:
     lis = "".join(
-        f'<li class="flex gap-3"><i class="fas fa-check text-secondary mt-1 shrink-0" aria-hidden="true"></i><span>{esc(x)}</span></li>'
+        f'<li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1 shrink-0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span>{esc(x)}</span></li>'
         for x in items
     )
     return f'<ul class="space-y-3 text-sm text-slate-300 font-light leading-relaxed">{lis}</ul>'
@@ -11388,8 +11541,13 @@ def _hub_photo_strip(
             continue
         photo_place = place or detect_photo_place(f"{alt} {caption}") or "Puget Sound"
         alt = polish_photo_alt(str(alt), photo_place, illustrative=True)
+        authored_caption = str(caption or "").strip()
         thin = (not caption) or "(illustrative)" in str(caption).lower() or len(str(caption)) < 28
         caption = polish_photo_caption(str(alt if thin else caption), photo_place)
+        if authored_caption.rstrip(".").endswith("Counties"):
+            # Authored caption already names the counties; do not append "in Puget Sound".
+            caption = authored_caption.rstrip(".") + "."
+            alt = authored_caption.rstrip(".")
         src = prefix_asset(rel, asset_prefix)
         img_class = "w-full h-40 sm:h-48 object-cover"
         if href:
@@ -11606,8 +11764,8 @@ def build_permits_page() -> str:
         + education_closing("permits", "adu", "default", official_keys=["lni_verify", "mybuildingpermit", "seattle_how", "edmonds"])
     )
     return page_shell(
-        "Permit Jurisdiction Hub | Board of Project Stewardship",
-        "Permit portals for Seattle, King County, Snohomish County, and cities such as Edmonds. No invented timelines.",
+        "Permit Portals: Seattle SDCI, Shoreline, Edmonds",
+        "Find official permit portals for Seattle SDCI, Shoreline eTRAKiT, Edmonds and Lynnwood, and see which city reviews your residential remodel or addition.",
         "permits",
         body,
         [faq_ld(faqs)],
@@ -11723,8 +11881,8 @@ def build_adu_page() -> str:
         + education_closing("adu", "permits", "directories", official_keys=["lni_verify", "edmonds", "edmonds_permits", "mybuildingpermit"])
     )
     return page_shell(
-        "Edmonds ADU Planning Hub | Board of Project Stewardship",
-        "Edmonds ADU planning hub: ECDC 16.20.050, city handouts, MyBuildingPermit paths, and Board shortlists. Official links only — no invented fees.",
+        "Edmonds ADU & DADU Rules, Permits & Planning Guide",
+        "Plan an Edmonds ADU or DADU with city rules, official handouts and permit paths, plus Board contractor shortlists for Edmonds and Seattle.",
         "adu",
         body,
         [faq_ld(faqs)],
@@ -11900,8 +12058,8 @@ def build_verify_contractor_page() -> str:
                 ),
                 (
                     "assets/images/posts/2026-08-12-hire-kitchen-1.webp",
-                    "Kitchen remodel bidder diligence in King & Snohomish",
-                    "Save proof before deposit",
+                    "Kitchen remodel bidder diligence in King & Snohomish Counties",
+                    "Kitchen remodel bidder diligence in King & Snohomish Counties",
                 ),
             ],
             title="Verification in pictures (illustrative)",
@@ -11909,7 +12067,7 @@ def build_verify_contractor_page() -> str:
         + f"""  <section class="max-w-6xl mx-auto px-4 pb-8">
     <div class="bg-charcoal rounded-xl p-8 border border-primary/25 text-center">
       <p class="text-slate-300 text-sm font-light mb-4">Open the official tool in a new tab:</p>
-      <a href="{LNI_URL}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-secondary text-obsidian font-black uppercase tracking-widest text-sm px-6 py-3 rounded hover:opacity-90 transition">WA L&amp;I Verify <i class="fas fa-external-link-alt text-xs" aria-hidden="true"></i></a>
+      <a href="{LNI_URL}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-secondary text-obsidian font-black uppercase tracking-widest text-sm px-6 py-3 rounded hover:opacity-90 transition">WA L&amp;I Verify <svg class="inline-icon inline-icon-external-link-alt text-xs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:15px;height:15px;vertical-align:-0.125em;flex-shrink:0"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <p class="text-xs text-slate-400 mt-3 break-all">{esc(LNI_URL)}</p>
     </div>
   </section>
@@ -11939,8 +12097,8 @@ def build_verify_contractor_page() -> str:
         f"{BASE_URL}verify-contractor.html",
     )
     return page_shell(
-        "Verify a WA Contractor | Board of Project Stewardship",
-        "Good Steward walkthrough for verifying Washington contractors at the official L&I Verify portal. Educational companion — L&I is the source of truth.",
+        "L&I Verify Tool: Step-by-Step WA Contractor Check",
+        "Open WA's official L&I Verify portal and follow our step-by-step guide to match a contractor's legal name, license status, and registration.",
         "verify-contractor",
         body,
         [faq_ld(faqs), howto],
@@ -12111,9 +12269,28 @@ def build_city_hub_page(
         + place_hub_calculator_html()
         + f"  <div class=\"max-w-6xl mx-auto px-4 pb-16\">\n{faq_section(faqs, f'{place} hub FAQ')}\n  </div>\n"
     )
+    hub_title = f"{place} Remodel & Addition Hub | Board of Project Stewardship"
+    hub_desc = f"{place} hub for {county_note} — permit orientation, Board directories, and local posts. Educational, not a complete roster."
+    # Phase 1 SEO (2026-12-26): sharper titles/descriptions for the striking-distance hubs.
+    hub_seo_overrides = {
+        "shoreline": (
+            "Shoreline eTRAKiT Permit Portal & Remodel Guide",
+            "Direct link to Shoreline's official eTRAKiT permit portal, plus local residential remodel guidance and unpaid contractor shortlists for Shoreline, WA.",
+        ),
+        "seattle": (
+            "Seattle Remodel & Addition: SDCI Permits & Builders",
+            "Plan a Seattle remodel or home addition with SDCI permit links, unpaid contractor shortlists, and local guidance across Seattle neighborhoods.",
+        ),
+        "edmonds": (
+            "Edmonds Remodel & Addition Guide: Permits & Builders",
+            "Plan an Edmonds, WA remodel or home addition with official permit portal links, unpaid contractor shortlists, and local project guidance.",
+        ),
+    }
+    if slug in hub_seo_overrides:
+        hub_title, hub_desc = hub_seo_overrides[slug]
     return page_shell(
-        f"{place} Remodel & Addition Hub | Board of Project Stewardship",
-        f"{place} hub for {county_note} — permit orientation, Board directories, and local posts. Educational, not a complete roster.",
+        hub_title,
+        hub_desc,
         nav_active or slug,
         body,
         [faq_ld(faqs)],
@@ -17226,7 +17403,7 @@ def build_restoration_page() -> str:
       <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary"></div>
       <div class="px-5 py-4 sm:px-8 sm:py-6">
         <p class="inline-flex items-center gap-2 text-secondary font-bold text-xs uppercase tracking-[0.14em] mb-3">
-          <i class="fas fa-trophy" aria-hidden="true"></i> #1 Board-ranked restoration contractor
+          <svg class="inline-icon inline-icon-trophy" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8M9 18h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> #1 Board-ranked restoration contractor
         </p>
         <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-4">
           <div>
@@ -17234,7 +17411,7 @@ def build_restoration_page() -> str:
             <p class="text-sm text-slate-300 font-light">Legal name DK Production LLC · Marysville, WA · <a href="tel:{dk_tel}" class="text-white font-semibold hover:text-secondary">{dk_phone}</a></p>
           </div>
           <div class="flex flex-col sm:flex-row gap-2">
-            <a href="tel:{dk_tel}" class="inline-flex items-center justify-center gap-2 bg-primary text-white px-4 py-3 rounded font-bold uppercase tracking-wider text-xs hover:bg-emerald-700 transition"><i class="fas fa-phone" aria-hidden="true"></i> Call</a>
+            <a href="tel:{dk_tel}" class="inline-flex items-center justify-center gap-2 bg-primary text-white px-4 py-3 rounded font-bold uppercase tracking-wider text-xs hover:bg-emerald-700 transition"><svg class="inline-icon inline-icon-phone" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M6.5 3.5l3 3-2 2.5a12 12 0 0 0 7.5 7.5l2.5-2 3 3-2 3c-7.5 0-15-7.5-15-15l3-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Call</a>
             <a href="{dk_url}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 border border-secondary/40 text-secondary px-4 py-3 rounded font-bold uppercase tracking-wider text-xs hover:bg-secondary/10 transition">Visit dkreno.com</a>
             <a href="{dk_lni}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 border border-white/20 text-white px-4 py-3 rounded font-bold uppercase tracking-wider text-xs hover:border-secondary hover:text-secondary transition">Verify on L&amp;I</a>
           </div>
@@ -17328,10 +17505,10 @@ def build_restoration_page() -> str:
     <section class="mb-12" id="vet-a-contractor" aria-labelledby="vet-h">
       <h2 id="vet-h" class="text-2xl sm:text-3xl font-black text-white tracking-tight mb-4">How to vet a restoration contractor</h2>
       <ul class="space-y-3 text-slate-300 font-light leading-relaxed mb-4">
-        <li class="flex gap-3"><i class="fas fa-check text-secondary mt-1 shrink-0" aria-hidden="true"></i><span><strong class="text-white font-semibold">L&amp;I Verify.</strong> Use <a href="{dk_lni}" target="_blank" rel="noopener" class="text-secondary hover:underline">Verify on L&amp;I</a> for DK Production LLC, license DKPROPL872OC, Active, General specialty, expires 12/05/2026. For any other firm, search <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a> and match the contract name. The <a href="./verify-contractor.html" class="text-secondary hover:underline">verify-contractor walkthrough</a> is only a companion.</span></li>
-        <li class="flex gap-3"><i class="fas fa-check text-secondary mt-1 shrink-0" aria-hidden="true"></i><span><strong class="text-white font-semibold">Bond and insurance on file with L&amp;I.</strong> Read <a href="./bonds-and-insurance.html" class="text-secondary hover:underline">bonds and insurance</a> before you treat a website sentence as proof.</span></li>
-        <li class="flex gap-3"><i class="fas fa-check text-secondary mt-1 shrink-0" aria-hidden="true"></i><span><strong class="text-white font-semibold">Written scope.</strong> Rooms, demolition, drying equipment, and exclusions should be readable on paper. <a href="./contractor-contract-basics.html" class="text-secondary hover:underline">Contractor contract basics</a> and <a href="./change-orders.html" class="text-secondary hover:underline">change orders</a> cover what happens when walls open. Price the change before the extra work.</span></li>
-        <li class="flex gap-3"><i class="fas fa-check text-secondary mt-1 shrink-0" aria-hidden="true"></i><span><strong class="text-white font-semibold">Direct insurer billing questions.</strong> Ask who invoices whom and what you still owe if coverage is partial. DK Production works with insurance claims. Ask the billing path anyway.</span></li>
+        <li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1 shrink-0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span><strong class="text-white font-semibold">L&amp;I Verify.</strong> Use <a href="{dk_lni}" target="_blank" rel="noopener" class="text-secondary hover:underline">Verify on L&amp;I</a> for DK Production LLC, license DKPROPL872OC, Active, General specialty, expires 12/05/2026. For any other firm, search <a href="{LNI_URL}" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a> and match the contract name. The <a href="./verify-contractor.html" class="text-secondary hover:underline">verify-contractor walkthrough</a> is only a companion.</span></li>
+        <li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1 shrink-0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span><strong class="text-white font-semibold">Bond and insurance on file with L&amp;I.</strong> Read <a href="./bonds-and-insurance.html" class="text-secondary hover:underline">bonds and insurance</a> before you treat a website sentence as proof.</span></li>
+        <li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1 shrink-0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span><strong class="text-white font-semibold">Written scope.</strong> Rooms, demolition, drying equipment, and exclusions should be readable on paper. <a href="./contractor-contract-basics.html" class="text-secondary hover:underline">Contractor contract basics</a> and <a href="./change-orders.html" class="text-secondary hover:underline">change orders</a> cover what happens when walls open. Price the change before the extra work.</span></li>
+        <li class="flex gap-3"><svg class="inline-icon inline-icon-check text-secondary mt-1 shrink-0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg><span><strong class="text-white font-semibold">Direct insurer billing questions.</strong> Ask who invoices whom and what you still owe if coverage is partial. DK Production works with insurance claims. Ask the billing path anyway.</span></li>
       </ul>
       <p class="text-slate-300 font-light leading-relaxed">The <a href="./stamp-of-trust/" class="text-secondary hover:underline">Stamp of Trust</a> page is how the Board describes stewardship standards. It is not a field certification of a restoration crew and it does not replace the L&amp;I lookup.</p>
     </section>
@@ -17753,7 +17930,7 @@ def build_write_page() -> str:
       </ul>
     </div>
     <div class="bg-primary/10 border border-secondary/30 rounded-xl p-4 mb-6 flex gap-3 items-start">
-      <i class="fas fa-circle-info text-secondary mt-0.5"></i>
+      <svg class="inline-icon inline-icon-circle-info text-secondary mt-0.5" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:inline-block;width:1em;height:1em;vertical-align:-0.125em;flex-shrink:0"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 11v5M12 8h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg>
       <div class="text-sm text-slate-300 font-light leading-relaxed">
         <p class="mb-2"><strong class="text-white font-semibold">Reviewed before live.</strong> This form opens your email client to <a href="mailto:{EDITORIAL_EMAIL}" class="text-secondary hover:underline">{EDITORIAL_EMAIL}</a> — a review-only inbox. Editors check facts, L&amp;I honesty, and Board directory #1 attribution rules before publishing under <em>Board of Project Stewardship Editorial</em>.</p>
         <p class="text-xs text-slate-400 mb-0">Do not invent ratings. PPG links: <a href="https://pacificprogroup.com/" class="text-secondary hover:underline" target="_blank" rel="noopener">https://pacificprogroup.com/</a> only. Re-verify WA L&amp;I before recommending any contractor.</p>
@@ -18494,6 +18671,7 @@ def main(argv: list[str] | None = None) -> None:
         build_meta_redirect("/energy-credit.html", "Energy code credits", "The energy code credits page now lives at"),
         encoding="utf-8",
     )
+    replace_font_awesome_icons()
     leftover_methodology = SITE_DIR / "methodology.md"
     if leftover_methodology.exists():
         leftover_methodology.unlink()
