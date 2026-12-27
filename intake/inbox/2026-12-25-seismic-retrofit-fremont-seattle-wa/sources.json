@@ -1,0 +1,73 @@
+{
+  "producer": "hermes",
+  "agent": "source-verifier",
+  "generated_at": "2026-12-25T11:52:00Z",
+  "sources": [
+    {
+      "url": "https://www.seattle.gov/sdci/permits/permits-we-issue-(a-z)/earthquake-home-retrofit-permit",
+      "title": "Earthquake Home Retrofit Permit — Seattle SDCI",
+      "retrieved": "2026-12-25",
+      "supports": "Prescriptive Standard Plan sets, ABC retrofit sequence, reduced permit fees, ~2-week initial review, subject-to-field-inspection option for engineered voluntary retrofits."
+    },
+    {
+      "url": "https://www.seattle.gov/sdci/about-us/who-we-are/emergency-management---landslides-earthquakes-and-flooding",
+      "title": "Emergency Management — Landslides, Earthquakes & Flooding — Seattle SDCI",
+      "retrieved": "2026-12-25",
+      "supports": "Seattle residential earthquake hazard and preparedness guidance."
+    },
+    {
+      "url": "https://www.seattle.gov/sdci/permits/how-do-you-get-a-permit",
+      "title": "How Do You Get a Permit — Seattle SDCI",
+      "retrieved": "2026-12-25",
+      "supports": "SDCI permitting workflow overview."
+    },
+    {
+      "url": "https://cosaccela.seattle.gov/portal/",
+      "title": "Seattle Services Portal",
+      "retrieved": "2026-12-25",
+      "supports": "Online building permit application, plan upload, and inspection scheduling."
+    },
+    {
+      "url": "https://www.dnr.wa.gov/programs-and-services/geology/geologic-hazards/earthquakes-and-faults",
+      "title": "Earthquakes and Faults — Washington State DNR",
+      "retrieved": "2026-12-25",
+      "supports": "Regional seismic sources: Cascadia Subduction Zone, Seattle Fault Zone, and deep intraslab earthquakes."
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "Verify a Contractor, Tradesperson or Business — WA L&I",
+      "retrieved": "2026-12-25",
+      "supports": "Official contractor registration, bond, and insurance verification."
+    },
+    {
+      "url": "https://www.hilti.com/",
+      "title": "Hilti",
+      "retrieved": "2026-12-25",
+      "supports": "Concrete expansion and epoxy adhesive anchoring systems."
+    },
+    {
+      "url": "https://www.redheadanchoring.com/",
+      "title": "ITW Red Head",
+      "retrieved": "2026-12-25",
+      "supports": "Mechanical wedge anchors and epoxy concrete anchoring."
+    },
+    {
+      "url": "https://www.weyerhaeuser.com/",
+      "title": "Weyerhaeuser",
+      "retrieved": "2026-12-25",
+      "supports": "Structural-rated CDX plywood and Douglas fir framing lumber."
+    },
+    {
+      "url": "https://www.gp.com/",
+      "title": "Georgia-Pacific Building Products",
+      "retrieved": "2026-12-25",
+      "supports": "Plytanium Structural-1 plywood sheathing."
+    },
+    {
+      "url": "https://www.protectowrap.com/",
+      "title": "Protecto Wrap",
+      "retrieved": "2026-12-25",
+      "supports": "Sill sealers and moisture barrier membranes."
+    }
+  ]
+}

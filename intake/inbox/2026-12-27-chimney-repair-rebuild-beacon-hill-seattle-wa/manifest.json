@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-27-chimney-repair-rebuild-beacon-hill-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-27T12:10:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Chimney Repair and Rebuild Beacon Hill Seattle WA — SDCI URM Chimney Rules, Earthquake Bracing, Crowns, Flue Liners and Hiring",
+    "date": "2026-12-27",
+    "slug": "chimney-repair-rebuild-beacon-hill-seattle-wa",
+    "description": "A Beacon Hill, Seattle, WA homeowner guide to chimney repair and rebuild: SDCI Director's Rule 07-2025 for unreinforced masonry chimneys, permits, earthquake bracing, chimney crowns and caps, flue liners, roof flashing, inspections, and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-27. DESKTOP-B69F181 online; board-intake inbox had no 2026-12-27 packets. Topic: Chimney repair and rebuild in Beacon Hill, Seattle, WA (in scope; editorial_scope check in_scope matched beacon hill and seattle; neither Beacon Hill nor chimney repair used in last 14 posts). 9 genuinely new images generated 2026-12-27 with a free image generator (built-in generator not available to this run; Gemini image API returned 402 credits depleted), converted to 1600x900 webp. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}

@@ -1,0 +1,55 @@
+{
+  "producer": "hermes",
+  "agent": "research-verifier",
+  "generated_at": "2026-12-22T11:50:00Z",
+  "sources": [
+    {
+      "title": "Electrical Permit — Seattle Department of Construction and Inspections (SDCI)",
+      "url": "https://www.seattle.gov/construction-and-inspections/permits/permits-we-issue-(a-z)/electrical-permit",
+      "retrieved": "2026-12-22",
+      "supports": "Seattle electrical permit triggers, 2023 Seattle Electrical Code Article 80 OTC vs plan review, WA electrical contractor + Seattle business license requirement, SDCI Tips 104/132/339, and free video coaching"
+    },
+    {
+      "title": "Apply for New or Upgraded Electric Service — Seattle City Light",
+      "url": "https://www.seattle.gov/city-light/construction-services/apply-for-new-or-upgraded-service",
+      "retrieved": "2026-12-22",
+      "supports": "Online Electric Service Application requirement for service alterations/upgrades, RESC guide, and April 1, 2026 transition from Pre-Application meetings to Early Design Guidance"
+    },
+    {
+      "title": "Capacity, Load and Electrical Service — Seattle City Light",
+      "url": "https://www.seattle.gov/city-light/construction-services/apply-for-new-or-upgraded-service/capacity-load-and-service-questions",
+      "retrieved": "2026-12-22",
+      "supports": "Definitions of electrical service, panel, capacity, peak/available load, and load-study requirements before adding EV chargers or heat pumps"
+    },
+    {
+      "title": "Electrical Contractor Licensing — Washington State L&I",
+      "url": "https://www.lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrical-contractor",
+      "retrieved": "2026-12-22",
+      "supports": "Separate Washington electrical contractor license requirements, assigned master electrician/administrator, bond, and insurance"
+    },
+    {
+      "title": "Verify a Contractor, Tradesperson or Business — Washington State L&I",
+      "url": "https://secure.lni.wa.gov/verify/",
+      "retrieved": "2026-12-22",
+      "supports": "Public verification of active electrical contractor license, surety bond, insurance, and workers' compensation coverage"
+    },
+    {
+      "title": "Hiring a Contractor — Washington State L&I",
+      "url": "https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/",
+      "retrieved": "2026-12-22",
+      "supports": "Washington homeowner checklist for written contracts, permits, and payment milestones"
+    },
+    {
+      "title": "Lead Renovation, Repair and Painting Program — U.S. EPA",
+      "url": "https://www.epa.gov/lead/renovation-repair-and-painting-program",
+      "retrieved": "2026-12-22",
+      "supports": "Federal Lead RRP certification and containment rules when cutting pre-1978 painted interior plaster, drywall, or exterior siding"
+    },
+    {
+      "title": "Lead-Based Paint Program — Washington Department of Commerce",
+      "url": "https://www.commerce.wa.gov/community-opportunities/lead-based-paint/",
+      "retrieved": "2026-12-22",
+      "supports": "Washington state lead-safe renovation standards for pre-1978 residential homes"
+    }
+  ]
+}

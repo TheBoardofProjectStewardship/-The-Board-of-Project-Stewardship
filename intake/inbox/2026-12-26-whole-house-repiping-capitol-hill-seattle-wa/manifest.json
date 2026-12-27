@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-26-whole-house-repiping-capitol-hill-seattle-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-26T11:50:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Whole-House Repiping Capitol Hill Seattle WA — King County Plumbing Permits, Galvanized Pipe Replacement, PEX vs. Copper and Hiring",
+    "date": "2026-12-26",
+    "slug": "whole-house-repiping-capitol-hill-seattle-wa",
+    "description": "A Capitol Hill, Seattle, WA homeowner guide to whole-house repiping: Public Health – Seattle & King County plumbing permits, galvanized steel pipe replacement, PEX-a vs. Type L copper, water service sizing, pressure testing, and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-26. DESKTOP-B69F181 online at 3:44 AM PT; board-intake inbox had no 2026-12-26 packets. Topic: Whole-house repiping in Capitol Hill, Seattle, WA (in scope under Dec 4 2026 editorial scope; editorial_scope check in_scope matched capitol hill and seattle; neither Capitol Hill nor whole-house repiping used in last 14 posts). 9 genuinely new images generated via built-in image generator. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}

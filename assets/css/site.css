@@ -541,7 +541,8 @@ header .site-seal {
 }
 .feas-row {
   align-items: center;
-  padding: 0.35rem 0;
+  padding: 0.2rem 0;
+  min-height: 44px;
   cursor: pointer;
 }
 .feas-name { flex: 1 1 auto; min-width: 0; color: #f8fafc; font-size: 0.9rem; }
@@ -559,7 +560,12 @@ header .site-seal {
   margin: 0.1rem 0 0;
   accent-color: #166534;
 }
-.feas-row .feas-input { margin-top: 0; }
+.feas-row .feas-input,
+.feas-tier .feas-input {
+  width: 44px;
+  height: 44px;
+  margin: 0;
+}
 .feas-input:focus-visible {
   outline: 2px solid #4ade80;
   outline-offset: 2px;
@@ -570,6 +576,9 @@ header .site-seal {
   cursor: pointer;
   font-size: 0.75rem;
   font-weight: 700;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
 }
 .feas-detail-body {
   margin-top: 0.35rem;
@@ -609,13 +618,14 @@ header .site-seal {
 .feas-sqft-wrap input {
   flex: 1 1 auto;
   min-width: 0;
-  height: 2.5rem;
+  height: 44px;
+  min-height: 44px;
   padding: 0.4rem 0.65rem;
   background: rgba(255,255,255,0.05);
   border: 1px solid rgba(255,255,255,0.16);
   border-radius: 0.4rem;
   color: #fff;
-  font-size: 1rem;
+  font-size: 16px;
 }
 .feas-unit { color: #94a3b8; font-size: 0.8rem; font-weight: 500; }
 .feas-tiers {
@@ -635,6 +645,8 @@ header .site-seal {
 }
 .feas-tier {
   padding: 0.55rem 0.6rem;
+  min-height: 44px;
+  align-items: center;
   background: rgba(255,255,255,0.03);
   border: 1px solid rgba(255,255,255,0.1);
   border-radius: 0.5rem;

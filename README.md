@@ -54,6 +54,12 @@ Base: `https://boardofprojectstewardship.com/`
 | `blog/rss.xml` | Blog RSS feed |
 | `news/rss.xml` | News RSS feed |
 | `404.html` | Branded Board 404 |
+| `posts/2026-12-27-chimney-repair-rebuild-beacon-hill-seattle-wa.html` | Chimney Repair and Rebuild Beacon Hill Seattle WA — SDCI URM Chimney Rules, Earthquake Bracing, Crowns, Flue Liners and Hiring |
+| `posts/2026-12-26-whole-house-repiping-capitol-hill-seattle-wa.html` | Whole-House Repiping Capitol Hill Seattle WA — King County Plumbing Permits, Galvanized Pipe Replacement, PEX vs. Copper and Hiring |
+| `posts/2026-12-25-seismic-retrofit-fremont-seattle-wa.html` | Seismic Retrofit Fremont Seattle WA — SDCI Standard Plan Permits, Foundation Bolting, Cripple Wall Bracing and Hiring |
+| `posts/2026-12-24-window-replacement-mountlake-terrace-wa.html` | Window Replacement Mountlake Terrace WA — eTRAKiT Permits, Energy Code, Snohomish County PUD Rebates, Flashing and Hiring |
+| `posts/2026-12-23-heat-pump-installation-lynnwood-wa.html` | Heat Pump Installation Lynnwood WA — Mechanical & Electrical Permits, Snohomish County PUD Rebates, Cold-Climate Sizing and Hiring |
+| `posts/2026-12-22-electrical-panel-upgrade-wallingford-seattle-wa.html` | Electrical Panel Upgrade Wallingford Seattle WA — SDCI Permits, Seattle City Light, 200-Amp Service, Older Home Wiring and Hiring |
 | `posts/2026-12-21-roof-replacement-lake-forest-park-wa.html` | Roof Replacement Lake Forest Park WA — Permits, iWorQ Portal, Tree Canopy, Flashing, Ventilation and Hiring |
 | `posts/2026-12-20-siding-replacement-shoreline-wa.html` | Siding Replacement Shoreline WA — Permits, Rainscreen Drainage, Flashing, Energy Code, Lead and Asbestos Checks and Hiring |
 | `posts/2026-12-19-adu-construction-kenmore-wa.html` | ADU and Backyard Cottage Construction Kenmore WA — KMC 18.73 Rules, Fee Waivers, Permits, Utilities and Hiring |
