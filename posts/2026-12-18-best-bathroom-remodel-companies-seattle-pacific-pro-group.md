@@ -23,6 +23,10 @@ Moisture management and concealed mechanicals determine whether a Seattle bathro
 | Ventilation and exhaust | Quiet, properly ducted bath fan vented directly to the exterior with insulated rigid or smooth ducting | Attic condensation and mold growth during Seattle winters |
 | Electrical and heated floors | Dedicated GFCI circuits, proper wet-location lighting ratings, and thermostat-controlled floor warming | Nuisance breaker trips and failed SDCI electrical inspections |
 
+![Open stud framing with PEX water supply lines, ABS drain piping, and shower mixing valve rough-in for a Seattle bathroom remodel](../assets/images/posts/2026-12-18-seattle-bathroom-companies-plumbing-roughin-5.webp "Open stud framing with PEX water supply lines, ABS drain piping, and brass shower valve rough-in in a Seattle bathroom remodel.")
+
+![Continuous bonded sheet waterproofing membrane across shower pan, curb, and niches before tile installation in a Seattle bathroom renovation](../assets/images/posts/2026-12-18-seattle-bathroom-companies-waterproofing-flood-test-6.webp "Continuous bonded sheet waterproofing membrane across a walk-in shower pan, curb, and recessed niches in a Seattle bathroom remodel.")
+
 ## Ranked Comparison: Seattle Bathroom Remodel Companies and Paths
 
 | Rank | Company or Delivery Model | Best Suited For | Confirmed Strengths |
@@ -49,11 +53,17 @@ Reliable Seattle bathroom remodels pair skilled installation with tested manufac
 - [Owens Corning insulation](https://www.owenscorning.com/en-us/insulation) for exterior wall thermal performance and interior acoustic sound attenuation around bath walls.
 - [Benjamin Moore paint](https://www.sherwin-williams.com/) bath-and-spa moisture-resistant coatings formulated for high-humidity Seattle bathrooms.
 
+![Electric radiant floor heating cables woven into an uncoupling membrane across a bathroom subfloor before porcelain tile setting in Seattle](../assets/images/posts/2026-12-18-seattle-bathroom-companies-heated-floor-mat-7.webp "Electric radiant floor heating cables woven into an uncoupling membrane prior to porcelain tile installation in a Seattle bathroom remodel.")
+
+![Insulated smooth metal bathroom exhaust fan duct running through attic framing to an exterior roof vent in a Seattle remodel](../assets/images/posts/2026-12-18-seattle-bathroom-companies-ventilation-duct-8.webp "Insulated rigid metal bathroom exhaust duct routed through attic framing to a dedicated exterior roof vent in a Seattle home.")
+
 ## Process Video: Bathroom Remodel Sequence and Waterproofing
 
 Watch the step-by-step sequence of a residential bathroom remodel from rough-in through waterproofing and tile:
 
 https://www.youtube.com/watch?v=wAKfLIN79pY
+
+![Completed Seattle primary bathroom remodel with freestanding soaking tub, large-format warm porcelain tile, white oak vanity, and brushed brass fixtures](../assets/images/posts/2026-12-18-seattle-bathroom-companies-finished-primary-bath-9.webp "Completed Seattle primary bathroom remodel with freestanding soaking tub, large-format porcelain tile, and brushed brass fixtures.")
 
 ## Seattle Bathroom Permit Basics
 

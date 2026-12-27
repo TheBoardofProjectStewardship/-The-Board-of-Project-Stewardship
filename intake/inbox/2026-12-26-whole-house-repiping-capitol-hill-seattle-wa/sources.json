@@ -1,0 +1,73 @@
+{
+  "producer": "hermes",
+  "agent": "source-verifier",
+  "generated_at": "2026-12-26T11:50:00Z",
+  "sources": [
+    {
+      "url": "https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits",
+      "title": "Plumbing and Gas Piping Applications and Permits — Public Health – Seattle & King County",
+      "retrieved": "2026-12-26",
+      "supports": "Public Health – Seattle & King County issues plumbing and gas piping permits for Seattle via the Public Health Permit Center; Downtown Seattle office 206-263-9566."
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/your-services/water/water-quality/quality-concerns/lead",
+      "title": "Lead in Water — Seattle Public Utilities",
+      "retrieved": "2026-12-26",
+      "supports": "Seattle drinking water sources do not contain lead, but lead can leach from lead-based solder and legacy brass fixtures; federal 2014 standard reduced fixture lead from 8% to 0.25%."
+    },
+    {
+      "url": "https://www.seattle.gov/utilities/your-services/water/metering/meter-size",
+      "title": "Meter Size — Seattle Public Utilities",
+      "retrieved": "2026-12-26",
+      "supports": "SPU water meter sizing workflow and Development Services Office contact (206-684-3333)."
+    },
+    {
+      "url": "https://www.seattle.gov/sdci/permits/how-do-you-get-a-permit",
+      "title": "How Do You Get a Permit — Seattle SDCI",
+      "retrieved": "2026-12-26",
+      "supports": "Seattle SDCI permitting workflow when structural framing or broader remodel permits are needed alongside plumbing work."
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/",
+      "title": "Plumber Certification — Washington State L&I",
+      "retrieved": "2026-12-26",
+      "supports": "Washington requires state-certified plumbers for potable water building supply and distribution piping inside property lines."
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "Verify a Contractor, Tradesperson or Business — WA L&I",
+      "retrieved": "2026-12-26",
+      "supports": "Official Washington contractor registration, bond, insurance, and plumber certification lookup."
+    },
+    {
+      "url": "https://muellerstreamline.com/",
+      "title": "Mueller Streamline",
+      "retrieved": "2026-12-26",
+      "supports": "Type L copper tubing, copper press fittings, and PEX-a piping."
+    },
+    {
+      "url": "https://www.siouxchief.com/",
+      "title": "Sioux Chief",
+      "retrieved": "2026-12-26",
+      "supports": "Rough-in plumbing brackets, copper stub-out elbows, water hammer arrestors, and manifolds."
+    },
+    {
+      "url": "https://www.legendvalve.com/",
+      "title": "Legend Valve",
+      "retrieved": "2026-12-26",
+      "supports": "Lead-free forged brass full-port ball valves and frost-free sillcocks."
+    },
+    {
+      "url": "https://www.brasscraft.com/",
+      "title": "BrassCraft",
+      "retrieved": "2026-12-26",
+      "supports": "Quarter-turn angle stops and braided stainless steel supply connectors."
+    },
+    {
+      "url": "https://www.dahlvalve.com/",
+      "title": "dahl Valve",
+      "retrieved": "2026-12-26",
+      "supports": "Lead-free brass mini-ball supply stop valves."
+    }
+  ]
+}

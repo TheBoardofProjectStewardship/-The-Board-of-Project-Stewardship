@@ -22,9 +22,13 @@ Parcels vary from compact infill to hillside view lots. Geotech, trees, setbacks
 
 ![Custom home planning on a home in Edmonds](../assets/images/posts/2026-09-02-edmonds-custom-2.webp)
 
+![Edmonds custom home hillside lot with survey stakes, silt fencing, and stormwater drainage trenching](../assets/images/posts/2026-09-02-edmonds-custom-home-site-geotech-5.webp)
+
 ## Climate and permitting
 
 Rain, wind, and marine air demand robust weather barriers, roof details, and material choices that age honestly. City of Edmonds plan review for new dwellings is substantial; expect iterations. Utility connections, stormwater, and driveways can influence cost as much as interior finishes.
+
+![Edmonds custom home framing with taped structural weather-resistant sheathing and flashed window rough openings](../assets/images/posts/2026-09-02-edmonds-custom-home-coastal-envelope-6.webp)
 
 ## Process guidance
 
@@ -33,6 +37,8 @@ Rain, wind, and marine air demand robust weather barriers, roof details, and mat
 3. Structural and energy strategies
 4. Permit set and review
 5. Competitive or negotiated build phase with clear allowances
+
+![Edmonds custom home interior framing with long-span engineered LVL beams and I-joist floor framing](../assets/images/posts/2026-09-02-edmonds-custom-home-engineered-lumber-7.webp)
 
 ![Edmonds, Washington — a wood entry door and a covered porch, no hardware logos](../assets/images/posts/2026-09-02-edmonds-custom-home-4.webp)
 
@@ -62,6 +68,8 @@ Early numbers are ranges. Soft costs, site work, and selections move totals — 
 **Can I reuse an existing foundation?**  
 Only after structural evaluation. Wishful reuse is a classic cost surprise.
 
+![Edmonds custom home concrete stem-wall foundation with exterior dimple-mat waterproofing and footing drain in washed gravel](../assets/images/posts/2026-09-02-edmonds-custom-home-foundation-drainage-8.webp)
+
 **What makes an Edmonds custom team “local enough”?**  
 Recent Edmonds or coastal Snohomish permits, weather-detail fluency, and references you can visit.
 
@@ -69,11 +77,15 @@ Recent Edmonds or coastal Snohomish permits, weather-detail fluency, and referen
 
 Custom homes generate hundreds of selections. Hire a process that batches decisions and protects lead times. Lighting schedules, door hardware, and plumbing trim should not be improvisations during drywall. Build a decision calendar with your team.
 
+![Architectural site plans and coastal material samples including cedar siding, stone tile, and white oak for an Edmonds custom home](../assets/images/posts/2026-09-02-edmonds-custom-home-plan-review-9.webp)
+
 Site cameras, neighbor notices, and construction parking plans are part of Edmonds civic reality on tight streets. Put management practices in the owner-builder agreement expectations.
 
 ## Putting it together for homeowners
 
 For **Edmonds custom planning**, the durable projects share a pattern: respect **site geotech, drainage, and coastal envelope detailing**, put **iterative city plan review and utility soft costs** in writing, and keep **decision calendars that protect long-lead selections** on the critical path instead of the punch list. Style selections still matter — they just should not outrun the envelope, the wet assembly, or the inspection sequence.
+
+![Finished Edmonds custom home kitchen with white oak cabinetry, honed quartz island, and evergreen daylight views](../assets/images/posts/2026-09-02-edmonds-custom-home-kitchen-millwork-10.webp)
 
 When you interview firms, ask them to walk a recent project chronologically: discovery, design freeze, permit submission, rough-in, inspections, weatherproofing or waterproofing documentation, and closeout. Vague storytelling is a signal; specific sequencing is a better one. Re-check every company at [L&I Verify](https://secure.lni.wa.gov/verify/) even if a friend referred them, and treat licensing as a living status rather than a one-time screenshot.
 

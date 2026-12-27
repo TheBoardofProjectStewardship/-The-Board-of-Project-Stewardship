@@ -122,14 +122,18 @@
     return "$" + Math.round(n).toLocaleString("en-US");
   }
   function update() {
+    var sqftEl = document.getElementById("est_sqft");
+    var raw = sqftEl ? String(sqftEl.value).trim() : "";
+    var sqft = raw === "" ? NaN : parseFloat(raw);
+    if (!isFinite(sqft) || sqft <= 0) {
+      totalEl.textContent = "Enter square footage";
+      return;
+    }
     var sum = 0;
     Object.keys(fixed).forEach(function (id) {
       var box = document.getElementById(id);
       if (box && box.checked) sum += fixed[id];
     });
-    var sqftEl = document.getElementById("est_sqft");
-    var sqft = sqftEl ? parseFloat(sqftEl.value) : 0;
-    if (!isFinite(sqft) || sqft < 0) sqft = 0;
     var tier = root.querySelector('input[name="est_tier"]:checked');
     var rate = tier ? parseFloat(tier.value) : 0;
     if (!isFinite(rate) || rate < 0) rate = 0;
