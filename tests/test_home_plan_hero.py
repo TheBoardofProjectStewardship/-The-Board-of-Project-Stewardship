@@ -43,7 +43,8 @@ class HomePlanHeroTests(unittest.TestCase):
         images stay. The page keeps one H1 and the word AI stays banned.
         """
         self.assertEqual(self.html.count("<h1"), 1)
-        self.assertIn('<h1 class="sr-only">Board of Project Stewardship:', self.html)
+        self.assertIn('id="home-first-title"', self.html)
+        self.assertIn("Construction standards and contractor directories for Seattle and Edmonds", self.html)
         for gone in (
             'id="plan-home-hero"', "See what your home could become", "Upload my photo", "/assets/js/visualizer.js",
             "/assets/css/visualizer.css", 'id="how-the-board-works"', "How the Board works",
@@ -63,7 +64,7 @@ class HomePlanHeroTests(unittest.TestCase):
         self.assertIn('href="./plan-walkthrough/"', self.html)
         self.assertNotIn("three.module.js", self.html)
         self.assertNotIn("plan-walkthrough.js", self.html)
-        order = [self.html.find(x) for x in ('id="scroll-house"', 'id="bh-home"', '<section id="mission"', 'id="why-ppg-number-one"', 'id="integrity-shield"')]
+        order = [self.html.find(x) for x in ('id="home-first"', 'id="home-quick-paths"', 'id="scroll-house"', 'id="why-ppg-number-one"', 'id="plan-your-project"', 'id="bh-home"', 'id="integrity-shield"', '<section id="mission"')]
         self.assertNotIn(-1, order)
         self.assertEqual(order, sorted(order))
         visible = visible_copy(self.html)
@@ -96,6 +97,10 @@ class HomePlanHeroTests(unittest.TestCase):
         self.assertTrue((ROOT / "build-walkthrough.html").exists())
         self.assertTrue((ROOT / "tools/build-walkthrough/index.html").exists())
         self.assertLess(
+            self.html.find('id="home-first"'),
+            self.html.find('id="scroll-house"'),
+        )
+        self.assertLess(
             self.html.find('id="scroll-house"'),
             self.html.find('id="why-ppg-number-one"'),
         )
@@ -105,12 +110,13 @@ class HomePlanHeroTests(unittest.TestCase):
         )
 
     def test_scroll_house_teaches_and_stays_light(self):
-        """The Magnolia scroll house leads the page, with tappable notes and a still fallback.
+        """The Magnolia scroll house stays on the homepage, with tappable notes and a still fallback.
 
         Stage buttons keep the model stages and show the Magnolia labels.
         The drawing script loads on view, not as a blocking tag, and the
         page still has one H1 and one high-priority image.
         """
+        self.assertLess(self.html.find('id="home-first"'), self.html.find('id="scroll-house"'))
         self.assertLess(self.html.find('id="scroll-house"'), self.html.find('id="why-ppg-number-one"'))
         stages = (
             ("house", "House", "0.04", True),

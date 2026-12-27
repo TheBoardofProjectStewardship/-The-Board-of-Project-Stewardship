@@ -94,26 +94,21 @@ class BuildHereTest(unittest.TestCase):
 
     def test_report_tool_on_homepage(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
-        # Directly after the 3D Magnolia scroll house (#scroll-house), inside one layout wrapper.
+        # Homepage rebuild: the address tool stays on the homepage, after the
+        # first screen, Magnolia scroll house, Board #1 section, and tools hub.
         import sys
         sys.path.insert(0, str(ROOT))
         import generate_site
-        frag, _css = generate_site.home_scroll_house()
-        end = home.index(frag.strip()[-200:]) + 200
         j = home.index('id="bh-home"')
-        between = home[end:j]
-        self.assertEqual(between.split()[:2], ['<div', 'class="max-w-6xl'])
-        self.assertEqual(between.count("<section"), 1)
-        self.assertNotIn("</section>", between)
+        self.assertLess(home.index('id="home-first"'), home.index('id="scroll-house"'))
+        self.assertLess(home.index('id="scroll-house"'), j)
+        self.assertLess(home.index('id="plan-your-project"'), j)
         k = home.index('<section id="mission"')
-        self.assertLess(j, k)
-        self.assertLess(k, home.index('id="integrity-shield"'))
-        sec = home[j:k]
+        self.assertLess(j, home.index('id="integrity-shield"'))
+        self.assertLess(home.index('id="integrity-shield"'), k)
+        sec = generate_site.home_feasibility_tool_section()
+        self.assertIn(sec, home)
         self.assertLess(sec.index('id="bh-report-wrap"'), sec.index('id="bh-confirm"'))
-        close = home.rfind("</section>", j, k)
-        after = home[close + len("</section>"):k]
-        self.assertNotIn("<section", after)
-        self.assertNotIn("</section>", after)
         for needle in ('id="bh-form"', 'id="bh-address"', 'id="bh-confirm"', 'id="bh-report"', 'id="bh-print"',
                        'id="bh-download"',
                        "/assets/js/build-here.js", "/assets/js/build-here-rules.js", "/assets/css/build-here.css",
