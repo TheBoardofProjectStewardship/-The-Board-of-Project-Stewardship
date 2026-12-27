@@ -194,6 +194,7 @@
   "@id": "https://boardofprojectstewardship.com/shoreline.html#breadcrumb"
 }
   </script>
+  <link rel="stylesheet" href="./assets/css/bops-tools.css">
 </head>
 <body class="bg-obsidian bg-grid-pattern min-h-screen antialiased">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -241,6 +242,12 @@
     <h1 class="text-3xl sm:text-4xl font-black text-white tracking-tight mb-3">Shoreline project hub</h1>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed">A Board of Project Stewardship neighborhood hub for Shoreline additions and remodels — linking official city permitting and Board shortlists.</p>
   </header>
+  <!-- board-tool:permit-finder start -->
+  <section id="bops-tool-permit-finder" class="bops-tool-wrap" data-board-tool="permit-finder" data-board-compact="1" data-board-jurisdiction="shoreline" aria-labelledby="bops-tool-permit-finder-h">
+    <noscript><div class="bops-tool"><p>Turn on JavaScript to use the Permit Portal Finder, or use the official portal list on this page and <a href="https://secure.lni.wa.gov/verify/">WA L&amp;I Verify</a>.</p></div></noscript>
+  </section>
+  <!-- board-tool:permit-finder end -->
+
   <section class="max-w-6xl mx-auto px-4 pb-8" aria-label="Shoreline work in pictures (illustrative)">
     <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-secondary mb-3">Shoreline work in pictures (illustrative)</p>
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -664,5 +671,6 @@
   </script>
   <script src="/assets/js/site.js" defer></script>
 
+  <script src="./assets/js/bops-tools.js" defer></script>
 </body>
 </html>

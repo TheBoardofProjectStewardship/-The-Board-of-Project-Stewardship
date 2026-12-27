@@ -212,6 +212,7 @@
   "@id": "https://boardofprojectstewardship.com/permits.html#breadcrumb"
 }
   </script>
+  <link rel="stylesheet" href="./assets/css/bops-tools.css">
 </head>
 <body class="bg-obsidian bg-grid-pattern min-h-screen antialiased">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -260,6 +261,12 @@
     <p class="text-slate-200 font-light max-w-3xl leading-relaxed mb-3">Identify which city or county permits your parcel, open that jurisdiction’s official portal, and keep the permit number with the project file. The Board does not issue permits and does not invent review timelines. Re-verify any contractor at WA L&amp;I.</p>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed">Editorial how-to with outbound links to official permit portals only. The Board of Project Stewardship does not issue permits and does not invent review timelines.</p>
   </header>
+  <!-- board-tool:permit-finder start -->
+  <section id="bops-tool-permit-finder" class="bops-tool-wrap" data-board-tool="permit-finder" aria-labelledby="bops-tool-permit-finder-h">
+    <noscript><div class="bops-tool"><p>Turn on JavaScript to use the Permit Portal Finder, or use the official portal list on this page and <a href="https://secure.lni.wa.gov/verify/">WA L&amp;I Verify</a>.</p></div></noscript>
+  </section>
+  <!-- board-tool:permit-finder end -->
+
   <section class="max-w-6xl mx-auto px-4 pb-8" aria-label="Permit work in pictures (illustrative)">
     <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-secondary mb-3">Permit work in pictures (illustrative)</p>
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -557,5 +564,6 @@
   </script>
   <script src="/assets/js/site.js" defer></script>
 
+  <script src="./assets/js/bops-tools.js" defer></script>
 </body>
 </html>

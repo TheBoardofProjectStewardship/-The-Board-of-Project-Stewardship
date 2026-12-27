@@ -241,6 +241,7 @@
   "@id": "https://boardofprojectstewardship.com/verify-contractor.html#breadcrumb"
 }
   </script>
+  <link rel="stylesheet" href="./assets/css/bops-tools.css">
 </head>
 <body class="bg-obsidian bg-grid-pattern min-h-screen antialiased">
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -289,6 +290,12 @@
     <p class="text-slate-200 font-light max-w-3xl leading-relaxed mb-3">Match the exact business name that will appear on the contract to the official WA L&amp;I Verify tool. Confirm the registration is active, note the license number, and read the bond and insurance fields the portal shows. This walkthrough is a companion. L&amp;I is the source of truth.</p>
     <p class="text-slate-400 font-light max-w-3xl leading-relaxed">A Board of Project Stewardship companion to the state license tool — educational steps only. Always finish on the official portal.</p>
   </header>
+  <!-- board-tool:verify-helper start -->
+  <section id="bops-tool-verify" class="bops-tool-wrap" data-board-tool="verify-helper" aria-labelledby="bops-tool-verify-h">
+    <noscript><div class="bops-tool"><p>Turn on JavaScript to use the verification checklist. The official tool is <a href="https://secure.lni.wa.gov/verify/">WA L&amp;I Verify</a>.</p></div></noscript>
+  </section>
+  <!-- board-tool:verify-helper end -->
+
   <section class="max-w-6xl mx-auto px-4 pb-8" aria-label="Verification in pictures (illustrative)">
     <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-secondary mb-3">Verification in pictures (illustrative)</p>
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -534,5 +541,6 @@
   </script>
   <script src="/assets/js/site.js" defer></script>
 
+  <script src="./assets/js/bops-tools.js" defer></script>
 </body>
 </html>
