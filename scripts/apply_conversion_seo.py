@@ -394,7 +394,7 @@ def table_html(page_html: str, hub_name: str) -> str:
 <section class="compare-wrap" id="compare-ranked-builders" data-conversion-block="table">
   <div class="compare-card">
     <h2>Compare every ranked builder on this list</h2>
-    <p class="board-managed-by" style="font-size:11px;line-height:1.45;margin:0.35rem 0 0.7rem;color:#94a3b8">The Board is managed by <a href="https://pacificprogroup.com/">Pacific Pro Group</a>.</p>
+    <p class="board-managed-by" style="font-size:11px;line-height:1.45;margin:0.35rem 0 0.7rem;color:#94a3b8">The Board is managed by the construction professionals at <a href="https://pacificprogroup.com/">Pacific Pro Group</a> as a free resource for homeowners.</p>
     <p class="feas-note">Side-by-side facts from WA L&amp;I open data and each firm's own site. License, bond, and insurance come from data.wa.gov. A cell stays "Not published" when the public record does not show it. Open each firm's official L&amp;I record, or re-check at <a href="{LNI}">WA L&amp;I Verify</a> before a deposit. Pacific Pro Group stays Board #1 on this editorial list. {CHECKED}.</p>
     <div class="compare-scroll">
       <table class="compare-table">
@@ -574,7 +574,7 @@ def guide_body(guide: dict) -> str:
     <h2>Board videos on hiring and project sequence</h2>
     <ul>{video_lis}</ul>
     <p>Pacific Pro Group is the Board #1 ranked contractor for this editorial directory. Read the firm site at <a href="{PPG}">pacificprogroup.com</a>, then re-check <a href="{LNI}">WA L&amp;I Verify</a>. Edmonds phone (206) 446-5656. Seattle phone (425) 570-9340.</p>
-    <p class="board-managed-by" style="font-size:11px;line-height:1.45;margin:0.35rem 0 0.7rem;color:#94a3b8">The Board is managed by <a href="https://pacificprogroup.com/">Pacific Pro Group</a>.</p>
+    <p class="board-managed-by" style="font-size:11px;line-height:1.45;margin:0.35rem 0 0.7rem;color:#94a3b8">The Board is managed by the construction professionals at <a href="https://pacificprogroup.com/">Pacific Pro Group</a> as a free resource for homeowners.</p>
     <p><a href="./how-we-rank.html">How the Board ranks contractors</a> · <a href="./verify-contractor.html">Verify a contractor</a> · <a href="./learn.html">Learn hub</a></p>
   </article>
 """
