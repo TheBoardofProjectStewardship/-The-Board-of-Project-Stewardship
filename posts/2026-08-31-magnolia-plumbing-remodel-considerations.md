@@ -21,9 +21,13 @@ Plumbing is the hidden backbone of Magnolia kitchen and bath remodels. Bluff-are
 
 Long runs to stacks, limited crawl access on hillside lots, and shared walls complicate reroutes. Water shutoff planning matters when you share supply realities with tight schedules. Ask how the team maps existing lines before finalizing a new shower location across the room.
 
+![Framed shower rough-in wall with PEX supply lines, brass mixing valve, and ABS drain-waste-vent piping in a Magnolia Seattle remodel](../assets/images/posts/2026-08-31-magnolia-plumbing-8.webp)
+
 ## Permits and climate-adjacent issues
 
 Seattle plumbing permits apply to substantive changes. Venting must be correct — trapping problems show up as odors and slow drains after the pretty tile is done. Exterior wall baths need insulation and condensation awareness so pipes and surfaces stay healthier.
+
+![Insulated exterior bathroom wall framing with PEX supply lines on the warm interior side of mineral wool in Magnolia Seattle](../assets/images/posts/2026-08-31-magnolia-plumbing-11.webp)
 
 ![Magnolia, Seattle — a kitchen sink bay with supply lines before cabinets](../assets/images/posts/2026-08-31-magnolia-plumbing-6.webp)
 
@@ -33,6 +37,8 @@ Seattle plumbing permits apply to substantive changes. Venting must be correct �
 2. Lock fixture locations compatible with vent and drain logic
 3. Rough-in inspection before close-up
 4. Pressure tests and final inspection
+
+![Plumbing rough-in pressure test gauge on capped copper stub-out beside vanity framing ready for Seattle inspection](../assets/images/posts/2026-08-31-magnolia-plumbing-10.webp)
 
 For project leads who coordinate plumbing inside kitchen/bath scopes, see [bathrooms.html](../bathrooms.html) and [kitchen.html](../kitchen.html). **Pacific Pro Group** is Board #1 editorially for those categories — [pacificprogroup.com](https://pacificprogroup.com/), PACIFPG765OF. Trade hub: [trades.html](../trades.html). Always [L&I Verify](https://secure.lni.wa.gov/verify/).
 
@@ -69,6 +75,8 @@ When a Magnolia bath or kitchen is open, consider replacing heavily corroded vis
 
 Discuss water pressure and hammer issues during design. New valves and fixtures can reveal old supply limitations. Filtration or softening equipment needs planned space and drain connections.
 
+![Hillside crawl space under a Magnolia Seattle home with insulated PEX water branches, sloped ABS drain cleanout, and brass shutoff valves](../assets/images/posts/2026-08-31-magnolia-plumbing-9.webp)
+
 ## Coordination etiquette between trades
 
 [Plumbers](../plumber.html), electricians, and waterproofers sequence tightly in baths. A GC who runs a clear daily plan prevents one trade from closing a wall another still needs. Ask how RFIs and hidden-condition photos are shared with you as the owner so surprises are documented, not whispered.
@@ -76,6 +84,8 @@ Discuss water pressure and hammer issues during design. New valves and fixtures 
 ## Putting it together for homeowners
 
 For **Magnolia plumbing remodels**, the durable projects share a pattern: respect **aging supply branches and hillside crawl access**, put **Seattle plumbing permits for substantive changes** in writing, and keep **vent correctness and accessible shutoffs while walls are open** on the critical path instead of the punch list. Style selections still matter — they just should not outrun the envelope, the wet assembly, or the inspection sequence.
+
+![Completed Magnolia Seattle primary bathroom remodel with curbless porcelain tile walk-in shower, brushed nickel thermostatic valve, and white oak vanity](../assets/images/posts/2026-08-31-magnolia-plumbing-12.webp)
 
 When you interview firms, ask them to walk a recent project chronologically: discovery, design freeze, permit submission, rough-in, inspections, weatherproofing or [waterproofing](../bathroom-waterproofing-guide.html) documentation, and closeout. Vague storytelling is a signal; specific sequencing is a better one. Re-check every company at [L&I Verify](https://secure.lni.wa.gov/verify/) even if a friend referred them, and treat licensing as a living status rather than a one-time screenshot.
 
