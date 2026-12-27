@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-23-heat-pump-installation-lynnwood-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-23T11:55:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Heat Pump Installation Lynnwood WA — Mechanical & Electrical Permits, Snohomish County PUD Rebates, Cold-Climate Sizing and Hiring",
+    "date": "2026-12-23",
+    "slug": "heat-pump-installation-lynnwood-wa",
+    "description": "A Lynnwood, WA homeowner guide to residential heat pump installation: City of Lynnwood mechanical and electrical permits, city-limits verification, Snohomish County PUD rebates, Washington State Energy Code sizing, ducted vs. ductless retrofits, materials and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-23. DESKTOP-B69F181 online at 3:45 AM PT; board-intake inbox had no 2026-12-23 packets. Topic: Heat pump installation in Lynnwood, WA (in scope under Dec 4 2026 editorial scope; editorial_scope check in_scope matched lynnwood; neither Lynnwood nor heat pump installation used in last 14 posts). 9 genuinely new images generated via built-in image generator. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}

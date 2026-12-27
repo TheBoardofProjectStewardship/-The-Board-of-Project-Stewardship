@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-26T11:50:00Z",
+  "youtube": [
+    {
+      "id": "8SI8uZAFakk",
+      "url": "https://www.youtube.com/watch?v=8SI8uZAFakk",
+      "title": "PEX vs. Copper for a Whole-House Repipe: What Homeowners Should Know",
+      "channel": "Fuse Service: HVAC, Electrical & Plumbing"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-1.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-1.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping hero view: a classic 1920s Craftsman and Foursquare home on a tree-lined residential street with wood lap siding, brick porch piers, and evergreen trees",
+      "md5": "5450d06d8f2e7d2b9fa8c3085d355198",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-1 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-2.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-2.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping pipe comparison: a saw-cut section of heavily corroded galvanized steel water supply pipe choked with orange-brown internal rust scale beside a new Type L copper pipe",
+      "md5": "c86297200849ac798d2ed082712f3a79",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-2 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-3.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-3.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping PEX-a manifold: a color-coded red and blue home-run distribution manifold with forged brass quarter-turn shutoff valves routed cleanly into Douglas fir basement joists",
+      "md5": "dedc30291fab8622adf7ab85c609ca3c",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-3 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-4.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-4.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping Type L copper trunk lines: parallel hot and cold copper water supply mains joined with press fittings and supported by evenly spaced clevis hangers along basement framing",
+      "md5": "e9375251f95dce766c66890a2ed2bbd9",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-4 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-5.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-5.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping main water entry: a full-port brass quarter-turn main shutoff ball valve, brass pressure regulating valve with analog dial gauge, and copper risers mounted on a concrete basement wall",
+      "md5": "5ee3e9dbd1188e5670f92234df123f3c",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-5 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-6.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-6.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping wall cavity rough-in: red and blue PEX water supply risers routed through bored wood studs with galvanized steel nail-guard striker plates and rigid copper stub-out elbows",
+      "md5": "10d0863471b036268fb515a4f60382d8",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-6 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-7.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-7.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping front yard service line: a narrow hand-dug trench from the sidewalk meter box toward a wood-sided foundation with a new blue water service pipe bedded in clean sand",
+      "md5": "a37e19b936869617364d9c1d2b9e17df",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-7 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-8.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-8.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping pressure inspection: a calibrated brass pressure test gauge mounted to a newly roughed-in residential manifold holding steady static test pressure before walls are closed",
+      "md5": "954cefb897cab79cb4239b7ff598d3b4",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-8 converted to 1600x900 webp q85"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-26-capitol-hill-seattle-repiping-9.webp",
+      "repo_path": "assets/images/posts/2026-12-26-capitol-hill-seattle-repiping-9.webp",
+      "alt": "Capitol Hill, Seattle, WA whole-house repiping finish work: freshly skimmed and primed plaster and drywall access openings behind new chrome quarter-turn angle stop valves and braided stainless supply lines beneath a bathroom vanity",
+      "md5": "89625b14c24f7a93c0ca7498185ba2a6",
+      "source": "Newly generated image (built-in image generator, 2026-12-26), source gen-9 converted to 1600x900 webp q85"
+    }
+  ]
+}
