@@ -5471,16 +5471,26 @@ def home_directory_one_photo_html() -> str:
 
 
 def home_first_screen_html() -> str:
-    rel = "assets/images/ppg-jobs/ppg-job-exterior-remodel-1.webp"
-    src = prefix_asset(rel, "")
-    width, height, alt = _HOME_PPG_PHOTOS["ppg-job-exterior-remodel-1.webp"]
+    alt = "Elevated deck with black railings and stairs on a Pacific Pro Group project home"
     return f"""  <section id="home-first" aria-labelledby="home-first-title">
-    <img class="home-hero-photo" src="{src}" alt="{esc(alt)}" width="{width}" height="{height}" fetchpriority="high" loading="eager">
+    <picture>
+      <source media="(max-width: 767px) and (orientation: portrait)" type="image/webp" srcset="./assets/hero/home-loop-poster-portrait.webp">
+      <source media="(max-width: 767px) and (orientation: portrait)" srcset="./assets/hero/home-loop-poster-portrait.jpg">
+      <img class="home-hero-photo" src="./assets/hero/home-loop-poster.jpg" alt="{esc(alt)}" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+    </picture>
+    <video class="home-hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture disableremoteplayback></video>
     <div class="home-hero-scrim" aria-hidden="true"></div>
     <div class="home-hero-copy">
-      <p class="home-hero-kicker">Seattle · Edmonds · King &amp; Snohomish</p>
+      <p class="home-hero-kicker">Seattle neighborhoods and the Edmonds area</p>
       <h1 id="home-first-title">Construction standards and contractor directories for Seattle and Edmonds</h1>
-      <p class="home-hero-bio">Board of Project Stewardship — Edmonds / King &amp; Snohomish construction standards and contractor directories.</p>
+      <p class="home-hero-bio">Board of Project Stewardship publishes construction standards and contractor directories for Seattle neighborhoods and the Edmonds area.</p>
+      <form class="home-address-check" id="home-address-check">
+        <label for="home-address">Street address</label>
+        <div class="home-address-row">
+          <input id="home-address" name="address" type="text" autocomplete="street-address" placeholder="Street address, city, ZIP">
+          <button type="submit">Check</button>
+        </div>
+      </form>
       <div class="home-hero-actions">
         <a class="is-primary" href="#bh-home">Check what you can build</a>
         <a class="is-secondary" href="#why-ppg-number-one">See Board #1 contractor</a>
@@ -5488,6 +5498,25 @@ def home_first_screen_html() -> str:
     </div>
     <p class="home-hero-credit"><a href="{PPG['url']}" target="_blank" rel="noopener">Project by Pacific Pro Group, ranked #1 by the Board</a></p>
   </section>
+  <script>
+  (function () {{
+    var v = document.querySelector('#home-first .home-hero-video');
+    if (!v) return;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var conn = navigator.connection || {{}};
+    if (reduce.matches || conn.saveData) return;
+    function start() {{
+      var portrait = window.matchMedia('(max-width: 767px) and (orientation: portrait)').matches;
+      var s = document.createElement('source');
+      s.src = portrait ? './assets/hero/home-loop-portrait.mp4' : './assets/hero/home-loop.mp4';
+      s.type = 'video/mp4';
+      v.appendChild(s);
+      v.load();
+      v.play().then(function () {{ v.classList.add('is-playing'); }}).catch(function () {{}});
+    }}
+    if (document.readyState === 'complete') start(); else window.addEventListener('load', start, {{ once: true }});
+  }})();
+  </script>
   <nav id="home-quick-paths" aria-label="Quick paths">
     <h2>Start with a directory or guide</h2>
     <div class="home-quick-grid">
