@@ -166,10 +166,21 @@ body.hub-page .hub-sticky .hub-check {
   color: #fff;
 }
 body.hub-page .seo-link-strip,
-body.hub-page #another-story-cta .bg-charcoal {
+body.hub-page #another-story-cta .bg-charcoal,
+body.hub-page main .bg-charcoal,
+body.hub-page main .bg-obsidian {
   background: #fffaf2 !important;
   color: #243028;
   border-color: #e2d3bc !important;
+}
+body.hub-page main .text-white,
+body.hub-page main h2,
+body.hub-page main h3 {
+  color: #1b3d2a !important;
+}
+body.hub-page main .text-slate-300,
+body.hub-page main .text-slate-400 {
+  color: #3d4a40 !important;
 }
 @media (min-width: 800px) {
   body.hub-page .hub-wrap { max-width: 68rem; }
