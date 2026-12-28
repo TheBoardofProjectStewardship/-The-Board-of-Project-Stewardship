@@ -123,3 +123,11 @@ On the Board of Project Stewardship's [Seattle contractor directory](../seattle.
 ## Planning Ahead
 
 A chimney repair or rebuild is a safety project as much as a maintenance project. In Beacon Hill, Seattle, WA, older unreinforced masonry chimneys deserve a careful look before the next heating season, a home sale, or any major remodel. Understanding SDCI Director's Rule 07-2025, confirming permit and inspection requirements, fixing crowns, caps, liners, and flashing, and verifying contractor registration helps keep the fireplace usable and the house safer in an earthquake. For more Seattle-area remodeling and home infrastructure guides, browse the [Board of Project Stewardship blog](../blog.html).
+
+**Related on the Board:** [Retaining Wall Replacement Queen Anne Seattle WA](2026-12-16-retaining-wall-replacement-queen-anne-seattle-wa.html), [remodel cost factors](../remodel-cost-factors.html) and [change orders and allowances](../change-orders.html).
+
+## Watch on the Board's YouTube
+
+- [Renton Remodel: Before and After (and the Messy Middle)](https://youtu.be/OzYDOc_xyDY)
+- [5 Best Home Addition Contractors in King County, WA (2026)](https://youtu.be/3f8J0J_AxsQ)
+- [5 Best Kitchen Remodelers in King County, WA (2026)](https://youtu.be/VrzuU8ksw2A)

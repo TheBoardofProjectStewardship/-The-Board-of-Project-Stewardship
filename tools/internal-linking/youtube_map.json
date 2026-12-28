@@ -1,23 +1,290 @@
 {
-  "_readme": "Board of Project Stewardship YouTube videos that link_pass.py may link. channel_id must stay UCpej558rCLbYWTt3tEW6a5A. Add a new entry (or run `python3 link_pass.py sync-youtube`) after each upload; only public videos from the channel's own feed are accepted. service: additions | kitchen | bathroom | custom-homes | general. place: a city slug, a county slug (king-county, snohomish-county) or null for any place. kind 'explainer' = a non-listicle Board video (never used for inline listicle anchors). topics = optional hint for hand-placed links (link_pass ignores it).",
-  "channel_id": "UCpej558rCLbYWTt3tEW6a5A",
-  "videos": [
-    {"id": "p9EkSxB2660", "url": "https://youtu.be/p9EkSxB2660", "title": "5 Best Home Addition Contractors in Edmonds, WA", "kind": "listicle", "service": "additions", "place": "edmonds"},
-    {"id": "z_EF36WjunY", "url": "https://youtu.be/z_EF36WjunY", "title": "4 Best Home Addition Contractors in Bellevue, WA (2026)", "kind": "listicle", "service": "additions", "place": "bellevue"},
-    {"id": "RYwHxlgN0ck", "url": "https://youtu.be/RYwHxlgN0ck", "title": "5 Best Bathroom Remodelers in Edmonds, WA (2026)", "kind": "listicle", "service": "bathroom", "place": "edmonds"},
-    {"id": "FVdR21znRRY", "url": "https://youtu.be/FVdR21znRRY", "title": "5 Best Custom Home Builders in Edmonds, WA (2026)", "kind": "listicle", "service": "custom-homes", "place": "edmonds"},
-    {"id": "Gx1i0bavz8o", "url": "https://youtu.be/Gx1i0bavz8o", "title": "5 Best Kitchen Remodelers in Edmonds, WA (2026)", "kind": "listicle", "service": "kitchen", "place": "edmonds"},
-    {"id": "SAcc8lZf_wE", "url": "https://youtu.be/SAcc8lZf_wE", "title": "5 Best Bathroom Remodelers in King County, WA (2026)", "kind": "listicle", "service": "bathroom", "place": "king-county"},
-    {"id": "3f8J0J_AxsQ", "url": "https://youtu.be/3f8J0J_AxsQ", "title": "5 Best Home Addition Contractors in King County, WA (2026)", "kind": "listicle", "service": "additions", "place": "king-county"},
-    {"id": "p_-PeeU8o3E", "url": "https://youtu.be/p_-PeeU8o3E", "title": "4 Best Bathroom Remodelers in Lynnwood, WA (2026)", "kind": "listicle", "service": "bathroom", "place": "lynnwood"},
-    {"id": "VrzuU8ksw2A", "url": "https://youtu.be/VrzuU8ksw2A", "title": "5 Best Kitchen Remodelers in King County, WA (2026)", "kind": "listicle", "service": "kitchen", "place": "king-county"},
-    {"id": "EvOh_7_3za4", "url": "https://www.youtube.com/shorts/EvOh_7_3za4", "title": "Adding On? Freeze These 6 Things Before You Ask for a Price", "kind": "short", "service": "additions", "place": null},
-    {"id": "aD1aZG5Rl2M", "url": "https://youtu.be/aD1aZG5Rl2M", "title": "7 Contractor Red Flags in Washington (Before You Sign)", "kind": "explainer", "service": "general", "place": null, "topics": ["red-flags", "verify-contractor", "hiring"], "disabled": false},
-    {"id": "W6fmYi99SC8", "url": "https://www.youtube.com/shorts/W6fmYi99SC8", "title": "What's Under Your Floor? Crawlspace Cutaway #shorts", "kind": "short", "service": "general", "place": null, "topics": ["crawl-space", "flooring", "building-science"], "disabled": false},
-    {"id": "6Ktz52DzAG0", "url": "https://www.youtube.com/shorts/6Ktz52DzAG0", "title": "What's Inside a Wall? #shorts", "kind": "short", "service": "general", "place": null, "topics": ["wall-assembly", "building-science"], "disabled": false},
-    {"id": "OzYDOc_xyDY", "url": "https://youtu.be/OzYDOc_xyDY", "title": "Renton Remodel: Before and After (and the Messy Middle)", "kind": "explainer", "service": "general", "place": "renton", "topics": ["before-after", "hiring", "timeline"], "disabled": false},
-    {"id": "3Pb8_vxJrrA", "url": "https://youtu.be/3Pb8_vxJrrA", "title": "6 Phases of a Remodel, Shown on 1 Real Job", "kind": "explainer", "service": "general", "place": null, "topics": ["project-timeline", "design-build"], "disabled": false},
-    {"id": "Oh2DZQYQrJo", "url": "https://www.youtube.com/shorts/Oh2DZQYQrJo", "title": "5 Things to Compare in Remodel Bids", "kind": "short", "service": "general", "place": null},
-    {"id": "cI8y4o8lvts", "url": "https://www.youtube.com/shorts/cI8y4o8lvts", "title": "What's Behind a Tiled Shower Wall?", "kind": "short", "service": "general", "place": null}
-  ]
+ "_readme": "Board of Project Stewardship YouTube videos that link_pass.py may link. channel_id must stay UCpej558rCLbYWTt3tEW6a5A. Add a new entry (or run `python3 link_pass.py sync-youtube`) after each upload; only public videos from the channel's own feed are accepted. service: additions | kitchen | bathroom | custom-homes | general. place: a city slug, a county slug (king-county, snohomish-county) or null for any place. kind 'explainer' = a non-listicle Board video (never used for inline listicle anchors). topics = optional hint for hand-placed links (link_pass ignores it).",
+ "channel_id": "UCpej558rCLbYWTt3tEW6a5A",
+ "videos": [
+  {
+   "id": "p9EkSxB2660",
+   "url": "https://youtu.be/p9EkSxB2660",
+   "title": "5 Best Home Addition Contractors in Edmonds, WA",
+   "kind": "listicle",
+   "service": "additions",
+   "place": "edmonds"
+  },
+  {
+   "id": "z_EF36WjunY",
+   "url": "https://youtu.be/z_EF36WjunY",
+   "title": "4 Best Home Addition Contractors in Bellevue, WA (2026)",
+   "kind": "listicle",
+   "service": "additions",
+   "place": "bellevue"
+  },
+  {
+   "id": "RYwHxlgN0ck",
+   "url": "https://youtu.be/RYwHxlgN0ck",
+   "title": "5 Best Bathroom Remodelers in Edmonds, WA (2026)",
+   "kind": "listicle",
+   "service": "bathroom",
+   "place": "edmonds"
+  },
+  {
+   "id": "FVdR21znRRY",
+   "url": "https://youtu.be/FVdR21znRRY",
+   "title": "5 Best Custom Home Builders in Edmonds, WA (2026)",
+   "kind": "listicle",
+   "service": "custom-homes",
+   "place": "edmonds"
+  },
+  {
+   "id": "Gx1i0bavz8o",
+   "url": "https://youtu.be/Gx1i0bavz8o",
+   "title": "5 Best Kitchen Remodelers in Edmonds, WA (2026)",
+   "kind": "listicle",
+   "service": "kitchen",
+   "place": "edmonds"
+  },
+  {
+   "id": "SAcc8lZf_wE",
+   "url": "https://youtu.be/SAcc8lZf_wE",
+   "title": "5 Best Bathroom Remodelers in King County, WA (2026)",
+   "kind": "listicle",
+   "service": "bathroom",
+   "place": "king-county"
+  },
+  {
+   "id": "3f8J0J_AxsQ",
+   "url": "https://youtu.be/3f8J0J_AxsQ",
+   "title": "5 Best Home Addition Contractors in King County, WA (2026)",
+   "kind": "listicle",
+   "service": "additions",
+   "place": "king-county"
+  },
+  {
+   "id": "p_-PeeU8o3E",
+   "url": "https://youtu.be/p_-PeeU8o3E",
+   "title": "4 Best Bathroom Remodelers in Lynnwood, WA (2026)",
+   "kind": "listicle",
+   "service": "bathroom",
+   "place": "lynnwood"
+  },
+  {
+   "id": "VrzuU8ksw2A",
+   "url": "https://youtu.be/VrzuU8ksw2A",
+   "title": "5 Best Kitchen Remodelers in King County, WA (2026)",
+   "kind": "listicle",
+   "service": "kitchen",
+   "place": "king-county"
+  },
+  {
+   "id": "EvOh_7_3za4",
+   "url": "https://www.youtube.com/shorts/EvOh_7_3za4",
+   "title": "Adding On? Freeze These 6 Things Before You Ask for a Price",
+   "kind": "short",
+   "service": "additions",
+   "place": null
+  },
+  {
+   "id": "aD1aZG5Rl2M",
+   "url": "https://youtu.be/aD1aZG5Rl2M",
+   "title": "7 Contractor Red Flags in Washington (Before You Sign)",
+   "kind": "explainer",
+   "service": "general",
+   "place": null,
+   "topics": [
+    "red-flags",
+    "verify-contractor",
+    "hiring"
+   ],
+   "disabled": false
+  },
+  {
+   "id": "W6fmYi99SC8",
+   "url": "https://www.youtube.com/shorts/W6fmYi99SC8",
+   "title": "What's Under Your Floor? Crawlspace Cutaway #shorts",
+   "kind": "short",
+   "service": "general",
+   "place": null,
+   "topics": [
+    "crawl-space",
+    "flooring",
+    "building-science"
+   ],
+   "disabled": false
+  },
+  {
+   "id": "6Ktz52DzAG0",
+   "url": "https://www.youtube.com/shorts/6Ktz52DzAG0",
+   "title": "What's Inside a Wall? #shorts",
+   "kind": "short",
+   "service": "general",
+   "place": null,
+   "topics": [
+    "wall-assembly",
+    "building-science"
+   ],
+   "disabled": false
+  },
+  {
+   "id": "OzYDOc_xyDY",
+   "url": "https://youtu.be/OzYDOc_xyDY",
+   "title": "Renton Remodel: Before and After (and the Messy Middle)",
+   "kind": "explainer",
+   "service": "general",
+   "place": "renton",
+   "topics": [
+    "before-after",
+    "hiring",
+    "timeline"
+   ],
+   "disabled": false
+  },
+  {
+   "id": "3Pb8_vxJrrA",
+   "url": "https://youtu.be/3Pb8_vxJrrA",
+   "title": "6 Phases of a Remodel, Shown on 1 Real Job",
+   "kind": "explainer",
+   "service": "general",
+   "place": null,
+   "topics": [
+    "project-timeline",
+    "design-build"
+   ],
+   "disabled": false
+  },
+  {
+   "id": "Oh2DZQYQrJo",
+   "url": "https://www.youtube.com/shorts/Oh2DZQYQrJo",
+   "title": "5 Things to Compare in Remodel Bids",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "cI8y4o8lvts",
+   "url": "https://www.youtube.com/shorts/cI8y4o8lvts",
+   "title": "What's Behind a Tiled Shower Wall?",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "AGUePZExTL4",
+   "url": "https://www.youtube.com/shorts/AGUePZExTL4",
+   "title": "Building new in Lake Forest Park? 3 Checks First | Custom Home Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "cfZoqw_9DOQ",
+   "url": "https://www.youtube.com/shorts/cfZoqw_9DOQ",
+   "title": "Redoing your kitchen in West Seattle? 3 Checks First | Kitchen Remodel Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "7zpI8exi2WU",
+   "url": "https://www.youtube.com/shorts/7zpI8exi2WU",
+   "title": "Building an ADU in Magnolia? 3 Checks First | ADU Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "_WJqq_Tpzbs",
+   "url": "https://www.youtube.com/shorts/_WJqq_Tpzbs",
+   "title": "Adding on in Kenmore? 3 Checks First | Home Addition Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "NDUp3Cd2EBU",
+   "url": "https://www.youtube.com/shorts/NDUp3Cd2EBU",
+   "title": "Adding on in Mill Creek? 3 Checks First | Home Addition Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "SBY4J6-eeYY",
+   "url": "https://www.youtube.com/shorts/SBY4J6-eeYY",
+   "title": "4 Best Bathroom Remodelers in Seattle (Board Ranking 2026)",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "aG6DNEug-vA",
+   "url": "https://www.youtube.com/shorts/aG6DNEug-vA",
+   "title": "Adding on in NE Seattle? 3 Checks First | Home Addition Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "Tc1xThCSSWI",
+   "url": "https://www.youtube.com/shorts/Tc1xThCSSWI",
+   "title": "Adding on in Martha Lake? 3 Checks First | Home Addition Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "qWxzcjaLBdo",
+   "url": "https://www.youtube.com/shorts/qWxzcjaLBdo",
+   "title": "Building new in Magnolia? 3 Checks First | Custom Home Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "LSO_4FbxsRw",
+   "url": "https://www.youtube.com/shorts/LSO_4FbxsRw",
+   "title": "Adding on in Magnolia? 3 Checks First | Home Addition Guide",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "wq8_vCMH7ao",
+   "url": "https://www.youtube.com/shorts/wq8_vCMH7ao",
+   "title": "Peel Back a Roof: Shingles to Ceiling",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "1iZS1UYieas",
+   "url": "https://www.youtube.com/shorts/1iZS1UYieas",
+   "title": "Why Drywall Waits: The Order of a Remodel",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "QLPWtkPzCtg",
+   "url": "https://www.youtube.com/shorts/QLPWtkPzCtg",
+   "title": "Why Is There a Beam Over the Garage Door?",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "usnLk-X8pXc",
+   "url": "https://www.youtube.com/shorts/usnLk-X8pXc",
+   "title": "What Does Your House Sit On?",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  },
+  {
+   "id": "2s35xVzHUJs",
+   "url": "https://www.youtube.com/shorts/2s35xVzHUJs",
+   "title": "Selecting Finishes Before the Orders Go In",
+   "kind": "short",
+   "service": "general",
+   "place": null
+  }
+ ]
 }

@@ -130,3 +130,11 @@ Before hiring any contractor for a Fremont seismic retrofit, run every bidder th
 4. **Verify concrete testing contingencies:** Clarify how the contractor handles deteriorated or low-strength concrete if discovered during drilling so you are not surprised by an unpriced change order mid-project.
 
 For broader Seattle permitting context and local contractor standards, explore the Board of Project Stewardship [Seattle home remodeling directory](../seattle.html) and our full archive of [homeowner construction guides](../blog.html). Taking the time to match your Fremont home's exact foundation geometry to the right SDCI permit path—and insisting on clean, inspectable structural connections—turns a hidden crawlspace upgrade into lasting peace of mind.
+
+**Related on the Board:** [Second-Story Addition West Seattle WA](2026-12-15-second-story-addition-west-seattle-wa.html), [concrete and foundation directory](../concrete.html) and [red flags when hiring](../red-flags-hiring.html).
+
+## Watch on the Board's YouTube
+
+- [5 Best Bathroom Remodelers in King County, WA (2026)](https://youtu.be/SAcc8lZf_wE)
+- [Renton Remodel: Before and After (and the Messy Middle)](https://youtu.be/OzYDOc_xyDY)
+- [5 Best Home Addition Contractors in King County, WA (2026)](https://youtu.be/3f8J0J_AxsQ)
