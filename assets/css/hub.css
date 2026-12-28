@@ -97,6 +97,11 @@ body.hub-page .bops-tool .bops-tool__title,
 body.hub-page .bops-tool .bops-tool__result h3 {
   color: #f1f5f9 !important;
 }
+body.hub-page .rank-badge {
+  background: #fff;
+  border-color: #d9cbb6;
+  color: #1b3d2a;
+}
 @media (max-width: 799px) {
   body.hub-page .hub-table,
   body.hub-page .hub-table tbody,
