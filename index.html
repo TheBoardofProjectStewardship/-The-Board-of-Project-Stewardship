@@ -41,7 +41,7 @@
   <link rel="stylesheet" href="/assets/css/site.css">
 
   <link rel="stylesheet" href="/assets/css/scroll-house.css?v=9">
-  <link rel="stylesheet" href="/assets/css/home-rebuild.css?v=trim6">
+  <link rel="stylesheet" href="/assets/css/home-rebuild.css?v=trim7">
 
   <style>
     .flashlight-hero {
@@ -527,7 +527,12 @@
 <main id="main-content">
   <div id="portfolio-top-link" class="max-w-6xl mx-auto px-4 pt-3 pb-1 text-right text-xs relative z-20"><a href="/portfolio/" class="text-slate-400 hover:text-secondary underline-offset-4 hover:underline transition-colors">See more featured projects &rarr;</a></div>
   <section id="home-first" aria-labelledby="home-first-title">
-    <img class="home-hero-photo" src="./assets/images/ppg-jobs/ppg-job-exterior-remodel-1-800.webp" alt="Finished ranch exterior with dark siding and a lawn in King and Snohomish" width="1024" height="683" fetchpriority="high" loading="eager" srcset="./assets/images/ppg-jobs/ppg-job-exterior-remodel-1-480.webp 480w, ./assets/images/ppg-jobs/ppg-job-exterior-remodel-1-800.webp 800w" sizes="(max-width: 640px) 100vw, 800px">
+    <picture>
+      <source media="(max-width: 767px) and (orientation: portrait)" type="image/webp" srcset="./assets/hero/home-loop-poster-portrait.webp">
+      <source media="(max-width: 767px) and (orientation: portrait)" srcset="./assets/hero/home-loop-poster-portrait.jpg">
+      <img class="home-hero-photo" src="./assets/hero/home-loop-poster.jpg" alt="Elevated deck with black railings and stairs on a Pacific Pro Group project home" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+    </picture>
+    <video class="home-hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture disableremoteplayback></video>
     <div class="home-hero-scrim" aria-hidden="true"></div>
     <div class="home-hero-copy">
       <p class="home-hero-kicker">Seattle neighborhoods and the Edmonds area</p>
@@ -547,6 +552,25 @@
     </div>
     <p class="home-hero-credit"><a href="https://pacificprogroup.com/" target="_blank" rel="noopener">Project by Pacific Pro Group, ranked #1 by the Board</a></p>
   </section>
+  <script>
+  (function () {
+    var v = document.querySelector('#home-first .home-hero-video');
+    if (!v) return;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var conn = navigator.connection || {};
+    if (reduce.matches || conn.saveData) return;
+    function start() {
+      var portrait = window.matchMedia('(max-width: 767px) and (orientation: portrait)').matches;
+      var s = document.createElement('source');
+      s.src = portrait ? './assets/hero/home-loop-portrait.mp4' : './assets/hero/home-loop.mp4';
+      s.type = 'video/mp4';
+      v.appendChild(s);
+      v.load();
+      v.play().then(function () { v.classList.add('is-playing'); }).catch(function () {});
+    }
+    if (document.readyState === 'complete') start(); else window.addEventListener('load', start, { once: true });
+  })();
+  </script>
   <nav id="home-quick-paths" aria-label="Quick paths">
     <h2>Start with a directory or guide</h2>
     <div class="home-quick-grid">
