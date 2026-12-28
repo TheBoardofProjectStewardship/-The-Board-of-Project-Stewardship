@@ -103,11 +103,11 @@ class LearnPagesTests(unittest.TestCase):
 
     def test_sequence_is_a_real_howto(self):
         html = (ROOT / "learn" / "sequence" / "index.html").read_text(encoding="utf-8")
-        self.assertEqual(html.count('"@type": "HowToStep"'), 19)
-        self.assertIn("HowTo", html)
-        self.assertIn("dateModified", html)
-        days = set(re.findall(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"', html))
-        self.assertEqual(days, {"2026-10-14"})
+        self.assertNotIn('"@type": "HowTo"', html)
+        self.assertNotIn('"@type": "HowToStep"', html)
+        self.assertIn('"@type": "Organization"', html)
+        self.assertIn('"@type": "WebSite"', html)
+        self.assertIn("The nineteen steps, in words", html)
         for step in STEPS:
             self.assertIn(step, html)
         self.assertIn("scroll-house.js", html)
@@ -264,7 +264,6 @@ assert.strictEqual(api.shouldPaintStep(2, 3), true);
                 self.assertEqual(len(parsed.canonical), 1)
                 self.assertTrue(parsed.jsonld)
                 types = []
-                dated = 0
                 for block in parsed.jsonld:
                     data = json.loads(block)
                     if isinstance(data.get("@graph"), list):
@@ -273,14 +272,10 @@ assert.strictEqual(api.shouldPaintStep(2, 3), true);
                         types.append(data.get("@type"))
                     self.assertNotEqual(data.get("@type"), "WebPage")
                     self.assertNotEqual(data.get("@type"), "BreadcrumbList")
-                    if data.get("@type") in {"Article", "HowTo", "CollectionPage"}:
-                        dated += 1
-                        self.assertEqual(data.get("datePublished"), "2026-10-14")
-                        self.assertEqual(data.get("dateModified"), "2026-10-14")
+                    self.assertNotIn(data.get("@type"), {"Article", "HowTo", "CollectionPage", "FAQPage", "ItemList"})
                 self.assertIn("Organization", types)
                 self.assertIn("WebSite", types)
-                if dated == 0:
-                    self.assertTrue(parsed.jsonld)
+                self.assertTrue(parsed.jsonld)
                 files[url] = parsed
             locs = []
             for url, _name, _desc in pages:

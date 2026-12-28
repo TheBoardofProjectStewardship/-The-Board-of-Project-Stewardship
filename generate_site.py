@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Generate The Board of Project Stewardship multi-page static site.
 
-Schema hygiene: emit Organization and WebSite on every page. ItemList,
-FAQPage, Article, ImageObject, and HowTo may appear where the page already
-uses them. Do not emit BreadcrumbList or WebPage JSON-LD. Never emit
-NewsMediaOrganization, parentOrganization, or a WebSite
+Schema hygiene: emit Organization and WebSite on every evergreen page.
+Posts keep BlogPosting. News keeps NewsArticle. Do not emit FAQPage,
+ItemList, HowTo, Article, BreadcrumbList, or WebPage JSON-LD on inner
+pages. Never emit NewsMediaOrganization, parentOrganization, or a WebSite
 SearchAction (no on-site search URL — skip fix #21 until search exists).
 The Board Organization graph is not a local-business listing. The restoration
 ItemList may type the ranked firm as HomeAndConstructionBusiness.
@@ -2290,6 +2290,29 @@ _JSONLD_SCRIPT = re.compile(
     re.S | re.I,
 )
 _DROP_SCHEMA_TYPES = {"BreadcrumbList", "WebPage"}
+_POST_KEEP_SCHEMA_TYPES = {"Organization", "WebSite", "BlogPosting", "Article"}
+_NEWS_KEEP_SCHEMA_TYPES = {"Organization", "WebSite", "NewsArticle"}
+_INNER_KEEP_SCHEMA_TYPES = {"Organization", "WebSite"}
+_TITLE_LIMIT = 65
+_TITLE_SUFFIXES = (
+    " | Board of Project Stewardship",
+    " | The Board of Project Stewardship",
+)
+_TITLE_OVERRIDES = {
+    "build-here.html": "What Can I Build Here? Lot Feasibility Report",
+    "build-here-3d.html": "Design it in 3D: Lot Massing Sketch",
+    "hunts-point.html": "Hunts Point Remodels: Lake Shoreline Rules",
+    "index-wa.html": "Index Remodels: Skykomish Floodplain Permits",
+    "woodway.html": "Woodway Remodels: Marine Bluff Critical Areas",
+    "yarrow-point.html": "Yarrow Point Remodels: Lake Washington Setbacks",
+    "news/edmonds-lot-split-rules-introduced.html": "Edmonds starts rules for splitting large lots",
+    "news/edmonds-pre-approved-dadu-catalog-no-applications-2024-codes.html": "Edmonds cottage catalog draws no applications",
+    "news/kirkland-middle-housing-smaller-homes.html": "Kirkland council backs smaller middle housing",
+    "news/seattle-2024-codes-wait-state-refiles-building-codes-energy-vote-dec-28.html": "Seattle 2024 codes wait as state refiles rules",
+    "news/washington-2024-residential-code-final-vote.html": "State council sets Friday vote on home code",
+    "news/snohomish-county-administrative-lot-splits.html": "Snohomish County weighs easier home lot splits",
+    "news/edmonds-short-plat-vacation-interim-ordinance.html": "Edmonds hears interim short-plat rule Tuesday",
+}
 
 
 def _schema_types(node: object) -> set[str]:
@@ -2334,6 +2357,148 @@ def strip_breadcrumb_webpage_jsonld(html_text: str) -> str:
         return match.group(0)
 
     return _JSONLD_SCRIPT.sub(rewrite, html_text)
+
+
+def _keep_schema_types_for(rel_posix: str) -> set[str]:
+    if rel_posix.startswith("posts/"):
+        return _POST_KEEP_SCHEMA_TYPES
+    if rel_posix.startswith("news/"):
+        return _NEWS_KEEP_SCHEMA_TYPES
+    return _INNER_KEEP_SCHEMA_TYPES
+
+
+def strip_inner_extra_jsonld(html_text: str, rel_posix: str) -> str:
+    """Keep Organization and WebSite. Posts keep BlogPosting. News keeps NewsArticle."""
+    keep = _keep_schema_types_for(rel_posix)
+
+    def rewrite(match: re.Match) -> str:
+        raw = match.group(1)
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError:
+            return match.group(0)
+        pretty = "\n" in raw
+        if isinstance(data, dict) and isinstance(data.get("@graph"), list):
+            kept = [
+                node
+                for node in data["@graph"]
+                if _schema_types(node) and _schema_types(node) <= keep
+            ]
+            if kept == data["@graph"]:
+                return match.group(0)
+            if not kept:
+                return ""
+            data = dict(data)
+            data["@graph"] = kept
+            dumped = json.dumps(data, indent=2) if pretty else json.dumps(data, separators=(",", ":"))
+            if pretty:
+                return '<script type="application/ld+json">\n' + dumped + "\n</script>"
+            return '<script type="application/ld+json">' + dumped + "</script>"
+        types = _schema_types(data)
+        if types and types <= keep:
+            return match.group(0)
+        return ""
+
+    return _JSONLD_SCRIPT.sub(rewrite, html_text)
+
+
+def ensure_org_website_jsonld(html_text: str) -> str:
+    """Inner pages keep the Board Organization and WebSite graph."""
+    if '"@type": "Organization"' in html_text and '"@type": "WebSite"' in html_text:
+        return html_text
+    if "</head>" not in html_text:
+        return html_text
+    block = (
+        '  <script type="application/ld+json">\n'
+        + json.dumps(board_organization_website_ld(), indent=2)
+        + "\n  </script>\n"
+    )
+    return html_text.replace("</head>", block + "</head>", 1)
+
+
+def apply_schema_title_pass(html_text: str, rel_posix: str) -> str:
+    updated = strip_breadcrumb_webpage_jsonld(html_text)
+    updated = strip_inner_extra_jsonld(updated, rel_posix)
+    if not rel_posix.startswith("posts/") and not rel_posix.startswith("news/"):
+        updated = ensure_org_website_jsonld(updated)
+    elif '"@type": "Organization"' not in updated:
+        updated = ensure_org_website_jsonld(updated)
+    updated = apply_short_titles(updated, rel_posix)
+    return updated
+
+
+def shorten_published_title(title: str, rel_posix: str = "") -> str:
+    """Keep published titles at 65 characters or fewer. Never add an ellipsis."""
+    override = _TITLE_OVERRIDES.get(rel_posix) or _TITLE_OVERRIDES.get(Path(rel_posix).name)
+    if override:
+        return override
+    title = html.unescape(re.sub(r"\s+", " ", (title or "").strip()))
+    if len(title) <= _TITLE_LIMIT:
+        return title
+    for suffix in _TITLE_SUFFIXES:
+        if title.endswith(suffix):
+            left = title[: -len(suffix)].rstrip()
+            if left and len(left) <= _TITLE_LIMIT:
+                return left
+            title = left or title
+            break
+    if " — " in title:
+        left = title.split(" — ", 1)[0].strip()
+        if 12 <= len(left) <= _TITLE_LIMIT:
+            return left
+        title = left if left else title
+        if len(title) <= _TITLE_LIMIT:
+            return title
+    for marker in (" as ", " while ", " that ", " inside "):
+        if marker in title:
+            left = title.split(marker, 1)[0].strip(" ,;:/-")
+            if 28 <= len(left) <= _TITLE_LIMIT:
+                return left
+    window = title[:_TITLE_LIMIT]
+    for sep in (": ", ", "):
+        at = window.rfind(sep)
+        if at >= 35:
+            left = window[:at].rstrip(" ,;:/-")
+            if 35 <= len(left) <= _TITLE_LIMIT:
+                return left
+    cut = window.rstrip(" ,;:/-")
+    if " " in cut and len(title) > _TITLE_LIMIT:
+        cut = cut.rsplit(" ", 1)[0].rstrip(" ,;:/-")
+    cut = _META_DANGLING.sub("", cut).rstrip(" ,;:/-")
+    cut = re.sub(
+        r"(?:\s+(?:while|as|after|before|when|if|that|which|who|whom|whose))+$",
+        "",
+        cut,
+        flags=re.I,
+    ).rstrip(" ,;:/-")
+    return (cut or title[:_TITLE_LIMIT]).strip(" ,;:/-")
+
+
+def apply_short_titles(html_text: str, rel_posix: str) -> str:
+    """Shorten title, og:title, and twitter:title together."""
+    title_m = re.search(r"<title>([^<]*)</title>", html_text)
+    if not title_m:
+        return html_text
+    current = html.unescape(title_m.group(1))
+    short = shorten_published_title(current, rel_posix)
+    if short == current and rel_posix not in _TITLE_OVERRIDES:
+        # Still sync social titles when they drifted longer than the document title.
+        pass
+    escaped = html.escape(short, quote=True)
+    html_text = re.sub(r"<title>[^<]*</title>", f"<title>{escaped}</title>", html_text, count=1)
+    html_text = re.sub(
+        r'(<meta property="og:title" content=")[^"]*(")',
+        rf"\1{escaped}\2",
+        html_text,
+        count=1,
+    )
+    html_text = re.sub(
+        r'(<meta name="twitter:title" content=")[^"]*(")',
+        rf"\1{escaped}\2",
+        html_text,
+        count=1,
+    )
+    return html_text
 
 
 def strip_public_illustrative_labels(html_text: str) -> str:
@@ -2595,7 +2760,7 @@ def finalize_published_html() -> None:
         updated = inject_google_tag(updated)
         import ppg_job_photos
         updated = ppg_job_photos.apply_to_html(updated, rel_posix)
-        updated = strip_breadcrumb_webpage_jsonld(updated)
+        updated = apply_schema_title_pass(updated, rel_posix)
         updated = strip_public_illustrative_labels(updated)
         if rel_posix != "index.html" and 'id="feasibility-calculator"' in updated:
             updated = _strip_shared_calculator(updated)
@@ -3569,11 +3734,14 @@ def _published_date_modified(rel: str) -> str:
         text = ""
     days = re.findall(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', text)
     unique = list(dict.fromkeys(days))
+    times = re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})"', text)
     if len(unique) == 1:
         date = unique[0]
     elif unique:
-        times = re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})"', text)
         date = times[-1] if times and times[-1] in unique else unique[-1]
+    elif times:
+        # Schema trim can drop JSON-LD dateModified. Keep the published footer day.
+        date = times[-1]
     cache[rel] = date
     return date
 
@@ -3837,7 +4005,8 @@ def page_shell(
 </html>
 """)
     import ppg_job_photos
-    return ppg_job_photos.apply_to_html(html_out, page_rel)
+    html_out = ppg_job_photos.apply_to_html(html_out, page_rel)
+    return apply_schema_title_pass(html_out, page_rel)
 
 
 def firm_card(firm: dict, show_rank: bool = True) -> str:
@@ -9671,7 +9840,7 @@ def refresh_post_html(posts: list[dict]) -> None:
                 patched = replace_published_descriptions(existing, post["description"] or post["title"])
                 import ppg_job_photos
                 patched = ppg_job_photos.apply_to_html(patched, f"posts/{dest.name}")
-                patched = strip_breadcrumb_webpage_jsonld(patched)
+                patched = apply_schema_title_pass(patched, f"posts/{dest.name}")
                 patched = strip_public_illustrative_labels(patched)
                 if 'id="feasibility-calculator"' in patched:
                     patched = _strip_shared_calculator(patched)
@@ -9694,7 +9863,7 @@ def refresh_post_html(posts: list[dict]) -> None:
         import ppg_job_photos
         current = dest.read_text(encoding="utf-8")
         patched = ppg_job_photos.apply_to_html(current, f"posts/{dest.name}")
-        patched = strip_breadcrumb_webpage_jsonld(patched)
+        patched = apply_schema_title_pass(patched, f"posts/{dest.name}")
         patched = strip_public_illustrative_labels(patched)
         if 'id="feasibility-calculator"' in patched:
             patched = _strip_shared_calculator(patched)
@@ -9886,7 +10055,7 @@ def magnolia_embed_html() -> str:
         return f'{match.group(1)}"{url}"'
 
     fragment = re.sub(r'(\shref=)"([^"]*)"', absolutize, fragment)
-    return f"""<!DOCTYPE html>
+    page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -9934,6 +10103,7 @@ def magnolia_embed_html() -> str:
 </body>
 </html>
 """
+    return apply_schema_title_pass(page, MAGNOLIA_EMBED_PATH)
 
 
 def write_magnolia_embed() -> None:
