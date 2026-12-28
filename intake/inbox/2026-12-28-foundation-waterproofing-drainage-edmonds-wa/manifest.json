@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "submission_id": "2026-12-28-foundation-waterproofing-drainage-edmonds-wa",
+  "kind": "post-bundle",
+  "producer": "chief-of-staff",
+  "created_at": "2026-12-28T12:15:00Z",
+  "target": {
+    "site": "https://boardofprojectstewardship.com/",
+    "content_type": "blog-post"
+  },
+  "roles": {
+    "assembler": "chief-of-staff",
+    "draft": "ollama",
+    "sources": "hermes",
+    "seo": "openclaw",
+    "media": "grok-build"
+  },
+  "post": {
+    "title": "Foundation Waterproofing and Drainage Edmonds WA — Permits, ECDC 18.30 Stormwater Rules, Membranes, French Drains, Pumps and Hiring",
+    "date": "2026-12-28",
+    "slug": "foundation-waterproofing-drainage-edmonds-wa",
+    "description": "An Edmonds, WA homeowner guide to foundation waterproofing and drainage: City of Edmonds MyBuildingPermit rules, ECDC Chapter 18.30 stormwater management, exterior membranes, perimeter footing drains, sump pumps, grading, and hiring.",
+    "category": "Guides"
+  },
+  "artifacts": {
+    "draft": "draft.md",
+    "sources": "sources.json",
+    "seo": "seo.json",
+    "media": "media.json"
+  },
+  "notes": "Box-authored daily post for 2026-12-28. DESKTOP-B69F181 online; board-intake inbox had no 2026-12-28 packets. Topic: Foundation waterproofing and drainage in Edmonds, WA (in scope; Edmonds last used 2026-12-11, foundation waterproofing not used in last 14 posts). 9 genuinely new images generated 2026-12-28 with a free image generator (built-in generator not available to this run; Gemini image API returned 402 credits depleted), converted to 1600x900 webp. 0 Ghost; 0 Higgsfield. NO code change to generate_site.py."
+}

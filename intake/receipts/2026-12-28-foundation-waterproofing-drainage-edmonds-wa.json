@@ -1,0 +1,25 @@
+{
+  "submission_id": "2026-12-28-foundation-waterproofing-drainage-edmonds-wa",
+  "idempotency_key": "sha256:062fa08d0030ecbbf8752759563943ef56debee9e0913fbedda99c0f1a7f345f",
+  "status": "published",
+  "publisher": "steward",
+  "published_at": "2026-12-28T11:53:49Z",
+  "outputs": [
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-1.webp",
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-2.webp",
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-3.webp",
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-4.webp",
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-5.webp",
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-6.webp",
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-7.webp",
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-8.webp",
+    "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-9.webp",
+    "posts/2026-12-28-foundation-waterproofing-drainage-edmonds-wa.md",
+    "posts/2026-12-28-foundation-waterproofing-drainage-edmonds-wa.html",
+    "posts.json",
+    "blog.html",
+    "blog/rss.xml",
+    "sitemap.xml"
+  ],
+  "post_count": 151
+}

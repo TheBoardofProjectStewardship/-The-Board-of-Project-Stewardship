@@ -150,9 +150,9 @@
     "description": "Practical Magnolia bathroom remodel guidance covering coastal moisture, Seattle permitting, waterproofing, and how to shortlist licensed design-build firms."
   },
   {
-    "title": "Bathroom Remodel Mercer Island WA",
+    "title": "Bathroom Remodel Mercer Island: Permits, Not Prices",
     "url": "/posts/2026-10-15-bathroom-remodel-mercer-island-wa.html",
-    "description": "A Mercer Island homeowner's guide to remodeling a bathroom: when the City requires a permit, the Simple Residential electronic review path, plumbing"
+    "description": "Bathroom remodel on Mercer Island: when the city requires a permit. This guide does not publish a bathroom remodel cost."
   },
   {
     "title": "Bathroom Remodel Mill Creek WA",
@@ -190,9 +190,9 @@
     "description": "Shoreline bathroom remodel essentials: moisture control, North King County permits, materials that hold up in the PNW, and contractor verification steps."
   },
   {
-    "title": "Bathroom Remodelers in Seattle and Edmonds",
+    "title": "Bathroom Remodelers in Seattle, Edmonds",
     "url": "/bathrooms.html",
-    "description": "Compare bathroom remodelers in Seattle and Edmonds. Check waterproofing scope, Seattle plumbing permits, and WA L&I status before you hire."
+    "description": "Editorial shortlist of Seattle, Edmonds & King County bathroom remodelers\u2014plus waterproofing scope questions and WA L&I license checks."
   },
   {
     "title": "Bathroom Waterproofing Guide | Board of Project Stewardship",
@@ -320,9 +320,9 @@
     "description": "Editorial shortlist of custom home builders serving Edmonds, WA and nearby cities\u2014plus license, permit, and scope checks before you hire."
   },
   {
-    "title": "Custom Home Builders in Seattle and Edmonds",
+    "title": "Custom Home Builders in King County, WA",
     "url": "/custom-homes.html",
-    "description": "Compare custom home builders in Seattle and Edmonds. Check lot rules, SDCI permit types, and WA L&I status before you hire."
+    "description": "Editorial shortlist of King County, Seattle & Edmonds custom home builders\u2014plus essential vetting questions to ask before signing a contract."
   },
   {
     "title": "Deck Building Everett WA",
@@ -595,6 +595,11 @@
     "description": "A Kent guide to foundation cracks and settlement: which cracks to watch, valley soils and liquefaction maps, when to bring in a structural engineer, City"
   },
   {
+    "title": "Foundation Waterproofing and Drainage Edmonds WA",
+    "url": "/posts/2026-12-28-foundation-waterproofing-drainage-edmonds-wa.html",
+    "description": "An Edmonds, WA homeowner guide to foundation waterproofing and drainage: City of Edmonds MyBuildingPermit rules, ECDC Chapter 18.30 stormwater management"
+  },
+  {
     "title": "Framing & Carpentry \u00b7 WA | Board of Project Stewardship",
     "url": "/framing.html",
     "description": "Structural framing and carpentry for additions and remodels. Directory for King County, Snohomish County, and Seattle."
@@ -710,9 +715,9 @@
     "description": "A Burien homeowner's guide to a home addition: MyBuildingPermit-only submittals, utility certificates, the contractor endorsement check, 500-square-foot"
   },
   {
-    "title": "Home Addition Contractors in Seattle and Edmonds",
+    "title": "Home Addition Contractors in King County, WA | Shortlist",
     "url": "/additions.html",
-    "description": "Compare home addition contractors in Seattle and Edmonds. Check lot rules, SDCI addition permits, and WA L&I status before you hire."
+    "description": "Shortlist of King County, Seattle & Edmonds home addition contractors\u2014plus site-plan and permit questions to ask before signing."
   },
   {
     "title": "Home Addition Edmonds WA | Board of Project Stewardship",
@@ -778,11 +783,6 @@
     "title": "How to Hire a Kitchen Remodeler in King & Snohomish Counties",
     "url": "/posts/2026-08-12-hire-kitchen-remodeler-king-snohomish.html",
     "description": "A practical checklist for hiring a kitchen remodeler in Edmonds, King County, and Snohomish County \u2014 licensing, portfolio, process, and local shortlists."
-  },
-  {
-    "title": "How to Verify a WA Contractor License",
-    "url": "/verify-contractor.html",
-    "description": "Check a Washington contractor on WA L&I Verify before a deposit. Match the legal name, active registration, bond, insurance, and complaint history."
   },
   {
     "title": "How We Rank | Board of Project Stewardship",
@@ -970,9 +970,14 @@
     "description": "A Woodinville homeowner's guide to a kitchen remodel: City Permit Portal vs unincorporated King County, when a Combined Building Permit applies, L&I"
   },
   {
-    "title": "Kitchen Remodelers in Seattle and Edmonds",
+    "title": "Kitchen Remodelers in Seattle & Edmonds",
     "url": "/kitchen.html",
-    "description": "Compare kitchen remodelers in Seattle and Edmonds. Check cabinet allowances, Seattle remodel permits, and WA L&I status before you hire."
+    "description": "Editorial shortlist of Seattle, Edmonds & King County kitchen remodelers. Compare cabinet allowances, permits, and WA L&I status."
+  },
+  {
+    "title": "L&I Verify Tool: Step-by-Step WA Contractor Check",
+    "url": "/verify-contractor.html",
+    "description": "Open WA's official L&I Verify portal and follow our step-by-step guide to match a contractor's legal name, license status, and registration."
   },
   {
     "title": "Lake Forest Park Bath Guide | Board of Project Stewardship",
@@ -1035,6 +1040,11 @@
     "description": "A Kirkland homeowner's guide to removing a load-bearing wall to open a kitchen to the living room: how to tell if a wall is bearing, why a structural"
   },
   {
+    "title": "Local construction news",
+    "url": "/news.html",
+    "description": "Local construction and permit news for Seattle neighborhoods and the Edmonds area."
+  },
+  {
     "title": "Locations \u2014 King & Snohomish Counties",
     "url": "/locations.html",
     "description": "Board of Project Stewardship locations index: crawlable place hubs for King County, Snohomish County, and Seattle neighborhoods."
@@ -1070,6 +1080,11 @@
     "description": "Materials Worth Knowing index \u2014 manufacturer resources referenced in Board of Project Stewardship posts. No prices or ROI claims."
   },
   {
+    "title": "Mill Creek annexation map and south annexation vote",
+    "url": "/news/mill-creek-south-annexation.html",
+    "description": "Mill Creek annexation map: the city posted the Mill Creek South boundary on its annexation page after the Oct. 13 council vote."
+  },
+  {
     "title": "Mill Creek permit fees rise 4.4% Jan. 1",
     "url": "/news/mill-creek-2027-permit-fees-cpi-in-house-inspector.html",
     "description": "Mill Creek raises most flat permit fees and staff hourly rates 4.4% Jan. 1, trims some fire fees and plans to recruit its own building inspector."
@@ -1078,11 +1093,6 @@
     "title": "Mill Creek Remodel & Addition Hub",
     "url": "/mill-creek.html",
     "description": "Mill Creek hub for Snohomish County \u2014 permit orientation, Board directories, and local posts. Educational, not a complete roster."
-  },
-  {
-    "title": "Mill Creek takes first step toward annexing about 11,700",
-    "url": "/news/mill-creek-south-annexation.html",
-    "description": "The Mill Creek City Council voted Oct. 13 to pursue annexing Mill Creek South, an unincorporated Snohomish County area city staff estimate is home to about"
   },
   {
     "title": "Mountlake Terrace council to review new rules for measuring",
@@ -1115,11 +1125,6 @@
     "description": "Mukilteo hub for Snohomish County \u2014 permit orientation, Board directories, and local posts. Educational, not a complete roster."
   },
   {
-    "title": "News | Board of Project Stewardship",
-    "url": "/news.html",
-    "description": "Local construction news from the Board of Project Stewardship for King County, Snohomish County, and Seattle."
-  },
-  {
     "title": "One house, four jobs | Board of Project Stewardship",
     "url": "/learn/building-systems/",
     "description": "Structure, enclosure, services, and finishes are four different jobs in the same house."
@@ -1140,9 +1145,9 @@
     "description": "A Lynnwood homeowner's guide to a covered patio: the City's permit-exempt list, the online portal, Lynnwood's snow load and frost depth, setbacks"
   },
   {
-    "title": "Permit Portals for Seattle and Edmonds",
+    "title": "Permit Portals: Seattle SDCI, Shoreline, Edmonds",
     "url": "/permits.html",
-    "description": "Find the official permit portal for Seattle, Edmonds, Shoreline, and nearby cities. Confirm the city desk before you hire."
+    "description": "Find official permit portals for Seattle SDCI, Shoreline eTRAKiT, Edmonds and Lynnwood, and see which city reviews your residential remodel or addition."
   },
   {
     "title": "Phinney Ridge Remodel & Addition Hub",
