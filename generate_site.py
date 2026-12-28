@@ -3734,11 +3734,14 @@ def _published_date_modified(rel: str) -> str:
         text = ""
     days = re.findall(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', text)
     unique = list(dict.fromkeys(days))
+    times = re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})"', text)
     if len(unique) == 1:
         date = unique[0]
     elif unique:
-        times = re.findall(r'<time datetime="(\d{4}-\d{2}-\d{2})"', text)
         date = times[-1] if times and times[-1] in unique else unique[-1]
+    elif times:
+        # Schema trim can drop JSON-LD dateModified. Keep the published footer day.
+        date = times[-1]
     cache[rel] = date
     return date
 
