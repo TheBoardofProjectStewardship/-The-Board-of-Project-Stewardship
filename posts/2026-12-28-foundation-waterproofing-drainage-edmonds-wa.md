@@ -51,7 +51,7 @@ If your home sits near a steep bluff, ravine, stream corridor, or shoreline area
 
 ## Diagnosing the Water Path Before Choosing a Fix
 
-Good waterproofing starts with a dry-weather and wet-weather diagnosis rather than a one-size-fits-all sales pitch. A thorough contractor will inspect both the exterior and interior to answer four questions:
+Good [waterproofing](../bathroom-waterproofing-guide.html) starts with a dry-weather and wet-weather diagnosis rather than a one-size-fits-all sales pitch. A thorough contractor will inspect both the exterior and interior to answer four questions:
 
 - **Where does roof water go?** Check every gutter seam, valley splash point, and downspout outlet. A single disconnected downspout on a medium Edmonds roof can dump hundreds of gallons right beside the footing during one winter storm.
 - **Which way does the yard slope?** Soil, mulch beds, and concrete walkways should fall away from the foundation wall. Settled backfill often creates a subtle trough hidden beneath shrubs or deck framing.
@@ -154,3 +154,12 @@ Before hiring any waterproofing, drainage, or general contractor, run through th
 ## Planning Ahead
 
 Dry summer and early fall months are the easiest window for exterior foundation excavation in Edmonds because groundwater tables sit lower and clay-rich backfill soils are easier to compact cleanly. However, winter rainstorms are the best time to diagnose leaks, watch how water moves across your lot, and photograph exact seepage points inside the basement. Documenting those wet-weather clues now lets your contractor design a permanent waterproofing and drainage system that keeps your Edmonds foundation dry through decades of Northwest winters. For more homeowner permitting and remodeling guides across the region, browse the [Board of Project Stewardship blog](../blog.html).
+
+**Related on the Board:** [Coastal Moisture Primary Bath Edmonds](2026-08-30-coastal-moisture-primary-bath-edmonds.html) and [concrete and foundation directory](../concrete.html).
+
+## Watch on the Board's YouTube
+
+- [5 Best Bathroom Remodelers in Edmonds, WA (2026)](https://youtu.be/RYwHxlgN0ck)
+- [4 Best Bathroom Remodelers in Lynnwood, WA (2026)](https://youtu.be/p_-PeeU8o3E)
+- [5 Best Bathroom Remodelers in King County, WA (2026)](https://youtu.be/SAcc8lZf_wE)
+- [5 Best Kitchen Remodelers in Edmonds, WA (2026)](https://youtu.be/Gx1i0bavz8o)

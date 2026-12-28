@@ -143,3 +143,11 @@ On the Board of Project Stewardship directory, [Pacific Pro Group](https://pacif
 ## Next steps for a Mountlake Terrace window replacement
 
 Start by walking every room with a notepad: mark which openings are original single-pane aluminum, note any bedrooms with tight egress clearances or bathrooms needing tempered glass, and check whether your home's primary heat source is electric for Snohomish County PUD rebate eligibility. Request two to three detailed written bids that specify full-frame flashing details, NFRC U-factors, eTRAKiT permitting, and lead-safe containment—then verify every bidder on Washington State L&I before signing.
+
+**Related on the Board:** [Crawl Space Moisture Control Mountlake Terrace WA](2026-12-09-crawl-space-moisture-control-mountlake-terrace-wa.html), [windows and doors directory](../windows.html) and [questions to ask before you hire](../hire-questions.html).
+
+## Watch on the Board's YouTube
+
+- [5 Best Bathroom Remodelers in Edmonds, WA (2026)](https://youtu.be/RYwHxlgN0ck)
+- [4 Best Bathroom Remodelers in Lynnwood, WA (2026)](https://youtu.be/p_-PeeU8o3E)
+- [5 Best Home Addition Contractors in Edmonds, WA](https://youtu.be/p9EkSxB2660)

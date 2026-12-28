@@ -37,9 +37,9 @@ Water quality matters too. As [Seattle Public Utilities (SPU) explains on its Le
 
 One of the most common points of confusion for Seattle homeowners is which agency permits a whole-house repipe. Within the City of Seattle, domestic water piping permits and inspections are administered by [Public Health – Seattle & King County Environmental Health Services](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits) (Downtown Seattle office: 206-263-9566) via the online Public Health Permit Center.
 
-A standard residential repipe permit covers replacing the interior hot and cold water distribution piping, main shutoff valve, pressure regulating valve, thermal expansion protection, hose bibbs, and fixture supply stops. The permit application lists the fixture count and scope of piping work, and the licensed plumbing contractor schedules inspections through the Public Health Permit Center before any opened walls or soffits are closed.
+A standard residential repipe permit covers replacing the interior hot and cold water distribution piping, main shutoff valve, pressure regulating valve, thermal expansion protection, hose bibbs, and fixture supply stops. The permit application lists the fixture count and scope of piping work, and the licensed [plumbing contractor](../plumber.html) schedules inspections through the Public Health Permit Center before any opened walls or soffits are closed.
 
-When does [Seattle SDCI](https://www.seattle.gov/sdci/permits/how-do-you-get-a-permit) get involved? Purely replacing water lines within existing stud bays and joist spaces normally stays under the King County plumbing permit. However, if a Capitol Hill repipe is combined with removing walls, framing new plumbing chases that alter structural members, updating a bath or kitchen layout, or adding electrical circuits (for example, for a dedicated tankless water heater or recirculating pump), separate Seattle SDCI building or electrical permits apply. Confirming permit boundaries before demolition starts avoids failed inspections and rework.
+When does [Seattle SDCI](https://www.seattle.gov/sdci/permits/how-do-you-get-a-permit) get involved? Purely replacing water lines within existing stud bays and joist spaces normally stays under the [King County](../king-county.html) plumbing permit. However, if a Capitol Hill repipe is combined with removing walls, framing new plumbing chases that alter structural members, updating a bath or kitchen layout, or adding electrical circuits (for example, for a dedicated tankless water heater or recirculating pump), separate Seattle SDCI building or electrical permits apply. Confirming permit boundaries before demolition starts avoids failed inspections and rework.
 
 ## Choosing Between PEX-a, Type L Copper, and Hybrid Systems
 
@@ -129,3 +129,12 @@ On the Board of Project Stewardship's [Seattle contractor directory](../seattle.
 ## Planning Ahead
 
 A whole-house repipe is one of the highest-impact infrastructure upgrades a Capitol Hill homeowner can make—especially before remodeling a kitchen or bathroom, refinishing hardwood floors, or replacing a water heater. Taking the time to verify plumber credentials, pull the proper Public Health – Seattle & King County permit, right-size the main service and pressure controls, and line up clean plaster restoration ensures your home's water system performs reliably for decades without hidden surprises behind the walls. For more Seattle-area remodeling and infrastructure guides, browse the [Board of Project Stewardship blog](../blog.html).
+
+**Related on the Board:** [Magnolia Plumbing Remodel Considerations](2026-08-31-magnolia-plumbing-remodel-considerations.html) and [contractor contract basics](../contractor-contract-basics.html).
+
+## Watch on the Board's YouTube
+
+- [5 Best Bathroom Remodelers in King County, WA (2026)](https://youtu.be/SAcc8lZf_wE)
+- [5 Best Bathroom Remodelers in Edmonds, WA (2026)](https://youtu.be/RYwHxlgN0ck)
+- [4 Best Bathroom Remodelers in Lynnwood, WA (2026)](https://youtu.be/p_-PeeU8o3E)
+- [5 Best Home Addition Contractors in King County, WA (2026)](https://youtu.be/3f8J0J_AxsQ)

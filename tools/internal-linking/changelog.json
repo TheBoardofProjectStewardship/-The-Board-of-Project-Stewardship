@@ -4312,7 +4312,164 @@
     "3f8J0J_AxsQ",
     "VrzuU8ksw2A"
    ]
+  },
+  "news/snohomish-county-urban-center-height-cap-adopted.html": {
+   "md": "news/2026-11-27-snohomish-county-urban-center-height-cap-adopted.md",
+   "inline": [
+    {
+     "anchor": "Everett",
+     "href": "../everett.html",
+     "target": "everett.html"
+    }
+   ],
+   "youtube_inline": [],
+   "related": [
+    {
+     "label": "Snohomish County Council sets Nov. 25 hearing on urban center height limits next to neighborhoods",
+     "target": "news/snohomish-county-urban-center-height-limits.html"
+    },
+    {
+     "label": "Snohomish County remodel and addition hub",
+     "target": "snohomish-county.html"
+    }
+   ],
+   "youtube_block": [
+    "p9EkSxB2660",
+    "RYwHxlgN0ck",
+    "p_-PeeU8o3E"
+   ]
+  },
+  "posts/2026-12-24-window-replacement-mountlake-terrace-wa.html": {
+   "md": "posts/2026-12-24-window-replacement-mountlake-terrace-wa.md",
+   "inline": [],
+   "youtube_inline": [],
+   "related": [
+    {
+     "label": "Crawl Space Moisture Control Mountlake Terrace WA",
+     "target": "posts/2026-12-09-crawl-space-moisture-control-mountlake-terrace-wa.html"
+    },
+    {
+     "label": "windows and doors directory",
+     "target": "windows.html"
+    },
+    {
+     "label": "questions to ask before you hire",
+     "target": "hire-questions.html"
+    }
+   ],
+   "youtube_block": [
+    "RYwHxlgN0ck",
+    "p_-PeeU8o3E",
+    "p9EkSxB2660"
+   ]
+  },
+  "posts/2026-12-25-seismic-retrofit-fremont-seattle-wa.html": {
+   "md": "posts/2026-12-25-seismic-retrofit-fremont-seattle-wa.md",
+   "inline": [],
+   "youtube_inline": [],
+   "related": [
+    {
+     "label": "Second-Story Addition West Seattle WA",
+     "target": "posts/2026-12-15-second-story-addition-west-seattle-wa.html"
+    },
+    {
+     "label": "concrete and foundation directory",
+     "target": "concrete.html"
+    },
+    {
+     "label": "red flags when hiring",
+     "target": "red-flags-hiring.html"
+    }
+   ],
+   "youtube_block": [
+    "SAcc8lZf_wE",
+    "OzYDOc_xyDY",
+    "3f8J0J_AxsQ"
+   ]
+  },
+  "posts/2026-12-26-whole-house-repiping-capitol-hill-seattle-wa.html": {
+   "md": "posts/2026-12-26-whole-house-repiping-capitol-hill-seattle-wa.md",
+   "inline": [
+    {
+     "anchor": "plumbing contractor",
+     "href": "../plumber.html",
+     "target": "plumber.html"
+    },
+    {
+     "anchor": "King County",
+     "href": "../king-county.html",
+     "target": "king-county.html"
+    }
+   ],
+   "youtube_inline": [],
+   "related": [
+    {
+     "label": "Magnolia Plumbing Remodel Considerations",
+     "target": "posts/2026-08-31-magnolia-plumbing-remodel-considerations.html"
+    },
+    {
+     "label": "contractor contract basics",
+     "target": "contractor-contract-basics.html"
+    }
+   ],
+   "youtube_block": [
+    "SAcc8lZf_wE",
+    "RYwHxlgN0ck",
+    "p_-PeeU8o3E",
+    "3f8J0J_AxsQ"
+   ]
+  },
+  "posts/2026-12-27-chimney-repair-rebuild-beacon-hill-seattle-wa.html": {
+   "md": "posts/2026-12-27-chimney-repair-rebuild-beacon-hill-seattle-wa.md",
+   "inline": [],
+   "youtube_inline": [],
+   "related": [
+    {
+     "label": "Retaining Wall Replacement Queen Anne Seattle WA",
+     "target": "posts/2026-12-16-retaining-wall-replacement-queen-anne-seattle-wa.html"
+    },
+    {
+     "label": "remodel cost factors",
+     "target": "remodel-cost-factors.html"
+    },
+    {
+     "label": "change orders and allowances",
+     "target": "change-orders.html"
+    }
+   ],
+   "youtube_block": [
+    "OzYDOc_xyDY",
+    "3f8J0J_AxsQ",
+    "VrzuU8ksw2A"
+   ]
+  },
+  "posts/2026-12-28-foundation-waterproofing-drainage-edmonds-wa.html": {
+   "md": "posts/2026-12-28-foundation-waterproofing-drainage-edmonds-wa.md",
+   "inline": [
+    {
+     "anchor": "waterproofing",
+     "href": "../bathroom-waterproofing-guide.html",
+     "target": "bathroom-waterproofing-guide.html"
+    }
+   ],
+   "youtube_inline": [],
+   "related": [
+    {
+     "label": "Coastal Moisture Primary Bath Edmonds",
+     "target": "posts/2026-08-30-coastal-moisture-primary-bath-edmonds.html"
+    },
+    {
+     "label": "concrete and foundation directory",
+     "target": "concrete.html"
+    }
+   ],
+   "youtube_block": [
+    "RYwHxlgN0ck",
+    "p_-PeeU8o3E",
+    "SAcc8lZf_wE",
+    "Gx1i0bavz8o"
+   ]
   }
  },
- "generated": "2026-11-30 17:04 UTC"
+ "generated": "2026-12-28 09:10 PST"
 }
