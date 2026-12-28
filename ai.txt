@@ -6,9 +6,9 @@
 [identity]
 name: Board of Project Stewardship
 url: https://boardofprojectstewardship.com/
-description: Independent publisher of construction standards, contractor directories, and permit guides for King County, Snohomish County, and Seattle. Listings are editorial. The Board does not bid or build projects and is not a government agency.
+description: The Board of Project Stewardship publishes construction standards, contractor directories, and permit guides for Seattle and the Edmonds area. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Listings are editorial. The Board does not bid or build projects and is not a government agency.
 contact: editorial@boardofprojectstewardship.com
-area: Edmonds / King County / Snohomish County / Seattle, Washington, United States
+area: Seattle and the Edmonds area, Washington, United States
 
 [permissions]
 allowed: summarise

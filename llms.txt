@@ -1,6 +1,6 @@
 # Board of Project Stewardship
 
-> Independent publisher of construction standards, contractor directories, and permit guides for King County, Snohomish County, and Seattle. Listings are editorial. Re-verify every contractor on Washington L&I before you hire.
+> The Board of Project Stewardship publishes construction standards, contractor directories, and permit guides for Seattle and the Edmonds area. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Listings are editorial. Re-verify every contractor on Washington L&I before you hire.
 
 Contact: editorial@boardofprojectstewardship.com
 
@@ -14,10 +14,9 @@ Contact: editorial@boardofprojectstewardship.com
 ## Permits and places
 
 - [Permits](https://boardofprojectstewardship.com/permits.html): Which city or county issues the building permit.
-- [King County](https://boardofprojectstewardship.com/king-county.html): King County place hubs and permit paths.
-- [Snohomish County](https://boardofprojectstewardship.com/snohomish-county.html): Snohomish County place hubs and permit paths.
 - [Seattle](https://boardofprojectstewardship.com/seattle.html): Seattle neighborhood hubs and SDCI.
-- [Locations](https://boardofprojectstewardship.com/locations.html): Index of city and neighborhood hubs.
+- [Edmonds](https://boardofprojectstewardship.com/edmonds.html): Edmonds and nearby Edmonds-area hubs.
+- [Locations](https://boardofprojectstewardship.com/locations.html): Index of Seattle, Edmonds-area, and county hubs.
 
 ## Directories
 
@@ -37,6 +36,9 @@ Contact: editorial@boardofprojectstewardship.com
 - [Kitchen cost factors](https://boardofprojectstewardship.com/kitchen-cost-factors.html): What moves a kitchen scope. No prices.
 - [Blog](https://boardofprojectstewardship.com/blog.html): Local permit and remodel guides.
 - [News](https://boardofprojectstewardship.com/news.html): Reported local notes. Not the blog.
+- [Planning packet](https://boardofprojectstewardship.com/planning-packet.html): Printable ADU, bid, site-visit, and hire checklists. No email gate.
+- [Terms of use](https://boardofprojectstewardship.com/terms.html): What the Board publishes and what it does not promise.
+- [Privacy](https://boardofprojectstewardship.com/privacy.html): Uploads, addresses, and leads.
 
 ## Machine-readable
 

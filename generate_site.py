@@ -2416,6 +2416,31 @@ def ensure_org_website_jsonld(html_text: str) -> str:
     return html_text.replace("</head>", block + "</head>", 1)
 
 
+def apply_google_favorites(html_text: str, rel_posix: str) -> str:
+    """Add the Google favorites button on blog posts and news stories."""
+    if not (rel_posix.startswith("posts/") or rel_posix.startswith("news/")):
+        return html_text
+    if rel_posix in {"news.html"} or rel_posix.endswith("/"):
+        return html_text
+    script = '<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>\n'
+    block = (
+        '<section class="google-favorites max-w-3xl mx-auto px-4 pb-8" '
+        'aria-label="Add the Board as a favorite in Google Search">\n'
+        '  <p class="text-sm text-slate-300 font-light leading-relaxed mb-3">'
+        "Add Board of Project Stewardship as a favorite in Google Search.</p>\n"
+        '  <div google-add-preferred-source-btn data-theme="dark"></div>\n'
+        "</section>\n"
+    )
+    if script.strip() not in html_text and "</head>" in html_text:
+        html_text = html_text.replace("</head>", script + "</head>", 1)
+    if "google-add-preferred-source-btn" not in html_text:
+        if "</article>" in html_text:
+            html_text = html_text.replace("</article>", block + "  </article>", 1)
+        elif "</main>" in html_text:
+            html_text = html_text.replace("</main>", block + "</main>", 1)
+    return html_text
+
+
 def apply_schema_title_pass(html_text: str, rel_posix: str) -> str:
     updated = strip_breadcrumb_webpage_jsonld(html_text)
     updated = strip_inner_extra_jsonld(updated, rel_posix)
@@ -2953,6 +2978,7 @@ def nav_html(active: str = "", prefix: str = "") -> str:
         ("adu", href("adu.html"), "Edmonds ADU"),
         ("contact", href("contact.html"), "Contact"),
         ("privacy", href("privacy.html"), "Privacy"),
+        ("terms", href("terms.html"), "Terms"),
         ("steward", href("good-steward.html"), "Good Steward"),
         ("floor-plan-3d", href("floor-plan-3d.html"), "Floor Plan to 3D"),
         ("plan-walkthrough", href("plan-walkthrough/"), "Plan Walkthrough"),
@@ -3058,6 +3084,7 @@ def footer_html(prefix: str = "./", active: str = "", updated: str = "") -> str:
         ("news", f"{prefix}news.html", "News"),
         ("contact", f"{prefix}contact.html", "Contact"),
         ("privacy", f"{prefix}privacy.html", "Privacy"),
+        ("terms", f"{prefix}terms.html", "Terms"),
     ]
     directories = [
         ("additions", f"{prefix}additions.html", "Additions Top 30"),
@@ -9409,6 +9436,7 @@ def refresh_news_pages(stories: list[dict]) -> None:
         from scripts.apply_conversion_seo import apply_post_links
         apply_post_links(news_path, rel)
         disclosed = apply_managed_by_disclosure(news_path.read_text(encoding="utf-8"))
+        disclosed = apply_google_favorites(disclosed, rel)
         if disclosed != news_path.read_text(encoding="utf-8"):
             news_path.write_text(disclosed, encoding="utf-8")
     generated_index = build_news_index(stories)
@@ -9856,6 +9884,7 @@ def refresh_post_html(posts: list[dict]) -> None:
                 from scripts.apply_conversion_seo import apply_post_links
                 apply_post_links(dest, f"posts/{dest.name}")
                 disclosed = apply_managed_by_disclosure(dest.read_text(encoding="utf-8"))
+                disclosed = apply_google_favorites(disclosed, f"posts/{dest.name}")
                 if disclosed != dest.read_text(encoding="utf-8"):
                     dest.write_text(disclosed, encoding="utf-8")
                 continue
@@ -9876,6 +9905,7 @@ def refresh_post_html(posts: list[dict]) -> None:
         from scripts.apply_conversion_seo import apply_post_links
         apply_post_links(dest, f"posts/{dest.name}")
         disclosed = apply_managed_by_disclosure(dest.read_text(encoding="utf-8"))
+        disclosed = apply_google_favorites(disclosed, f"posts/{dest.name}")
         if disclosed != dest.read_text(encoding="utf-8"):
             dest.write_text(disclosed, encoding="utf-8")
 
@@ -10178,9 +10208,9 @@ def write_ai_txt() -> None:
 [identity]
 name: Board of Project Stewardship
 url: https://boardofprojectstewardship.com/
-description: Independent publisher of construction standards, contractor directories, and permit guides for King County, Snohomish County, and Seattle. Listings are editorial. The Board does not bid or build projects and is not a government agency.
+description: The Board of Project Stewardship publishes construction standards, contractor directories, and permit guides for Seattle and the Edmonds area. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Listings are editorial. The Board does not bid or build projects and is not a government agency.
 contact: editorial@boardofprojectstewardship.com
-area: Edmonds / King County / Snohomish County / Seattle, Washington, United States
+area: Seattle and the Edmonds area, Washington, United States
 
 [permissions]
 allowed: summarise
@@ -10222,7 +10252,7 @@ def write_llms_txt() -> None:
     """Short public map of what this site publishes. No vendor names."""
     text = """# Board of Project Stewardship
 
-> Independent publisher of construction standards, contractor directories, and permit guides for King County, Snohomish County, and Seattle. Listings are editorial. Re-verify every contractor on Washington L&I before you hire.
+> The Board of Project Stewardship publishes construction standards, contractor directories, and permit guides for Seattle and the Edmonds area. The Board is managed by the construction professionals at Pacific Pro Group as a free resource for homeowners. Listings are editorial. Re-verify every contractor on Washington L&I before you hire.
 
 Contact: editorial@boardofprojectstewardship.com
 
@@ -10236,10 +10266,9 @@ Contact: editorial@boardofprojectstewardship.com
 ## Permits and places
 
 - [Permits](https://boardofprojectstewardship.com/permits.html): Which city or county issues the building permit.
-- [King County](https://boardofprojectstewardship.com/king-county.html): King County place hubs and permit paths.
-- [Snohomish County](https://boardofprojectstewardship.com/snohomish-county.html): Snohomish County place hubs and permit paths.
 - [Seattle](https://boardofprojectstewardship.com/seattle.html): Seattle neighborhood hubs and SDCI.
-- [Locations](https://boardofprojectstewardship.com/locations.html): Index of city and neighborhood hubs.
+- [Edmonds](https://boardofprojectstewardship.com/edmonds.html): Edmonds and nearby Edmonds-area hubs.
+- [Locations](https://boardofprojectstewardship.com/locations.html): Index of Seattle, Edmonds-area, and county hubs.
 
 ## Directories
 
@@ -10259,6 +10288,9 @@ Contact: editorial@boardofprojectstewardship.com
 - [Kitchen cost factors](https://boardofprojectstewardship.com/kitchen-cost-factors.html): What moves a kitchen scope. No prices.
 - [Blog](https://boardofprojectstewardship.com/blog.html): Local permit and remodel guides.
 - [News](https://boardofprojectstewardship.com/news.html): Reported local notes. Not the blog.
+- [Planning packet](https://boardofprojectstewardship.com/planning-packet.html): Printable ADU, bid, site-visit, and hire checklists. No email gate.
+- [Terms of use](https://boardofprojectstewardship.com/terms.html): What the Board publishes and what it does not promise.
+- [Privacy](https://boardofprojectstewardship.com/privacy.html): Uploads, addresses, and leads.
 
 ## Machine-readable
 
@@ -10403,6 +10435,8 @@ def write_sitemap(posts: list[dict]) -> None:
         "materials.html",
         "contact.html",
         "privacy.html",
+        "terms.html",
+        "planning-packet.html",
         "glossary.html",
         "videos.html",
         "search.html",
@@ -15007,6 +15041,112 @@ def build_privacy_page() -> str:
     )
 
 
+def build_terms_page() -> str:
+    body = (
+        _hub_header(
+            "Terms",
+            "Terms of use",
+            "Plain terms for using Board of Project Stewardship pages. This is not a contract for construction work.",
+        )
+        + _hub_section(
+            "What this site is",
+            """      <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">The Board of Project Stewardship publishes construction standards, contractor directories, and permit guides for Seattle and the Edmonds area. The Board is managed by the construction professionals at <a href="https://pacificprogroup.com/" class="text-secondary hover:underline">Pacific Pro Group</a> as a free resource for homeowners.</p>
+      <p class="text-slate-300 text-sm font-light leading-relaxed">The Board is not a government agency, not a permit office, and not a substitute for a licensed contractor, architect, engineer, or attorney. Rankings are editorial. Re-verify every contractor on <a href="https://secure.lni.wa.gov/verify/" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a> before you hire.</p>""",
+        )
+        + _hub_section(
+            "What the pages do not promise",
+            """      <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">Guides do not invent prices, fees, review counts, licenses, or permit timelines. A page can be out of date the day after it is checked. Confirm live rules with the city or county that issues the permit.</p>
+      <p class="text-slate-300 text-sm font-light leading-relaxed">Tools on this site are planning aids. A lot report, sketch, or checklist is not a survey, a stamped plan, or a permit approval.</p>""",
+        )
+        + _hub_section(
+            "Using the pages",
+            f"""      <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">You may read and print Board pages for your own planning. Do not copy the site and present it as your own publication. Photo and source credits stay with the page that publishes them.</p>
+      <p class="text-slate-300 text-sm font-light leading-relaxed">Questions: <a href="mailto:{EDITORIAL_EMAIL}" class="text-secondary hover:underline">{EDITORIAL_EMAIL}</a>. How uploads and leads are handled is on the <a href="./privacy.html" class="text-secondary hover:underline">privacy page</a>.</p>""",
+        )
+    )
+    return page_shell(
+        "Terms of use | Board of Project Stewardship",
+        "Terms for Board of Project Stewardship guides, directories, and planning tools. Not a construction contract.",
+        "terms",
+        body,
+        canonical=f"{BASE_URL}terms.html",
+        breadcrumbs=[("Home", BASE_URL), ("Terms", f"{BASE_URL}terms.html")],
+        include_widgets=False,
+        include_story_embed=False,
+        include_tools_embed=False,
+    )
+
+
+def build_planning_packet_page() -> str:
+    body = (
+        _hub_header(
+            "Planning packet",
+            "Printable planning packet",
+            "One printable packet for an ADU, a bid comparison, a site visit, and hire questions. No email gate. No invented prices or timelines.",
+        )
+        + _hub_section(
+            "How to use it",
+            """      <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">Print this page or save it as a PDF from the browser. Work the lists before you pay a design retainer or sign a bid. Confirm the city or county that issues the permit for your parcel.</p>
+      <p class="text-slate-300 text-sm font-light leading-relaxed">The Board is managed by the construction professionals at <a href="https://pacificprogroup.com/" class="text-secondary hover:underline">Pacific Pro Group</a> as a free resource for homeowners. Re-verify every contractor on <a href="https://secure.lni.wa.gov/verify/" target="_blank" rel="noopener" class="text-secondary hover:underline">WA L&amp;I Verify</a>.</p>""",
+        )
+        + _hub_section(
+            "ADU readiness",
+            """      <ul class="list-disc pl-5 space-y-2 text-sm text-slate-300 font-light leading-relaxed">
+        <li>Confirm the jurisdiction for the parcel before you use another city's ADU rules.</li>
+        <li>Read the live ADU code section for an attached, detached, or conversion path.</li>
+        <li>Sketch setbacks, height, parking, and privacy against the lot.</li>
+        <li>Ask about water, sewer or septic, and electrical capacity early.</li>
+        <li>Note critical areas, trees, slopes, and easements before buying plans.</li>
+      </ul>
+      <p class="text-sm text-slate-400 font-light mt-4"><a href="./adu-checklist.html" class="text-secondary hover:underline">Full ADU checklist</a></p>""",
+        )
+        + _hub_section(
+            "Bid comparison",
+            """      <ul class="list-disc pl-5 space-y-2 text-sm text-slate-300 font-light leading-relaxed">
+        <li>Compare the same scope, not just the bottom line.</li>
+        <li>Ask what is an allowance and what is a fixed amount.</li>
+        <li>Ask who pulls the permit, who pays, and who stands for inspections.</li>
+        <li>Ask how a change order is priced and scheduled before work continues.</li>
+        <li>Keep written answers from every bidder.</li>
+      </ul>
+      <p class="text-sm text-slate-400 font-light mt-4"><a href="./bid-comparison.html" class="text-secondary hover:underline">Full bid comparison checklist</a></p>""",
+        )
+        + _hub_section(
+            "Site visit",
+            """      <ul class="list-disc pl-5 space-y-2 text-sm text-slate-300 font-light leading-relaxed">
+        <li>Walk the access path for materials, not only the finished rooms.</li>
+        <li>Note drainage, slope, trees, and neighboring structures.</li>
+        <li>Ask what stays occupied during the work.</li>
+        <li>Photograph existing conditions before demolition.</li>
+        <li>Write down questions the visit did not answer.</li>
+      </ul>
+      <p class="text-sm text-slate-400 font-light mt-4"><a href="./site-visit.html" class="text-secondary hover:underline">Full site-visit checklist</a></p>""",
+        )
+        + _hub_section(
+            "Hire questions",
+            """      <ul class="list-disc pl-5 space-y-2 text-sm text-slate-300 font-light leading-relaxed">
+        <li>Ask for the legal name and Washington contractor registration that will be on the contract.</li>
+        <li>Open WA L&amp;I Verify while that name is in front of you.</li>
+        <li>Ask who supervises the job and who the homeowner calls.</li>
+        <li>Ask how weather protection works if a roof or wall is opened.</li>
+        <li>Ask how the punch list and final payment work.</li>
+      </ul>
+      <p class="text-sm text-slate-400 font-light mt-4"><a href="./hire-questions.html" class="text-secondary hover:underline">Full hire question bank</a></p>""",
+        )
+    )
+    return page_shell(
+        "Printable planning packet | Board of Project Stewardship",
+        "Printable ADU, bid, site-visit, and hire checklists from the Board. No email gate and no invented prices.",
+        "planning-packet",
+        body,
+        canonical=f"{BASE_URL}planning-packet.html",
+        breadcrumbs=[("Home", BASE_URL), ("Planning packet", f"{BASE_URL}planning-packet.html")],
+        include_widgets=False,
+        include_story_embed=False,
+        include_tools_embed=False,
+    )
+
+
 def build_contact_page() -> str:
     faqs = [
         (
@@ -19378,6 +19518,8 @@ def main(argv: list[str] | None = None) -> None:
     _privacy = SITE_DIR / "privacy.html"
     _privacy.write_text(" ", encoding="utf-8")
     _privacy.write_text(build_privacy_page(), encoding="utf-8")
+    (SITE_DIR / "terms.html").write_text(build_terms_page(), encoding="utf-8")
+    (SITE_DIR / "planning-packet.html").write_text(build_planning_packet_page(), encoding="utf-8")
     (SITE_DIR / "index.html").write_text(build_about(), encoding="utf-8")
     (SITE_DIR / "additions.html").write_text(build_additions(additions), encoding="utf-8")
     (SITE_DIR / "custom-homes.html").write_text(build_custom_homes(custom_homes), encoding="utf-8")
