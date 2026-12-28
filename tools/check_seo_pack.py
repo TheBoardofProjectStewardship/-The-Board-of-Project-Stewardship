@@ -188,14 +188,16 @@ def main() -> None:
             fail(f"sitemap missing {rel}")
 
     trades = (ROOT / "trades.html").read_text(encoding="utf-8")
-    if '"@type": "ItemList"' not in trades:
-        fail("trades.html missing ItemList")
-    if '"@type": "FAQPage"' not in trades:
-        fail("trades.html missing FAQPage")
+    if '"@type": "Organization"' not in trades or '"@type": "WebSite"' not in trades:
+        fail("trades.html missing Organization or WebSite")
+    if '"@type": "ItemList"' in trades or '"@type": "FAQPage"' in trades:
+        fail("trades.html still emits ItemList or FAQPage")
 
     blog = (ROOT / "blog.html").read_text(encoding="utf-8")
-    if '"@type": "CollectionPage"' not in blog and '"@type": "ItemList"' not in blog:
-        fail("blog.html missing CollectionPage or ItemList")
+    if '"@type": "Organization"' not in blog or '"@type": "WebSite"' not in blog:
+        fail("blog.html missing Organization or WebSite")
+    if '"@type": "ItemList"' in blog or '"@type": "CollectionPage"' in blog:
+        fail("blog.html still emits ItemList or CollectionPage")
 
     for path in html_files:
         text = path.read_text(encoding="utf-8")

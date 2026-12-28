@@ -613,7 +613,11 @@ class NewsContractTests(unittest.TestCase):
         self.assertIn("First stories coming soon", gs.build_news_index([]))
 
         news_html = (ROOT / "news.html").read_text(encoding="utf-8")
-        self.assertIn(stories[37]["title"], news_html)
+        self.assertTrue(
+            stories[37]["title"] in news_html
+            or html.escape(stories[37]["title"]) in news_html
+            or html.escape(stories[37]["title"], quote=True) in news_html
+        )
         self.assertIn(story_href, news_html)
         self.assertNotIn("First stories coming soon", news_html)
         self.assertIn(">News</a>", news_html)
@@ -4594,7 +4598,11 @@ class NewsContractTests(unittest.TestCase):
 
         lot_url = "https://boardofprojectstewardship.com/news/snohomish-county-administrative-lot-splits.html"
         lot_href = "./news/snohomish-county-administrative-lot-splits.html"
-        self.assertIn(stories[37]["title"], news_html)
+        self.assertTrue(
+            stories[37]["title"] in news_html
+            or html.escape(stories[37]["title"]) in news_html
+            or html.escape(stories[37]["title"], quote=True) in news_html
+        )
         self.assertIn(lot_href, news_html)
         lot = (ROOT / "news" / "snohomish-county-administrative-lot-splits.html").read_text(encoding="utf-8")
         self.assertIn("Snohomish County government buildings in downtown Everett, Washington", lot)

@@ -1031,22 +1031,7 @@ def write(path: Path, text: str) -> None:
 def build_article(item: dict) -> str:
     slug = item["slug"]
     canon = f"learn/{slug}/"
-    url = f"{ORIGIN}/{canon}"
     desc = item["desc"]
-    article = json_ld({
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": item["name"],
-        "description": desc,
-        "datePublished": DATE,
-        "dateModified": DATE,
-        "url": url,
-        "mainEntityOfPage": url,
-        "image": poster_abs(slug),
-        "author": {"@type": "Organization", "name": BRAND, "@id": ORIGIN + "/#organization"},
-        "publisher": {"@id": ORIGIN + "/#organization"},
-        "inLanguage": "en-US",
-    })
     crumbs = [("Home", ""), ("How a house is built", "learn/"), (item["name"], canon)]
     body = []
     if item.get("preset"):
@@ -1062,7 +1047,7 @@ def build_article(item: dict) -> str:
         )
     body.append(related(item["related"]))
     return (
-        head(item["name"], desc, canon, article + crumb_ld([(n, ORIGIN + "/" + (h or "")) for n, h in crumbs]), 2, "article", slug)
+        head(item["name"], desc, canon, crumb_ld([(n, ORIGIN + "/" + (h or "")) for n, h in crumbs]), 2, "article", slug)
         + f'<main id="main-content" tabindex="-1">\n{crumb_nav(crumbs, 2)}\n'
         + '<article class="learn-wrap learn-hero">'
         + f'<p class="learn-kicker">How a house is built</p><h1>{esc(item["name"])}</h1>'
@@ -1077,27 +1062,7 @@ def build_article(item: dict) -> str:
 def build_sequence() -> str:
     desc = "Nineteen hold points for this slab house, from the survey to the final walk. Teaching sketch, not a structural design."
     canon = "learn/sequence/"
-    url = ORIGIN + "/" + canon
-    howto_steps = []
-    for i, (sid, _preset, _short, title, phase, body) in enumerate(STEPS, 1):
-        howto_steps.append({
-            "@type": "HowToStep",
-            "position": i,
-            "name": title,
-            "text": body,
-            "url": url + "#" + sid,
-        })
-    extra = json_ld({
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "How this house goes together from the ground up",
-        "description": desc,
-        "url": url,
-        "datePublished": DATE,
-        "dateModified": DATE,
-        "image": poster_abs("sequence"),
-        "step": howto_steps,
-    })
+    extra = ""
     steps_json = []
     rail = []
     reading = []
@@ -1234,7 +1199,6 @@ def build_explore() -> str:
 def build_compare() -> str:
     desc = "Construction choices side by side. Neither column is a rule. The right one depends on the site, the code, and the house."
     canon = "learn/compare/"
-    url = ORIGIN + "/" + canon
     blocks = []
     for title, left, right, note in COMPARISONS:
         blocks.append(
@@ -1248,19 +1212,7 @@ def build_compare() -> str:
             "</article>"
         )
     soon = "".join(f'<li class="is-soon"><span>{esc(name)}</span> <em>Coming soon</em></li>' for name in SOON_COMPARISONS)
-    extra = json_ld({
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Why this, not that",
-        "description": desc,
-        "datePublished": DATE,
-        "dateModified": DATE,
-        "url": url,
-        "mainEntityOfPage": url,
-        "image": poster_abs("compare"),
-        "author": {"@type": "Organization", "name": BRAND, "@id": ORIGIN + "/#organization"},
-        "publisher": {"@id": ORIGIN + "/#organization"},
-    })
+    extra = ""
     crumbs = [("Home", ""), ("How a house is built", "learn/"), ("Compare", canon)]
     main = f"""
 <main id="main-content" tabindex="-1">
@@ -1285,7 +1237,6 @@ def build_compare() -> str:
 def build_landing() -> str:
     desc = "How this house is built, from the ground up, with the parts you can open. Teaching sketch, not a structural design."
     canon = "learn/"
-    url = ORIGIN + "/" + canon
     cats = []
     for title, dek, slugs, soon in CATEGORIES:
         lis = []
@@ -1298,28 +1249,11 @@ def build_landing() -> str:
             f'<section class="learn-cat"><h3>{esc(title)}</h3><p>{esc(dek)}</p><ol>{"".join(lis)}</ol></section>'
         )
     collection = []
-    item_ld = []
     for i, (slug, label) in enumerate(COLLECTION, 1):
         item = article_by_slug(slug)
         href = item["href"]
         collection.append(f'<li><a href="{esc(href)}"><span>{i:02d}</span> {esc(label)}</a></li>')
-        item_ld.append({
-            "@type": "ListItem",
-            "position": i,
-            "name": label,
-            "url": url + href,
-        })
-    extra = json_ld({
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": "How a house is built",
-        "description": desc,
-        "url": url,
-        "datePublished": DATE,
-        "dateModified": DATE,
-        "image": poster_abs("index"),
-        "mainEntity": {"@type": "ItemList", "itemListElement": item_ld},
-    })
+    extra = ""
     crumbs = [("Home", ""), ("How a house is built", canon)]
     main = f"""
 <main id="main-content" tabindex="-1">
