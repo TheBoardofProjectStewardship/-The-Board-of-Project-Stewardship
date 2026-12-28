@@ -134,6 +134,8 @@ body.hub-page .hub-photo {
 body.hub-page .hub-photo img {
   width: 100%;
   height: auto;
+  max-height: 22rem;
+  object-fit: cover;
   border-radius: 0.9rem;
   display: block;
 }
