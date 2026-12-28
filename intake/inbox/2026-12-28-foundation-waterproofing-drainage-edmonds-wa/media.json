@@ -1,0 +1,87 @@
+{
+  "producer": "grok-build",
+  "agent": "media-packager",
+  "generated_at": "2026-12-28T12:15:00Z",
+  "youtube": [
+    {
+      "id": "oRXnzf7Q8yc",
+      "url": "https://www.youtube.com/watch?v=oRXnzf7Q8yc",
+      "title": "Complete Foundation Waterproofing, Step by Step Instruction",
+      "channel": "Apple Drains"
+    }
+  ],
+  "files": [
+    {
+      "role": "hero",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-1.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-1.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage hero view: a wood-sided Northwest home with a concrete foundation base sitting on a green lawn backed by tall evergreen trees under an overcast sky",
+      "md5": "b887a41d0cd7be6f4aabf5a0ac95b364",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-1 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-2.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-2.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage excavation view: an exposed concrete foundation stem wall and excavated soil grade beside a residential home and concrete retaining wall",
+      "md5": "97deb6c7e9582fda5d9e791f22a6e88c",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-2 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-3.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-3.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage concrete wall view: smooth poured concrete foundation walls and a concrete floor slab inside an unfinished lower-level passage",
+      "md5": "2ff4eff6ed74430db6dac50e2a9db79b",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-3 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-4.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-4.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage lower-level view: poured concrete foundation walls with a visible horizontal joint above an unfinished dirt floor in an under-house basement space",
+      "md5": "d7ae881b6244811bda1e608b63956040",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-4 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-5.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-5.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage gravel bed view: a broad bed of clean washed crushed drainage gravel contained by concrete curbing and a perimeter wall",
+      "md5": "02fe7eccce2c1ae12ffd8cedf499d91b",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-5 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-6.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-6.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage utility space view: an unfinished concrete basement utility room with concrete columns, overhead lighting, and a wall-side mechanical bay",
+      "md5": "732faccaf6bf3518c80a956e1a558809",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-6 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-7.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-7.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage interior inspection view: an unfinished poured concrete basement room showing concrete stairs, smooth perimeter walls, and hairline cracking along the floor slab edge",
+      "md5": "cea59184fd3d2e7b64cb293cd9aa4cb7",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-7 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-8.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-8.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage landscape grading view: a landscaped side yard with low stone retaining walls, lush green plantings, and a sloped stone pathway under tall evergreens",
+      "md5": "58f18ec47589ea681a7d78ca606b8f9e",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-8 converted to 1600x900 webp q82"
+    },
+    {
+      "role": "in-body",
+      "intake_file": "media/2026-12-28-edmonds-wa-foundation-waterproofing-9.webp",
+      "repo_path": "assets/images/posts/2026-12-28-edmonds-wa-foundation-waterproofing-9.webp",
+      "alt": "Edmonds, WA foundation waterproofing and drainage finished exterior view: a wood-sided Northwest home with a timber-framed front porch set among mature evergreens and shaded yard landscaping",
+      "md5": "8a9fcdd02224f0d3c36b37738a738cb3",
+      "source": "Newly generated image (free image generator, 2026-12-28), source gen-9 converted to 1600x900 webp q82"
+    }
+  ]
+}

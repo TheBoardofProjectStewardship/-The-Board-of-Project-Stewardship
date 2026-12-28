@@ -1,0 +1,79 @@
+{
+  "producer": "hermes",
+  "agent": "source-verifier",
+  "generated_at": "2026-12-28T12:15:00Z",
+  "sources": [
+    {
+      "url": "https://edmondswa.gov/government/departments/planning_and_development/building_information",
+      "title": "Building Information — City of Edmonds, WA",
+      "retrieved": "2026-12-28",
+      "supports": "City of Edmonds Building Division permitting via MyBuildingPermit, City Hall permit counter location and hours, and phone contact."
+    },
+    {
+      "url": "https://edmondswa.gov/government/departments/public_works_and_utilities/engineering_codes_design/",
+      "title": "Engineering Codes & Design — City of Edmonds, WA",
+      "retrieved": "2026-12-28",
+      "supports": "ECDC Chapter 18.30 Stormwater Management Code (Ord. 4263, based on 2019 DOE manual), Edmonds Stormwater Addendum, and Stormwater Pumping Policy."
+    },
+    {
+      "url": "https://edmondswa.gov/government/departments/public_works_and_utilities/edmonds_standard_details/l_i_d_storm_standard_details",
+      "title": "LID Storm Standard Details — City of Edmonds, WA",
+      "retrieved": "2026-12-28",
+      "supports": "Edmonds LID standard details SD-601 through SD-619 including rain gardens, bioretention with underdrain, slotted PVC underdrain pipe, and storm drainage cleanouts."
+    },
+    {
+      "url": "https://www.mybuildingpermit.com/",
+      "title": "MyBuildingPermit (MBP)",
+      "retrieved": "2026-12-28",
+      "supports": "Online permit application and inspection scheduling portal used by the City of Edmonds."
+    },
+    {
+      "url": "https://ecology.wa.gov/regulations-permits/guidance-technical-assistance/stormwater-permittee-guidance-resources/stormwater-manuals",
+      "title": "Stormwater Manuals — Washington State Department of Ecology",
+      "retrieved": "2026-12-28",
+      "supports": "Stormwater Management Manual for Western Washington underlying Edmonds stormwater rules."
+    },
+    {
+      "url": "https://www.washington811.com/",
+      "title": "Washington 811",
+      "retrieved": "2026-12-28",
+      "supports": "Utility locate service required before exterior foundation excavation or drain trenching."
+    },
+    {
+      "url": "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/",
+      "title": "Register as a Contractor — Washington State L&I",
+      "retrieved": "2026-12-28",
+      "supports": "Washington contractor registration, surety bond, and liability insurance requirements."
+    },
+    {
+      "url": "https://secure.lni.wa.gov/verify/",
+      "title": "Verify a Contractor, Tradesperson or Business — WA L&I",
+      "retrieved": "2026-12-28",
+      "supports": "Official Washington State contractor verification portal."
+    },
+    {
+      "url": "https://www.mar-flex.com/",
+      "title": "Mar-flex Waterproofing & Building Products",
+      "retrieved": "2026-12-28",
+      "supports": "Exterior foundation waterproofing membranes and drainage boards."
+    },
+    {
+      "url": "https://www.xypex.com/",
+      "title": "Xypex Chemical Corporation",
+      "retrieved": "2026-12-28",
+      "supports": "Crystalline concrete waterproofing systems."
+    },
+    {
+      "url": "https://www.zoellerpumps.com/",
+      "title": "Zoeller Pump Company",
+      "retrieved": "2026-12-28",
+      "supports": "Cast-iron submersible sump pumps and battery backup systems."
+    },
+    {
+      "url": "https://www.hydraway.net/",
+      "title": "Hydraway Drainage Systems",
+      "retrieved": "2026-12-28",
+      "supports": "In-ground subsurface foundation drainage systems."
+    }
+  ]
+}
