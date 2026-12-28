@@ -2760,7 +2760,8 @@ def finalize_published_html() -> None:
         updated = inject_google_tag(updated)
         import ppg_job_photos
         updated = ppg_job_photos.apply_to_html(updated, rel_posix)
-        updated = apply_schema_title_pass(updated, rel_posix)
+        if 'http-equiv="refresh"' not in updated:
+            updated = apply_schema_title_pass(updated, rel_posix)
         updated = strip_public_illustrative_labels(updated)
         if rel_posix != "index.html" and 'id="feasibility-calculator"' in updated:
             updated = _strip_shared_calculator(updated)
@@ -10413,6 +10414,8 @@ def write_sitemap(posts: list[dict]) -> None:
         if not _slug:
             continue
         _fn = f"{_slug}.html"
+        if _slug in RETIRED_PLACE_SLUGS:
+            continue
         if _fn not in extras and (SITE_DIR / _fn).is_file():
             extras.append(_fn)
 
@@ -13159,6 +13162,31 @@ def build_city_hub_page(
 # ---------------------------------------------------------------------------
 
 PLACES_DIR = SITE_DIR / "places"
+# Out-of-scope city doorways. Brier, Kenmore, and Woodway stay live.
+RETIRED_PLACE_SLUGS = {
+    "algona", "arlington", "auburn", "beaux-arts-village", "bellevue", "black-diamond",
+    "burien", "carnation", "clyde-hill", "covington", "darrington", "des-moines",
+    "duvall", "enumclaw", "everett", "federal-way", "gold-bar", "granite-falls",
+    "hunts-point", "index-wa", "issaquah", "kent", "lake-stevens", "maple-valley",
+    "marysville", "medina", "mercer-island", "milton", "monroe", "newcastle",
+    "normandy-park", "north-bend", "pacific", "redmond", "renton", "sammamish",
+    "seatac", "skykomish", "snohomish", "snoqualmie", "stanwood", "sultan",
+    "tukwila", "woodinville", "yarrow-point",
+}
+RETIRED_PLACE_COUNTY = {
+    "arlington": "snohomish-county.html",
+    "darrington": "snohomish-county.html",
+    "everett": "snohomish-county.html",
+    "gold-bar": "snohomish-county.html",
+    "granite-falls": "snohomish-county.html",
+    "index-wa": "snohomish-county.html",
+    "lake-stevens": "snohomish-county.html",
+    "marysville": "snohomish-county.html",
+    "monroe": "snohomish-county.html",
+    "snohomish": "snohomish-county.html",
+    "stanwood": "snohomish-county.html",
+    "sultan": "snohomish-county.html",
+}
 GC_HIRE_TERMS_PATH = PLACES_DIR / "_gc_hire_terms.json"
 PLACE_SPECS_WAVE1_PATH = PLACES_DIR / "_place_specs_wave1.json"
 PLACE_SPECS_WAVE2_PATH = PLACES_DIR / "_place_specs_wave2.json"
@@ -13784,6 +13812,22 @@ def build_place_seo_page(spec: dict, hire_pack: dict | None = None) -> str:
     )
 
 
+def retired_place_target(slug: str) -> str:
+    return RETIRED_PLACE_COUNTY.get(slug, "king-county.html")
+
+
+def retired_place_redirect_html(spec: dict) -> str:
+    slug = spec["slug"]
+    place = spec.get("place") or slug.replace("-", " ").title()
+    target = retired_place_target(slug)
+    county = "Snohomish County" if target.startswith("snohomish") else "King County"
+    return build_meta_redirect(
+        target,
+        f"{place} remodel guides moved",
+        f"{place} is outside the Board's Seattle and Edmonds focus. Continue with the {county} guide at",
+    )
+
+
 def _write_place_seo_wave(specs: list[dict], *, wave_label: str, compare_with: list[dict] | None = None) -> list[str]:
     """Generate place hubs that pass completeness + uniqueness gates. Returns written slugs.
 
@@ -13825,7 +13869,10 @@ def _write_place_seo_wave(specs: list[dict], *, wave_label: str, compare_with: l
             raise ValueError(
                 "Place SEO slug 'index' would overwrite index.html homepage; use 'index-wa'"
             )
-        html_page = build_place_seo_page(spec, hire_pack)
+        if slug in RETIRED_PLACE_SLUGS:
+            html_page = retired_place_redirect_html(spec)
+        else:
+            html_page = build_place_seo_page(spec, hire_pack)
         (SITE_DIR / f"{slug}.html").write_text(html_page, encoding="utf-8")
         written.append(slug)
     if skipped:
@@ -13861,6 +13908,8 @@ def place_seo_city_hub_links(written_slugs: list[str] | None = None) -> list[tup
             continue
         ok, _ = place_spec_is_complete(spec)
         if not ok:
+            continue
+        if slug in RETIRED_PLACE_SLUGS:
             continue
         if not (SITE_DIR / f"{slug}.html").is_file():
             continue
