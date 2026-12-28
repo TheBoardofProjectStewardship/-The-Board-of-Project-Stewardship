@@ -1,5 +1,5 @@
-# Kitchen Remodelers in Seattle and Edmonds
+# Kitchen Remodel and Remodelers in Seattle
 
-Compare kitchen remodelers in Seattle and Edmonds. Check cabinet allowances, Seattle remodel permits, and WA L&I status before you hire.
+Kitchen remodel and kitchen remodeling in Seattle and Edmonds. Compare kitchen remodelers, cabinet allowances, and WA L&I status before you hire.
 
 Canonical page: https://boardofprojectstewardship.com/kitchen.html

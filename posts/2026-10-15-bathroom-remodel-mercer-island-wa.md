@@ -1,7 +1,7 @@
 ---
-title: "Bathroom Remodel Mercer Island WA — Simple Residential Permits, City Electrical & Wet-Area Details"
+title: "Bathroom Remodel Mercer Island: Permits, Not Prices"
 date: "2026-10-15"
-description: "A Mercer Island homeowner's guide to remodeling a bathroom: when the City requires a permit, the Simple Residential electronic review path, plumbing and electrical permits on MyBuildingPermit, the water meter sizing worksheet, critical-area rules, and wet-area details worth writing into the scope."
+description: "Bathroom remodel on Mercer Island: when the city requires a permit. This guide does not publish a bathroom remodel cost."
 category: "Guides"
 slug: "bathroom-remodel-mercer-island-wa"
 ---
