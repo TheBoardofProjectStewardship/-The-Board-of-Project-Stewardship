@@ -2308,6 +2308,7 @@ _TITLE_OVERRIDES = {
     "news/edmonds-lot-split-rules-introduced.html": "Edmonds starts rules for splitting large lots",
     "news/edmonds-pre-approved-dadu-catalog-no-applications-2024-codes.html": "Edmonds cottage catalog draws no applications",
     "news/kirkland-middle-housing-smaller-homes.html": "Kirkland council backs smaller middle housing",
+    "news/seattle-council-landmark-controls-first-hill-belmont-boylston-double-house.html": "Seattle sets First Hill landmark controls",
     "news/seattle-2024-codes-wait-state-refiles-building-codes-energy-vote-dec-28.html": "Seattle 2024 codes wait as state refiles rules",
     "news/washington-2024-residential-code-final-vote.html": "State council sets Friday vote on home code",
     "news/snohomish-county-administrative-lot-splits.html": "Snohomish County weighs easier home lot splits",
